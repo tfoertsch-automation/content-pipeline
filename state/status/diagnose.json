@@ -1,0 +1,45 @@
+{
+  "time": "2026-12-12T07:20:01.642425+00:00",
+  "gemini": {
+    "ok": true,
+    "first_models": [
+      "gemini-2.5-flash",
+      "gemini-flash-latest",
+      "gemini-3-flash-preview",
+      "gemini-omni-flash-preview",
+      "gemini-omni-1.2-flash"
+    ]
+  },
+  "send": {
+    "ok": true
+  },
+  "user_domain": "gmx.de",
+  "folders": [
+    "Archive",
+    "Deleted Items",
+    "Entw&APw-rfe",
+    "Gel&APY-scht",
+    "Gesendet",
+    "INBOX",
+    "Junk E-mail",
+    "KI-Digest-Lernspeicher",
+    "KI-Loeschvorschlaege",
+    "Notes",
+    "OUTBOX",
+    "Sent Items",
+    "Spamverdacht"
+  ],
+  "imap_ok": true,
+  "found": [
+    {
+      "folder": "INBOX",
+      "subject": "[KEV-2026-12-12] Themen für heute – bitte wählen",
+      "date": "Sat, 12 Dec 2026 06:48:29 +0100"
+    },
+    {
+      "folder": "INBOX",
+      "subject": "[KEV-TEST] Testmail der Pipeline",
+      "date": "Sat, 12 Dec 2026 07:20:01 -0000"
+    }
+  ]
+}
