@@ -171,7 +171,7 @@ def _first_script_time(tokens: list[str], heard: list[dict], lang: str = "de") -
 
 
 def _synth_gemini(scenes: list[dict], lang: str, workdir: Path) -> dict:
-    text = "\n\n".join(sc["text"] for sc in scenes)
+    text = " ".join(sc["text"] for sc in scenes)  # ein Fließtext -> kürzere Pausen zwischen Szenen
     tokens, owner = [], []
     for i, sc in enumerate(scenes):
         for tok in sc["text"].split():
