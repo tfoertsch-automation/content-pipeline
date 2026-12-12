@@ -21,7 +21,8 @@ def _creds() -> tuple[str, str]:
     return u, p
 
 
-def send_html(subject: str, html: str, text: str, to: str | None = None) -> str:
+def send_html(subject: str, html: str, text: str, to: str | None = None,
+              attachments: list[tuple[str, str]] | None = None) -> str:
     user, pw = _creds()
     msg = EmailMessage()
     msg["From"] = f"KEV Pipeline <{user}>"
@@ -32,6 +33,11 @@ def send_html(subject: str, html: str, text: str, to: str | None = None) -> str:
     msg["Message-ID"] = msg_id
     msg.set_content(text)
     msg.add_alternative(html, subtype="html")
+    for path, mime in attachments or []:
+        import pathlib
+        p = pathlib.Path(path)
+        maintype, subtype = mime.split("/", 1)
+        msg.add_attachment(p.read_bytes(), maintype=maintype, subtype=subtype, filename=p.name)
     with smtplib.SMTP(SMTP_HOST, SMTP_PORT, timeout=60) as s:
         s.starttls()
         s.login(user, pw)

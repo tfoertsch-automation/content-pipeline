@@ -1,7 +1,9 @@
-"""Liest deine Antwort auf die Themen-Mail und speichert die Auswahl."""
+"""Liest deine Antworten: Themenwahl (Briefing) und Freigabe/Änderung (Video)."""
 from __future__ import annotations
 
+import hashlib
 import json
+import os
 import re
 import sys
 from datetime import datetime, timezone
@@ -15,16 +17,21 @@ STATE = Path(__file__).resolve().parent.parent / "state"
 QUOTE_START = re.compile(r"^(>|-{2,}|Am .+ schrieb|On .+ wrote|Von:|From:|Gesendet:|Sent:|"
                          r"(mit )?(freundlichen|besten|viele|liebe|lg|vg|mfg)\b.*gr(ü|ue)(ß|ss)|gru(ß|ss)\b|"
                          r"cheers|best regards|von meinem)", re.I)
+APPROVE = re.compile(r"^(ok(ay)?|passt|freigabe|freigegeben|go|ja|yes|top|perfekt|läuft|lgtm|👍)\b", re.I)
 
 
-def parse_choice(body: str, n_topics: int) -> dict | None:
+def own_text(body: str) -> str:
     lines = []
     for line in body.splitlines():
         if QUOTE_START.match(line.strip()):
             break
         if line.strip():
             lines.append(line.strip())
-    own = " ".join(lines)[:500]
+    return " ".join(lines)[:1000]
+
+
+def parse_choice(body: str, n_topics: int) -> dict | None:
+    own = own_text(body)[:500]
     if not own:
         return None
     if re.match(r"^(nix|nichts|skip|kein|keins|none)\b", own, re.I):
@@ -36,7 +43,6 @@ def parse_choice(body: str, n_topics: int) -> dict | None:
         nums = [int(x) for x in re.findall(r"[1-9]", m.group(0)) if 1 <= int(x) <= n_topics]
         note = own2[m.end():].strip(" -–:,.")
     else:
-        # Notfall: erste einzelne Ziffer im Text, die zu einem Thema passt
         m = re.search(r"(?<!\d)([1-9])(?!\d)", own)
         nums = [int(m.group(1))] if m and 1 <= int(m.group(1)) <= n_topics else []
         note = own
@@ -45,26 +51,18 @@ def parse_choice(body: str, n_topics: int) -> dict | None:
     return {"skip": False, "ranks": nums, "note": note}
 
 
-def main() -> int:
-    day = datetime.now(timezone.utc).astimezone(BERLIN).strftime("%Y-%m-%d")
-    d = STATE / day
-    tfile, cfile = d / "topics.json", d / "choice.json"
-    if not tfile.exists():
-        print("Heute noch keine Themen-Mail.")
-        return 0
+def _rid(r: dict) -> str:
+    return hashlib.sha1(f"{r['date']}|{r['subject']}|{r['body'][:200]}".encode()).hexdigest()[:16]
+
+
+def handle_topics(d: Path, data: dict, log: dict) -> None:
+    cfile = d / "choice.json"
     if cfile.exists():
-        print("Auswahl schon gespeichert.")
-        return 0
-    data = json.loads(tfile.read_text())
+        return
     topics = data["topics"]
-    replies = mailer.find_replies(data["token"])
-    log = {"time": datetime.now(timezone.utc).isoformat(), "token": data["token"], "replies": []}
-    (STATE / "status").mkdir(parents=True, exist_ok=True)
-    for r in reversed(replies):  # neueste zuerst
+    for r in reversed(mailer.find_replies(data["token"])):  # neueste zuerst
         choice = parse_choice(r["body"], len(topics))
-        own = next((l.strip() for l in r["body"].splitlines() if l.strip()), "")[:80]
-        log["replies"].append({"subject": r["subject"][:80], "first_line": own, "parsed": choice})
-        (STATE / "status" / "reply.json").write_text(json.dumps(log, ensure_ascii=False, indent=2))
+        log["replies"].append({"kind": "topic", "first_line": own_text(r["body"])[:80], "parsed": choice})
         if not choice:
             continue
         choice["received"] = r["date"]
@@ -75,14 +73,80 @@ def main() -> int:
             chosen = [t for t in topics if t["rank"] in choice["ranks"]]
             titles = "<br>".join(f"<b>{t['rank']}. {t['title_de']}</b>" for t in chosen)
             note = f"<br>Dein Hinweis: <i>{choice['note']}</i>" if choice.get("note") else ""
-            subj = f"{data['token']} Thema übernommen"
-            msg = f"Übernommen:<br>{titles}{note}<br><br>Ab Etappe 2 entsteht daraus automatisch das Skript und das Video."
+            subj = f"{data['token']} Thema übernommen – Video wird erstellt"
+            msg = (f"Übernommen:<br>{titles}{note}<br><br>Skript, Faktencheck, Stimme und Video entstehen jetzt. "
+                   f"In ca. 15–25 Minuten kommt die Mail zur Freigabe.")
         mailer.send_html(subj, f'<div style="font-family:Arial,sans-serif">{msg}</div>',
                          re.sub(r"<[^>]+>", "\n", msg))
-        print("Auswahl gespeichert:", choice)
-        return 0
+        return
+
+
+def handle_video(d: Path, day: str, log: dict) -> None:
+    pfile = d / "production.json"
+    if not pfile.exists():
+        return
+    prod = json.loads(pfile.read_text())
+    seen_f = d / "processed.json"
+    seen = set(json.loads(seen_f.read_text())) if seen_f.exists() else set()
+    token = f"[KEV-VIDEO-{day}]"
+    replies = [r for r in mailer.find_replies(token) if _rid(r) not in seen]
+    if not replies or prod.get("status") == "approved":
+        for r in replies:
+            seen.add(_rid(r))
+        seen_f.write_text(json.dumps(sorted(seen)))
+        return
+    r = replies[-1]  # nur die neueste unbearbeitete Antwort zählt
+    for x in replies:
+        seen.add(_rid(x))
+    seen_f.write_text(json.dumps(sorted(seen)))
+    text = own_text(r["body"])
+    log["replies"].append({"kind": "video", "first_line": text[:80]})
+    if not text:
+        return
+    version = len(prod["versions"])
+    if APPROVE.match(text) and len(text) < 60:
+        prod["status"] = "approved"
+        prod["approved"] = {"version": version, "received": r["date"], "note": text}
+        pfile.write_text(json.dumps(prod, ensure_ascii=False, indent=2))
+        rel = prod["versions"][-1].get("release", "")
+        mailer.send_html(f"{token} Version {version} freigegeben ✔",
+                         f'<div style="font-family:Arial,sans-serif">Version {version} ist freigegeben.<br>'
+                         f'Der automatische Upload folgt mit Etappe 3. Bis dahin liegen die Videos hier: '
+                         f'<a href="{rel}">{rel}</a></div>', f"Version {version} freigegeben. {rel}")
+    else:
+        if len(prod["versions"]) >= 4:
+            mailer.send_html(f"{token} Maximal 4 Versionen erreicht",
+                             '<div style="font-family:Arial,sans-serif">Für heute sind 4 Versionen erreicht. '
+                             'Antworte mit <code>ok</code>, um die letzte freizugeben.</div>', "Max. 4 Versionen.")
+            return
+        (d / "feedback_pending.json").write_text(json.dumps({"text": text, "received": r["date"]},
+                                                            ensure_ascii=False))
+        mailer.send_html(f"{token} Änderung übernommen – Version {version + 1} kommt",
+                         f'<div style="font-family:Arial,sans-serif">Dein Feedback: <i>{text}</i><br>'
+                         f'Version {version + 1} kommt in ca. 15–25 Minuten.</div>', f"Feedback: {text}")
+
+
+def main() -> int:
+    day = datetime.now(timezone.utc).astimezone(BERLIN).strftime("%Y-%m-%d")
+    d = STATE / day
+    tfile = d / "topics.json"
+    log = {"time": datetime.now(timezone.utc).isoformat(), "replies": []}
+    if tfile.exists():
+        data = json.loads(tfile.read_text())
+        log["token"] = data["token"]
+        handle_topics(d, data, log)
+        handle_video(d, day, log)
+    else:
+        print("Heute noch kein Briefing.")
+    (STATE / "status").mkdir(parents=True, exist_ok=True)
     (STATE / "status" / "reply.json").write_text(json.dumps(log, ensure_ascii=False, indent=2))
-    print(f"{len(replies)} Antwort(en) gefunden, aber keine Auswahl erkennbar.")
+
+    from .jobs import pending_job
+    need = pending_job(day) is not None
+    print("Produktion nötig:", need)
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"produce={'true' if need else 'false'}\n")
     return 0
 
 

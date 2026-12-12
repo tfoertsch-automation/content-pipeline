@@ -1,9 +1,9 @@
-name: Antwort auswerten
+name: Antwort auswerten + Video produzieren
 
 on:
   schedule:
-    # alle 15 Minuten zwischen ca. 5 und 10 Uhr Berlin
-    - cron: "*/15 3-8 * * *"
+    # alle 20 Minuten, ca. 5–12 Uhr Berlin
+    - cron: "*/20 3-10 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -20,14 +20,18 @@ jobs:
   reply:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    outputs:
+      produce: ${{ steps.check.outputs.produce }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
-      - run: pip install -r requirements.txt
+      - run: pip install -q requests feedparser
       - name: Postfach prüfen
+        id: check
         env:
           GMX_USER: ${{ secrets.GMX_USER }}
           GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
@@ -35,3 +39,9 @@ jobs:
       - name: Status speichern
         if: always()
         run: bash scripts/commit-state.sh "Antwort ${{ github.run_id }}"
+
+  produce:
+    needs: reply
+    if: needs.reply.outputs.produce == 'true'
+    uses: ./.github/workflows/produce.yml
+    secrets: inherit

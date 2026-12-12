@@ -1,0 +1,190 @@
+"""Etappe 2: aus dem gewählten Thema entsteht das Video (DE + EN) und geht zur Freigabe per Mail.
+
+Aufruf: python -m pipeline.produce
+- erste Fassung, wenn state/<Tag>/choice.json existiert und noch keine Produktion läuft
+- neue Fassung, wenn state/<Tag>/feedback_pending.json existiert (Änderungswunsch per Mail)
+"""
+from __future__ import annotations
+
+import html
+import json
+import os
+import subprocess
+import sys
+import traceback
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
+
+from . import llm, mailer, render, script_agent, tts
+from .jobs import pending_job
+
+BERLIN = ZoneInfo("Europe/Berlin")
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / "state"
+OUT = ROOT / "out"
+STATUS_COL = {"belegt": "#2e9e5b", "teilweise": "#f5a623", "unbelegt": "#e53935", "falsch": "#e53935"}
+
+
+def log(*a):
+    print(datetime.now().strftime("%H:%M:%S"), *a, flush=True)
+
+
+def _domains(urls: list[str]) -> str:
+    names = []
+    for u in urls:
+        h = urlparse(u).netloc.replace("www.", "")
+        h = {"nvd.nist.gov": "NVD", "cisa.gov": "CISA", "heise.de": "heise", "wid.cert-bund.de": "BSI",
+             "bleepingcomputer.com": "BleepingComputer", "thehackernews.com": "The Hacker News",
+             "securityweek.com": "SecurityWeek", "therecord.media": "The Record"}.get(h, h)
+        if h and h not in names:
+            names.append(h)
+    return " · ".join(names[:3])
+
+
+def release(tag: str, title: str, files: list[Path], notes: str) -> str:
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not repo or not os.environ.get("GH_TOKEN"):
+        return ""
+    subprocess.run(["gh", "release", "create", tag, *map(str, files), "--title", title, "--notes", notes,
+                    "--repo", repo], check=True)
+    return f"https://github.com/{repo}/releases/tag/{tag}"
+
+
+def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, rel_url: str,
+                feedback: str) -> tuple[str, str]:
+    de, en = res["de"], res["en"]
+    rows = "".join(
+        f'<tr style="border-top:1px solid #e3e8ee"><td style="padding:6px 4px;vertical-align:top;color:#5f7891">{i}</td>'
+        f'<td style="padding:6px 4px;vertical-align:top"><span style="background:#0d1b2a;color:#39ff88;border-radius:4px;'
+        f'padding:1px 6px;font-size:12px;font-family:monospace">{html.escape(sc["keyword"])}</span><br>'
+        f'{html.escape(sc["text"])}</td></tr>'
+        for i, sc in enumerate(de["scenes"], 1))
+    claims = "".join(
+        f'<tr style="border-top:1px solid #e3e8ee"><td style="padding:4px"><span style="color:#fff;background:'
+        f'{STATUS_COL.get(c.get("status"), "#999")};border-radius:4px;padding:1px 6px;font-size:11px">'
+        f'{html.escape(c.get("status", ""))}</span></td><td style="padding:4px;font-size:13px">{html.escape(c.get("claim", ""))}'
+        f'{" <i style=color:#667>– " + html.escape(c.get("note", "")) + "</i>" if c.get("note") and c.get("status") != "belegt" else ""}'
+        f'</td><td style="padding:4px;font-size:12px;color:#667">{html.escape(str(c.get("source", "")))}</td></tr>'
+        for c in res["factcheck"].get("claims", []))
+    fc_ok = res["factcheck"].get("all_ok")
+    rev = res["reviews"][-1] if res["reviews"] else {}
+    srcs = "<br>".join(f'Q{s["n"]}: <a href="{html.escape(s["url"])}" style="color:#1565c0">{html.escape(s["url"][:70])}</a>'
+                       f'{"" if s["fulltext"] else " (nur Kurztext)"}' for s in res["sources"])
+    fb_html = (f'<div style="background:#fff8e1;padding:8px 10px;border-radius:6px;margin:10px 0">'
+               f'Umgesetztes Feedback: <i>{html.escape(feedback)}</i></div>' if feedback else "")
+    h2 = lambda t: (f'<div style="font-size:13px;letter-spacing:1px;color:#5f7891;font-weight:bold;margin:20px 0 8px;'  # noqa: E731
+                    f'border-bottom:2px solid #39ff88;padding-bottom:4px">{t}</div>')
+    words = script_agent.word_count(de)
+    body = f"""<div style="font-family:Arial,Helvetica,sans-serif;max-width:640px;color:#1b2a3a">
+<div style="background:#0d1b2a;color:#e8eef4;padding:14px 16px;border-radius:8px">
+  <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">KEV · VIDEO ZUR FREIGABE · VERSION {version}</div>
+  <div style="font-size:19px;font-weight:bold;color:#e8eef4;margin-top:4px">{html.escape(de.get('title', ''))}</div>
+  <div style="font-size:13px;color:#9fb3c8">{day_h} · DE {words} Wörter · EN: {html.escape(en.get('title', ''))}</div>
+</div>
+{fb_html}
+<p style="font-size:15px"><b>Die Vorschauen hängen an (DE und EN).</b> Antworte auf diese Mail mit<br>
+<code>ok</code> → freigeben &nbsp;·&nbsp; oder einfach deinen <b>Änderungswunsch</b>, z.&nbsp;B.
+<code>Hook schärfer, Fortinet-Versionen nennen</code> → neue Version kommt per Mail.</p>
+{h2("SKRIPT (DE)")}<table style="width:100%;border-collapse:collapse;font-size:14px">{rows}</table>
+{h2("FAKTENCHECK – " + ("ALLES BELEGT" if fc_ok else "BITTE PRÜFEN"))}
+<table style="width:100%;border-collapse:collapse">{claims}</table>
+<div style="font-size:12px;color:#667;margin-top:6px">{"Erste Fassung enthielt unbelegte Aussagen – automatisch korrigiert." if res["factcheck"].get("corrected") else ""}</div>
+{h2("REDAKTIONS-CHECK")}
+<div style="font-size:14px">Gesamt {rev.get('score', '–')}/10 · Hook {rev.get('hook_score', '–')}/10<br>
+<span style="font-size:13px;color:#667">{html.escape("; ".join(rev.get("issues") or [])[:400])}</span></div>
+{h2("FÜR YOUTUBE")}
+<div style="font-size:14px"><b>DE:</b> {html.escape(de.get('title', ''))}<br>{html.escape(de.get('description', ''))}<br>
+<span style="color:#1565c0">{html.escape(" ".join(de.get('hashtags', [])[:6]))}</span><br><br>
+<b>EN:</b> {html.escape(en.get('title', ''))}<br>{html.escape(en.get('description', ''))}</div>
+{h2("QUELLEN")}<div style="font-size:13px">{srcs}</div>
+<div style="font-size:13px;margin-top:14px">Volle Auflösung (1080×1920): {f'<a href="{rel_url}" style="color:#1565c0">GitHub-Release</a>' if rel_url else "im Ordner out/ des Laufs"}</div>
+<div style="font-size:11px;color:#99a;margin-top:16px">{token} · Stimme: synthetisch · Video KI-generiert (bei Upload kennzeichnen)</div>
+</div>"""
+    text = "\n".join([f"KEV Video v{version}: {de.get('title','')}", "Antworte mit ok oder Änderungswunsch.", ""]
+                     + [f"{i}. [{sc['keyword']}] {sc['text']}" for i, sc in enumerate(de["scenes"], 1)])
+    return body, text
+
+
+def main() -> int:
+    local = datetime.now(timezone.utc).astimezone(BERLIN)
+    day = os.environ.get("DAY") or local.strftime("%Y-%m-%d")
+    d = STATE / day
+    job = pending_job(day)
+    status = {"stage": "produce", "day": day, "started": datetime.now(timezone.utc).isoformat(), "ok": False}
+    if not job:
+        print("Nichts zu produzieren.")
+        return 0
+    try:
+        topics = json.loads((d / "topics.json").read_text())
+        cands = json.loads((d / "candidates.json").read_text()) if (d / "candidates.json").exists() else []
+        rank = job["choice"]["ranks"][0]
+        topic = next(t for t in topics["topics"] if t["rank"] == rank)
+        prod = job["prod"]
+        version = len(prod["versions"]) + 1
+        previous = None
+        if job["feedback"] and prod["versions"]:
+            previous = json.loads((d / f"script_v{version-1}.json").read_text())["de"]
+        log(f"Produziere {day} v{version}: {topic['title_de']}")
+        res = script_agent.produce_scripts(topic, cands, note=job["choice"].get("note", ""),
+                                           feedback=job["feedback"], previous=previous, log=log)
+        (d / f"script_v{version}.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
+
+        work = OUT / day / f"v{version}"
+        work.mkdir(parents=True, exist_ok=True)
+        date_h = local.strftime("%d.%m.%Y")
+        src_line = _domains([s["url"] for s in res["sources"]])
+        files, previews = [], []
+        for lang in ("de", "en"):
+            sc = res[lang]
+            log(f"Stimme {lang} …")
+            meta = tts.synthesize(sc["scenes"], lang, work / f"tts_{lang}")
+            log(f"Rendern {lang} ({meta['duration']:.1f} s) …")
+            full = render.render(meta, sc, lang, date_h, src_line, work / f"KEV_{day}_v{version}_{lang}.mp4")
+            files.append(full)
+            previews.append(render.preview(full, work / f"Vorschau_{lang}_v{version}.mp4"))
+        (work / "script.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
+
+        rel_url = ""
+        try:
+            rel_url = release(f"video-{day}-v{version}", f"KEV {date_h} v{version}: {res['de'].get('title','')}",
+                              files + [work / "script.json"], res["de"].get("description", ""))
+        except Exception as e:  # noqa: BLE001
+            log("Release fehlgeschlagen:", e)
+
+        token = f"[KEV-VIDEO-{day}]"
+        body, text = render_mail(date_h, token, version, topic, res, rel_url, job["feedback"])
+        mailer.send_html(f"{token} v{version} zur Freigabe: {res['de'].get('title','')}", body, text,
+                         attachments=[(str(p), "video/mp4") for p in previews])
+        prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(),
+                                 "feedback": job["feedback"], "release": rel_url,
+                                 "title_de": res["de"].get("title"), "title_en": res["en"].get("title")})
+        prod["status"] = "awaiting_approval"
+        (d / "production.json").write_text(json.dumps(prod, ensure_ascii=False, indent=2))
+        (d / "feedback_pending.json").unlink(missing_ok=True)
+        (d / "produce_failed.json").unlink(missing_ok=True)
+        status.update(ok=True, version=version, title=res["de"].get("title"), release=rel_url,
+                      factcheck_ok=res["factcheck"].get("all_ok"), score=(res["reviews"] or [{}])[-1].get("score"))
+        return 0
+    except Exception as e:  # noqa: BLE001
+        status["error"] = llm.redact(f"{type(e).__name__}: {e}")
+        status["trace"] = llm.redact(traceback.format_exc()[-2500:])
+        print(status["trace"], file=sys.stderr)
+        fail_f = d / "produce_failed.json"
+        cnt = (json.loads(fail_f.read_text()).get("count", 0) if fail_f.exists() else 0) + 1
+        fail_f.write_text(json.dumps({"count": cnt, "error": status["error"]}, ensure_ascii=False))
+        try:
+            mailer.send_html(f"[KEV-FEHLER-{day}] Video-Produktion fehlgeschlagen",
+                             f"<pre>{html.escape(status['error'])}</pre>", status["error"])
+        except Exception:  # noqa: BLE001
+            pass
+        return 1
+    finally:
+        status["finished"] = datetime.now(timezone.utc).isoformat()
+        (STATE / "status").mkdir(parents=True, exist_ok=True)
+        (STATE / "status" / "produce.json").write_text(json.dumps(status, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

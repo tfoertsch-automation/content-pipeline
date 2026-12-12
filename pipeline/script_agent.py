@@ -1,0 +1,199 @@
+"""Skript-Agent, Hook-Kritiker und Faktencheck.
+
+Ablauf: Quelltexte holen -> Skript DE -> Kritik/Überarbeitung (max. 2 Runden)
+-> Faktencheck gegen Quelltexte -> ggf. Korrektur -> englische Fassung.
+"""
+from __future__ import annotations
+
+import html as _html
+import json
+import re
+
+import requests
+
+from . import llm
+
+UA = {"User-Agent": "Mozilla/5.0 (kev-content-pipeline)"}
+DISPLAYS = ["kev", "cve", "alert", "ampel", "shield", "question"]
+EXPRESSIONS = ["neutral", "alarm", "relief", "skeptic"]
+
+
+# ---------------------------------------------------------------- Quelltexte
+def fetch_article(url: str, limit: int = 7000) -> str:
+    try:
+        r = requests.get(url, headers=UA, timeout=25)
+        r.raise_for_status()
+        h = r.text
+    except Exception as e:  # noqa: BLE001
+        return f"[nicht abrufbar: {type(e).__name__}]"
+    h = re.sub(r"(?is)<(script|style|nav|header|footer|aside|form|noscript)[^>]*>.*?</\1>", " ", h)
+    m = re.search(r"(?is)<article[^>]*>(.*?)</article>", h)
+    if m:
+        h = m.group(1)
+    h = re.sub(r"(?i)</(p|div|li|h\d|tr)>|<br\s*/?>", "\n", h)
+    t = _html.unescape(re.sub(r"<[^>]+>", " ", h))
+    t = "\n".join(l.strip() for l in t.splitlines() if len(l.strip()) > 40)
+    return t[:limit]
+
+
+def gather_sources(topic: dict, candidates: list[dict]) -> list[dict]:
+    urls = list(dict.fromkeys(topic.get("sources", [])))
+    # passende Kandidaten (gleiche CVE) ergänzen
+    for c in candidates:
+        if set(topic.get("cves", [])) & set([c["id"]] + [x for x in (c.get("epss") or {})]):
+            urls += [n["url"] for n in c.get("news", [])]
+            if c.get("kev"):
+                urls.append(c["kev"]["url"])
+    urls = [u for u in dict.fromkeys(urls) if u][:5]
+    out = []
+    for i, u in enumerate(urls, 1):
+        snippet = ""
+        for c in candidates:
+            for n in c.get("news", []):
+                if n["url"] == u:
+                    snippet = f'{n["title"]}. {n["summary"]}'
+            if c.get("kev") and c["kev"]["url"] == u:
+                snippet = json.dumps(c["kev"], ensure_ascii=False)
+        out.append({"n": i, "url": u, "snippet": snippet, "text": fetch_article(u)})
+    return out
+
+
+def _src_block(sources: list[dict]) -> str:
+    return "\n\n".join(f"[Q{s['n']}] {s['url']}\nKurz: {s['snippet']}\nText: {s['text']}" for s in sources)
+
+
+# ---------------------------------------------------------------- Prompts
+STYLE = """KANAL: "KEV" – ein Roboter-Käfer erklärt jeden Morgen den wichtigsten Security-Bug des Tages.
+ZIELGRUPPE: IT-Admins, Security-Leute, technisch interessierte Entscheider.
+TON: knapp, präzise, trocken-humorvoll (max. 1 kleiner Gag), nie reißerisch, keine Panikmache.
+FORMAT: Hochkant-Short, 40–55 Sekunden. Gesprochen von KEV in der Ich-Form ("Ich hab da was gefunden …").
+AUFBAU: 1) Hook (max. 12 Wörter, sofort konkret) 2) Was ist passiert 3) Wer ist betroffen
+4) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 5) Was du jetzt tust 6) Abschluss: "Patch it. – KEV" bzw. "Patch it. – KEV."
+REGELN: Nur Fakten aus den QUELLEN. Keine erfundenen Zahlen, Versionen, Opfer, Zitate.
+Zahlen und CVE-Nummern im gesprochenen Text ausschreiben, wie man sie spricht
+(z. B. "CVSS neun Komma acht"); im Feld "keyword" stehen sie normal ("CVSS 9.8")."""
+
+SCHEMA = """{
+ "title": "YouTube-Titel max. 70 Zeichen",
+ "scenes": [
+   {"text": "gesprochener Text dieser Szene (1–2 kurze Sätze)",
+    "keyword": "Einblendung oben, max. 22 Zeichen",
+    "display": "kev|cve|alert|ampel|shield|question",
+    "expression": "neutral|alarm|relief|skeptic",
+    "src": [1]}
+ ],
+ "cve": "CVE-… oder leer", "cvss": "z. B. 9.8 oder leer", "ampel": "rot|gelb|gruen",
+ "description": "YouTube-Beschreibung, 2–3 Sätze + Hinweis 'Quellen:'",
+ "hashtags": ["#cybersecurity", "..."]
+}"""
+
+
+def write_script(topic: dict, sources: list[dict], note: str = "", feedback: str = "",
+                 previous: dict | None = None) -> dict:
+    extra = ""
+    if note:
+        extra += f"\nHINWEIS DES REDAKTEURS ZUR THEMENWAHL: {note}"
+    if feedback and previous:
+        extra += (f"\n\nÜBERARBEITE dieses bisherige Skript nach dem FEEDBACK DES REDAKTEURS (hat Vorrang):\n"
+                  f"FEEDBACK: {feedback}\nBISHERIGES SKRIPT: {json.dumps(previous, ensure_ascii=False)}")
+    prompt = f"""{STYLE}
+
+Schreibe das deutsche Skript für dieses Thema in 5–7 Szenen, insgesamt 95–125 gesprochene Wörter.
+Die erste Szene ist der Hook, die letzte Szene endet mit "Patch it. – KEV".
+"src" nennt die Quellennummern, die die Aussagen der Szene belegen.
+THEMA: {json.dumps(topic, ensure_ascii=False)}{extra}
+
+QUELLEN:
+{_src_block(sources)}
+
+Antworte als JSON nach diesem Schema:
+{SCHEMA}"""
+    data, _ = llm.generate_json(prompt)
+    return _clean(data)
+
+
+def critique(script: dict) -> dict:
+    prompt = f"""Du bist ein strenger Short-Form-Editor für Tech-Content (YouTube Shorts, Reels).
+Bewerte das Skript: Hook-Stärke (stoppt es den Daumen in 1,5 s?), Klarheit, Tempo, Länge (40–55 s ≈ 95–125 Wörter),
+Nutzen für Admins, Ende. Gib konkrete Änderungen – aber KEINE neuen Fakten.
+{STYLE}
+SKRIPT: {json.dumps(script, ensure_ascii=False)}
+Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "issues": ["..."], "rewrite_needed": true|false,
+"improved": <vollständiges Skript im selben Schema, nur wenn rewrite_needed>}}"""
+    data, _ = llm.generate_json(prompt)
+    return data
+
+
+def fact_check(script: dict, sources: list[dict]) -> dict:
+    prompt = f"""Du bist Faktenprüfer. Zerlege das Skript in überprüfbare Einzelaussagen (Zahlen, Namen, Versionen,
+Betroffene, Ausnutzung, Empfehlungen) und prüfe jede NUR gegen die QUELLEN.
+Status: "belegt" (Quelle sagt es), "teilweise" (ungenau/übertrieben), "unbelegt" (nicht in Quellen), "falsch" (widerspricht).
+Wenn etwas nicht "belegt" ist, liefere ein korrigiertes Skript, das nur noch Belegtes enthält (gleiches Schema).
+SKRIPT: {json.dumps(script, ensure_ascii=False)}
+QUELLEN:
+{_src_block(sources)}
+Antworte als JSON: {{"claims": [{{"claim": "...", "status": "belegt|teilweise|unbelegt|falsch", "source": "Q1", "note": "..."}}],
+"all_ok": true|false, "corrected": <Skript oder null>}}"""
+    data, _ = llm.generate_json(prompt)
+    return data
+
+
+def translate(script: dict) -> dict:
+    prompt = f"""Übertrage dieses Skript für den englischsprachigen KEV-Kanal. Nicht wörtlich, sondern natürlich und knackig
+für ein internationales IT-Publikum, gleiche Szenenanzahl, gleiche Fakten, gleiche display/expression/src-Werte.
+Zahlen im gesprochenen Text so, wie man sie auf Englisch spricht ("CVSS nine point eight").
+Schluss: "Patch it. – KEV". Titel, Beschreibung und Hashtags auf Englisch.
+SKRIPT: {json.dumps(script, ensure_ascii=False)}
+Antworte als JSON im selben Schema."""
+    data, _ = llm.generate_json(prompt)
+    return _clean(data)
+
+
+def _clean(s: dict) -> dict:
+    scenes = []
+    for sc in s.get("scenes", []):
+        t = (sc.get("text") or "").strip()
+        if not t:
+            continue
+        scenes.append({
+            "text": t,
+            "keyword": (sc.get("keyword") or "").strip()[:26],
+            "display": sc.get("display") if sc.get("display") in DISPLAYS else "kev",
+            "expression": sc.get("expression") if sc.get("expression") in EXPRESSIONS else "neutral",
+            "src": sc.get("src") or [],
+        })
+    s["scenes"] = scenes
+    if s.get("ampel") not in ("rot", "gelb", "gruen"):
+        s["ampel"] = "gelb"
+    return s
+
+
+def word_count(s: dict) -> int:
+    return sum(len(sc["text"].split()) for sc in s.get("scenes", []))
+
+
+def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedback: str = "",
+                    previous: dict | None = None, log=print) -> dict:
+    sources = gather_sources(topic, candidates)
+    log(f"Quellen: {len(sources)} ({sum(1 for s in sources if not s['text'].startswith('[nicht'))} im Volltext)")
+    script = write_script(topic, sources, note, feedback, previous)
+    reviews = []
+    for _ in range(2):
+        rev = critique(script)
+        reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
+        log(f"Kritik: {rev.get('score')}/10, Hook {rev.get('hook_score')}/10")
+        if rev.get("rewrite_needed") and isinstance(rev.get("improved"), dict) and rev["improved"].get("scenes"):
+            script = _clean(rev["improved"])
+        else:
+            break
+    fc = fact_check(script, sources)
+    if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
+        script = _clean(fc["corrected"])
+        fc2 = fact_check(script, sources)
+        fc = {"claims": fc2.get("claims", []), "all_ok": fc2.get("all_ok"),
+              "first_pass": fc.get("claims", []), "corrected": True}
+    log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
+    en = translate(script)
+    return {"de": script, "en": en, "reviews": reviews, "factcheck": fc,
+            "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
+                        for s in sources]}

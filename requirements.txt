@@ -1,2 +1,6 @@
 requests>=2.31
 feedparser>=6.0
+numpy>=1.26
+cairosvg>=2.7
+cairocffi>=1.6
+edge-tts>=7.0
