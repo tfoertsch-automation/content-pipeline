@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import math
+import re
 import subprocess
 import wave
 from pathlib import Path
@@ -65,6 +66,7 @@ def _text_w(text: str, size: float, bold: bool = True) -> float:
 
 def _chunks(words: list[dict], max_words: int = 3, max_chars: int = 20) -> list[list[dict]]:
     out, cur = [], []
+    words = [w for w in words if any(c.isalnum() for c in w["text"])]  # "–" etc. nicht einblenden
     for w in words:
         if cur and (len(cur) >= max_words or sum(len(x["text"]) + 1 for x in cur) + len(w["text"]) > max_chars
                     or w["start"] - cur[-1]["end"] > 0.35):
@@ -152,6 +154,44 @@ def _cve_chip(cve: str, cvss: str, ampel: str) -> str:
             f'fill="{col}">{escape(txt)}</text>')
 
 
+def _nrm(x: str) -> str:
+    return re.sub(r"[^0-9a-zäöüß]+", "", x.lower())
+
+
+def _keys(item: str) -> list[str]:
+    vers = re.findall(r"\d+(?:\.\d+)+", item)
+    if vers:
+        return [_nrm(v) for v in vers]
+    stop = {"update", "updates", "auf", "nicht", "alle", "sofort", "prüfen", "umsetzen", "einspielen", "the", "and"}
+    return [_nrm(w) for w in re.split(r"[\s/–-]+", item) if len(_nrm(w)) >= 5 and _nrm(w) not in stop]
+
+
+def reveal_times(sc: dict, words: list[dict], items: list[str], sequential: bool) -> list[float]:
+    """Zeit (relativ zum Szenenstart), zu der ein Listeneintrag erscheint: wenn er gesprochen wird."""
+    ws = [w for w in words if sc["start"] - 0.05 <= w["start"] <= sc["end"] + 0.1]
+    out: list = []
+    last = sc["start"]
+    for it in items:
+        keys = _keys(it)
+        hit = None
+        for w in ws:
+            if sequential and w["start"] < last - 0.01:
+                continue
+            nw = _nrm(w["text"])
+            if nw and any(k and (k in nw or nw in k and len(nw) >= 3) for k in keys):
+                hit = w["start"]
+                break
+        out.append(hit)
+        if hit is not None:
+            last = hit
+    dur = max(0.5, sc["end"] - sc["start"])
+    n = len(items)
+    for i, v in enumerate(out):  # nicht gefunden -> gleichmäßig über die Szene verteilen
+        if v is None:
+            out[i] = sc["start"] + dur * (i + 0.5) / (n + 0.5)
+    return [max(0.0, v - sc["start"] - 0.1) for v in out]
+
+
 def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float, p: float) -> str:
     if p <= 0.01:
         return ""
@@ -199,7 +239,8 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
                    f'<rect x="{x0+40}" y="{y0+92}" width="{w-80}" height="3" fill="{col}" opacity="0.5"/>')
         y = y0 + 170
         for i, it in enumerate(items[:4]):
-            k = min(1.0, max(0.0, (age - 0.2 - i * 0.3) / 0.25))
+            rv = sc.get("_reveal") or []
+            k = min(1.0, max(0.0, (age - (rv[i] if i < len(rv) else 0.2 + i * 0.3)) / 0.25))
             if k <= 0:
                 break
             size = 46 if not fixed else 40
@@ -210,7 +251,7 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
                        f'font-size="{size}" fill="#ffffff">{escape(it)}</text></g>')
             y += 82 if not fixed else 62
         if fixed:
-            k = min(1.0, max(0.0, (age - 0.3 - len(items[:4]) * 0.3) / 0.25))
+            k = min(1.0, max(0.0, (age - sc.get("_fix_reveal", dur * 0.6)) / 0.25))
             fy = y + 48  # direkt unter der letzten Zeile
             bw = w - 290  # rechts Platz für KEV
             out.append(f'<g opacity="{k:.2f}"><rect x="{x0+30}" y="{fy-62}" width="{bw}" height="{52*len(fixed)+50}" '
@@ -243,6 +284,14 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1726"/><stop offset="1" stop-color="#132a42"/></linearGradient>
 <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="{AMPEL_COL.get(ampel, G)}" stop-opacity="0.16"/><stop offset="1" stop-color="#0b1726" stop-opacity="0"/></radialGradient>
 </defs>'''
+    for s_ in scenes:
+        if s_.get("visual") == "versions":
+            s_["_reveal"] = reveal_times(s_, meta["words"], (script.get("affected") or [])[:4], sequential=False)
+            fx = (script.get("fixed") or [])[:3]
+            if fx:
+                s_["_fix_reveal"] = min(reveal_times(s_, meta["words"], fx, sequential=False))
+        elif s_.get("visual") == "mitigations":
+            s_["_reveal"] = reveal_times(s_, meta["words"], (script.get("mitigations") or [])[:4], sequential=True)
     silent_video = out_path.with_suffix(".video.mp4")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
@@ -253,7 +302,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         sc = next((s for s in scenes if s["start"] <= t < s["end"] + 0.18), scenes[-1] if t > scenes[-1]["start"] else scenes[0])
         while ci < len(chunks) - 1 and t >= chunks[ci + 1][0]["start"]:
             ci += 1
-        chunk = chunks[ci] if chunks and chunks[ci][0]["start"] - 0.05 <= t <= chunks[ci][-1]["end"] + 0.4 else []
+        chunk = chunks[ci] if chunks and chunks[ci][0]["start"] - 0.05 <= t <= chunks[ci][-1]["end"] + 0.25 else []
         blink = (t % 3.7) < 0.12
         bob = 12 * math.sin(2 * math.pi * t / 2.4)
         rot = 1.5 * math.sin(2 * math.pi * t / 3.1)

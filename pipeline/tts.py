@@ -161,34 +161,39 @@ def _norm(w: str) -> str:
 
 
 def align(script_tokens: list[str], heard: list[dict], total: float) -> list[dict]:
-    """Ordnet jedem Skript-Wort eine Zeit zu (Abgleich mit erkannten Wörtern, Lücken interpoliert)."""
+    """Ordnet jedem Skript-Wort eine Zeit zu.
+
+    Gleiche Wörter -> Zeit des gehörten Worts. Abweichende Stellen (z. B. "KEV" als "Kev" erkannt, Zahlen) ->
+    auf die Zeitspanne der dort tatsächlich gehörten Wörter verteilt, nicht in Sprechpausen hinein."""
     a = [_norm(t) for t in script_tokens]
     b = [_norm(h["text"]) for h in heard]
     times: list = [None] * len(a)
     sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
-    for blk in sm.get_matching_blocks():
-        for k in range(blk.size):
-            h = heard[blk.b + k]
-            times[blk.a + k] = (h["start"], h["end"])
-    i = 0
-    while i < len(a):
-        if times[i] is not None:
-            i += 1
-            continue
-        j = i
-        while j < len(a) and times[j] is None:
-            j += 1
-        t0 = times[i - 1][1] if i > 0 else (heard[0]["start"] if heard else LEAD)
-        t1 = times[j][0] if j < len(a) else (heard[-1]["end"] if heard else total)
-        if t1 <= t0:
-            t1 = t0 + 0.25 * (j - i)
-        lens = [len(script_tokens[k]) + 2 for k in range(i, j)]
-        acc = t0
-        for k, ln in zip(range(i, j), lens):
-            d = (t1 - t0) * ln / sum(lens)
-            times[k] = (acc, acc + d * 0.92)
-            acc += d
-        i = j
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            for k in range(i2 - i1):
+                h = heard[j1 + k]
+                times[i1 + k] = (h["start"], h["end"])
+        elif tag == "replace":
+            span = heard[j1:j2]
+            if i2 - i1 == j2 - j1:
+                for k in range(i2 - i1):
+                    times[i1 + k] = (span[k]["start"], span[k]["end"])
+            else:
+                t0, t1 = span[0]["start"], span[-1]["end"]
+                lens = [len(script_tokens[k]) + 2 for k in range(i1, i2)]
+                acc = t0
+                for k, ln in zip(range(i1, i2), lens):
+                    d = (t1 - t0) * ln / sum(lens)
+                    times[k] = (acc, acc + d * 0.95)
+                    acc += d
+    # verbleibende Lücken (nichts gehört, z. B. Gedankenstrich): kurz vor das nächste bekannte Wort setzen
+    for i in range(len(a)):
+        if times[i] is None:
+            nxt = next((times[j][0] for j in range(i + 1, len(a)) if times[j] is not None), None)
+            prv = times[i - 1][1] if i > 0 and times[i - 1] else (heard[0]["start"] if heard else LEAD)
+            st = nxt if nxt is not None else prv
+            times[i] = (st, st + 0.01)
     return [{"text": tok, "start": s, "end": e} for tok, (s, e) in zip(script_tokens, times)]
 
 
@@ -252,7 +257,7 @@ def _synth_gemini(scenes: list[dict], lang: str, workdir: Path) -> dict:
     ratio = round(matched / max(1, len(tokens)), 2)
     if ratio < 0.45:
         raise RuntimeError(f"Gemini-Audio passt nicht zum Skript (Abgleich {ratio:.0%})")
-    return {"audio": str(final), "duration": total, "scenes": timeline, "words": words,
+    return {"audio": str(final), "duration": total, "scenes": timeline, "words": words, "heard": heard,
             "engine": model, "voice": GEMINI_VOICE[lang], "align_ratio": ratio,
             "trimmed": round(cut, 2) if cut and cut > 0.6 else 0}
 

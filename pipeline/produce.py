@@ -149,11 +149,41 @@ def main() -> int:
         work.mkdir(parents=True, exist_ok=True)
         date_h = local.strftime("%d.%m.%Y")
         src_line = _domains([s["url"] for s in res["sources"]])
-        files, previews, voices = [], [], {}
+        files, previews, voices, audio_files = [], [], {}, []
+        prev_audio = work / "prev_audio"
+        if job.get("reuse_script") and prod["versions"]:
+            try:  # Stimme der Vorversion wiederverwenden (gleicher Klang, schont das Gemini-Kontingent)
+                subprocess.run(["gh", "release", "download", f"video-{day}-v{version-1}", "-p", "voice_*", "-p",
+                                "timing_*", "-D", str(prev_audio), "--repo", os.environ.get("GITHUB_REPOSITORY", "")],
+                               check=True, capture_output=True)
+            except Exception as e:  # noqa: BLE001
+                log("Keine Stimme der Vorversion verfügbar:", getattr(e, "stderr", e))
         for lang in ("de", "en"):
             sc = res[lang]
-            log(f"Stimme {lang} …")
-            meta = tts.synthesize(sc["scenes"], lang, work / f"tts_{lang}")
+            meta = None
+            tj, tw = prev_audio / f"timing_{lang}.json", prev_audio / f"voice_{lang}.wav"
+            if tj.exists() and tw.exists():
+                meta = json.loads(tj.read_text())
+                meta["audio"] = str(tw)
+                if meta.get("heard"):  # mit aktuellem Abgleich neu berechnen
+                    toks, owner = [], []
+                    for i, s_ in enumerate(sc["scenes"]):
+                        for tok in s_["text"].split():
+                            toks.append(tok)
+                            owner.append(i)
+                    meta["words"] = tts.align(toks, meta["heard"], meta["duration"])
+                    for i, s_ in enumerate(meta["scenes"]):
+                        ws = [w for w, o in zip(meta["words"], owner) if o == i]
+                        if ws:
+                            s_["start"], s_["end"] = ws[0]["start"], ws[-1]["end"]
+                    for i in range(len(meta["scenes"]) - 1):
+                        meta["scenes"][i]["end"] = max(meta["scenes"][i]["end"], meta["scenes"][i + 1]["start"] - 0.05)
+                meta["scenes"] = [{**m, **{k: v for k, v in s_.items() if k not in ("start", "end")}}
+                                  for m, s_ in zip(meta["scenes"], sc["scenes"])]
+                log(f"Stimme {lang}: aus Vorversion übernommen")
+            else:
+                log(f"Stimme {lang} …")
+                meta = tts.synthesize(sc["scenes"], lang, work / f"tts_{lang}")
             voices[lang] = f'{meta.get("engine")} / {meta.get("voice")}' + (
                 f' (Abgleich {meta["align_ratio"]:.0%})' if meta.get("align_ratio") is not None else "")
             if meta.get("fallback_reason"):
@@ -162,13 +192,19 @@ def main() -> int:
             log(f"Rendern {lang} ({meta['duration']:.1f} s) …")
             full = render.render(meta, sc, lang, date_h, src_line, work / f"KEV_{day}_v{version}_{lang}.mp4")
             files.append(full)
+            keep_w, keep_t = work / f"voice_{lang}.wav", work / f"timing_{lang}.json"
+            if Path(meta["audio"]).resolve() != keep_w.resolve():
+                import shutil
+                shutil.copy(meta["audio"], keep_w)
+            keep_t.write_text(json.dumps({**meta, "audio": keep_w.name}, ensure_ascii=False))
+            audio_files += [keep_w, keep_t]
             previews.append(render.preview(full, work / f"Vorschau_{lang}_v{version}.mp4"))
         (work / "script.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
 
         rel_url = ""
         try:
             rel_url = release(f"video-{day}-v{version}", f"KEV {date_h} v{version}: {res['de'].get('title','')}",
-                              files + [work / "script.json"], res["de"].get("description", ""))
+                              files + [work / "script.json"] + audio_files, res["de"].get("description", ""))
         except Exception as e:  # noqa: BLE001
             log("Release fehlgeschlagen:", e)
 
