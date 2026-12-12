@@ -2,8 +2,9 @@ name: Antwort auswerten + Video produzieren
 
 on:
   schedule:
-    # alle 20 Minuten, ca. 5–12 Uhr Berlin
+    # alle 20 Minuten ca. 5–12 Uhr Berlin, danach stündlich bis ca. 21 Uhr
     - cron: "*/20 3-10 * * *"
+    - cron: "5 11-19 * * *"
   workflow_dispatch:
   push:
     branches: [main]
