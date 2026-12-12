@@ -21,6 +21,28 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         res["gemini"] = {"ok": False, "error": llm.redact(str(e))[:300]}
     try:
+        from . import tts
+        import os as _os
+        key = _os.environ.get("GEMINI_API_KEY", "").strip()
+        res["tts_models"] = tts._tts_models(key)
+        import requests as _rq
+        tries = []
+        for model in res["tts_models"][:4]:
+            body = {"contents": [{"parts": [{"text": "Sag ruhig: Guten Morgen."}]}],
+                    "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {
+                        "prebuiltVoiceConfig": {"voiceName": "Charon"}}}}}
+            r = _rq.post(f"{tts.GEMINI_API}/models/{model}:generateContent", headers={"x-goog-api-key": key},
+                         json=body, timeout=120)
+            tries.append({"model": model, "status": r.status_code, "body": llm.redact(r.text[:300]) if r.status_code != 200 else "ok"})
+        res["tts_tries"] = tries
+    except Exception as e:  # noqa: BLE001
+        res["tts_error"] = llm.redact(str(e))[:300]
+    if _os.environ.get("SKIP_MAIL") == "1":
+        res["send"] = "übersprungen"
+        OUT.parent.mkdir(parents=True, exist_ok=True)
+        OUT.write_text(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
+    try:
         mid = mailer.send_html("[KEV-TEST] Testmail der Pipeline",
                                "<p>Testmail – wenn du das liest, funktioniert der Versand.</p>",
                                "Testmail – wenn du das liest, funktioniert der Versand.")
