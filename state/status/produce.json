@@ -1,16 +1,16 @@
 {
   "stage": "produce",
   "day": "2026-12-12",
-  "started": "2026-12-12T14:52:17.149361+00:00",
+  "started": "2026-12-12T14:58:29.459876+00:00",
   "ok": true,
-  "version": 10,
+  "version": 11,
   "title": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv attackiert",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v10",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v11",
   "factcheck_ok": true,
   "voices": {
     "de": "gemini-3.8-flash-tts / Charon (Abgleich 74%)",
     "en": "gemini-3.8-flash-tts / Charon (Abgleich 85%)"
   },
   "score": 9,
-  "finished": "2026-12-12T14:56:23.883406+00:00"
+  "finished": "2026-12-12T15:01:24.941240+00:00"
 }
