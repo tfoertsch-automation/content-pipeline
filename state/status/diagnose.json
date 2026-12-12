@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-12T13:44:45.428988+00:00",
+  "time": "2026-12-12T13:47:20.703830+00:00",
   "gemini": {
     "ok": true,
     "first_models": [
@@ -11,13 +11,18 @@
     ]
   },
   "tts_models": [
+    "gemini-3.8-flash-tts",
     "gemini-3.1-flash-tts-preview",
     "gemini-2.5-flash-preview-tts",
-    "gemini-2.5-pro-preview-tts",
-    "gemini-3.8-flash-tts",
-    "gemini-3.8-flash-lite-tts"
+    "gemini-3.8-flash-lite-tts",
+    "gemini-2.5-pro-preview-tts"
   ],
   "tts_tries": [
+    {
+      "model": "gemini-3.8-flash-tts",
+      "status": 200,
+      "body": "ok"
+    },
     {
       "model": "gemini-3.1-flash-tts-preview",
       "status": 200,
@@ -29,15 +34,11 @@
       "body": "ok"
     },
     {
-      "model": "gemini-2.5-pro-preview-tts",
-      "status": 429,
-      "body": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
-    },
-    {
-      "model": "gemini-3.8-flash-tts",
+      "model": "gemini-3.8-flash-lite-tts",
       "status": 200,
       "body": "ok"
     }
   ],
+  "tts_full_error": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/diagnose.py\", line 41, in main\n    meta = tts._synth_gemini([{\"text\": \"FortiManager im Netz: Angreifer übernehmen Systeme.\", \"keyword\": \"x\"},\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/tts.py\", line 157, in _synth_gemini\n    model = _gemini_tts(text, lang, raw)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/tts.py\", line 99, in _gemini_tts\n    raw.write_bytes(pcm)\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py\", line 1036, in write_bytes\n    with self.open(mode='wb') as f:\n         ^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/tmp/diag_tts/gemini_raw.pcm'\n",
   "send": "übersprungen"
 }
