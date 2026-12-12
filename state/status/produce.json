@@ -1,12 +1,12 @@
 {
   "stage": "produce",
   "day": "2026-12-12",
-  "started": "2026-12-12T11:22:48.818350+00:00",
+  "started": "2026-12-12T12:47:09.943756+00:00",
   "ok": true,
-  "version": 1,
-  "title": "Fortinet: FortiManager & Analyzer unter Beschuss!",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v1",
+  "version": 2,
+  "title": "Fortinet unter Beschuss: FortiManager & FortiAnalyzer kapern",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v2",
   "factcheck_ok": true,
   "score": 7,
-  "finished": "2026-12-12T11:31:07.832645+00:00"
+  "finished": "2026-12-12T12:57:15.004895+00:00"
 }
