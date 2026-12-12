@@ -1,0 +1,40 @@
+name: Recherche (Themen-Mail)
+
+on:
+  schedule:
+    # 03:00 und 04:00 UTC = 5 Uhr Berlin in Sommer- bzw. Winterzeit; das Skript prüft die Uhrzeit selbst
+    - cron: "0 3 * * *"
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/run-now"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Recherche und Mail
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMX_USER: ${{ secrets.GMX_USER }}
+          GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
+          FORCE: ${{ github.event_name != 'schedule' && '1' || '0' }}
+        run: python -m pipeline.research
+      - name: Status speichern
+        if: always()
+        run: bash scripts/commit-state.sh "Recherche ${{ github.run_id }}"

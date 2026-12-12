@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#14263b"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9d3dd"/><stop offset="1" stop-color="#7f8d9b"/></linearGradient></defs>
+<rect width="1600" height="980" fill="url(#bg)"/>
+<text x="60" y="78" font-size="44" font-weight="bold" fill="#e8eef4">KEV <tspan fill="#39ff88">·</tspan> der Robo-Bug</text>
+<text x="60" y="114" font-size="20" fill="#9fb3c8">Charakterbogen v1 · Security-News DE/EN · Name nach CISAs „Known Exploited Vulnerabilities“</text>
+<rect x="40" y="140" width="460" height="560" rx="22" fill="#0f2236" stroke="#24415f" stroke-width="2"/>
+<g transform="translate(270,430) scale(1.0) translate(-200,-300)">
+    <g stroke="#8d9aa8" stroke-width="9" stroke-linecap="round" fill="none">
+      <path d="M118 330 L72 312 L60 280"/><path d="M112 380 L64 392 L50 420"/><path d="M128 430 L90 466 L92 494"/>
+      <path d="M282 330 L328 312 L340 280"/><path d="M288 380 L336 392 L350 420"/><path d="M272 430 L310 466 L308 494"/>
+    </g>
+    <g fill="#39ff88"><circle cx="72" cy="312" r="7"/><circle cx="64" cy="392" r="7"/><circle cx="90" cy="466" r="7"/><circle cx="328" cy="312" r="7"/><circle cx="336" cy="392" r="7"/><circle cx="310" cy="466" r="7"/></g>
+    <ellipse cx="200" cy="378" rx="104" ry="118" fill="url(#metal)"/>
+    <path d="M200 262 V312 M200 430 V494" stroke="#5d6b79" stroke-width="5"/>
+    <g fill="#5d6b79"><circle cx="128" cy="312" r="5"/><circle cx="272" cy="312" r="5"/><circle cx="118" cy="380" r="5"/><circle cx="282" cy="380" r="5"/><circle cx="132" cy="450" r="5"/><circle cx="268" cy="450" r="5"/></g>
+    <rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/>
+    <ellipse cx="200" cy="372" rx="60" ry="50" fill="#39ff88" opacity="0.12"/>
+    <path d="M200 334 L236 346 Q236 388 200 408 Q164 388 164 346 Z" fill="none" stroke="#39ff88" stroke-width="5"/><path d="M184 372 L196 384 L218 360" fill="none" stroke="#39ff88" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M128 250 Q128 168 200 168 Q272 168 272 250 Z" fill="url(#metal)"/>
+    <rect x="124" y="244" width="152" height="30" rx="10" fill="#7f8d9b"/>
+    <text x="200" y="265" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="bold" fill="#2b3642">KEV</text>
+    <rect x="142" y="200" width="116" height="40" rx="20" fill="#06140c"/>
+    <rect x="160" y="212" width="26" height="16" rx="4" fill="#39ff88"/><rect x="214" y="212" width="26" height="16" rx="4" fill="#39ff88"/>
+    <path d="M168 172 L140 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M232 172 L260 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="138" cy="112" r="10" fill="#ff4d4d"/><circle cx="262" cy="112" r="10" fill="#39ff88"/>
+  </g>
+<text x="270" y="680" text-anchor="middle" font-size="22" font-weight="bold" fill="#e8eef4">Hauptansicht</text>
+<text x="530" y="170" font-size="24" font-weight="bold" fill="#e8eef4">Gesichtsausdrücke (Visier)</text>
+<rect x="530" y="190" width="245" height="290" rx="18" fill="#0f2236" stroke="#24415f" stroke-width="2"/>
+<g transform="translate(652,318) scale(0.44) translate(-200,-300)">
+    <g stroke="#8d9aa8" stroke-width="9" stroke-linecap="round" fill="none">
+      <path d="M118 330 L72 312 L60 280"/><path d="M112 380 L64 392 L50 420"/><path d="M128 430 L90 466 L92 494"/>
+      <path d="M282 330 L328 312 L340 280"/><path d="M288 380 L336 392 L350 420"/><path d="M272 430 L310 466 L308 494"/>
+    </g>
+    <g fill="#39ff88"><circle cx="72" cy="312" r="7"/><circle cx="64" cy="392" r="7"/><circle cx="90" cy="466" r="7"/><circle cx="328" cy="312" r="7"/><circle cx="336" cy="392" r="7"/><circle cx="310" cy="466" r="7"/></g>
+    <ellipse cx="200" cy="378" rx="104" ry="118" fill="url(#metal)"/>
+    <path d="M200 262 V312 M200 430 V494" stroke="#5d6b79" stroke-width="5"/>
+    <g fill="#5d6b79"><circle cx="128" cy="312" r="5"/><circle cx="272" cy="312" r="5"/><circle cx="118" cy="380" r="5"/><circle cx="282" cy="380" r="5"/><circle cx="132" cy="450" r="5"/><circle cx="268" cy="450" r="5"/></g>
+    <rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/>
+    <ellipse cx="200" cy="372" rx="60" ry="50" fill="#39ff88" opacity="0.12"/>
+    <path d="M200 334 L236 346 Q236 388 200 408 Q164 388 164 346 Z" fill="none" stroke="#39ff88" stroke-width="5"/><path d="M184 372 L196 384 L218 360" fill="none" stroke="#39ff88" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M128 250 Q128 168 200 168 Q272 168 272 250 Z" fill="url(#metal)"/>
+    <rect x="124" y="244" width="152" height="30" rx="10" fill="#7f8d9b"/>
+    <text x="200" y="265" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="bold" fill="#2b3642">KEV</text>
+    <rect x="142" y="200" width="116" height="40" rx="20" fill="#06140c"/>
+    <rect x="160" y="212" width="26" height="16" rx="4" fill="#39ff88"/><rect x="214" y="212" width="26" height="16" rx="4" fill="#39ff88"/>
+    <path d="M168 172 L140 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M232 172 L260 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="138" cy="112" r="10" fill="#ff4d4d"/><circle cx="262" cy="112" r="10" fill="#39ff88"/>
+  </g>
+<text x="652" y="448" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8eef4">Neutral</text>
+<text x="652" y="470" text-anchor="middle" font-size="14" fill="#9fb3c8">Standard, Erklärteil</text>
+<rect x="795" y="190" width="245" height="290" rx="18" fill="#0f2236" stroke="#24415f" stroke-width="2"/>
+<g transform="translate(917,318) scale(0.44) translate(-200,-300)">
+    <g stroke="#8d9aa8" stroke-width="9" stroke-linecap="round" fill="none">
+      <path d="M118 330 L72 312 L60 280"/><path d="M112 380 L64 392 L50 420"/><path d="M128 430 L90 466 L92 494"/>
+      <path d="M282 330 L328 312 L340 280"/><path d="M288 380 L336 392 L350 420"/><path d="M272 430 L310 466 L308 494"/>
+    </g>
+    <g fill="#39ff88"><circle cx="72" cy="312" r="7"/><circle cx="64" cy="392" r="7"/><circle cx="90" cy="466" r="7"/><circle cx="328" cy="312" r="7"/><circle cx="336" cy="392" r="7"/><circle cx="310" cy="466" r="7"/></g>
+    <ellipse cx="200" cy="378" rx="104" ry="118" fill="url(#metal)"/>
+    <path d="M200 262 V312 M200 430 V494" stroke="#5d6b79" stroke-width="5"/>
+    <g fill="#5d6b79"><circle cx="128" cy="312" r="5"/><circle cx="272" cy="312" r="5"/><circle cx="118" cy="380" r="5"/><circle cx="282" cy="380" r="5"/><circle cx="132" cy="450" r="5"/><circle cx="268" cy="450" r="5"/></g>
+    <rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/>
+    <ellipse cx="200" cy="372" rx="60" ry="50" fill="#ff4d4d" opacity="0.12"/>
+    <path d="M200 334 L240 404 L160 404 Z" fill="none" stroke="#ff4d4d" stroke-width="6" stroke-linejoin="round"/><rect x="196" y="354" width="8" height="28" rx="3" fill="#ff4d4d"/><circle cx="200" cy="392" r="5" fill="#ff4d4d"/>
+    <path d="M128 250 Q128 168 200 168 Q272 168 272 250 Z" fill="url(#metal)"/>
+    <rect x="124" y="244" width="152" height="30" rx="10" fill="#7f8d9b"/>
+    <text x="200" y="265" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="bold" fill="#2b3642">KEV</text>
+    <rect x="142" y="200" width="116" height="40" rx="20" fill="#2a0606"/>
+    <rect x="158" y="206" width="30" height="28" rx="6" fill="#ff4d4d"/><rect x="212" y="206" width="30" height="28" rx="6" fill="#ff4d4d"/><rect x="168" y="214" width="10" height="12" fill="#2a0606"/><rect x="222" y="214" width="10" height="12" fill="#2a0606"/>
+    <path d="M168 172 L140 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M232 172 L260 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="138" cy="112" r="10" fill="#ff4d4d"/><circle cx="262" cy="112" r="10" fill="#ff4d4d"/>
+  </g>
+<text x="917" y="448" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8eef4">Alarmiert</text>
+<text x="917" y="470" text-anchor="middle" font-size="14" fill="#9fb3c8">kritisch / aktiv ausgenutzt</text>
+<rect x="1060" y="190" width="245" height="290" rx="18" fill="#0f2236" stroke="#24415f" stroke-width="2"/>
+<g transform="translate(1182,318) scale(0.44) translate(-200,-300)">
+    <g stroke="#8d9aa8" stroke-width="9" stroke-linecap="round" fill="none">
+      <path d="M118 330 L72 312 L60 280"/><path d="M112 380 L64 392 L50 420"/><path d="M128 430 L90 466 L92 494"/>
+      <path d="M282 330 L328 312 L340 280"/><path d="M288 380 L336 392 L350 420"/><path d="M272 430 L310 466 L308 494"/>
+    </g>
+    <g fill="#39ff88"><circle cx="72" cy="312" r="7"/><circle cx="64" cy="392" r="7"/><circle cx="90" cy="466" r="7"/><circle cx="328" cy="312" r="7"/><circle cx="336" cy="392" r="7"/><circle cx="310" cy="466" r="7"/></g>
+    <ellipse cx="200" cy="378" rx="104" ry="118" fill="url(#metal)"/>
+    <path d="M200 262 V312 M200 430 V494" stroke="#5d6b79" stroke-width="5"/>
+    <g fill="#5d6b79"><circle cx="128" cy="312" r="5"/><circle cx="272" cy="312" r="5"/><circle cx="118" cy="380" r="5"/><circle cx="282" cy="380" r="5"/><circle cx="132" cy="450" r="5"/><circle cx="268" cy="450" r="5"/></g>
+    <rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/>
+    <ellipse cx="200" cy="372" rx="60" ry="50" fill="#39ff88" opacity="0.12"/>
+    <path d="M200 334 L236 346 Q236 388 200 408 Q164 388 164 346 Z" fill="none" stroke="#39ff88" stroke-width="5"/><path d="M184 372 L196 384 L218 360" fill="none" stroke="#39ff88" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M128 250 Q128 168 200 168 Q272 168 272 250 Z" fill="url(#metal)"/>
+    <rect x="124" y="244" width="152" height="30" rx="10" fill="#7f8d9b"/>
+    <text x="200" y="265" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="bold" fill="#2b3642">KEV</text>
+    <rect x="142" y="200" width="116" height="40" rx="20" fill="#06140c"/>
+    <path d="M160 228 Q173 208 186 228" fill="none" stroke="#39ff88" stroke-width="7" stroke-linecap="round"/><path d="M214 228 Q227 208 240 228" fill="none" stroke="#39ff88" stroke-width="7" stroke-linecap="round"/>
+    <path d="M168 172 L140 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M232 172 L260 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="138" cy="112" r="10" fill="#39ff88"/><circle cx="262" cy="112" r="10" fill="#39ff88"/>
+  </g>
+<text x="1182" y="448" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8eef4">Erleichtert</text>
+<text x="1182" y="470" text-anchor="middle" font-size="14" fill="#9fb3c8">Patch da / Entwarnung</text>
+<rect x="1325" y="190" width="245" height="290" rx="18" fill="#0f2236" stroke="#24415f" stroke-width="2"/>
+<g transform="translate(1447,318) scale(0.44) translate(-200,-300)">
+    <g stroke="#8d9aa8" stroke-width="9" stroke-linecap="round" fill="none">
+      <path d="M118 330 L72 312 L60 280"/><path d="M112 380 L64 392 L50 420"/><path d="M128 430 L90 466 L92 494"/>
+      <path d="M282 330 L328 312 L340 280"/><path d="M288 380 L336 392 L350 420"/><path d="M272 430 L310 466 L308 494"/>
+    </g>
+    <g fill="#39ff88"><circle cx="72" cy="312" r="7"/><circle cx="64" cy="392" r="7"/><circle cx="90" cy="466" r="7"/><circle cx="328" cy="312" r="7"/><circle cx="336" cy="392" r="7"/><circle cx="310" cy="466" r="7"/></g>
+    <ellipse cx="200" cy="378" rx="104" ry="118" fill="url(#metal)"/>
+    <path d="M200 262 V312 M200 430 V494" stroke="#5d6b79" stroke-width="5"/>
+    <g fill="#5d6b79"><circle cx="128" cy="312" r="5"/><circle cx="272" cy="312" r="5"/><circle cx="118" cy="380" r="5"/><circle cx="282" cy="380" r="5"/><circle cx="132" cy="450" r="5"/><circle cx="268" cy="450" r="5"/></g>
+    <rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/>
+    <ellipse cx="200" cy="372" rx="60" ry="50" fill="#ffb020" opacity="0.12"/>
+    <text x="200" y="398" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="60" font-weight="bold" fill="#ffb020">?</text>
+    <path d="M128 250 Q128 168 200 168 Q272 168 272 250 Z" fill="url(#metal)"/>
+    <rect x="124" y="244" width="152" height="30" rx="10" fill="#7f8d9b"/>
+    <text x="200" y="265" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="bold" fill="#2b3642">KEV</text>
+    <rect x="142" y="200" width="116" height="40" rx="20" fill="#06140c"/>
+    <rect x="160" y="219" width="26" height="7" rx="3" fill="#ffb020"/><rect x="214" y="210" width="26" height="18" rx="4" fill="#ffb020"/><rect x="210" y="200" width="34" height="5" rx="2" fill="#ffb020" transform="rotate(-10 227 202)"/>
+    <path d="M168 172 L140 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M232 172 L260 118" stroke="#8d9aa8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="138" cy="112" r="10" fill="#ffb020"/><circle cx="262" cy="112" r="10" fill="#39ff88"/>
+  </g>
+<text x="1447" y="448" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8eef4">Skeptisch</text>
+<text x="1447" y="470" text-anchor="middle" font-size="14" fill="#9fb3c8">Hype? Wenig Risiko</text>
+<text x="530" y="530" font-size="24" font-weight="bold" fill="#e8eef4">Brust-Display (wechselt je Meldung)</text>
+<rect x="530" y="550" width="245" height="150" rx="18" fill="#0f2236" stroke="#24415f" stroke-width="2"/>
+<g transform="translate(508.0,335.04) scale(0.72)"><rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/></g>
+<g transform="translate(508.0,335.04) scale(0.72)"><rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/>
+    <ellipse cx="200" cy="372" rx="60" ry="50" fill="#39ff88" opacity="0.12"/>
+    <path d="M200 334 L236 346 Q236 388 200 408 Q164 388 164 346 Z" fill="none" stroke="#39ff88" stroke-width="5"/><path d="M184 372 L196 384 L218 360" fill="none" stroke="#39ff88" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+<text x="652" y="672" text-anchor="middle" font-size="18" font-weight="bold" fill="#e8eef4">Schild</text>
+<text x="652" y="692" text-anchor="middle" font-size="14" fill="#9fb3c8">gepatcht / sicher</text>
+<rect x="795" y="550" width="245" height="150" rx="18" fill="#0f2236" stroke="#24415f" stroke-width="2"/>
+<g transform="translate(773.0,335.04) scale(0.72)"><rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/></g>
+<g transform="translate(773.0,335.04) scale(0.72)"><rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/>
+    <ellipse cx="200" cy="372" rx="60" ry="50" fill="#39ff88" opacity="0.12"/>
+    <text x="200" y="364" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="bold" fill="#39ff88">CVE</text><text x="200" y="390" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#39ff88">2026-1337</text><text x="200" y="412" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="13" fill="#ff4d4d">CVSS 9.8</text>
+    </g>
+<text x="917" y="672" text-anchor="middle" font-size="18" font-weight="bold" fill="#e8eef4">CVE-Nummer</text>
+<text x="917" y="692" text-anchor="middle" font-size="14" fill="#9fb3c8">Bug des Tages</text>
+<rect x="1060" y="550" width="245" height="150" rx="18" fill="#0f2236" stroke="#24415f" stroke-width="2"/>
+<g transform="translate(1038.0,335.04) scale(0.72)"><rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/></g>
+<g transform="translate(1038.0,335.04) scale(0.72)"><rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/>
+    <ellipse cx="200" cy="372" rx="60" ry="50" fill="#ff4d4d" opacity="0.12"/>
+    <rect x="158" y="350" width="84" height="40" rx="8" fill="none" stroke="#ff4d4d" stroke-width="4"/><text x="200" y="378" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="bold" fill="#ff4d4d">KEV</text><text x="200" y="408" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#ff4d4d">EXPLOITED</text>
+    </g>
+<text x="1182" y="672" text-anchor="middle" font-size="18" font-weight="bold" fill="#e8eef4">KEV-Badge</text>
+<text x="1182" y="692" text-anchor="middle" font-size="14" fill="#9fb3c8">aktiv ausgenutzt</text>
+<rect x="1325" y="550" width="245" height="150" rx="18" fill="#0f2236" stroke="#24415f" stroke-width="2"/>
+<g transform="translate(1303.0,335.04) scale(0.72)"><rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/></g>
+<g transform="translate(1303.0,335.04) scale(0.72)"><rect x="138" y="318" width="124" height="108" rx="14" fill="#06140c" stroke="#3a4856" stroke-width="5"/>
+    <ellipse cx="200" cy="372" rx="60" ry="50" fill="#ff4d4d" opacity="0.12"/>
+    <rect x="174" y="326" width="52" height="96" rx="16" fill="#3a4a5c" stroke="#8d9aa8" stroke-width="3"/><circle cx="200" cy="348" r="15" fill="#ff4d4d" opacity="0.35"/><circle cx="200" cy="348" r="11" fill="#ff6b6b"/><circle cx="196" cy="344" r="3.5" fill="#ffd6d6"/><circle cx="200" cy="374" r="11" fill="#b8902a"/><circle cx="200" cy="400" r="11" fill="#2f9e5c"/>
+    </g>
+<text x="1447" y="672" text-anchor="middle" font-size="18" font-weight="bold" fill="#e8eef4">Patch-Ampel</text>
+<text x="1447" y="692" text-anchor="middle" font-size="14" fill="#9fb3c8">rot / gelb / grün</text>
+<text x="60" y="760" font-size="24" font-weight="bold" fill="#e8eef4">Farben</text>
+<rect x="60" y="780" width="170" height="70" rx="12" fill="#0d1b2a" stroke="#3a5068" stroke-width="2"/>
+<text x="60" y="876" font-size="16" font-weight="bold" fill="#e8eef4">Nachtblau</text><text x="60" y="896" font-size="13" fill="#9fb3c8">#0d1b2a · Hintergrund</text>
+<rect x="250" y="780" width="170" height="70" rx="12" fill="#39ff88" stroke="#3a5068" stroke-width="2"/>
+<text x="250" y="876" font-size="16" font-weight="bold" fill="#e8eef4">Terminal-Grün</text><text x="250" y="896" font-size="13" fill="#9fb3c8">#39ff88 · sicher / Akzent</text>
+<rect x="440" y="780" width="170" height="70" rx="12" fill="#ff4d4d" stroke="#3a5068" stroke-width="2"/>
+<text x="440" y="876" font-size="16" font-weight="bold" fill="#e8eef4">Alarm-Rot</text><text x="440" y="896" font-size="13" fill="#9fb3c8">#ff4d4d · kritisch</text>
+<rect x="630" y="780" width="170" height="70" rx="12" fill="#ffb020" stroke="#3a5068" stroke-width="2"/>
+<text x="630" y="876" font-size="16" font-weight="bold" fill="#e8eef4">Warn-Gelb</text><text x="630" y="896" font-size="13" fill="#9fb3c8">#ffb020 · prüfen</text>
+<rect x="820" y="780" width="170" height="70" rx="12" fill="#c9d3dd" stroke="#3a5068" stroke-width="2"/>
+<text x="820" y="876" font-size="16" font-weight="bold" fill="#e8eef4">Metall</text><text x="820" y="896" font-size="13" fill="#9fb3c8">#c9d3dd · Körper</text>
+<text x="1030" y="760" font-size="24" font-weight="bold" fill="#e8eef4">Regeln</text>
+<text x="1030" y="796" font-size="16" fill="#cfdbe7">• Figur bleibt immer gleich – nur Visier,</text>
+<text x="1030" y="822" font-size="16" fill="#cfdbe7">  Antennen-LEDs und Display ändern sich</text>
+<text x="1030" y="848" font-size="16" fill="#cfdbe7">• Display = Thema des Videos in 1 Blick</text>
+<text x="1030" y="874" font-size="16" fill="#cfdbe7">• Rot nur bei KEV / aktiver Ausnutzung</text>
+<text x="1030" y="900" font-size="16" fill="#cfdbe7">• Schriftzug „KEV“ am Kopf = Wiedererkennung</text>
+<text x="1030" y="926" font-size="16" fill="#cfdbe7">• Signatur-Satz am Ende: „Patch it. – KEV“</text>
+<text x="60" y="950" font-size="14" fill="#5f7891">Vektorgrafik · animierbar in Remotion (Blinzeln, Antennen-Blinken, Display-Wechsel, Bein-Wackeln)</text>
+</svg>

@@ -1,0 +1,27 @@
+# KEV – Security-News-Pipeline
+
+Faceless Security-Shorts (DE/EN) mit dem Maskottchen **KEV**, dem Robo-Bug.
+Läuft komplett über GitHub Actions; du gibst nur per E-Mail frei.
+
+## Ablauf (Etappe 1)
+
+| Zeit (Berlin) | Was passiert |
+|---|---|
+| 05:00 | `research.yml`: KEV-Katalog, CISA-Advisories, heise, BSI, BleepingComputer, The Hacker News, SecurityWeek abrufen, mit EPSS/CVSS gewichten, Gemini wählt 4 Themen → Mail an dich |
+| 05:15–10:00 | `reply.yml` prüft alle 15 Min. dein Postfach. Antwort `2` (optional mit Hinweis) oder `nix` |
+
+Ergebnisse landen in `state/JJJJ-MM-TT/` (Kandidaten, Themen, Auswahl), der letzte Lauf in `state/status/`.
+
+## Sofort starten
+
+Im Tab **Actions** → Workflow wählen → **Run workflow**. (Oder die Datei `.github/run-now` ändern.)
+
+## Secrets (Settings → Secrets and variables → Actions)
+
+`GEMINI_API_KEY`, `GMX_USER`, `GMX_PASSWORD`
+
+## Nächste Etappen
+
+2. Skript-Agent + Faktencheck + Stimme + Remotion-Video
+3. Upload über Scheduler, Wochenrückblick
+4. YouTube-Zahlen zurück in die Hook-Auswahl

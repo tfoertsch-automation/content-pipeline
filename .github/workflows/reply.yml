@@ -1,0 +1,34 @@
+name: Antwort auswerten
+
+on:
+  schedule:
+    # alle 15 Minuten zwischen ca. 5 und 10 Uhr Berlin
+    - cron: "*/15 3-8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Postfach prüfen
+        env:
+          GMX_USER: ${{ secrets.GMX_USER }}
+          GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
+        run: python -m pipeline.check_reply
+      - name: Status speichern
+        if: always()
+        run: bash scripts/commit-state.sh "Antwort ${{ github.run_id }}"

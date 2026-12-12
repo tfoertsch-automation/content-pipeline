@@ -1,0 +1,77 @@
+"""Mails über GMX senden (SMTP) und Antworten lesen (IMAP)."""
+from __future__ import annotations
+
+import email
+import imaplib
+import os
+import smtplib
+from email.header import decode_header, make_header
+from email.message import EmailMessage
+from email.utils import make_msgid
+
+SMTP_HOST, SMTP_PORT = "mail.gmx.net", 587
+IMAP_HOST, IMAP_PORT = "imap.gmx.net", 993
+
+
+def _creds() -> tuple[str, str]:
+    u = os.environ.get("GMX_USER", "").strip()
+    p = os.environ.get("GMX_PASSWORD", "")
+    if not u or not p:
+        raise RuntimeError("Secrets GMX_USER / GMX_PASSWORD fehlen")
+    return u, p
+
+
+def send_html(subject: str, html: str, text: str, to: str | None = None) -> str:
+    user, pw = _creds()
+    msg = EmailMessage()
+    msg["From"] = f"KEV Pipeline <{user}>"
+    msg["To"] = to or os.environ.get("MAIL_TO", user)
+    msg["Subject"] = subject
+    msg_id = make_msgid(domain="kev-pipeline.local")
+    msg["Message-ID"] = msg_id
+    msg.set_content(text)
+    msg.add_alternative(html, subtype="html")
+    with smtplib.SMTP(SMTP_HOST, SMTP_PORT, timeout=60) as s:
+        s.starttls()
+        s.login(user, pw)
+        s.send_message(msg)
+    return msg_id
+
+
+def _decode(v: str | None) -> str:
+    return str(make_header(decode_header(v or "")))
+
+
+def _body_text(msg: email.message.Message) -> str:
+    if msg.is_multipart():
+        for part in msg.walk():
+            if part.get_content_type() == "text/plain" and not part.get_filename():
+                return part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", "replace")
+        for part in msg.walk():
+            if part.get_content_type() == "text/html":
+                import re
+                html = part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", "replace")
+                return re.sub(r"<[^>]+>", " ", html)
+        return ""
+    return msg.get_payload(decode=True).decode(msg.get_content_charset() or "utf-8", "replace")
+
+
+def find_replies(token: str, since_days: int = 2) -> list[dict]:
+    """Sucht Antworten, deren Betreff das Tages-Token enthält (z. B. [KEV-2026-12-12])."""
+    import datetime as dt
+    user, pw = _creds()
+    since = (dt.date.today() - dt.timedelta(days=since_days)).strftime("%d-%b-%Y")
+    out = []
+    with imaplib.IMAP4_SSL(IMAP_HOST, IMAP_PORT) as m:
+        m.login(user, pw)
+        m.select("INBOX", readonly=True)
+        typ, data = m.search(None, "SINCE", since)
+        for num in (data[0] or b"").split()[-200:]:
+            typ, raw = m.fetch(num, "(RFC822)")
+            msg = email.message_from_bytes(raw[0][1])
+            subj = _decode(msg.get("Subject"))
+            if token not in subj or not subj.lower().lstrip().startswith(("re:", "aw:", "antw:")):
+                continue
+            out.append({"subject": subj, "from": _decode(msg.get("From")),
+                        "date": msg.get("Date"), "body": _body_text(msg)})
+    return out

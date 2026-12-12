@@ -1,0 +1,76 @@
+"""Liest deine Antwort auf die Themen-Mail und speichert die Auswahl."""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from . import mailer
+
+BERLIN = ZoneInfo("Europe/Berlin")
+STATE = Path(__file__).resolve().parent.parent / "state"
+QUOTE_START = re.compile(r"^(>|-{2,}\s*Original|Am .+ schrieb|On .+ wrote|Von:|From:|Gesendet:|Sent:)", re.I)
+
+
+def parse_choice(body: str, n_topics: int) -> dict | None:
+    lines = []
+    for line in body.splitlines():
+        if QUOTE_START.match(line.strip()):
+            break
+        if line.strip():
+            lines.append(line.strip())
+    own = " ".join(lines)[:500]
+    if not own:
+        return None
+    if re.match(r"^(nix|nichts|skip|kein|keins|none)\b", own, re.I):
+        return {"skip": True, "note": own}
+    m = re.match(r"^\s*(\d)(?:\s*[,+&und]+\s*(\d))*", own)
+    if not m:
+        return None
+    nums = [int(x) for x in re.findall(r"\d", m.group(0)) if 1 <= int(x) <= n_topics]
+    if not nums:
+        return None
+    note = own[m.end():].strip(" -–:,.")
+    return {"skip": False, "ranks": nums, "note": note}
+
+
+def main() -> int:
+    day = datetime.now(timezone.utc).astimezone(BERLIN).strftime("%Y-%m-%d")
+    d = STATE / day
+    tfile, cfile = d / "topics.json", d / "choice.json"
+    if not tfile.exists():
+        print("Heute noch keine Themen-Mail.")
+        return 0
+    if cfile.exists():
+        print("Auswahl schon gespeichert.")
+        return 0
+    data = json.loads(tfile.read_text())
+    topics = data["topics"]
+    replies = mailer.find_replies(data["token"])
+    for r in reversed(replies):  # neueste zuerst
+        choice = parse_choice(r["body"], len(topics))
+        if not choice:
+            continue
+        choice["received"] = r["date"]
+        cfile.write_text(json.dumps(choice, ensure_ascii=False, indent=2))
+        if choice["skip"]:
+            subj, msg = f"{data['token']} Okay – heute kein Video", "Alles klar, heute pausiert die Pipeline."
+        else:
+            chosen = [t for t in topics if t["rank"] in choice["ranks"]]
+            titles = "<br>".join(f"<b>{t['rank']}. {t['title_de']}</b>" for t in chosen)
+            note = f"<br>Dein Hinweis: <i>{choice['note']}</i>" if choice.get("note") else ""
+            subj = f"{data['token']} Thema übernommen"
+            msg = f"Übernommen:<br>{titles}{note}<br><br>Ab Etappe 2 entsteht daraus automatisch das Skript und das Video."
+        mailer.send_html(subj, f'<div style="font-family:Arial,sans-serif">{msg}</div>',
+                         re.sub(r"<[^>]+>", "\n", msg))
+        print("Auswahl gespeichert:", choice)
+        return 0
+    print(f"{len(replies)} Antwort(en) gefunden, aber keine Auswahl erkennbar.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
