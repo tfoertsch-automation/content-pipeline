@@ -32,7 +32,10 @@ RATE = "+4%"
 
 # nur sanfte Aufbereitung: Rumpeln weg, etwas Wärme, gleichmäßige Lautheit
 VOICE_FX = "highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,loudnorm=I=-15:TP=-1.5:LRA=7"
+# lange Sprechpausen auf max. ~0,3 s kürzen (Shorts-Tempo), kurze Pausen bleiben natürlich
+PAUSE_FX = "silenceremove=stop_periods=-1:stop_duration=0.32:stop_threshold=-42dB:stop_silence=0.28"
 LEAD = 0.35
+MAX_SPEECH = 56.0  # Sekunden Sprache -> Video bleibt unter ~58 s
 
 
 def _run(*args):
@@ -102,7 +105,11 @@ def _gemini_tts(text: str, lang: str, out_wav: Path) -> str:
     if not key:
         raise RuntimeError("kein GEMINI_API_KEY")
     errors = []
-    for model in _tts_models(key)[:3]:
+    import time
+    models = _tts_models(key)[:3]
+    if models:
+        models = [models[0]] * 3 + models[1:]  # Wunschmodell bis zu 3x versuchen -> gleicher Klang
+    for attempt, model in enumerate(models):
         body = {
             "contents": [{"parts": [{"text": f"{DIRECTION[lang]} {text}"}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
@@ -113,6 +120,8 @@ def _gemini_tts(text: str, lang: str, out_wav: Path) -> str:
                           json=body, timeout=240)
         if r.status_code != 200:
             errors.append(f"{model}: HTTP {r.status_code}")
+            if r.status_code == 429 and attempt < 2:
+                time.sleep(30 * (attempt + 1))
             continue
         try:
             part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
@@ -222,8 +231,14 @@ def _synth_gemini(scenes: list[dict], lang: str, workdir: Path) -> dict:
     padded = workdir / "voice_raw.wav"
     _run("-i", trimmed, "-af", f"adelay={int(LEAD*1000)}:all=1,apad=pad_dur=0.2", "-ar", 24000, "-ac", 1, padded)
     final = workdir / f"voice_{lang}.wav"
-    _run("-i", padded, "-af", VOICE_FX, "-ar", 48000, final)
+    _run("-i", padded, "-af", f"{PAUSE_FX},{VOICE_FX}", "-ar", 48000, final)
     total = trim_tail(final)
+    if total > MAX_SPEECH:  # sanft beschleunigen (tonhöhenneutral), max. 12 %
+        tempo = min(1.12, total / MAX_SPEECH)
+        fast = workdir / "voice_fast.wav"
+        _run("-i", final, "-af", f"atempo={tempo:.3f}", fast)
+        fast.replace(final)
+        total = _duration(final)
     heard = _transcribe_words(final, lang)
     words = align(tokens, heard, total)
     timeline = []
