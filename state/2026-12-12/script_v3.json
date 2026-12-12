@@ -1,0 +1,309 @@
+{
+  "de": {
+    "title": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv ausgenutzt",
+    "scenes": [
+      {
+        "text": "FortiManager: Angreifer übernehmen die Kontrolle – ganz ohne Authentifizierung.",
+        "keyword": "FortiManager gekapert",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": []
+      },
+      {
+        "text": "In der Web-Verwaltungsoberfläche klafft eine kritische Schwachstelle bei der Identitätsprüfung. Angreifer schicken einfach manipulierte HTTP-Anfragen ab und erlangen sofort vollen Zugriff.",
+        "keyword": "CVE-2026-147577",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": []
+      },
+      {
+        "text": "Der Exploit hebelt die Anmeldung komplett aus. Ein einziger präparierter Web-Request genügt, um Admin-Befehle direkt auf der Appliance abzusetzen.",
+        "keyword": "Admin-Bypass",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ curl -X POST fmg.example.com/api",
+          "[!] auth: bypassed (CWE-287)",
+          "[!] admin session granted",
+          "[!] executing privileged command"
+        ]
+      },
+      {
+        "text": "Betroffen sind FortiManager und FortiAnalyzer. Konkrete Versionsstände nennt Fortinet direkt im Security-Advisory – prüft eure Instanzen daher unverzüglich.",
+        "keyword": "Manager & Analyzer",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "versions",
+        "lines": []
+      },
+      {
+        "text": "Mit einem CVSS-Wert von neun Komma sechs brennt die Hütte. Weil die Lücke bereits aktiv ausgenutzt wird, hat die CISA sie umgehend in den KEV-Katalog aufgenommen.",
+        "keyword": "CVSS 9.6 | CISA KEV",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": []
+      },
+      {
+        "text": "Trennt Admin-Interfaces sofort vom öffentlichen Internet und spielt die bereitgestellten Sicherheitsupdates ein. Für Notfälle greifen die Maßnahmen aus dem Hersteller-Leitfaden.",
+        "keyword": "Updates & Isolation",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mitigations",
+        "lines": []
+      },
+      {
+        "text": "Wer Management-Tools ins offene Netz hängt, lädt Angreifer förmlich ein. Patch it. – KEV.",
+        "keyword": "Patch it!",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "affected": [
+      "Fortinet FortiManager",
+      "Fortinet FortiAnalyzer",
+      "Versionen: siehe Advisory"
+    ],
+    "mitigations": [
+      "Hersteller-Updates einspielen",
+      "Admin-GUI vom Netz trennen",
+      "CISA BOD 26-04 befolgen"
+    ],
+    "description": "Kritische Sicherheitslücke in Fortinet FortiManager und FortiAnalyzer: Nicht authentifizierte Angreifer führen über manipulierte HTTP-Anfragen administrative Befehle aus. Die Schwachstelle wird aktiv ausgenutzt und steht im CISA KEV-Katalog.\n\nQuellen:\n- The Hacker News\n- CISA KEV Catalog\n- NIST NVD",
+    "hashtags": [
+      "#fortinet",
+      "#fortimanager",
+      "#cve2026147577",
+      "#infosec",
+      "#cybersecurity"
+    ]
+  },
+  "en": {
+    "title": "Fortinet FortiManager & FortiAnalyzer: Admin Bypass Actively Exploited",
+    "scenes": [
+      {
+        "text": "FortiManager under siege: unauthenticated attackers are seizing full control with zero credentials needed.",
+        "keyword": "FortiManager Hijacked",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": []
+      },
+      {
+        "text": "A critical authentication bypass plagues the web management interface. By sending crafted HTTP requests, attackers instantly obtain administrative access.",
+        "keyword": "CVE-2026-147577",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": []
+      },
+      {
+        "text": "The exploit completely circumvents authentication checks. A single forged web request is all it takes to fire admin commands directly at the appliance.",
+        "keyword": "Admin Bypass",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ curl -X POST fmg.example.com/api",
+          "[!] auth: bypassed (CWE-287)",
+          "[!] admin session granted",
+          "[!] executing privileged command"
+        ]
+      },
+      {
+        "text": "Both FortiManager and FortiAnalyzer are affected. Check Fortinet's security advisory immediately to verify your specific version numbers.",
+        "keyword": "Manager & Analyzer",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "versions",
+        "lines": []
+      },
+      {
+        "text": "With a CVSS score of nine point six, the alert sirens are blaring. Because it's actively exploited in the wild, CISA added it straight to the KEV catalog.",
+        "keyword": "CVSS 9.6 | CISA KEV",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": []
+      },
+      {
+        "text": "Pull management interfaces off the public internet immediately and deploy vendor patches. If patching must wait, apply the official mitigations right away.",
+        "keyword": "Updates & Isolation",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mitigations",
+        "lines": []
+      },
+      {
+        "text": "Exposing core management tools to the open internet is asking for trouble. Patch it. – KEV.",
+        "keyword": "Patch it!",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "affected": [
+      "Fortinet FortiManager",
+      "Fortinet FortiAnalyzer",
+      "Versions: see vendor advisory"
+    ],
+    "mitigations": [
+      "Apply vendor security updates",
+      "Disconnect admin interfaces from t",
+      "Comply with CISA BOD 26-04 guidanc"
+    ],
+    "description": "Critical flaw in Fortinet FortiManager and FortiAnalyzer: Unauthenticated attackers can execute administrative commands via crafted HTTP requests. Actively exploited in the wild and listed in the CISA KEV catalog.\n\nSources:\n- The Hacker News\n- CISA KEV Catalog\n- NIST NVD",
+    "hashtags": [
+      "#fortinet",
+      "#fortimanager",
+      "#cve2026147577",
+      "#infosec",
+      "#cybersecurity"
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "issues": [
+        "Die Formulierung 'brennt die Hütte' in Szene 5 widerspricht dem geforderten Tonfall (ruhig, sachlich, wie ein erfahrener Incident-Responder, keine Panikmache/Reißerik). Besser nüchtern: 'Mit einem CVSS von neun Komma sechs ist das höchste Priorität.'",
+        "Ansonsten erfüllt das Skript alle formalen Vorgaben: Wortanzahl (119 Wörter), Pflicht-Szenen (Terminal mit <= 34 Zeichen pro Zeile, Versions, Mitigations), Display- und Expression-Vorgaben sind exakt eingehalten."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Fortinet FortiManager und FortiAnalyzer weisen eine kritische Schwachstelle bei der Authentifizierung (Authentication Bypass / CWE-287) in der Verwaltungsoberfläche auf.",
+        "status": "belegt",
+        "source": "Q1, Q3",
+        "note": "Q1 und Q3 bestätigen eine Improper Authentication Vulnerability (CWE-287) im administrativen Interface von FortiManager und FortiAnalyzer."
+      },
+      {
+        "claim": "Nicht authentifizierte Angreifer können über manipulierte HTTP- bzw. HTTPS-Anfragen administrative Befehle auf dem System ausführen.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 beschreibt wörtlich: 'allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests'."
+      },
+      {
+        "claim": "Die Schwachstelle wird unter CVE-2026-147577 geführt.",
+        "status": "belegt",
+        "source": "Q1, Q3",
+        "note": "Beide Quellen nennen CVE-2026-147577."
+      },
+      {
+        "claim": "Der CVSS-Score beträgt 9.6.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "In Q1 explizit mit 'CVSS score: 9.6' angegeben."
+      },
+      {
+        "claim": "Die Schwachstelle wird aktiv ausgenutzt.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 berichtet: 'has come under active exploitation in the wild, the company has disclosed'."
+      },
+      {
+        "claim": "Die Schwachstelle wurde in den CISA KEV-Katalog aufgenommen.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 enthält die KEV-Eintragsdaten ('date_added': '2026-12-10', 'due_date': '2026-12-13') sowie Vorgaben nach BOD 26-04."
+      },
+      {
+        "claim": "Empfohlene Gegenmaßnahmen umfassen Herstelleranweisungen/Updates und die Reduzierung der Internet-Exposition.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 fordert: 'Apply mitigations in accordance with vendor instructions', Prüfung der 'internet exposure' und Einhaltung von BOD 26-04."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "fulltext": false
+    },
+    {
+      "n": 3,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "fulltext": true
+    }
+  ]
+}

@@ -15,6 +15,14 @@
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v2",
       "title_de": "Fortinet unter Beschuss: FortiManager & FortiAnalyzer kapern",
       "title_en": "Fortinet Under Fire: FortiManager & FortiAnalyzer Hijacking"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-12T13:06:22.584374+00:00",
+      "feedback": "Hook schärfer, Die CVE mit Nummer im Video ablesbar. Zeige im Stil des Bugs mögliche Angriffe via command line Zeige immer welche Versionen betroffen sind und immer die metigierenden Maßnahmen an Mach die Stimme komplett menschlich ohne robotischen Klang die ruhig und sachlich mit eher tieferer Stimme aber nicht zu tief die bedrohnungslage schildert.",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v3",
+      "title_de": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv ausgenutzt",
+      "title_en": "Fortinet FortiManager & FortiAnalyzer: Admin Bypass Actively Exploited"
     }
   ],
   "status": "awaiting_approval"
