@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-12T13:52:27.990469+00:00",
+  "time": "2026-12-12T13:55:25.056574+00:00",
   "gemini": {
     "ok": true,
     "first_models": [
@@ -42,49 +42,49 @@
   "tts_full": {
     "engine": "gemini-3.8-flash-tts",
     "voice": "Charon",
-    "duration": 27.301667,
+    "duration": 6.711667,
     "align_ratio": 0.56
   },
   "tts_words": [
     {
       "text": "FortiManager",
       "start": 0.0,
-      "end": 19.172800000000002
+      "end": 1.1960000000000002
     },
     {
       "text": "im",
-      "start": 20.84,
-      "end": 21.16
+      "start": 1.3,
+      "end": 1.52
     },
     {
       "text": "Netz:",
-      "start": 21.16,
-      "end": 21.34
+      "start": 1.52,
+      "end": 1.8
     },
     {
       "text": "Angreifer",
-      "start": 21.98,
-      "end": 22.48
+      "start": 1.8,
+      "end": 2.904
     },
     {
       "text": "übernehmen",
-      "start": 22.48,
-      "end": 22.9
+      "start": 3.0,
+      "end": 3.52
     },
     {
       "text": "Systeme.",
-      "start": 22.9,
-      "end": 23.56
+      "start": 3.52,
+      "end": 4.716
     },
     {
       "text": "Patch",
-      "start": 23.56,
-      "end": 23.828333333333333
+      "start": 4.82,
+      "end": 5.16
     },
     {
       "text": "it.",
-      "start": 23.851666666666667,
-      "end": 24.043333333333333
+      "start": 5.16,
+      "end": 5.34
     }
   ],
   "send": "übersprungen"
