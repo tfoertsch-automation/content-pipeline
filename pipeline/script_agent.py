@@ -69,9 +69,14 @@ TON: knapp, präzise, trocken-humorvoll (max. 1 kleiner Gag), nie reißerisch, k
 FORMAT: Hochkant-Short, 40–55 Sekunden. Gesprochen von KEV in der Ich-Form ("Ich hab da was gefunden …").
 AUFBAU: 1) Hook (max. 12 Wörter, sofort konkret) 2) Was ist passiert 3) Wer ist betroffen
 4) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 5) Was du jetzt tust 6) Abschluss: "Patch it. – KEV" bzw. "Patch it. – KEV."
+DISPLAY-REGELN: "shield" NUR bei Lösung/Entwarnung/Schluss; "alert" bei Angriff/Gefahr; "cve" wenn die CVE gezeigt wird;
+"kev" wenn es um aktive Ausnutzung/KEV geht; "ampel" beim Handlungsaufruf; "question" bei Zweifel/Hype.
+Expression passend: "alarm" bei Gefahr, "skeptic" bei Zweifel, "relief" nur am Schluss/bei Lösung, sonst "neutral".
+CVE-NUMMERN NIE komplett vorlesen (klingt schlecht) – sag "die Lücke" oder nenne nur das Produkt; die Nummer steht auf dem Display.
+"Ich hab da was gefunden" höchstens als allerersten Satz, nie mitten im Skript.
 REGELN: Nur Fakten aus den QUELLEN. Keine erfundenen Zahlen, Versionen, Opfer, Zitate.
-Zahlen und CVE-Nummern im gesprochenen Text ausschreiben, wie man sie spricht
-(z. B. "CVSS neun Komma acht"); im Feld "keyword" stehen sie normal ("CVSS 9.8")."""
+Zahlen im gesprochenen Text ausschreiben, wie man sie spricht (z. B. "CVSS neun Komma acht");
+im Feld "keyword" stehen sie normal ("CVSS 9.8")."""
 
 SCHEMA = """{
  "title": "YouTube-Titel max. 70 Zeichen",
