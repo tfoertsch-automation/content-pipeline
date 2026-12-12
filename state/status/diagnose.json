@@ -1,91 +1,30 @@
 {
-  "time": "2026-12-12T13:55:25.056574+00:00",
-  "gemini": {
-    "ok": true,
-    "first_models": [
-      "gemini-2.5-flash",
-      "gemini-flash-latest",
-      "gemini-3-flash-preview",
-      "gemini-omni-flash-preview",
-      "gemini-omni-1.2-flash"
-    ]
-  },
-  "tts_models": [
-    "gemini-3.8-flash-tts",
-    "gemini-3.1-flash-tts-preview",
-    "gemini-2.5-flash-preview-tts",
-    "gemini-3.8-flash-lite-tts",
-    "gemini-2.5-pro-preview-tts"
-  ],
-  "tts_tries": [
+  "time": "2026-12-12T21:57:58.150977+00:00",
+  "brief_len": 0,
+  "brief_start": "",
+  "urls": [],
+  "grounding_raw_error": "Recherche mit Google-Suche fehlgeschlagen: gemini-2.5-flash: HTTP 404 | gemini-flash-latest: HTTP 429 | gemini-3-flash-preview: HTTP 429 | gemini-omni-flash-preview: HTTP 429",
+  "scholar": [
     {
-      "model": "gemini-3.8-flash-tts",
-      "status": 200,
-      "body": "ok"
+      "url": "https://doi.org/10.48550/arxiv.2412.16720",
+      "text": "Wissenschaftliche Arbeit: OpenAI o1 System Card (2024, arXiv, 4379 Zitierungen). Abstract: The o1 model series is trained with large-scale reinforcement learnin"
     },
     {
-      "model": "gemini-3.1-flash-tts-preview",
-      "status": 200,
-      "body": "ok"
+      "url": "https://doi.org/10.48550/arxiv.2601.03267",
+      "text": "Wissenschaftliche Arbeit: OpenAI GPT-5 System Card (2026, arXiv, 3186 Zitierungen). Abstract: This is the system card published alongside the OpenAI GPT-5 launc"
     },
     {
-      "model": "gemini-2.5-flash-preview-tts",
-      "status": 200,
-      "body": "ok"
+      "url": "https://doi.org/10.52202/075280-2264",
+      "text": "Wissenschaftliche Arbeit: CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society (2023, neural information processing systems, 2999 "
     },
     {
-      "model": "gemini-3.8-flash-lite-tts",
-      "status": 200,
-      "body": "ok"
+      "url": "https://doi.org/10.1109/comst.2022.3202047",
+      "text": "Wissenschaftliche Arbeit: A Survey on Metaverse: Fundamentals, Security, and Privacy (2022, IEEE Communications Surveys & Tutorials, 1969 Zitierungen). Abstract"
     }
   ],
-  "tts_full": {
-    "engine": "gemini-3.8-flash-tts",
-    "voice": "Charon",
-    "duration": 6.711667,
-    "align_ratio": 0.56
-  },
-  "tts_words": [
-    {
-      "text": "FortiManager",
-      "start": 0.0,
-      "end": 1.1960000000000002
-    },
-    {
-      "text": "im",
-      "start": 1.3,
-      "end": 1.52
-    },
-    {
-      "text": "Netz:",
-      "start": 1.52,
-      "end": 1.8
-    },
-    {
-      "text": "Angreifer",
-      "start": 1.8,
-      "end": 2.904
-    },
-    {
-      "text": "übernehmen",
-      "start": 3.0,
-      "end": 3.52
-    },
-    {
-      "text": "Systeme.",
-      "start": 3.52,
-      "end": 4.716
-    },
-    {
-      "text": "Patch",
-      "start": 4.82,
-      "end": 5.16
-    },
-    {
-      "text": "it.",
-      "start": 5.16,
-      "end": 5.34
-    }
-  ],
-  "send": "übersprungen"
+  "logs": [
+    "Recherche übersprungen: Recherche mit Google-Suche fehlgeschlagen: gemini-2.5-flash: HTTP 404 | gemini-flash-latest: HTTP 429 | gemini-3-flash-preview: HTTP 429 | gemini-omni-flash-preview: HTTP 429",
+    "Semantic Scholar: HTTP 429",
+    "Wissenschaft: 4 Arbeiten"
+  ]
 }
