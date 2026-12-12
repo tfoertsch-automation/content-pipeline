@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-12T13:49:54.211776+00:00",
+  "time": "2026-12-12T13:52:27.990469+00:00",
   "gemini": {
     "ok": true,
     "first_models": [
@@ -39,6 +39,53 @@
       "body": "ok"
     }
   ],
-  "tts_full_error": "/work/content-pipeline/content-pipeline/pipeline/diagnose.py\", line 42, in main\n    meta = tts._synth_gemini([{\"text\": \"FortiManager im Netz: Angreifer übernehmen Systeme.\", \"keyword\": \"x\"},\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/tts.py\", line 163, in _synth_gemini\n    heard = _transcribe_words(final, lang)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/tts.py\", line 114, in _transcribe_words\n    segs, _ = _WHISPER.transcribe(str(wav), language=lang, word_timestamps=True, vad_filter=False, beam_size=1)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/faster_whisper/transcribe.py\", line 876, in transcribe\n    audio = decode_audio(audio, sampling_rate=sampling_rate)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/faster_whisper/audio.py\", line 46, in decode_audio\n    with av.open(input_file, mode=\"r\", metadata_errors=\"ignore\") as container:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"generated/av/container/core.py\", line 482, in av.container.core.open\nTypeError: open() got an unexpected keyword argument 'metadata_errors'\n",
+  "tts_full": {
+    "engine": "gemini-3.8-flash-tts",
+    "voice": "Charon",
+    "duration": 27.301667,
+    "align_ratio": 0.56
+  },
+  "tts_words": [
+    {
+      "text": "FortiManager",
+      "start": 0.0,
+      "end": 19.172800000000002
+    },
+    {
+      "text": "im",
+      "start": 20.84,
+      "end": 21.16
+    },
+    {
+      "text": "Netz:",
+      "start": 21.16,
+      "end": 21.34
+    },
+    {
+      "text": "Angreifer",
+      "start": 21.98,
+      "end": 22.48
+    },
+    {
+      "text": "übernehmen",
+      "start": 22.48,
+      "end": 22.9
+    },
+    {
+      "text": "Systeme.",
+      "start": 22.9,
+      "end": 23.56
+    },
+    {
+      "text": "Patch",
+      "start": 23.56,
+      "end": 23.828333333333333
+    },
+    {
+      "text": "it.",
+      "start": 23.851666666666667,
+      "end": 24.043333333333333
+    }
+  ],
   "send": "übersprungen"
 }
