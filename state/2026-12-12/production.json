@@ -89,5 +89,10 @@
       "title_en": "Fortinet FortiManager & FortiAnalyzer: Admin Bypass Under Active Attack"
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 11,
+    "received": "Chat 19:06",
+    "note": "Version 11 passt"
+  }
 }
