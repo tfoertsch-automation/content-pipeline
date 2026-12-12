@@ -1,16 +1,31 @@
 {
   "stage": "produce",
-  "day": "2026-12-12",
-  "started": "2026-12-12T14:58:29.459876+00:00",
+  "day": "test-erkl",
+  "started": "2026-12-12T20:06:21.577883+00:00",
   "ok": true,
-  "version": 11,
-  "title": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv attackiert",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v11",
+  "jobs": [
+    {
+      "kind": "explain",
+      "ok": true,
+      "version": 1,
+      "title": "CVSS 9,8 vs. 7,5: Welche Sicherheitslücke brennt wirklich?",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-test-erkl-v1",
+      "factcheck_ok": true,
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 89%)"
+      },
+      "score": 9
+    }
+  ],
+  "finished": "2026-12-12T20:16:10.844149+00:00",
+  "version": 1,
+  "title": "CVSS 9,8 vs. 7,5: Welche Sicherheitslücke brennt wirklich?",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-test-erkl-v1",
   "factcheck_ok": true,
   "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 74%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 85%)"
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 89%)"
   },
-  "score": 9,
-  "finished": "2026-12-12T15:01:24.941240+00:00"
+  "score": 9
 }

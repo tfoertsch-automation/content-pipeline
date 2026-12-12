@@ -1,0 +1,463 @@
+{
+  "de": {
+    "title": "CVSS 9,8 vs. 7,5: Welche Sicherheitslücke brennt wirklich?",
+    "scenes": [
+      {
+        "text": "Muss man eine Schwachstelle mit CVSS 9,8 immer sofort patchen?",
+        "keyword": "CVSS 9,8 sofort?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Nicht zwingend. Wer rein nach dem theoretischen Schweregrad flickt, verschwendet oft wertvolle Arbeitszeit an Systemen, die in der Praxis überhaupt niemand angreift.",
+        "keyword": "Schwere vs. Risiko",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Das Sicherheitskonzept greift in drei Schritten: CVSS bestimmt Schwere, EPSS schätzt Risiko und KEV belegt Angriffe.",
+        "keyword": "Drei Bewertungsstufen",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "CVSS bestimmt Schwere",
+          "EPSS schätzt Risiko",
+          "KEV belegt Angriffe"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Vergleichen wir die drei Rollen: CVSS beziffert den rein theoretischen Schadensumfang. EPSS berechnet tagesaktuell die Ausnutzungs-Wahrscheinlichkeit. Und KEV liefert den harten Beweis für reale Angriffe im Feld.",
+        "keyword": "CVSS vs. EPSS vs. KEV",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "CVSS",
+            "subtitle": "Schweregrad",
+            "points": [
+              "Theoretische Wucht"
+            ]
+          },
+          {
+            "title": "EPSS",
+            "subtitle": "Wahrscheinlichkeit",
+            "points": [
+              "Chance in 30 Tagen"
+            ]
+          },
+          {
+            "title": "KEV",
+            "subtitle": "Reale Ausnutzung",
+            "points": [
+              "Waffe im Umlauf"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Kleine Klarstellung am Rande: KEV steht für Known Exploited Vulnerabilities, nicht für mich. Mein Roboter-Herz schlägt dennoch für kluge Patch-Reihenfolgen.",
+        "keyword": "Namensvetter KEV",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Ein Praxisbeispiel: Schwachstelle A hat CVSS 9,8, besitzt aber keinen öffentlichen Exploit, minimale EPSS-Werte und sitzt hinter einer geschützten Firewall.",
+        "keyword": "Lücke A: CVSS 9,8",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Schwachstelle B hat nur CVSS 7,5, steht aber im KEV-Katalog und wird im Netz aktiv attackiert. Lücke B brennt lichterloh und muss sofort repariert werden.",
+        "keyword": "Lücke B: CVSS 7,5",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Das nimmst du mit für deine Priorisierung im Alltag: 1. KEV-Einträge zuerst, 2. Hohe EPSS vorziehen und 3. CVSS für Rest-Risiko.",
+        "keyword": "Patch-Reihenfolge",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Priorisierung im Alltag",
+        "items": [
+          "1. KEV-Einträge zuerst",
+          "2. Hohe EPSS vorziehen",
+          "3. CVSS für Rest-Risiko"
+        ]
+      },
+      {
+        "text": "Der Schweregrad zeigt das maximale Potenzial, Bedrohungsdaten zeigen die akute Realität. Wieder was gelernt. – KEV.",
+        "keyword": "Wieder was gelernt",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Warum ein hoher CVSS-Score allein noch keinen Notfall bedeutet und wie EPSS sowie CISA KEV bei der realistischen Risikobewertung helfen. Wir erklären die optimale Patch-Priorisierung für Admins und Security-Teams.\n\nQuellen:\n- FIRST: CVSS v4.0 User Guide & Specification\n- FIRST: Exploit Prediction Scoring System (EPSS)\n- CISA: Known Exploited Vulnerabilities Catalog",
+    "hashtags": [
+      "#cybersecurity",
+      "#cvss",
+      "#epss",
+      "#infosec",
+      "#patchmanagement",
+      "#keverklärt"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain"
+  },
+  "en": {
+    "title": "CVSS 9.8 vs. 7.5: Which Vulnerability Is Actually on Fire?",
+    "scenes": [
+      {
+        "text": "Do you really need to drop everything and patch a CVSS 9.8 vulnerability immediately?",
+        "keyword": "CVSS 9.8 emergency?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Not necessarily. Patching solely based on theoretical severity wastes precious time on systems nobody is actually targeting.",
+        "keyword": "Severity vs. Risk",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Smart triage relies on three tiers: CVSS gauges theoretical impact, EPSS predicts real-world exploitation, and KEV confirms active attacks.",
+        "keyword": "3-Tier Assessment",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "CVSS determines severity",
+          "EPSS estimates probability",
+          "KEV confirms exploitation"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Here is the breakdown: CVSS measures the worst-case blast radius. EPSS updates daily to estimate exploitation probability. And KEV proves real-world weaponization.",
+        "keyword": "CVSS vs. EPSS vs. KEV",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "CVSS",
+            "subtitle": "Severity",
+            "points": [
+              "Theoretical impact"
+            ]
+          },
+          {
+            "title": "EPSS",
+            "subtitle": "Probability",
+            "points": [
+              "30-day exploit chanc"
+            ]
+          },
+          {
+            "title": "KEV",
+            "subtitle": "Active Exploitation",
+            "points": [
+              "Weaponized in the wi"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Quick disclaimer: KEV stands for Known Exploited Vulnerabilities, not my personal name. Though my robot heart definitely beats for smarter remediation.",
+        "keyword": "The Other KEV",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "A real-world example: Flaw A sits at CVSS 9.8, but has zero public exploits, low EPSS scores, and lives behind an internal firewall.",
+        "keyword": "Flaw A: CVSS 9.8",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Flaw B is only CVSS 7.5, but it is listed in CISA KEV and facing active internet-wide exploitation. Flaw B is a five-alarm fire—patch it first.",
+        "keyword": "Flaw B: CVSS 7.5",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Your daily triage playbook: 1. Patch KEV entries first, 2. Target high EPSS next, and 3. Use CVSS for residual risk.",
+        "keyword": "Patch Priority",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Daily Prioritization Pla",
+        "items": [
+          "1. KEV entries first",
+          "2. Prioritize high EPSS",
+          "3. CVSS for residual risk"
+        ]
+      },
+      {
+        "text": "Severity tells you what could happen, threat intelligence shows what is happening. Now you know. – KEV.",
+        "keyword": "Now you know",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Why a high CVSS score alone does not mean an immediate emergency, and how EPSS and CISA KEV enable realistic risk management. A practical guide to patch prioritization for sysadmins and security teams.\n\nSources:\n- FIRST: CVSS v4.0 User Guide & Specification\n- FIRST: Exploit Prediction Scoring System (EPSS)\n- CISA: Known Exploited Vulnerabilities Catalog",
+    "hashtags": [
+      "#cybersecurity",
+      "#cvss",
+      "#epss",
+      "#infosec",
+      "#patchmanagement",
+      "#kevexplains"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain"
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 8,
+      "issues": []
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Der CVSS Base Score misst den theoretischen Schweregrad (Severity) einer Schwachstelle, nicht allein das reale Risiko.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 stellt klar: 'CVSS Base Score (CVSS-B) Measures Severity, not Risk' und repräsentiert intrinsische Eigenschaften unabhängig von aktiven Bedrohungen."
+      },
+      {
+        "claim": "EPSS schätzt tagesaktuell die Wahrscheinlichkeit (0 bis 1), dass ein veröffentlichter CVE in den nächsten 30 Tagen in freier Wildbahn ausgenutzt wird.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 bestätigt: 'estimates the probability that a published CVE will be exploited in the wild in the next 30 days' und 'publishes a 0–1 probability... every day'."
+      },
+      {
+        "claim": "KEV steht für 'Known Exploited Vulnerabilities' und belegt die reale Ausnutzung von Schwachstellen in freier Wildbahn.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 nennt 'Known Exploited Vulnerabilities' explizit im Zusammenhang mit beobachteter Ausnutzungsaktivität; CISA KEV als Katalog real ausgenutzter Lücken ist etabliertes Grundwissen."
+      },
+      {
+        "claim": "Eine Schwachstelle mit hohem CVSS, aber ohne Exploit/mit geringem EPSS hinter Schutzmaßnahmen ist akut weniger riskant als eine Lücke mit moderatem CVSS, die aktiv ausgenutzt wird (KEV).",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Folgt logisch aus den CVSS- und EPSS-Prinzipien (Severity vs. Threat/Risk): Bedrohung und Ausnutzbarkeit bestimmen das akute Angriffsrisiko."
+      },
+      {
+        "claim": "Für das Patch-Management empfiehlt sich die Kombination: KEV-Einträge zuerst (reale Angriffe), hohe EPSS-Werte vorziehen (hohe Wahrscheinlichkeit), CVSS zur Einordnung der Auswirkung/des Restrisikos.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 empfiehlt die Kombination von EPSS mit CVSS und KEV zur gezielten Fokussierung begrenzter Remediation-Ressourcen."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.first.org/cvss/v4.0/user-guide",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.first.org/cvss/specification-document",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://www.first.org/epss/",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.first.org/epss/model",
+      "fulltext": false
+    },
+    {
+      "n": 5,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities",
+      "fulltext": false
+    },
+    {
+      "n": 6,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "fulltext": false
+    }
+  ]
+}
