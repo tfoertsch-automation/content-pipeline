@@ -111,7 +111,12 @@ def _transcribe_words(wav: Path, lang: str) -> list[dict]:
     from faster_whisper import WhisperModel
     if _WHISPER is None:
         _WHISPER = WhisperModel(os.environ.get("WHISPER_MODEL", "base"), device="cpu", compute_type="int8")
-    segs, _ = _WHISPER.transcribe(str(wav), language=lang, word_timestamps=True, vad_filter=False, beam_size=1)
+    # Audio selbst dekodieren (16 kHz mono float32) – umgeht Versionskonflikte mit PyAV
+    import numpy as np
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(wav), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    audio = np.frombuffer(pcm, dtype=np.float32).copy()
+    segs, _ = _WHISPER.transcribe(audio, language=lang, word_timestamps=True, vad_filter=False, beam_size=1)
     return [{"text": w.word.strip(), "start": float(w.start), "end": float(w.end)} for s in segs for w in s.words]
 
 
