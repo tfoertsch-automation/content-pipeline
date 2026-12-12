@@ -20,14 +20,9 @@ import requests
 # --- Gemini-TTS
 GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
 GEMINI_VOICE = {"de": "Charon", "en": "Charon"}  # "Informative": ruhig, klar, eher tief
-DIRECTION = {
-    "de": ("Lies den folgenden Text auf Deutsch vor – in klarem, natürlichem Hochdeutsch, ruhig und sachlich, "
-           "wie ein erfahrener Sicherheitsexperte in einem Nachrichtenbeitrag. Eher tiefe, warme Stimme, "
-           "moderates Tempo, natürliche Betonung, kurze Pausen zwischen den Absätzen. Nicht dramatisch:"),
-    "en": ("Read the following text in clear, natural English – calm and factual, like an experienced security "
-           "analyst on a news segment. Warm, slightly low voice, moderate pace, natural emphasis, short pauses "
-           "between paragraphs. Not dramatic:"),
-}
+# kurze Stilangabe (lange Anweisungen liest das Modell sonst mit vor)
+DIRECTION = {"de": "Sprich ruhig, sachlich und klar, mit warmer, eher tiefer Stimme:",
+             "en": "Say calmly, clearly and factually, with a warm, slightly low voice:"}
 PREFERRED_TTS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 
 # --- edge-tts (Ersatz)
@@ -77,7 +72,7 @@ def _gemini_tts(text: str, lang: str, out_wav: Path) -> str:
     errors = []
     for model in _tts_models(key)[:3]:
         body = {
-            "contents": [{"parts": [{"text": f"{DIRECTION[lang]}\n\n{text}"}]}],
+            "contents": [{"parts": [{"text": f"{DIRECTION[lang]} {text}"}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {
                                      "voiceName": GEMINI_VOICE[lang]}}}},
@@ -156,21 +151,48 @@ def align(script_tokens: list[str], heard: list[dict], total: float) -> list[dic
     return [{"text": tok, "start": s, "end": e} for tok, (s, e) in zip(script_tokens, times)]
 
 
+def _first_script_time(tokens: list[str], heard: list[dict], lang: str = "de") -> float | None:
+    """Zeitpunkt, an dem das eigentliche Skript beginnt (falls die Stilangabe mitgesprochen wurde)."""
+    a = [_norm(t) for t in tokens[:12]]
+    b = [_norm(h["text"]) for h in heard]
+    sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
+    blocks = [blk for blk in sm.get_matching_blocks() if blk.size >= 2 or (blk.size == 1 and blk.a < 3)]
+    if not blocks:
+        return None
+    blk = blocks[0]
+    if blk.a == 0:
+        return heard[blk.b]["start"]
+    # Wörter davor wurden anders erkannt (z. B. "Forti Manager"): zurückgehen, aber nicht in die Stilangabe
+    instr = {_norm(w) for w in DIRECTION[lang].split()}
+    k = max(0, blk.b - blk.a - 1)
+    while k < blk.b and _norm(heard[k]["text"]) in instr:
+        k += 1
+    return heard[k]["start"]
+
+
 def _synth_gemini(scenes: list[dict], lang: str, workdir: Path) -> dict:
     text = "\n\n".join(sc["text"] for sc in scenes)
-    raw = workdir / "gemini_raw.wav"
-    model = _gemini_tts(text, lang, raw)
-    padded = workdir / "voice_raw.wav"
-    _run("-i", raw, "-af", f"adelay={int(LEAD*1000)}:all=1,apad=pad_dur=0.2", "-ar", 24000, "-ac", 1, padded)
-    final = workdir / f"voice_{lang}.wav"
-    _run("-i", padded, "-af", VOICE_FX, "-ar", 48000, final)
-    total = _duration(final)
-    heard = _transcribe_words(final, lang)
     tokens, owner = [], []
     for i, sc in enumerate(scenes):
         for tok in sc["text"].split():
             tokens.append(tok)
             owner.append(i)
+    raw = workdir / "gemini_raw.wav"
+    model = _gemini_tts(text, lang, raw)
+    # Mitgesprochene Stilangabe am Anfang erkennen und abschneiden
+    heard_raw = _transcribe_words(raw, lang)
+    cut = _first_script_time(tokens, heard_raw, lang)
+    trimmed = workdir / "gemini_trim.wav"
+    if cut and cut > 0.6:
+        _run("-ss", f"{max(0.0, cut - 0.15):.2f}", "-i", raw, trimmed)
+    else:
+        trimmed = raw
+    padded = workdir / "voice_raw.wav"
+    _run("-i", trimmed, "-af", f"adelay={int(LEAD*1000)}:all=1,apad=pad_dur=0.2", "-ar", 24000, "-ac", 1, padded)
+    final = workdir / f"voice_{lang}.wav"
+    _run("-i", padded, "-af", VOICE_FX, "-ar", 48000, final)
+    total = _duration(final)
+    heard = _transcribe_words(final, lang)
     words = align(tokens, heard, total)
     timeline = []
     for i, sc in enumerate(scenes):
@@ -180,8 +202,12 @@ def _synth_gemini(scenes: list[dict], lang: str, workdir: Path) -> dict:
         timeline[i]["end"] = max(timeline[i]["end"], timeline[i + 1]["start"] - 0.05)
     heard_set = {_norm(h["text"]) for h in heard}
     matched = sum(1 for t in tokens if _norm(t) in heard_set)
+    ratio = round(matched / max(1, len(tokens)), 2)
+    if ratio < 0.45:
+        raise RuntimeError(f"Gemini-Audio passt nicht zum Skript (Abgleich {ratio:.0%})")
     return {"audio": str(final), "duration": total, "scenes": timeline, "words": words,
-            "engine": model, "voice": GEMINI_VOICE[lang], "align_ratio": round(matched / max(1, len(tokens)), 2)}
+            "engine": model, "voice": GEMINI_VOICE[lang], "align_ratio": ratio,
+            "trimmed": round(cut, 2) if cut and cut > 0.6 else 0}
 
 
 # ------------------------------------------------------------------ edge-tts (Ersatz)
