@@ -86,6 +86,11 @@ def _badge(ampel: str, label: str | None = None) -> str:
             f'font-size:12px;font-weight:bold">{html.escape(label or txt)}</span>')
 
 
+def _vp(k: dict) -> str:
+    v, p = (k.get("vendor") or "").strip(), (k.get("product") or "").strip()
+    return v if not p or p.lower() == v.lower() else (p if p.lower().startswith(v.lower()) else f"{v} {p}")
+
+
 def _h2(title: str) -> str:
     return (f'<div style="font-size:13px;letter-spacing:1px;color:#5f7891;font-weight:bold;'
             f'margin:22px 0 8px;border-bottom:2px solid #39ff88;padding-bottom:4px">{title}</div>')
@@ -122,7 +127,7 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
             rw_html = '<b style="color:#e53935">ja</b>' if rw == "ja" else "–"
             parts.append(f'<tr style="border-top:1px solid #e3e8ee"><td style="padding:5px 4px;white-space:nowrap">'
                          f'<a href="{html.escape(k["url"])}" style="color:#1565c0">{html.escape(k["cve"])}</a></td>'
-                         f'<td style="padding:5px 4px">{html.escape(k.get("vendor") or "")} {html.escape(k.get("product") or "")}</td>'
+                         f'<td style="padding:5px 4px">{html.escape(_vp(k))}</td>'
                          f'<td style="padding:5px 4px">{rw_html}</td>'
                          f'<td style="padding:5px 4px;white-space:nowrap">{html.escape(k.get("due_date") or "")}</td></tr>')
             text.append(f"- {k['cve']} {k.get('vendor','')} {k.get('product','')} (Frist {k.get('due_date','')})")
@@ -181,7 +186,7 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
 <div style="background:#0d1b2a;color:#e8eef4;padding:14px 16px;border-radius:8px">
   <table style="width:100%"><tr><td>
     <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">KEV · SECURITY BRIEFING</div>
-    <div style="font-size:20px;font-weight:bold">{day}</div></td>
+    <div style="font-size:20px;font-weight:bold;color:#e8eef4">{day}</div></td>
   <td style="text-align:right;vertical-align:middle">{_badge(lage, "LAGE: " + lage_txt)}</td></tr></table>
 </div>
 {''.join(parts)}
