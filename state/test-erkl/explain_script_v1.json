@@ -1,0 +1,524 @@
+{
+  "de": {
+    "title": "Authentication Bypass erklärt: Rein ohne Passwort",
+    "scenes": [
+      {
+        "text": "Wie kommt man in einen Tresor, ohne den Code zu kennen? Stell dir einen Club mit einem strengen Türsteher vor.",
+        "keyword": "Der Tresor-Trick",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Er prüft jeden Ausweis ganz genau. Aber an der Seite steht ein Fenster offen. Das Fenster ist nicht abgeschlossen und niemand sieht hin.",
+        "keyword": "Das offene Fenster",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Das ist ein Authentication Bypass. Authentifizierung – also: Wer bist du? Bei dieser Lücke wird die Prüfung einfach übersprungen. Man schleicht sich am Türsteher vorbei.",
+        "keyword": "Authentication Bypass",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Ein Computer hat natürlich keine echten Fenster, aber er hat viele digitale Eingänge. So läuft der Angriff ab: Ziel finden, Lücke nutzen und schon ist man drin.",
+        "keyword": "Der Ablauf",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          7
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Ziel finden",
+          "Lücke nutzen",
+          "Drin sein"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Es gibt zwei Arten: Einmal fehlt der Check ganz. Oder es gibt einen anderen Weg ohne Kontrolle.",
+        "keyword": "Bypass-Arten",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Kein Check",
+            "subtitle": "Passwort egal",
+            "points": [
+              "Logikfehler"
+            ]
+          },
+          {
+            "title": "Hintertür",
+            "subtitle": "Neben-Eingang",
+            "points": [
+              "Zweiter Weg"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Forschende der NDSS zeigten 2026 mit dem Tool AuthSpark, wie oft solche Lücken in Geräten versteckt sind.",
+        "keyword": "Forschung AuthSpark",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Laut CISA-Katalog wurden allein 2026 schon 50 solcher Lücken aktiv für Angriffe genutzt.",
+        "keyword": "50 aktive Lücken",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Ein Beispiel ist die Lücke CVE-2026-147577 bei Fortinet-Geräten. Hier konnten Angreifer Befehle ausführen, ohne sich anzumelden.",
+        "keyword": "Beispiel Fortinet",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /api/v1/admin HTTP/1.1",
+          "Host: fortimanager.example.com",
+          "X-Custom-Auth: bypass",
+          "Status: 200 OK (Admin)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Was heißt das für uns? Installiert Updates sofort. Versteckt eure Admin-Bereiche und nutzt für den Zugriff ein VPN oder Zero Trust.",
+        "keyword": "Schutz-Tipps",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          3,
+          8,
+          9
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Deine Sicherheit",
+        "items": [
+          "Updates sofort einspielen",
+          "Admin-Bereich verstecken",
+          "VPN oder Zero Trust nutzen"
+        ]
+      },
+      {
+        "text": "Wieder was gelernt. – KEV.",
+        "keyword": "Wieder was gelernt",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Ein Authentication Bypass erlaubt es Angreifern, Sicherheitskontrollen einfach zu überspringen und ohne Passwort auf Systeme zuzugreifen. KEV erklärt am Beispiel einer aktuellen Fortinet-Lücke, warum Updates und geschützte Admin-Oberflächen so wichtig sind. Quellen: CWE Mitre, CISA KEV Catalog 2026, NDSS Symposium 2026.",
+    "hashtags": [
+      "#cybersecurity",
+      "#infosec",
+      "#fortinet",
+      "#cve2026147577",
+      "#keverklärt"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain"
+  },
+  "en": {
+    "title": "Authentication Bypass Explained: Breaking In Without a Password",
+    "scenes": [
+      {
+        "text": "How do you break into a vault without knowing the code? Picture a club with a strict bouncer at the door.",
+        "keyword": "The Vault Trick",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "He scrutinizes every single ID. But around the corner, a side window is wide open—unlocked and completely unmonitored.",
+        "keyword": "The Open Window",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "That's an authentication bypass. Authentication verifies who you are. This flaw skips the check entirely, slipping right past the bouncer.",
+        "keyword": "Auth Bypass",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Computers don't have windows, but they have plenty of digital entry points. Here is the kill chain: find target, exploit flaw, full access gained.",
+        "keyword": "Attack Chain",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          7
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find target",
+          "Exploit flaw",
+          "Full access"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "It usually comes in two flavors: verification is missing entirely, or an alternate route circumvents the guardrails.",
+        "keyword": "Bypass Types",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Missing Check",
+            "subtitle": "No password needed",
+            "points": [
+              "Logic flaw"
+            ]
+          },
+          {
+            "title": "Alternate Rout",
+            "subtitle": "Side entry",
+            "points": [
+              "Secondary path"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "At NDSS 2026, researchers demonstrated with their tool AuthSpark how frequently these flaws hide undetected in enterprise hardware.",
+        "keyword": "AuthSpark Research",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "According to the CISA KEV catalog, 50 vulnerabilities of this type have already been actively exploited in the wild in 2026 alone.",
+        "keyword": "50 Exploited Flaws",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "A prime example is CVE-2026-147577 in Fortinet appliances, allowing unauthenticated attackers to execute commands directly.",
+        "keyword": "Fortinet Case",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /api/v1/admin HTTP/1.1",
+          "Host: fortimanager.example.com",
+          "X-Custom-Auth: bypass",
+          "Status: 200 OK (Admin)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "How do you protect your perimeter? Patch immediately, isolate management interfaces, and mandate VPN or Zero Trust access.",
+        "keyword": "Mitigation",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          3,
+          8,
+          9
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Core Defenses",
+        "items": [
+          "Apply patches immediately",
+          "Isolate admin interfaces",
+          "Enforce VPN or Zero Trust"
+        ]
+      },
+      {
+        "text": "Now you know. – KEV",
+        "keyword": "Now You Know",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "An authentication bypass lets attackers skip identity verification completely and access systems without credentials. KEV breaks down how it works using a recent Fortinet flaw, and how to defend your perimeter. Sources: CWE Mitre, CISA KEV Catalog 2026, NDSS Symposium 2026.",
+    "hashtags": [
+      "#cybersecurity",
+      "#infosec",
+      "#fortinet",
+      "#cve2026147577",
+      "#kevexplains"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "issues": [
+        "Visual-Constraint: Der Titel der compare-Szene 'Prüfung fehlt' ist mit 13 Zeichen zu lang (Limit: 12).",
+        "Pacing: Das Skript liegt am unteren Rand der Wortzahl für 75-95 Sekunden; etwas mehr Detailtiefe im Alltagsvergleich erhöht die Verständlichkeit.",
+        "Fachliche Präzision: Der Hinweis, wo der Alltagsvergleich (Fenster) endet, fehlt.",
+        "Hook: Die Hook ist gut, aber für Short-Form noch etwas zu generisch."
+      ]
+    },
+    {
+      "score": 9,
+      "hook_score": 8,
+      "issues": [
+        "Die Fachbegriffe 'CVE', 'VPN' und 'Zero Trust' werden am Ende verwendet, ohne sie für Laien (12-Jährige) kurz zu erklären.",
+        "Der Begriff 'Admin-Bereich' ist für IT-Laien verständlich, könnte aber durch 'Verwaltungs-Bereich' noch niederschwelliger sein."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Authentication Bypass bedeutet, dass die Identitätsprüfung (Authentifizierung) übersprungen wird.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 beschreibt das unzureichende Prüfen von Identitätsansprüchen; Q2 beschreibt explizit das Umgehen durch alternative Pfade ohne Authentifizierung."
+      },
+      {
+        "claim": "Forschende der NDSS zeigten 2026 mit dem Tool AuthSpark, wie oft solche Lücken in Geräten versteckt sind.",
+        "status": "belegt",
+        "source": "Q7",
+        "note": "Die Quelle Q7 stammt vom NDSS Symposium 2026 und stellt 'AuthSpark' zur Erkennung von Authentication Bypass Schwachstellen in Firmware vor."
+      },
+      {
+        "claim": "Laut CISA-Katalog wurden 2026 bereits 50 solcher Lücken (CWE-287, 288 etc.) aktiv für Angriffe genutzt.",
+        "status": "belegt",
+        "source": "Q5",
+        "note": "Die Auswertung in Q5 bestätigt für das Jahr 2026 exakt 50 neu aufgenommene Lücken dieser Kategorien im CISA KEV Katalog."
+      },
+      {
+        "claim": "Die Lücke CVE-2026-147577 betrifft Fortinet-Geräte und erlaubt unbefugte Befehlsausführung.",
+        "status": "belegt",
+        "source": "Q3, Q4",
+        "note": "Q3 und Q4 bestätigen CVE-2026-147577 für FortiAnalyzer und FortiManager. Angreifer können 'unauthorized code or commands' ausführen."
+      },
+      {
+        "claim": "Der CVSS-Score für CVE-2026-147577 liegt bei 9.6 (kritisch).",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "In Q3 wird der CVSS Base Score explizit mit 9.6 angegeben."
+      },
+      {
+        "claim": "Empfehlungen: Updates sofort einspielen, Admin-Bereiche verstecken, VPN oder Zero Trust nutzen.",
+        "status": "belegt",
+        "source": "Q3, Q8, Q9",
+        "note": "Updates werden in Q3/Q4 als Lösung genannt. Zero Trust und bedingter Zugriff werden in Q8/Q9 als Schutz gegen Bypass-Techniken und Session-Übernahmen angeführt."
+      },
+      {
+        "claim": "Ein Authentication Bypass kann durch Logikfehler oder alternative Pfade (Hintertüren) entstehen.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 (CWE-287) und Q2 (CWE-288) definieren genau diese zwei Hauptarten der Schwachstelle."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://cwe.mitre.org/data/definitions/287.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/data/definitions/288.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://doi.org/10.1201/9781003304180-11",
+      "fulltext": true
+    },
+    {
+      "n": 7,
+      "url": "https://doi.org/10.14722/ndss.2026.242757",
+      "fulltext": true
+    },
+    {
+      "n": 8,
+      "url": "https://hdl.handle.net/10889/32589",
+      "fulltext": true
+    },
+    {
+      "n": 9,
+      "url": "https://resolver.obvsg.at/urn:nbn:at:at-fhj:1-60125",
+      "fulltext": true
+    }
+  ]
+}
