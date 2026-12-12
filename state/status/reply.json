@@ -1,17 +1,10 @@
 {
-  "time": "2026-12-12T07:36:31.299946+00:00",
-  "token": "[KEV-2026-12-12]",
+  "time": "2026-12-12T12:46:30.449161+00:00",
   "replies": [
     {
-      "subject": "Re: [KEV-2026-12-12] Themen für heute – bitte wählen",
-      "first_line": "Thema 2 bis 10 Uhr",
-      "parsed": {
-        "skip": false,
-        "ranks": [
-          2
-        ],
-        "note": "bis 10 Uhr Mit freundlichen Grüßen Tobias Förtsch"
-      }
+      "kind": "video",
+      "first_line": "Hook schärfer, Die CVE mit Nummer im Video ablesbar. Zeige im Stil des Bugs mögl"
     }
-  ]
+  ],
+  "token": "[KEV-2026-12-12]"
 }
