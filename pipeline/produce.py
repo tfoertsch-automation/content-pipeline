@@ -154,6 +154,8 @@ def main() -> int:
             meta = tts.synthesize(sc["scenes"], lang, work / f"tts_{lang}")
             voices[lang] = f'{meta.get("engine")} / {meta.get("voice")}' + (
                 f' (Abgleich {meta["align_ratio"]:.0%})' if meta.get("align_ratio") is not None else "")
+            if meta.get("fallback_reason"):
+                voices[lang] += f' [Ersatz, weil: {meta["fallback_reason"][:120]}]'
             log("Stimme:", voices[lang])
             log(f"Rendern {lang} ({meta['duration']:.1f} s) …")
             full = render.render(meta, sc, lang, date_h, src_line, work / f"KEV_{day}_v{version}_{lang}.mp4")

@@ -28,7 +28,7 @@ DIRECTION = {
            "analyst on a news segment. Warm, slightly low voice, moderate pace, natural emphasis, short pauses "
            "between paragraphs. Not dramatic:"),
 }
-PREFERRED_TTS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"]
+PREFERRED_TTS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 
 # --- edge-tts (Ersatz)
 VOICES = {"de": "de-DE-FlorianMultilingualNeural", "en": "en-US-AndrewMultilingualNeural"}
@@ -237,16 +237,21 @@ def _synth_edge(scenes: list[dict], lang: str, workdir: Path) -> dict:
 
 def synthesize(scenes: list[dict], lang: str, workdir: Path) -> dict:
     workdir.mkdir(parents=True, exist_ok=True)
-    meta = None
+    meta, reason = None, ""
     if os.environ.get("TTS_ENGINE", "gemini") == "gemini":
         try:
             meta = _synth_gemini(scenes, lang, workdir)
             if meta.get("align_ratio", 0) < 0.5:
                 print(f"Abgleich unsicher ({meta['align_ratio']}) – Untertitel-Zeiten teils geschätzt")
         except Exception as e:  # noqa: BLE001
-            print(f"Gemini-TTS nicht nutzbar, nehme edge-tts: {e}")
+            import traceback
+            reason = f"{type(e).__name__}: {e}"[:300]
+            print(f"Gemini-TTS nicht nutzbar, nehme edge-tts: {reason}\n{traceback.format_exc()[-800:]}")
             meta = None
+    else:
+        reason = "TTS_ENGINE != gemini"
     if meta is None:
         meta = _synth_edge(scenes, lang, workdir)
+        meta["fallback_reason"] = reason
     (workdir / f"timing_{lang}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
     return meta

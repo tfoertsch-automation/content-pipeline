@@ -35,6 +35,15 @@ def main() -> int:
                          json=body, timeout=120)
             tries.append({"model": model, "status": r.status_code, "body": llm.redact(r.text[:300]) if r.status_code != 200 else "ok"})
         res["tts_tries"] = tries
+        import traceback as _tb
+        from pathlib import Path as _P
+        try:
+            meta = tts._synth_gemini([{"text": "FortiManager im Netz: Angreifer übernehmen Systeme.", "keyword": "x"},
+                                      {"text": "Patch it. KEV.", "keyword": "y"}], "de", _P("/tmp/diag_tts"))
+            res["tts_full"] = {k: meta.get(k) for k in ("engine", "voice", "duration", "align_ratio")}
+            res["tts_words"] = meta["words"][:8]
+        except Exception:  # noqa: BLE001
+            res["tts_full_error"] = llm.redact(_tb.format_exc()[-1500:])
     except Exception as e:  # noqa: BLE001
         res["tts_error"] = llm.redact(str(e))[:300]
     if _os.environ.get("SKIP_MAIL") == "1":
