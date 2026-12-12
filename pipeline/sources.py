@@ -28,6 +28,11 @@ FEEDS = [
     ("SecurityWeek", "https://www.securityweek.com/feed/", "en", 1.0),
     ("heise Security", "https://www.heise.de/security/rss/news-atom.xml", "de", 1.2),
     ("BSI / CERT-Bund", "https://wid.cert-bund.de/content/public/securityAdvisory/rss", "de", 1.2),
+    # Vorfälle bei Unternehmen (Datenlecks, Ransomware, Ausfälle)
+    ("The Record", "https://therecord.media/feed", "en", 1.0),
+    ("DataBreaches.net", "https://databreaches.net/feed/", "en", 0.8),
+    ("Golem Security", "https://rss.golem.de/rss.php?tp=sec&feed=RSS2.0", "de", 1.1),
+    ("Security-Insider", "https://www.security-insider.de/rss/news.xml", "de", 1.0),
 ]
 
 # Hersteller/Produkte, die bei vielen Firmen im Einsatz sind -> höhere Relevanz
@@ -40,7 +45,8 @@ BIG_VENDORS = [
     "firefox", "adobe", "zoom", "okta", "crowdstrike", "check point", "sophos", "qnap",
     "synology", "moveit", "progress", "solarwinds", "kubernetes", "docker", "aws", "azure",
 ]
-EVENT_WORDS = ["ransomware", "breach", "leak", "zero-day", "0-day", "actively exploited",
+EVENT_WORDS = ["ransomware", "cyberangriff", "hackerangriff", "kundendaten", "erpressung",
+               "attack on", "data breach", "stolen data", "systems offline", "it-ausfall", "breach", "leak", "zero-day", "0-day", "actively exploited",
                "datenleck", "angriff", "hack", "outage", "ausfall", "botnet", "supply chain",
                "lieferkette", "backdoor", "apt", "spyware", "wiper"]
 

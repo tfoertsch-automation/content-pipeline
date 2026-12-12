@@ -43,11 +43,17 @@ STRENGE REGELN:
 Zusätzlich erstellst du ein kurzes SECURITY-BRIEFING für den Morgen (für den Redakteur selbst):
 - "lage": Gesamtlage heute ("rot" | "gelb" | "gruen")
 - "summary_de": 2–3 Sätze Gesamtlage – was ist heute wirklich wichtig?
-- "headlines": 4–6 WEITERE relevante Meldungen, die NICHT in topics stehen
+- "incidents": 3–6 VORFÄLLE BEI KONKRETEN UNTERNEHMEN oder Organisationen (z. B. Datenleck, Ransomware,
+  ausgenutzte Lücke, Betrugswelle, IT-Ausfall durch Angriff), bevorzugt bekannte Firmen und DACH-Bezug.
+  Je "company" (Name), "what_de" (max. 15 Wörter: was ist passiert), "impact_de" (max. 12 Wörter: wer/was betroffen,
+  nur wenn in den Quellen genannt, sonst ""), "url" aus den KANDIDATEN, "ampel". Nur echte, in den Quellen belegte Fälle.
+- "headlines": 4–6 WEITERE relevante Meldungen, die NICHT in topics oder incidents stehen
   (je "title_de" max. 10 Wörter, "note_de" max. 15 Wörter, "url" aus den KANDIDATEN, "ampel").
 
 Antworte als JSON:
-{{"briefing": {{"lage": "...", "summary_de": "...", "headlines": [{{"title_de": "...", "note_de": "...", "url": "https://...", "ampel": "gelb"}}]}},
+{{"briefing": {{"lage": "...", "summary_de": "...",
+   "incidents": [{{"company": "...", "what_de": "...", "impact_de": "...", "url": "https://...", "ampel": "gelb"}}],
+   "headlines": [{{"title_de": "...", "note_de": "...", "url": "https://...", "ampel": "gelb"}}]}},
  "topics": [{{
   "rank": 1,
   "kind": "cve" | "event" | "basics",
@@ -132,6 +138,26 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
                          f'<td style="padding:5px 4px;white-space:nowrap">{html.escape(k.get("due_date") or "")}</td></tr>')
             text.append(f"- {k['cve']} {k.get('vendor','')} {k.get('product','')} (Frist {k.get('due_date','')})")
         parts.append("</table>")
+        text.append("")
+
+    # --- Vorfälle bei Unternehmen
+    inc = [i for i in (briefing.get("incidents") or []) if i.get("company")]
+    if inc:
+        parts.append(_h2("VORFÄLLE BEI UNTERNEHMEN"))
+        text.append("Vorfälle bei Unternehmen:")
+        for i in inc[:6]:
+            col = AMPEL.get(i.get("ampel", "gelb"), AMPEL["gelb"])[0]
+            link = (f' <a href="{html.escape(i["url"])}" style="color:#1565c0;font-size:12px">Quelle</a>'
+                    if i.get("url") else "")
+            impact = (f'<br><span style="font-size:12px;color:#667">Betroffen: {html.escape(i["impact_de"])}</span>'
+                      if i.get("impact_de") else "")
+            parts.append(f'<table style="width:100%;margin:6px 0;border-collapse:collapse"><tr>'
+                         f'<td style="width:120px;vertical-align:top;padding:6px 8px;background:#0d1b2a;color:#fff;'
+                         f'font-weight:bold;font-size:13px;border-left:5px solid {col};border-radius:4px">'
+                         f'{html.escape(i["company"])}</td>'
+                         f'<td style="vertical-align:top;padding:4px 10px;font-size:14px">'
+                         f'{html.escape(i.get("what_de", ""))}{link}{impact}</td></tr></table>')
+            text.append(f"- {i['company']}: {i.get('what_de','')} {i.get('url','')}")
         text.append("")
 
     # --- Weitere Meldungen
@@ -229,7 +255,7 @@ def main() -> int:
         for c in cands:
             sources.score(c, epss, cvss)
         cands.sort(key=lambda c: c["score"], reverse=True)
-        top = [compact(c, epss, cvss) for c in cands[:25]]
+        top = [compact(c, epss, cvss) for c in cands[:32]]
         write_state(day, "candidates.json", top)
 
         n = 4
@@ -240,7 +266,7 @@ def main() -> int:
         for i, t in enumerate(topics, 1):
             t["rank"] = i
             t["sources"] = [u for u in t.get("sources", []) if u in allowed]  # keine erfundenen Links
-        for h in briefing.get("headlines", []) or []:
+        for h in (briefing.get("headlines", []) or []) + (briefing.get("incidents", []) or []):
             if h.get("url") not in allowed:
                 h["url"] = ""
         write_state(day, "topics.json", {"token": token, "model": model, "topics": topics,
