@@ -1,31 +1,22 @@
 {
   "stage": "produce",
   "day": "test-erkl",
-  "started": "2026-12-12T20:06:21.577883+00:00",
+  "started": "2026-12-12T21:41:53.562358+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
       "version": 1,
-      "title": "CVSS 9,8 vs. 7,5: Welche Sicherheitslücke brennt wirklich?",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-test-erkl-v1",
+      "title": "Authentication Bypass erklärt: Rein ohne Passwort",
+      "script_only": true,
       "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 89%)"
-      },
-      "score": 9
+      "score": 7
     }
   ],
-  "finished": "2026-12-12T20:16:10.844149+00:00",
+  "finished": "2026-12-12T21:56:01.148032+00:00",
   "version": 1,
-  "title": "CVSS 9,8 vs. 7,5: Welche Sicherheitslücke brennt wirklich?",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-test-erkl-v1",
+  "title": "Authentication Bypass erklärt: Rein ohne Passwort",
   "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 89%)"
-  },
-  "score": 9
+  "score": 7
 }

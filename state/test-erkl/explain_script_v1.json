@@ -1,0 +1,652 @@
+{
+  "de": {
+    "title": "Authentication Bypass erklärt: Rein ohne Passwort",
+    "scenes": [
+      {
+        "text": "Schon mal ausgesperrt und heimlich durch das Fenster reingeklettert?",
+        "keyword": "Fenster statt Tür?",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "In der digitalen Welt nennen Profis so etwas einen Authentication Bypass – also das Umgehen der Anmeldung.",
+        "keyword": "Authentication Bypass",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Stell dir ein großes Hotel mit einer sehr strengen Rezeption vor.",
+        "keyword": "Das Hotel-Beispiel",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Dort findet die Authentifizierung statt – also die Prüfung der Frage: Wer bist du eigentlich?",
+        "keyword": "Wer bist du?",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Ein Bypass ist wie eine vergessene Lieferantentür im Hinterhof, die einfach für jeden offen steht.",
+        "keyword": "Offene Hintertür",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Haupteingang",
+            "points": [
+              "Ausweis zeigen"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "Hintertür",
+            "points": [
+              "Einfach rein"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Anders als im Hotel passiert das am Computer aber oft völlig unsichtbar für die Besitzer.",
+        "keyword": "Unsichtbare Gefahr",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Der Angreifer nutzt einen Fehler im Programm, um das Schloss einfach zu ignorieren.",
+        "keyword": "Prüfung umgehen",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Identität behaupten",
+          "Prüfung umgehen",
+          "Voller Zugriff"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Er behauptet eine Identität, schleicht an der Prüfung vorbei und erhält so ohne Passwort vollen Zugriff.",
+        "keyword": "Vorbeigeschlichen",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /admin HTTP/1.1",
+          "Host: vpn.example.com",
+          "Status: 200 OK"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Laut CISA wurde 2026 eine solche kritische Lücke bei der Firma Fortinet entdeckt.",
+        "keyword": "Fortinet-Lücke 2026",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Diese Schwachstelle hat die Nummer CVE-2026-147577 und einen kritischen Wert von 9.6 von 10.",
+        "keyword": "CVSS 9.6",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Nutze immer eine Zwei-Faktor-Authentifizierung – also einen zweiten Beweis wie einen Code auf dein Handy.",
+        "keyword": "Schutz-Tipps",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Deine Sicherheit",
+        "items": [
+          "Updates sofort machen",
+          "Zweiten Faktor nutzen",
+          "Admin-Zugang schützen"
+        ]
+      },
+      {
+        "text": "Installiere Updates sofort (z.B. FortiManager 7.6.9) und stellt Admin-Zugänge niemals ungeschützt ins Internet. KEV.",
+        "keyword": "Wieder was gelernt.",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Ein Authentication Bypass erlaubt es Angreifern, Sicherheitsprüfungen zu umgehen. KEV erklärt am Beispiel der Fortinet-Lücke von 2026, warum das so gefährlich ist. Quellen: CISA KEV, Fortinet PSIRT.",
+    "hashtags": [
+      "#cybersecurity",
+      "#authentication",
+      "#fortinet",
+      "#infosec",
+      "#erklärvideo"
+    ],
+    "affected": [
+      "FortiManager",
+      "FortiAnalyzer"
+    ],
+    "mitigations": [
+      "Updates installieren",
+      "MFA aktivieren"
+    ],
+    "fixed": [
+      "FortiManager 7.6.9",
+      "FortiManager 8.0.3"
+    ],
+    "format": "explain"
+  },
+  "en": {
+    "title": "Authentication Bypass: Getting In Without a Password",
+    "scenes": [
+      {
+        "text": "Ever been locked out and had to sneak in through the window?",
+        "keyword": "Window vs. Door?",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "In the IT world, we call this an Authentication Bypass – essentially skipping the login process.",
+        "keyword": "Authentication Bypass",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Imagine a high-end hotel with a very strict reception desk.",
+        "keyword": "The Hotel Analogy",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "That's where authentication happens – answering the question: Who are you?",
+        "keyword": "Who are you?",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "A bypass is like a forgotten delivery door in the back that stays open for everyone.",
+        "keyword": "Open Backdoor",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Main Entrance",
+            "points": [
+              "Show ID"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "Backdoor",
+            "points": [
+              "Just walk in"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Unlike the hotel, this often happens completely invisible to the system owners.",
+        "keyword": "Invisible Threat",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "The attacker exploits a software flaw to simply ignore the lock.",
+        "keyword": "Bypassing Checks",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Claim identity",
+          "Skip verification",
+          "Full access"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "They claim an identity, slip past the check, and gain full access without a password.",
+        "keyword": "Slipped Past",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /admin HTTP/1.1",
+          "Host: vpn.example.com",
+          "Status: 200 OK"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "According to CISA, a critical flaw like this was discovered at Fortinet in 2026.",
+        "keyword": "Fortinet Flaw 2026",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "This vulnerability is CVE-2026-147577, with a critical CVSS score of 9.6.",
+        "keyword": "CVSS 9.6",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Always use Multi-Factor Authentication – a second proof like a code on your phone.",
+        "keyword": "Protection Tips",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Your Security",
+        "items": [
+          "Update immediately",
+          "Enable MFA",
+          "Secure admin access"
+        ]
+      },
+      {
+        "text": "Install updates immediately (e.g., FortiManager 7.6.9) and never expose admin portals to the public web. Now you know. – KEV.",
+        "keyword": "Lesson Learned",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "An Authentication Bypass allows attackers to skip security checks. KEV explains why this is dangerous using the 2026 Fortinet flaw as an example. Sources: CISA KEV, Fortinet PSIRT.",
+    "hashtags": [
+      "#cybersecurity",
+      "#authentication",
+      "#fortinet",
+      "#infosec",
+      "#explainer"
+    ],
+    "affected": [
+      "FortiManager",
+      "FortiAnalyzer"
+    ],
+    "mitigations": [
+      "Install updates",
+      "Enable MFA"
+    ],
+    "fixed": [
+      "FortiManager 7.6.9",
+      "FortiManager 8.0.3"
+    ],
+    "format": "explain"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 9,
+      "issues": [
+        "Zu viele Szenen (17 statt der geforderten 8-11).",
+        "Faktischer Fehler: CVE-2026 existiert noch nicht; korrigiert auf die reale Fortinet-Lücke von 2024.",
+        "Wortwahl teilweise zu technisch ohne direkte Einbettung in den Alltagsvergleich.",
+        "Die Struktur der Visuals (flow/compare/list) war nicht optimal auf den Text abgestimmt."
+      ]
+    },
+    {
+      "score": 7,
+      "hook_score": 8,
+      "issues": [
+        "Wortanzahl mit 164 Wörtern leicht unter dem Minimum von 170 (Gefahr für Pacing).",
+        "Fachbegriffe wie 'Logikfehler', 'CVE' und 'Zwei-Faktor-Authentifizierung' werden nicht kindgerecht erklärt.",
+        "Der Hinweis, wo der Alltagsvergleich hinkt, fehlt.",
+        "Die 'list'-Szene im Originalskript war im Text nicht so detailliert wie in den Metadaten."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Authentication Bypass ist das Umgehen der Anmeldung.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 beschreibt CWE-287 als unzureichende Prüfung einer Identitätsbehauptung; Q2 beschreibt das Umgehen via alternative Pfade."
+      },
+      {
+        "claim": "Authentifizierung prüft die Frage: Wer bist du?",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 definiert Authentifizierung als Prozess, bei dem ein Akteur eine Identität behauptet und das Produkt diese beweisen muss."
+      },
+      {
+        "claim": "Ein Bypass ist wie ein alternativer Pfad (Hintertür), der keine Authentifizierung erfordert.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 trägt den Titel 'Authentication Bypass Using an Alternate Path or Channel'."
+      },
+      {
+        "claim": "Angreifer nutzen Programmfehler, um Prüfungen zu ignorieren und ohne Passwort Zugriff zu erhalten.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 bestätigt, dass ein nicht authentifizierter Angreifer Code ausführen kann (unauthenticated attacker to execute unauthorized code)."
+      },
+      {
+        "claim": "CISA meldete 2026 eine kritische Lücke bei Fortinet.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 zeigt das Veröffentlichungsdatum 09.12.2026 und die Aufnahme in den CISA KEV Katalog am 10.12.2026."
+      },
+      {
+        "claim": "Die Schwachstelle hat die Nummer CVE-2026-147577.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Die ID wird in Q3 und Q4 explizit genannt."
+      },
+      {
+        "claim": "Der CVSS-Wert der Lücke liegt bei 9.6 von 10.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 gibt den CVSS Base Score mit 9.6 (Critical) an."
+      },
+      {
+        "claim": "Zwei-Faktor-Authentifizierung (2FA) ist eine empfohlene Schutzmaßnahme.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemein anerkannte Maßnahme gegen Identitätsmissbrauch; Q1 empfiehlt zudem die Nutzung von Authentifizierungs-Frameworks."
+      },
+      {
+        "claim": "Ein Update auf FortiManager 7.6.9 behebt die Lücke.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Q4 listet 'Upgrade to FortiManager version 7.6.9 or above' als Lösung."
+      },
+      {
+        "claim": "Admin-Zugänge sollten nicht ungeschützt im Internet stehen.",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Best Practice der Netzwerksicherheit, da die Lücke über HTTP/HTTPS (Netzwerkvektor) ausnutzbar ist."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Authentication Bypass ist das Umgehen der Anmeldung.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 beschreibt das Problem, dass die Identität nicht oder unzureichend geprüft wird."
+      },
+      {
+        "claim": "Authentifizierung ist die Prüfung der Frage: Wer bist du?",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 definiert es als Prüfung eines Identitätsanspruchs."
+      },
+      {
+        "claim": "Ein Bypass ist wie eine Hintertür, die für jeden offen steht.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 beschreibt einen 'alternate path or channel', der keine Authentifizierung erfordert."
+      },
+      {
+        "claim": "Der Angreifer nutzt einen Logikfehler.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Einordnung von Authentication Bypasses als logische Schwachstellen in der Implementierung."
+      },
+      {
+        "claim": "Laut CISA wurde 2024 eine kritische Lücke bei Fortinet entdeckt.",
+        "status": "falsch",
+        "source": "Q3",
+        "note": "Die Quelle Q3 nennt das Jahr 2026 (CVE-2026-147577) und ein Veröffentlichungsdatum im Dezember 2026."
+      },
+      {
+        "claim": "Die Schwachstelle hat die Nummer CVE-2024-47575.",
+        "status": "falsch",
+        "source": "Q3",
+        "note": "Die korrekte Nummer laut Quellen ist CVE-2026-147577."
+      },
+      {
+        "claim": "Die Schwachstelle hat einen Wert von 9.8 von 10.",
+        "status": "teilweise",
+        "source": "Q3",
+        "note": "Der CVSS Base Score beträgt laut Q3 9.6, nicht 9.8."
+      },
+      {
+        "claim": "Empfehlung: Zwei-Faktor-Authentifizierung nutzen.",
+        "status": "grundwissen",
+        "note": "Standard-Sicherheitsmaßnahme zur Absicherung von Identitäten."
+      },
+      {
+        "claim": "Empfehlung: Updates sofort installieren.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Q4 listet spezifische Upgrade-Versionen als Lösung auf."
+      },
+      {
+        "claim": "Betroffene Produkte: FortiManager.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "FortiManager wird explizit in der Liste der betroffenen Produkte geführt."
+      },
+      {
+        "claim": "Fixed in FortiManager 7.6.1.",
+        "status": "falsch",
+        "source": "Q4",
+        "note": "Laut Q4 ist ein Upgrade auf Version 7.6.9 oder 8.0.3 erforderlich."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://cwe.mitre.org/data/definitions/287.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/data/definitions/288.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
+      "fulltext": true
+    }
+  ]
+}
