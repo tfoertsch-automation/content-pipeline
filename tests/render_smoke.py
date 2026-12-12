@@ -6,6 +6,7 @@ from pipeline import render, tts
 
 script = {"ampel": "rot", "cve": "CVE-2026-147577", "cvss": "9.8",
           "affected": ["FortiManager 7.6.0–7.6.2", "FortiManager 7.4.0–7.4.6", "FortiAnalyzer 7.6.0–7.6.1"],
+          "fixed": ["FortiManager 7.6.9 / 8.0.3", "FortiAnalyzer 7.6.9 / 8.0.3"],
           "mitigations": ["Update auf 7.6.3 / 7.4.7", "Admin-GUI nicht ins Internet", "Logs auf fremde Geräte prüfen"],
           "scenes": [
     {"text": "Hey Admins, euer FortiManager hat gerade Besuch von Angreifern.", "keyword": "FortiManager", "display": "alert", "expression": "alarm"},

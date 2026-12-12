@@ -56,6 +56,38 @@ def _even_words(text: str, dur: float, offset: float) -> list[dict]:
     return out
 
 
+def trim_tail(wav: Path) -> float:
+    """Schneidet Rauschen/Atmer nach dem letzten gesprochenen Wort ab und blendet kurz aus.
+
+    Sprache = Frames mit Pegel > -38 dB und geringer spektraler Flachheit (Rauschen ist "flach")."""
+    import numpy as np
+    sr = 16000
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(wav), "-f", "f32le", "-ac", "1", "-ar", str(sr), "-"],
+                         capture_output=True, check=True).stdout
+    a = np.frombuffer(pcm, dtype=np.float32)
+    hop = sr // 20  # 50 ms
+    last = 0
+    for i in range(0, len(a) - hop, hop):
+        seg = a[i:i + hop]
+        rms = 20 * np.log10(np.sqrt(float(np.mean(seg * seg))) + 1e-9)
+        if rms < -38:
+            continue
+        sp = np.abs(np.fft.rfft(seg * np.hanning(len(seg)))) + 1e-9
+        flat = float(np.exp(np.mean(np.log(sp))) / np.mean(sp))
+        if flat < 0.5:
+            last = i + hop
+    if last == 0:
+        return _duration(wav)
+    end = last / sr + 0.12
+    total = _duration(wav)
+    if end >= total - 0.05:
+        return total
+    tmp = wav.with_name(wav.stem + "_cut.wav")
+    _run("-i", wav, "-t", f"{end:.3f}", "-af", f"afade=t=out:st={max(0, end - 0.12):.3f}:d=0.12", tmp)
+    tmp.replace(wav)
+    return _duration(wav)
+
+
 # ------------------------------------------------------------------ Gemini
 def _tts_models(key: str) -> list[str]:
     r = requests.get(f"{GEMINI_API}/models", headers={"x-goog-api-key": key}, params={"pageSize": 200}, timeout=30)
@@ -191,7 +223,7 @@ def _synth_gemini(scenes: list[dict], lang: str, workdir: Path) -> dict:
     _run("-i", trimmed, "-af", f"adelay={int(LEAD*1000)}:all=1,apad=pad_dur=0.2", "-ar", 24000, "-ac", 1, padded)
     final = workdir / f"voice_{lang}.wav"
     _run("-i", padded, "-af", VOICE_FX, "-ar", 48000, final)
-    total = _duration(final)
+    total = trim_tail(final)
     heard = _transcribe_words(final, lang)
     words = align(tokens, heard, total)
     timeline = []
@@ -262,7 +294,7 @@ def _synth_edge(scenes: list[dict], lang: str, workdir: Path) -> dict:
     _run("-f", "concat", "-safe", 0, "-i", concat, "-c", "copy", raw)
     final = workdir / f"voice_{lang}.wav"
     _run("-i", raw, "-af", VOICE_FX, "-ar", 48000, final)
-    return {"audio": str(final), "duration": _duration(final), "scenes": timeline, "words": words_all,
+    return {"audio": str(final), "duration": trim_tail(final), "scenes": timeline, "words": words_all,
             "engine": "edge-tts", "voice": used}
 
 

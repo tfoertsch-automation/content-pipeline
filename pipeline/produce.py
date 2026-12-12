@@ -65,7 +65,9 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
         f'</td></tr>'
         for i, sc in enumerate(de["scenes"], 1))
     lists = (f'<table style="width:100%;font-size:14px"><tr><td style="vertical-align:top;width:50%"><b style="color:#e53935">Betroffen</b><br>'
-             + "<br>".join("✗ " + html.escape(x) for x in de.get("affected", [])) +
+             + "<br>".join("✗ " + html.escape(x) for x in de.get("affected", []))
+             + ("<br><b style=\'color:#2e9e5b\'>Update auf</b><br>" + "<br>".join("✓ " + html.escape(x) for x in de.get("fixed", []))
+                if de.get("fixed") else "") +
              '</td><td style="vertical-align:top"><b style="color:#2e9e5b">Gegenmaßnahmen</b><br>'
              + "<br>".join("✓ " + html.escape(x) for x in de.get("mitigations", [])) + "</td></tr></table>")
     claims = "".join(

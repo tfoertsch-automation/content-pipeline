@@ -134,7 +134,8 @@ PFLICHT-SZENEN (visual):
 - genau eine Szene mit "visual": "terminal": zeigt den Angriffsweg SYMBOLISCH als 3–5 Konsolenzeilen in "lines"
   (z. B. "$ send-crafted-request fmg.example.com", "[!] auth: bypassed", "[!] admin cmd executed").
   KEINE funktionsfähigen Exploits, keine echten Payloads, nur Platzhalter-Hosts (*.example.com). Max. 34 Zeichen pro Zeile.
-- genau eine Szene mit "visual": "versions": nennt im Text die betroffenen Versionen (laut Quellen).
+- genau eine Szene mit "visual": "versions": nennt im Text die betroffenen Versionen UND auf welche Version
+  aktualisiert werden muss (laut Quellen, Feld "fixed").
 - genau eine Szene mit "visual": "mitigations": nennt im Text die wichtigsten Gegenmaßnahmen (Patch-Version, Workaround).
 - alle anderen Szenen: "visual": "mascot".
 DISPLAY-REGELN: "shield" NUR bei Lösung/Entwarnung/Schluss; "alert" bei Angriff/Gefahr; "cve" wenn die CVE gezeigt wird;
@@ -143,8 +144,8 @@ Expression passend: "alarm" bei Gefahr, "skeptic" bei Zweifel, "relief" nur am S
 CVE-NUMMERN NIE komplett vorlesen (klingt schlecht) – sag "die Lücke" oder nenne nur das Produkt; die Nummer steht auf dem Display.
 "Ich hab da was gefunden" höchstens als allerersten Satz, nie mitten im Skript.
 REGELN: Nur Fakten aus den QUELLEN. Keine erfundenen Zahlen, Versionen, Opfer, Zitate.
-Zahlen im gesprochenen Text ausschreiben, wie man sie spricht (z. B. "CVSS neun Komma acht");
-im Feld "keyword" stehen sie normal ("CVSS 9.8")."""
+ZAHLEN: Versionsnummern IMMER als Ziffern mit Punkten schreiben ("7.6.8", "8.0.1 bis 8.0.2"), NIE als Wörter.
+CVSS auf Deutsch als "CVSS 9,6", auf Englisch "CVSS 9.6". Auch sonst Zahlen als Ziffern."""
 
 SCHEMA = """{
  "title": "YouTube-Titel max. 70 Zeichen",
@@ -159,7 +160,8 @@ SCHEMA = """{
  ],
  "cve": "CVE-… oder leer", "cvss": "z. B. 9.8 oder leer", "ampel": "rot|gelb|gruen",
  "affected": ["betroffene Produkte/Versionen laut Quellen, max. 4 Einträge à 30 Zeichen, z. B. 'FortiManager 7.6.0–7.6.2'"],
- "mitigations": ["Gegenmaßnahmen, max. 4 Einträge à 30 Zeichen, z. B. 'Update auf 7.6.3', 'Admin-GUI nicht ins Internet'"],
+ "fixed": ["Zielversionen fürs Update laut Hersteller, max. 3 Einträge à 30 Zeichen, z. B. 'FortiManager 7.6.9+'"],
+ "mitigations": ["Gegenmaßnahmen, max. 4 Einträge à 30 Zeichen, z. B. 'Update auf 7.6.9 / 8.0.3', 'Admin-GUI nicht ins Internet'"],
  "description": "YouTube-Beschreibung, 2–3 Sätze + Hinweis 'Quellen:'",
  "hashtags": ["#cybersecurity", "..."]
 }"""
@@ -189,6 +191,25 @@ QUELLEN:
 {_src_block(sources)}
 
 Antworte als JSON nach diesem Schema:
+{SCHEMA}"""
+    data, _ = llm.generate_json(prompt)
+    return _clean(data)
+
+
+def revise_minimal(previous: dict, feedback: str, sources: list[dict]) -> dict:
+    prompt = f"""{STYLE}
+
+Hier ist das bereits freigegebene Skript. Der Redakteur wünscht NUR folgende Änderungen:
+FEEDBACK: {feedback}
+
+Ändere AUSSCHLIESSLICH, was das Feedback verlangt. Alle anderen Szenen, Texte, Keywords, Displays und Felder
+bleiben wortgleich. Fehlende Angaben, die das Feedback verlangt (z. B. Fix-Versionen), NUR aus den QUELLEN.
+BISHERIGES SKRIPT: {json.dumps(previous, ensure_ascii=False)}
+
+QUELLEN:
+{_src_block(sources)}
+
+Antworte mit dem vollständigen Skript als JSON im selben Schema:
 {SCHEMA}"""
     data, _ = llm.generate_json(prompt)
     return _clean(data)
@@ -225,8 +246,8 @@ Antworte als JSON: {{"claims": [{{"claim": "...", "status": "belegt|teilweise|un
 def translate(script: dict) -> dict:
     prompt = f"""Übertrage dieses Skript für den englischsprachigen KEV-Kanal. Nicht wörtlich, sondern natürlich und knackig
 für ein internationales IT-Publikum, gleiche Szenenanzahl, gleiche Fakten, gleiche display/expression/src-Werte.
-Zahlen im gesprochenen Text so, wie man sie auf Englisch spricht ("CVSS nine point eight").
-"affected" und "mitigations" auf Englisch, "lines" (Konsole) bleiben englisch/technisch.
+Versionsnummern und Zahlen als Ziffern ("7.6.8", "CVSS 9.6"), nie als Wörter.
+"affected", "fixed" und "mitigations" auf Englisch, "lines" (Konsole) bleiben englisch/technisch.
 Schluss: "Patch it. – KEV". Titel, Beschreibung und Hashtags auf Englisch.
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 Antworte als JSON im selben Schema."""
@@ -252,6 +273,7 @@ def _clean(s: dict) -> dict:
     s["scenes"] = scenes
     s["affected"] = [str(x)[:34] for x in (s.get("affected") or [])][:4]
     s["mitigations"] = [str(x)[:34] for x in (s.get("mitigations") or [])][:4]
+    s["fixed"] = [str(x)[:34] for x in (s.get("fixed") or [])][:3]
     if s.get("ampel") not in ("rot", "gelb", "gruen"):
         s["ampel"] = "gelb"
     return s
@@ -265,9 +287,10 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
                     previous: dict | None = None, log=print) -> dict:
     sources = gather_sources(topic, candidates)
     log(f"Quellen: {len(sources)} ({sum(1 for s in sources if not s['text'].startswith('[nicht'))} im Volltext)")
-    script = write_script(topic, sources, note, feedback, previous)
     reviews = []
-    for _ in range(3):
+    minimal = bool(feedback and previous)
+    script = revise_minimal(previous, feedback, sources) if minimal else write_script(topic, sources, note)
+    for _ in range(0 if minimal else 3):
         rev = critique(script)
         reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
         log(f"Kritik: {rev.get('score')}/10, Hook {rev.get('hook_score')}/10")
@@ -275,6 +298,9 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
             script = _clean(rev["improved"])
         else:
             break
+    if minimal:
+        rev = critique(script)
+        reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
     fc = fact_check(script, sources)
     if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
         script = _clean(fc["corrected"])

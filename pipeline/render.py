@@ -18,6 +18,7 @@ FONT = "Inter, DejaVu Sans, sans-serif"
 G, R, A = mascot.G, mascot.R, mascot.A
 LABELS = {"de": ("BUG DES TAGES", "Folge KEV für tägliche Security-News", "Quellen"),
           "en": ("BUG OF THE DAY", "Follow KEV for daily security news", "Sources")}
+FIX_LABEL = {"de": "UPDATE AUF", "en": "UPDATE TO"}
 PANEL_TITLES = {"de": {"terminal": "kev@sandbox:~ (symbolisch)", "versions": "BETROFFEN",
                        "mitigations": "GEGENMASSNAHMEN"},
                 "en": {"terminal": "kev@sandbox:~ (illustrative)", "versions": "AFFECTED",
@@ -155,6 +156,9 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
     if p <= 0.01:
         return ""
     x0, y0, w, h = 70, 640, 940, 500
+    fixed = (script.get("fixed") or [])[:3] if kind == "versions" else []
+    if fixed:
+        h = 560
     dy = (1 - p) * 40
     title = PANEL_TITLES[lang][kind]
     out = [f'<g opacity="{p:.2f}" transform="translate(0,{dy:.1f})">']
@@ -193,16 +197,32 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
                    f'<rect x="{x0+40}" y="{y0+92}" width="{w-80}" height="3" fill="{col}" opacity="0.5"/>')
         y = y0 + 170
         for i, it in enumerate(items[:4]):
-            k = min(1.0, max(0.0, (age - 0.25 - i * 0.45) / 0.25))
+            k = min(1.0, max(0.0, (age - 0.2 - i * 0.3) / 0.25))
             if k <= 0:
                 break
-            size = 46
+            size = 46 if not fixed else 42
             while _text_w(it, size) > w - 170 and size > 30:
                 size -= 2
             out.append(f'<g opacity="{k:.2f}"><text x="{x0+44}" y="{y}" font-family="{FONT}" font-weight="800" font-size="48" '
                        f'fill="{col}">{mark}</text><text x="{x0+110}" y="{y}" font-family="{FONT}" font-weight="700" '
                        f'font-size="{size}" fill="#ffffff">{escape(it)}</text></g>')
-            y += 82
+            y += 82 if not fixed else 70
+        if fixed:
+            k = min(1.0, max(0.0, (age - 0.3 - len(items[:4]) * 0.3) / 0.25))
+            fy = y0 + h - 40 - 52 * (len(fixed) - 1) - 40
+            bw = w - 290  # rechts Platz für KEV
+            out.append(f'<g opacity="{k:.2f}"><rect x="{x0+30}" y="{fy-62}" width="{bw}" height="{52*len(fixed)+50}" '
+                       f'rx="16" fill="#06140c" stroke="{G}" stroke-width="3"/>'
+                       f'<text x="{x0+56}" y="{fy-22}" font-family="{FONT}" font-weight="800" font-size="30" fill="{G}" '
+                       f'letter-spacing="2">{FIX_LABEL[lang]}</text>')
+            for j, fx in enumerate(fixed):
+                size = 40
+                while _text_w(fx, size) > bw - 110 and size > 26:
+                    size -= 2
+                out.append(f'<text x="{x0+56}" y="{fy+24+52*j}" font-family="{FONT}" font-weight="800" font-size="40" '
+                           f'fill="{G}">✓</text><text x="{x0+110}" y="{fy+24+52*j}" font-family="{FONT}" '
+                           f'font-weight="700" font-size="{size}" fill="#ffffff">{escape(fx)}</text>')
+            out.append("</g>")
     out.append("</g>")
     return "".join(out)
 
