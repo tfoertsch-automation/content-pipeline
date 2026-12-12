@@ -1,0 +1,13 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "created": "2026-12-12T11:31:07.832423+00:00",
+      "feedback": "",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v1",
+      "title_de": "Fortinet: FortiManager & Analyzer unter Beschuss!",
+      "title_en": "Fortinet: FortiManager & FortiAnalyzer Under Active Attack!"
+    }
+  ],
+  "status": "awaiting_approval"
+}
