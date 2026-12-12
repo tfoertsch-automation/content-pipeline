@@ -168,26 +168,36 @@ SCHEMA = """{
 }"""
 
 
-STYLE_EXPLAIN = """FORMAT: "KEV erklärt" – KEV, ein Roboter-Käfer, erklärt ein Security-Konzept verständlich und korrekt.
-ZIELGRUPPE: IT-Admins, Security-Einsteiger, technisch interessierte Entscheider.
-TON: ruhig, sachlich, klar, mit einem Beispiel aus der Praxis; trockener Humor erlaubt (max. 1 Gag).
-Ich-Form von KEV ist erlaubt, aber sparsam. Keine Umgangssprache, keine Panikmache.
+STYLE_EXPLAIN = """FORMAT: "KEV erklärt" – KEV, ein Roboter-Käfer, erklärt ein Security-Thema so, dass es JEDER versteht.
+VORBILD: klassische Kinder-Sachgeschichten im Fernsehen, die komplizierte Technik für alle verständlich machen –
+ruhig, neugierig, Schritt für Schritt, mit Bildern aus dem Alltag. (Keine Sprüche oder Markenzeichen solcher Sendungen
+verwenden – eigener KEV-Stil.)
+ZIELGRUPPE: alle – von der Oma bis zum Admin. Kein Vorwissen nötig, Profis lernen trotzdem etwas.
+REGELN FÜR VERSTÄNDLICHKEIT:
+- Ein durchgehender ALLTAGSVERGLEICH (z. B. Haustür, Türsteher, Hotel-Schlüsselkarte, Post), der fachlich STIMMT;
+  sag kurz, wo der Vergleich aufhört zu passen, wenn das wichtig ist.
+- Jedes Fachwort beim ersten Auftauchen sofort in einfachen Worten erklären ("Authentifizierung – also: Wer bist du?").
+- Kurze Sätze (max. ~15 Wörter), aktive Sprache, eine Idee pro Satz.
+- Vereinfachen, aber nichts Wichtiges weglassen und nichts Falsches sagen: lieber "vereinfacht gesagt …" als ungenau.
+- Mindestens EINE aktuelle, belegte Zahl oder Erkenntnis (Studie, Behördenbericht, Datenbank) mit Jahr und Herkunft
+  im Text, z. B. "Laut <Quelle> <Jahr> …" – nur aus den QUELLEN bzw. der RECHERCHE.
+- Am Ende: Was heißt das für mich? 2–3 konkrete Tipps für Privatleute UND für Firmen.
+TON: freundlich, ruhig, sachlich, mit einem Augenzwinkern (max. 1 Gag). Keine Panikmache.
 LÄNGE: 75–95 Sekunden ≈ 170–215 gesprochene Wörter, 8–11 Szenen.
-AUFBAU: 1) Hook: Frage oder überraschende These (max. 12 Wörter) 2) Warum das wichtig ist
-3) Das Konzept Schritt für Schritt (flow) 4) Gegenüberstellung/Unterscheidung (compare) oder Merkliste (list)
-5) Praxisbeispiel 6) Was du daraus mitnimmst (list) 7) Schluss: "Wieder was gelernt. – KEV".
+AUFBAU: 1) Hook: neugierige Frage aus dem Alltag (max. 12 Wörter) 2) Alltagsvergleich einführen
+3) Wie es technisch funktioniert – Schritt für Schritt (flow) 4) Unterscheidung (compare) 5) Echtes Beispiel/aktuelle Zahl
+6) Was du tun kannst (list) 7) Schluss: "Wieder was gelernt. – KEV".
 VISUALS (Feld "visual"):
-- "flow": 3–5 Schritte in "steps" (je max. 24 Zeichen) – wird Schritt für Schritt eingeblendet, während du sie nennst.
-  Nenne jeden Schritt im Text mit genau dem Schlüsselwort, das im Schritt steht.
-- "compare": 2–3 Spalten in "columns" (title max. 12 Zeichen, subtitle max. 20, 1–2 points à max. 18 Zeichen);
-  nenne die Spaltentitel im Text in dieser Reihenfolge.
+- "flow": 3–5 Schritte in "steps" (je max. 24 Zeichen, einfache Worte) – im Text mit denselben Schlüsselwörtern nennen.
+- "compare": 2–3 Zeilen in "columns" (title max. 12 Zeichen, subtitle max. 20, 1–2 points à max. 18 Zeichen);
+  im Text in dieser Reihenfolge nennen.
 - "list": "list_title" + 2–4 "items" (je max. 30 Zeichen); im Text in gleicher Reihenfolge nennen.
 - "terminal": nur falls ein Angriff gezeigt wird – symbolisch, 3–5 "lines", nur Platzhalter-Hosts (*.example.com),
   keine funktionsfähigen Exploits.
 - "mascot": alle anderen Szenen.
-Mindestens eine flow-Szene und eine compare- oder list-Szene. Nie zwei Panel-Szenen direkt hintereinander mit gleichem Typ.
-ZAHLEN als Ziffern ("7.6.8", "CVSS 9,8"). Nur Fakten aus den QUELLEN; allgemein anerkanntes Grundlagenwissen ist ok,
-aber keine erfundenen Zahlen, Studien oder Zitate."""
+Mindestens eine flow-Szene und eine compare- oder list-Szene.
+ZAHLEN als Ziffern ("7.6.8", "CVSS 9,8"). Fakten nur aus QUELLEN/RECHERCHE oder gesichertem Lehrbuchwissen;
+keine erfundenen Zahlen, Studien oder Zitate; bei Zahlen immer die NEUESTE verfügbare Angabe nutzen."""
 
 SCHEMA_EXPLAIN = """{
  "title": "YouTube-Titel max. 70 Zeichen",
@@ -204,14 +214,52 @@ SCHEMA_EXPLAIN = """{
 }"""
 
 
-def gather_explain_sources(topic: dict, candidates: list[dict]) -> list[dict]:
-    urls = list(dict.fromkeys(topic.get("sources", [])))
+def research_brief(topic: dict, log=print) -> tuple[str, list[str]]:
+    """Aktuelle Recherche per Google-Suche: neueste Daten, Studien, Behördenberichte zum Thema."""
+    prompt = f"""Recherchiere gründlich und aktuell (Stand heute) für ein Erklärvideo zum Thema:
+"{topic.get('title_de')}" – {topic.get('angle', '')}
+
+Liefere eine sachliche Faktensammlung auf Deutsch:
+1. Präzise Definition (wie in Fachstandards, z. B. MITRE CWE, NIST, OWASP, BSI).
+2. Wie es technisch funktioniert, Schritt für Schritt, mit typischen Ursachen.
+3. Die NEUESTEN belastbaren Zahlen/Erkenntnisse (bevorzugt 2025/2026): Studien, Branchenreports (z. B. Verizon DBIR,
+   Mandiant M-Trends, ENISA Threat Landscape, BSI-Lagebericht), CISA-KEV-Daten, wissenschaftliche Arbeiten –
+   jeweils mit Herausgeber und Jahr.
+4. 1–2 aktuelle reale Beispiele (mit Datum).
+5. Wirksame Gegenmaßnahmen laut anerkannten Empfehlungen (Privatleute und Unternehmen).
+Nenne nur, was die Suchergebnisse belegen. Kennzeichne ältere Zahlen mit ihrem Jahr."""
+    try:
+        text, srcs, model = llm.generate_grounded(prompt)
+    except Exception as e:  # noqa: BLE001
+        log(f"Recherche übersprungen: {e}")
+        return "", []
+    urls = []
+    for s in srcs:
+        u = s["uri"]
+        try:  # Weiterleitungs-Links der Suche auf die echte Seite auflösen
+            r = requests.get(u, headers=UA, timeout=20, allow_redirects=True)
+            u = r.url
+        except Exception:  # noqa: BLE001
+            pass
+        if u not in urls:
+            urls.append(u)
+    log(f"Recherche ({model}): {len(urls)} Quellen gefunden")
+    return text[:6000], urls[:8]
+
+
+def gather_explain_sources(topic: dict, candidates: list[dict], extra_urls: list[str] | None = None) -> list[dict]:
+    urls = list(dict.fromkeys(topic.get("sources", []) + (extra_urls or [])))
     for c in candidates:
         if set(topic.get("cves", [])) & ({c["id"]} | set(c.get("epss") or {})):
             urls += [n["url"] for n in c.get("news", [])][:2]
     out = []
-    for i, u in enumerate([u for u in dict.fromkeys(urls) if u][:6], 1):
-        out.append({"n": i, "url": u, "snippet": "", "text": fetch_article(u, limit=6000)})
+    for u in [u for u in dict.fromkeys(urls) if u][:12]:
+        txt = fetch_article(u, limit=5000)
+        if txt.startswith("[nicht") or len(txt) < 200:
+            continue  # nicht lesbare Seiten nicht als Beleg verwenden
+        out.append({"n": len(out) + 1, "url": u, "snippet": "", "text": txt})
+        if len(out) >= 9:
+            break
     for cve in topic.get("cves", [])[:1]:
         txt = cve_versions(cve)
         if txt:
@@ -220,12 +268,15 @@ def gather_explain_sources(topic: dict, candidates: list[dict]) -> list[dict]:
     return out
 
 
-def write_explainer(topic: dict, sources: list[dict]) -> dict:
+def write_explainer(topic: dict, sources: list[dict], brief: str = "") -> dict:
     prompt = f"""{STYLE_EXPLAIN}
 
 Schreibe das deutsche Skript für dieses Erklärvideo.
 THEMA: {topic.get('title_de')}
 BLICKWINKEL: {topic.get('angle', '')}
+
+RECHERCHE (aktuelle Faktensammlung mit Google-Suche; Zahlen nur übernehmen, wenn sie auch in den QUELLEN stehen):
+{brief or '(keine)'}
 
 QUELLEN:
 {_src_block(sources)}
@@ -257,12 +308,12 @@ Antworte mit dem vollständigen Skript als JSON nach diesem Schema:
 
 def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", previous: dict | None = None,
                       log=print) -> dict:
-    sources = gather_explain_sources(topic, candidates)
-    ok = sum(1 for s in sources if not s["text"].startswith("[nicht"))
-    log(f"Erklär-Quellen: {len(sources)} ({ok} im Volltext)")
+    brief, found = research_brief(topic, log=log)
+    sources = gather_explain_sources(topic, candidates, found)
+    log(f"Erklär-Quellen im Volltext: {len(sources)}")
     reviews = []
     minimal = bool(feedback and previous)
-    script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources)
+    script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources, brief)
     for _ in range(0 if minimal else 2):
         rev = critique(script, explain=True)
         reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
@@ -284,7 +335,7 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
               "first_pass": fc.get("claims", []), "corrected": True}
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
     en = translate(script, explain=True)
-    return {"de": script, "en": en, "reviews": reviews, "factcheck": fc,
+    return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "research": brief,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
                         for s in sources]}
 
@@ -339,7 +390,9 @@ Antworte mit dem vollständigen Skript als JSON im selben Schema:
 
 def critique(script: dict, explain: bool = False) -> dict:
     rules = ("Länge 75–95 s ≈ 170–215 Wörter; Pflicht: mind. eine flow-Szene und eine compare- oder list-Szene; "
-             "verständlich für Admins ohne Spezialwissen; ein roter Faden; Hook als Frage oder überraschende These"
+             "VERSTÄNDLICH FÜR LAIEN ohne IT-Wissen (würde ein 12-Jähriger es verstehen?), jedes Fachwort sofort erklärt, "
+             "Alltagsvergleich fachlich korrekt, nichts Wichtiges weggelassen, mind. eine aktuelle belegte Zahl mit Jahr; "
+             "ein roter Faden; Hook als neugierige Alltagsfrage"
              if explain else
              "Länge max. 58 s ≈ 95–112 Wörter; Pflicht-Szenen terminal/versions/mitigations vorhanden; "
              "Hook: Produkt + konkrete Folge, keine Floskel")
@@ -359,7 +412,8 @@ def fact_check(script: dict, sources: list[dict]) -> dict:
     explain = script.get("format") == "explain"
     extra = ('\nZusätzlicher Status "grundwissen": allgemein anerkannte Lehrbuch-Definitionen und Abläufe, die korrekt sind, '
              'auch wenn sie nicht wörtlich in den Quellen stehen – gilt als ok. Konkrete Zahlen, Ereignisse, Studien und '
-             'Behauptungen über aktuelle Vorfälle brauchen immer eine Quelle.') if explain else ""
+             'Behauptungen über aktuelle Vorfälle brauchen immer eine Quelle. Prüfe auch die AKTUALITÄT: Zahlen müssen die '
+             'neueste in den Quellen verfügbare Angabe sein und das richtige Jahr nennen; sonst "teilweise".') if explain else ""
     prompt = f"""Du bist Faktenprüfer. Zerlege das Skript in überprüfbare Einzelaussagen (Zahlen, Namen, Versionen,
 Betroffene, Ausnutzung, Empfehlungen) und prüfe jede NUR gegen die QUELLEN.
 Status: "belegt" (Quelle sagt es), "teilweise" (ungenau/übertrieben), "unbelegt" (nicht in Quellen), "falsch" (widerspricht).{extra}

@@ -190,6 +190,10 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         res = script_agent.produce_scripts(topic, cands, note=job["choice"].get("note", ""),
                                            feedback=job["feedback"], previous=previous, log=log)
     fl["script"](version).write_text(json.dumps(res, ensure_ascii=False, indent=2))
+    if os.environ.get("SCRIPT_ONLY") == "1":  # Testlauf: nur Skript + Faktencheck, keine Stimme/Video/Mail
+        log("SCRIPT_ONLY: Skript gespeichert, Rest übersprungen")
+        return {"kind": kind, "ok": True, "version": version, "title": res["de"].get("title"), "script_only": True,
+                "factcheck_ok": res["factcheck"].get("all_ok"), "score": (res["reviews"] or [{}])[-1].get("score")}
     if explain and version == 1:
         from . import explainers
         explainers.mark_used(topic.get("id", ""))

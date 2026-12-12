@@ -134,3 +134,14 @@ def options(concept_of_day: dict | None) -> list[dict]:
     for letter, o in zip("ABC", opts):
         o["letter"] = letter
     return opts
+
+
+def default_letter() -> str:
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    f = STATE / "explainer_default.json"
+    if f.exists():
+        d = json.loads(f.read_text())
+        if d.get("date") == datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d"):
+            return d.get("letter", "A")
+    return "A"

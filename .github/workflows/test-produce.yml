@@ -40,6 +40,7 @@ jobs:
           DAY: test-erkl
           ONLY_KIND: explain
           MAIL_DRY_RUN: "1"
+          SCRIPT_ONLY: "1"
         run: python -m pipeline.produce
       - name: Status speichern
         if: always()

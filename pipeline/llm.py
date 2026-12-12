@@ -87,3 +87,28 @@ def generate_json(prompt: str, retries: int = 3) -> tuple[dict, str]:
                 errors.append(f"{model}: Antwort nicht lesbar ({e})")
                 time.sleep(3)
     raise RuntimeError("Gemini fehlgeschlagen: " + " | ".join(errors[-6:]))
+
+
+def generate_grounded(prompt: str) -> tuple[str, list[dict], str]:
+    """Antwort mit Google-Suche (Grounding). Liefert Text, gefundene Quellen [{uri, title}] und Modellname."""
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0.2}}
+    errors = []
+    for model in candidate_models()[:4]:
+        try:
+            r = requests.post(f"{API}/models/{model}:generateContent", headers=_headers(), json=body, timeout=180)
+        except requests.RequestException as e:
+            errors.append(f"{model}: {redact(str(e))[:120]}")
+            continue
+        if r.status_code != 200:
+            errors.append(f"{model}: HTTP {r.status_code}")
+            continue
+        try:
+            cand = r.json()["candidates"][0]
+            text = "".join(p.get("text", "") for p in cand["content"]["parts"])
+            chunks = (cand.get("groundingMetadata") or {}).get("groundingChunks") or []
+            srcs = [{"uri": c["web"]["uri"], "title": c["web"].get("title", "")} for c in chunks if c.get("web")]
+            return text, srcs, model
+        except (KeyError, IndexError, ValueError) as e:
+            errors.append(f"{model}: {e}")
+    raise RuntimeError("Recherche mit Google-Suche fehlgeschlagen: " + " | ".join(errors[-4:]))

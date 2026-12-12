@@ -215,9 +215,10 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
     # --- Erklärvideo
     if explain_opts:
         parts.append(_h2("ERKLÄRVIDEO FÜR DEN NACHMITTAG – BUCHSTABE WÄHLEN"))
+        dflt = explainers.default_letter()
         parts.append('<p style="font-size:14px;margin:4px 0 8px">Gib den Buchstaben mit an, z.&nbsp;B. '
-                     '<code>2 B</code>. Ohne Buchstaben nehme ich <b>A</b>, mit <code>ohne</code> gibt es heute keins.</p>')
-        text += ["Erklärvideo (Buchstabe mit angeben, z. B. '2 B'; ohne Angabe = A):", ""]
+                     f'<code>2 B</code>. Ohne Buchstaben nehme ich <b>{dflt}</b>, mit <code>ohne</code> gibt es heute keins.</p>')
+        text += [f"Erklärvideo (Buchstabe mit angeben, z. B. '2 B'; ohne Angabe = {explainers.default_letter()}):", ""]
         for o in explain_opts:
             tag = "passend zu heute" if o.get("id") == "tagesbezug" else "aus der Themenliste"
             parts.append(f'<table style="width:100%;margin:6px 0;border-collapse:collapse"><tr>'

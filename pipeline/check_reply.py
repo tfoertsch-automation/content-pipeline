@@ -33,6 +33,16 @@ def own_text(body: str) -> str:
 LETTER = re.compile(r"(?:(?<=\d)|(?<=\s)|(?<=^)|(?<=[,;:+&]))([abcABC])(?=$|\s|[.,;:!)\-–])")
 
 
+def default_letter() -> str:
+    """Standard-Erklärvideo, wenn kein Buchstabe angegeben ist (Vorauswahl für einen Tag möglich)."""
+    f = STATE / "explainer_default.json"
+    if f.exists():
+        d = json.loads(f.read_text())
+        if d.get("date") == datetime.now(timezone.utc).astimezone(BERLIN).strftime("%Y-%m-%d"):
+            return d.get("letter", "A")
+    return "A"
+
+
 def parse_choice(body: str, n_topics: int) -> dict | None:
     """'2' -> Thema 2 + Erklärvideo A; '2 B' -> + Erklärvideo B; '2 ohne' -> kein Erklärvideo; 'nix' -> nichts;
     'B' -> nur Erklärvideo B."""
@@ -61,7 +71,8 @@ def parse_choice(body: str, n_topics: int) -> dict | None:
         if letter:
             return {"skip": True, "note": note, "explainer": letter}
         return None
-    return {"skip": False, "ranks": nums, "note": note, "explainer": None if no_explain else (letter or "A")}
+    return {"skip": False, "ranks": nums, "note": note,
+            "explainer": None if no_explain else (letter or default_letter())}
 
 
 def _rid(r: dict) -> str:
