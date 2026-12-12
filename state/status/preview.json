@@ -1,0 +1,18 @@
+{
+  "stage": "research",
+  "day": "preview",
+  "started": "2026-12-12T10:58:57.810326+00:00",
+  "ok": true,
+  "kev": 1,
+  "items": 304,
+  "candidates": 213,
+  "topics": [
+    "Kritische Vite-Lücke aktiv für Havoc-Malware ausgenutzt",
+    "CISA warnt vor Angriffen auf FortiManager, IIS, PAN-OS und TeamCity",
+    "Citrix NetScaler ADC, Gateway und Console durch Schwachstellen bedroht",
+    "Kritische Sicherheitslücken in Atlassian Confluence, Jira und Bitbucket"
+  ],
+  "model": "gemini-flash-latest",
+  "source_errors": [],
+  "finished": "2026-12-12T10:59:45.739914+00:00"
+}

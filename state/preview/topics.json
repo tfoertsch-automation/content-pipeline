@@ -1,0 +1,136 @@
+{
+  "token": "[KEV-PREVIEW-1158]",
+  "model": "gemini-flash-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Kritische Vite-Lücke aktiv für Havoc-Malware ausgenutzt",
+      "title_en": "Critical Vite Vulnerability Actively Exploited to Deploy Havoc C2",
+      "hook_de": "Gefahr im Frontend-Build: Angreifer kapern Vite-Server für Spionage-Malware.",
+      "hook_en": "Critical alert: Attackers exploit Vite frontend servers to deploy Havoc malware.",
+      "summary_de": "Die Schwachstelle CVE-2026-140097 in Vite ermöglicht nicht authentifizierten Angreifern über manipulierte Modul-Identifier die Ausführung von beliebigem Code. CISA hat die Lücke in den KEV-Katalog aufgenommen, da Angreifer bereits Havoc C2 darüber verteilen.",
+      "action_de": "Vite-Instanzen und Abhängigkeiten unverzüglich anhand der Herstellerhinweise und Vorgaben absichern.",
+      "why": "Aktive Ausnutzung in freier Wildbahn mit CISA-KEV-Aufnahme und CVSS 9.1.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "CISA warnt vor Angriffen auf FortiManager, IIS, PAN-OS und TeamCity",
+      "title_en": "CISA Warns of Ongoing Attacks on FortiManager, IIS, PAN-OS, and TeamCity",
+      "hook_de": "Infrastruktur-Alarm: CISA meldet laufende Angriffe auf zentrale Netzwerk- und Serverkomponenten.",
+      "hook_en": "Infrastructure alert: CISA reports active exploitation against FortiManager and PAN-OS.",
+      "summary_de": "Die US-Sicherheitsbehörde CISA schlägt Alarm wegen beobachteter Angriffe auf Internet-exponierte Systeme von Fortinet, Palo Alto Networks, Microsoft IIS und JetBrains TeamCity. Mehrere der ausgenutzten Schwachstellen sind bereits bekannt, werden aber weiterhin aggressiv attackiert.",
+      "action_de": "Exponierte Schnittstellen prüfen, Patches verifizieren und Systeme auf verdächtige Aktivitäten untersuchen.",
+      "why": "Konkrete Warnung vor laufenden Angriffen auf zentrale Unternehmens-Infrastruktur.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Sicherheitsluecken-in-FortiManager-IIS-PAN-OS-und-TeamCity-attackiert-11557204.html"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Citrix NetScaler ADC, Gateway und Console durch Schwachstellen bedroht",
+      "title_en": "Citrix NetScaler ADC, Gateway, and Console Threatened by Critical Flaws",
+      "hook_de": "Citrix-Warnung: NetScaler-Appliances öffnen Angreifern Tür für Codeausführung und Root-Rechte.",
+      "hook_en": "Citrix warning: NetScaler vulnerabilities expose systems to code execution and root privileges.",
+      "summary_de": "In Citrix NetScaler Console, NetScaler ADC und NetScaler Gateway wurden mehrere schwerwiegende Lücken entdeckt. Angreifer können Authentifizierungsmechanismen umgehen, HTTP-Request-Smuggling betreiben, Schadcode ausführen oder Root-Rechte erlangen.",
+      "action_de": "Citrix NetScaler Gateways und Management-Konsolen zeitnah auf die neuesten Sicherheitsupdates aktualisieren.",
+      "why": "Weit verbreitete Enterprise-Gateway-Lösungen mit gravierenden Auswirkungen bis hin zur Root-Übernahme.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5211",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5201"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Kritische Sicherheitslücken in Atlassian Confluence, Jira und Bitbucket",
+      "title_en": "Critical Vulnerabilities in Atlassian Confluence, Jira, and Bitbucket",
+      "hook_de": "Atlassian-Alarm: Mehrere Tools von Jira bis Confluence ermöglichen entfernte Codeausführung.",
+      "hook_en": "Atlassian alert: Critical bugs across Jira, Confluence, and Bitbucket allow remote code execution.",
+      "summary_de": "Atlassian-Produkte wie Jira, Confluence, Bitbucket und Bamboo weisen mehrere als kritisch eingestufte Schwachstellen auf. Angreifer können darüber Programmcode ausführen, Berechtigungen ausweiten oder vertrauliche Unternehmensdaten einsehen.",
+      "action_de": "Verfügbare Sicherheitsupdates für alle betroffenen Atlassian-Server und Data-Center-Instanzen einspielen.",
+      "why": "Kritische Einstufung durch CERT-Bund und breiter Einsatz der Software in Entwicklungs- und Unternehmensumgebungen.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4634"
+      ],
+      "confidence": "hoch"
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Aktive Angriffe auf Entwickler- und Netzwerkinfrastruktur erfordern sofortiges Handeln. Besonders Vite und exponierte Appliances wie FortiManager und PAN-OS stehen unter Beschuss. Zeitnahes Patchen von Citrix- und Atlassian-Instanzen verhindert Folgeschäden.",
+    "headlines": [
+      {
+        "title_de": "Google Chrome und Microsoft Edge schließen Sicherheitslücken",
+        "note_de": "Mehrere Schwachstellen ermöglichen potenziell Code-Ausführung, Denial of Service sowie die Umgehung von Sandbox-Schutzmaßnahmen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5144",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Linux-Kernel von zahlreichen Schwachstellen betroffen",
+        "note_de": "CERT-Bund meldet Updates wegen möglicher Speicherbeschädigungen, DoS-Angriffen und der Umgehung von Schutzmechanismen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "F5 warnt vor Denial-of-Service in F5OS",
+        "note_de": "Ein anonymer Angreifer kann entfernte Denial-of-Service-Zustände auf F5OS-Systemen provozieren.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5230",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Mozilla patcht Firefox, ESR und Thunderbird",
+        "note_de": "Updates beheben Lücken zur Rechteausweitung, Umgehung von Sicherheitsvorkehrungen und Informationspreisgabe.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5094",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Red Hat schließt Sicherheitslücken in RHEL",
+        "note_de": "Pakete wie DPDK und Raptor2 erhalten Fixes gegen Codeausführung und Denial-of-Service.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4305",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "date_added": "2026-12-11",
+      "due_date": "2026-12-14",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    }
+  ]
+}
