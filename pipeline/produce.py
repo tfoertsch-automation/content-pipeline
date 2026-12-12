@@ -172,6 +172,10 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     if explain:
         letter = job["choice"]["explainer"]
         topic = next(o for o in topics.get("explainers", []) if o.get("letter") == letter)
+        from . import explainers as _ex
+        fresh = next((b for b in _ex.BACKLOG if b["id"] == topic.get("id")), None)
+        if fresh:  # aktuelle Backlog-Felder (Quellen, Suchbegriffe) gewinnen
+            topic = {**topic, **fresh}
     else:
         rank = job["choice"]["ranks"][0]
         topic = next(t for t in topics["topics"] if t["rank"] == rank)

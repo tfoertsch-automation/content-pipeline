@@ -201,7 +201,9 @@ VISUALS (Feld "visual"):
 - "mascot": alle anderen Szenen.
 Mindestens eine flow-Szene und eine compare- oder list-Szene.
 ZAHLEN als Ziffern ("7.6.8", "CVSS 9,8"). Fakten nur aus QUELLEN/RECHERCHE oder gesichertem Lehrbuchwissen;
-keine erfundenen Zahlen, Studien oder Zitate; bei Zahlen immer die NEUESTE verfügbare Angabe nutzen."""
+keine erfundenen Zahlen, Studien oder Zitate; bei Zahlen immer die NEUESTE verfügbare Angabe nutzen.- Ordne Zahlen der richtigen Stelle zu: CVSS-Werte vergibt der Hersteller bzw. die NVD, nicht die CISA; die CISA führt aktiv ausgenutzte Lücken im KEV-Katalog.
+- Nutze die Auswertung des KEV-Katalogs (falls vorhanden) für eine aktuelle Zahl mit Jahr, z. B. wie viele aktiv ausgenutzte Lücken dieser Art es dieses Jahr gab.
+"""
 
 SCHEMA_EXPLAIN = """{
  "title": "YouTube-Titel max. 70 Zeichen",
