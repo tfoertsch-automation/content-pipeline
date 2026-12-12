@@ -1,12 +1,12 @@
 {
   "stage": "produce",
   "day": "2026-12-12",
-  "started": "2026-12-12T12:57:57.213828+00:00",
+  "started": "2026-12-12T13:08:04.076852+00:00",
   "ok": true,
-  "version": 3,
-  "title": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv ausgenutzt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v3",
+  "version": 4,
+  "title": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv attackiert",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v4",
   "factcheck_ok": true,
   "score": 9,
-  "finished": "2026-12-12T13:06:22.585012+00:00"
+  "finished": "2026-12-12T13:18:03.675522+00:00"
 }
