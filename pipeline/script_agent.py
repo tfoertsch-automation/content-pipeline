@@ -258,17 +258,52 @@ def _openalex_abstract(inv: dict | None) -> str:
     return " ".join(w for _, w in pos)
 
 
+def _relevant(title: str, query: str) -> bool:
+    """Mind. die Hälfte der Suchbegriffe (Wortstamm) muss im Titel vorkommen."""
+    t = title.lower()
+    terms = [q.lower()[:6] for q in query.split() if len(q) > 2]
+    return bool(terms) and sum(1 for q in terms if q in t) >= max(1, (len(terms) + 1) // 2)
+
+
+def kev_stats(cwes: list[str]) -> str:
+    """Aktuelle Zahlen aus dem CISA-KEV-Katalog: wie viele aktiv ausgenutzte Lücken dieser Art pro Jahr."""
+    if not cwes:
+        return ""
+    try:
+        data = requests.get("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+                            headers=UA, timeout=30).json()
+    except Exception:  # noqa: BLE001
+        return ""
+    from collections import Counter
+    per_year, total_year, vendors = Counter(), Counter(), Counter()
+    for v in data.get("vulnerabilities", []):
+        y = (v.get("dateAdded") or "")[:4]
+        total_year[y] += 1
+        if set(v.get("cwes") or []) & set(cwes):
+            per_year[y] += 1
+            vendors[v.get("vendorProject", "")] += 1
+    if not per_year:
+        return ""
+    years = sorted(per_year)[-4:]
+    rows = "; ".join(f"{y}: {per_year[y]} von {total_year[y]} neu aufgenommenen Lücken" for y in years)
+    top = ", ".join(f"{v} ({n})" for v, n in vendors.most_common(5))
+    return (f"Auswertung des CISA-Katalogs 'Known Exploited Vulnerabilities' (Stand {data.get('dateReleased', '')[:10]}, "
+            f"Katalogversion {data.get('catalogVersion', '')}): Aktiv ausgenutzte Lücken mit den Schwachstellentypen "
+            f"{', '.join(cwes)} pro Jahr der Aufnahme – {rows}. Am häufigsten betroffene Hersteller insgesamt: {top}. "
+            f"Insgesamt enthält der Katalog {data.get('count', len(data.get('vulnerabilities', [])))} Einträge.")
+
+
 def scholar_sources(query: str, log=print, limit: int = 4) -> list[dict]:
     """Wissenschaftliche Arbeiten (bevorzugt ab 2022, viel zitiert) aus OpenAlex und Semantic Scholar."""
     out, seen = [], set()
     try:
         r = requests.get("https://api.openalex.org/works", headers=UA, timeout=30, params={
-            "search": query, "per-page": 8, "sort": "cited_by_count:desc",
-            "filter": "from_publication_date:2022-01-01,has_abstract:true",
+            "per-page": 15, "sort": "relevance_score:desc",
+            "filter": f"title_and_abstract.search:{query},from_publication_date:2021-01-01,has_abstract:true",
             "mailto": "kev-pipeline@users.noreply.github.com"})
         for w in r.json().get("results", []):
             title = w.get("display_name") or ""
-            if not title or title.lower() in seen:
+            if not title or title.lower() in seen or not _relevant(title, query):
                 continue
             seen.add(title.lower())
             url = w.get("doi") or (w.get("primary_location") or {}).get("landing_page_url") or w.get("id")
@@ -286,7 +321,8 @@ def scholar_sources(query: str, log=print, limit: int = 4) -> list[dict]:
         if r.status_code == 200:
             for p_ in sorted(r.json().get("data", []), key=lambda x: -(x.get("citationCount") or 0)):
                 title = p_.get("title") or ""
-                if not title or title.lower() in seen or not (p_.get("abstract") or p_.get("tldr")):
+                if (not title or title.lower() in seen or not (p_.get("abstract") or p_.get("tldr"))
+                        or not _relevant(title, query)):
                     continue
                 seen.add(title.lower())
                 doi = (p_.get("externalIds") or {}).get("DOI")
@@ -324,6 +360,10 @@ def gather_explain_sources(topic: dict, candidates: list[dict], extra_urls: list
         if txt:
             out.append({"n": len(out) + 1, "url": f"https://www.cve.org/CVERecord?id={cve}",
                         "snippet": "Offizieller CVE-Eintrag", "text": txt})
+    stats = kev_stats(topic.get("kev_cwes") or [])
+    if stats:
+        out.append({"n": len(out) + 1, "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "snippet": "Eigene Auswertung CISA KEV", "text": stats})
     for sc_ in scholar_sources(topic.get("scholar_query") or topic.get("title_en") or topic.get("title_de", "")):
         out.append({"n": len(out) + 1, **sc_})
     return out

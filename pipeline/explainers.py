@@ -12,7 +12,7 @@ STATE = Path(__file__).resolve().parent.parent / "state"
 USED = STATE / "explainers_used.json"
 
 BACKLOG = [
-    {"id": "cvss-epss-kev", "scholar_query": "vulnerability prioritization CVSS EPSS exploit prediction",
+    {"id": "cvss-epss-kev", "scholar_query": "vulnerability prioritization EPSS",
      "title_de": "CVSS, EPSS und KEV: Wie gefährlich ist eine Lücke wirklich?",
      "title_en": "CVSS, EPSS and KEV: how dangerous is a vulnerability really?",
      "angle": "Warum eine 9.8 nicht automatisch 'sofort' heißt und eine 7.5 manchmal schon: Schweregrad (CVSS) vs. "
@@ -21,7 +21,7 @@ BACKLOG = [
                  "https://www.first.org/epss/", "https://www.first.org/epss/model",
                  "https://www.cisa.gov/known-exploited-vulnerabilities",
                  "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"]},
-    {"id": "auth-bypass", "scholar_query": "authentication bypass vulnerability detection web application",
+    {"id": "auth-bypass", "scholar_query": "authentication bypass", "kev_cwes": ["CWE-287", "CWE-288", "CWE-306", "CWE-290", "CWE-863"],
      "title_de": "Authentication Bypass erklärt: Rein ohne Passwort",
      "title_en": "Authentication bypass explained: getting in without a password",
      "angle": "Was ein Authentication Bypass ist (CWE-287), typische Ursachen (fehlende Prüfung, alternative Pfade, "
@@ -30,14 +30,14 @@ BACKLOG = [
      "sources": ["https://cwe.mitre.org/data/definitions/287.html", "https://cwe.mitre.org/data/definitions/288.html",
                  "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/",
                  "https://cveawg.mitre.org/api/cve/CVE-2026-147577"]},
-    {"id": "zero-day-lifecycle", "scholar_query": "zero-day vulnerability exploitation time to exploit",
+    {"id": "zero-day-lifecycle", "scholar_query": "zero-day exploitation",
      "title_de": "Vom Zero-Day zum Massenangriff",
      "title_en": "From zero-day to mass exploitation",
      "angle": "Lebenszyklus einer Lücke: Entdeckung, Meldung/CVE, Patch, Proof of Concept, Massenscans, KEV-Eintrag. "
               "Warum das Zeitfenster zwischen Patch und Angriff immer kürzer wird.",
      "sources": ["https://www.cve.org/About/Process", "https://www.cisa.gov/known-exploited-vulnerabilities",
                  "https://www.first.org/epss/", "https://cwe.mitre.org/about/index.html"]},
-    {"id": "edge-devices", "scholar_query": "VPN firewall edge device vulnerability exploitation",
+    {"id": "edge-devices", "scholar_query": "VPN vulnerability exploitation",
      "title_de": "Warum Firewalls und VPNs ständig das Einfallstor sind",
      "title_en": "Why firewalls and VPNs keep being the way in",
      "angle": "Edge-Geräte (VPN, Firewall, Gateways) sind aus dem Internet erreichbar, laufen ohne EDR, haben hohe "
@@ -45,27 +45,27 @@ BACKLOG = [
      "sources": ["https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
                  "https://www.ncsc.gov.uk/collection/device-security-guidance",
                  "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Netzwerk/netzwerk_node.html"]},
-    {"id": "ransomware-chain", "scholar_query": "ransomware attack lifecycle kill chain",
+    {"id": "ransomware-chain", "scholar_query": "ransomware attack",
      "title_de": "Anatomie eines Ransomware-Angriffs",
      "title_en": "Anatomy of a ransomware attack",
      "angle": "Die Kette: Erstzugriff, Rechteausweitung, Ausbreitung im Netz, Datenabfluss, Verschlüsselung, Erpressung "
               "– und an welcher Stelle man sie am besten unterbricht.",
      "sources": ["https://www.cisa.gov/stopransomware/ransomware-guide", "https://attack.mitre.org/tactics/enterprise/",
                  "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Ransomware-Angriffe/ransomware-angriffe_node.html"]},
-    {"id": "aitm-mfa", "scholar_query": "adversary-in-the-middle phishing MFA bypass session token",
+    {"id": "aitm-mfa", "scholar_query": "phishing multi-factor authentication bypass", "kev_cwes": ["CWE-287", "CWE-294"],
      "title_de": "Phishing, das MFA aushebelt (Adversary-in-the-Middle)",
      "title_en": "Phishing that beats MFA (adversary-in-the-middle)",
      "angle": "Wie AiTM-Phishing Session-Cookies stiehlt und damit MFA umgeht; warum FIDO2/Passkeys dagegen helfen.",
      "sources": ["https://attack.mitre.org/techniques/T1557/", "https://attack.mitre.org/techniques/T1539/",
                  "https://fidoalliance.org/passkeys/"]},
-    {"id": "supply-chain", "scholar_query": "software supply chain attack open source package",
+    {"id": "supply-chain", "scholar_query": "software supply chain attack", "kev_cwes": ["CWE-506", "CWE-829"],
      "title_de": "Supply-Chain-Angriffe: Wenn das Update der Angriff ist",
      "title_en": "Supply-chain attacks: when the update is the attack",
      "angle": "Verseuchte Pakete (npm/PyPI), kompromittierte Build-Systeme und Updates; warum ein Paket tausende Firmen "
               "trifft; Gegenmaßnahmen: Pinning, SBOM, Signaturen.",
      "sources": ["https://attack.mitre.org/techniques/T1195/", "https://slsa.dev/spec/v1.0/about",
                  "https://www.cisa.gov/sbom"]},
-    {"id": "lotl", "scholar_query": "living off the land attack detection",
+    {"id": "lotl", "scholar_query": "living off the land",
      "title_de": "Living off the Land: Angriffe nur mit Windows-Bordmitteln",
      "title_en": "Living off the land: attacks using only built-in tools",
      "angle": "Warum Angreifer PowerShell, WMI & Co. nutzen, wieso Virenscanner das schwer erkennen, was hilft.",
@@ -77,7 +77,7 @@ BACKLOG = [
      "angle": "Kein implizites Vertrauen ins Netz, Zugriff pro Anwendung, Identität + Gerät + Kontext; Unterschied zu "
               "klassischem VPN; typische Missverständnisse.",
      "sources": ["https://csrc.nist.gov/pubs/sp/800/207/final", "https://www.cisa.gov/zero-trust-maturity-model"]},
-    {"id": "iec62443-zones", "scholar_query": "IEC 62443 zones conduits industrial control system security",
+    {"id": "iec62443-zones", "scholar_query": "IEC 62443",
      "title_de": "OT-Security: Zonen und Conduits nach IEC 62443",
      "title_en": "OT security: zones and conduits (IEC 62443)",
      "angle": "Warum Industrienetze in Zonen mit Sicherheitsstufen aufgeteilt werden und Verbindungen (Conduits) "
@@ -85,7 +85,7 @@ BACKLOG = [
      "sources": ["https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
                  "https://www.cisa.gov/topics/industrial-control-systems",
                  "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/ICS/ics_node.html"]},
-    {"id": "ot-patching", "scholar_query": "industrial control system patch management",
+    {"id": "ot-patching", "scholar_query": "industrial control system patch",
      "title_de": "Warum Patchen in Fabriken so schwer ist",
      "title_en": "Why patching in factories is so hard",
      "angle": "Verfügbarkeit vor Vertraulichkeit, Wartungsfenster, Herstellerfreigaben, Altsysteme; was man stattdessen "
