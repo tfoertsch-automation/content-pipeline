@@ -1,11 +1,17 @@
 {
-  "time": "2026-12-12T07:35:55.845514+00:00",
+  "time": "2026-12-12T07:36:31.299946+00:00",
   "token": "[KEV-2026-12-12]",
   "replies": [
     {
       "subject": "Re: [KEV-2026-12-12] Themen für heute – bitte wählen",
       "first_line": "Thema 2 bis 10 Uhr",
-      "parsed": null
+      "parsed": {
+        "skip": false,
+        "ranks": [
+          2
+        ],
+        "note": "bis 10 Uhr Mit freundlichen Grüßen Tobias Förtsch"
+      }
     }
   ]
 }
