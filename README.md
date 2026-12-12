@@ -20,6 +20,13 @@ Im Tab **Actions** → Workflow wählen → **Run workflow**. (Oder die Datei `.
 
 `GEMINI_API_KEY`, `GMX_USER`, `GMX_PASSWORD`
 
+## Erklärvideos „KEV erklärt“
+
+Jeden Tag zusätzlich ein Erklärvideo (75–95 s, eigene Akzentfarbe Cyan, Bausteine Ablauf/Vergleich/Liste).
+Im Morgen-Briefing stehen drei Vorschläge: **A** und **B** aus der Themenliste (`pipeline/explainers.py`),
+**C** passend zur Tagesmeldung. Antwort z. B. `2 B` (Thema 2 + Erklärvideo B), `2` (= A), `2 ohne`, `B` (nur Erklärvideo).
+Freigabe läuft über eine eigene Mail mit `[KEV-ERKL-…]` im Betreff.
+
 ## Etappe 2: Video
 
 Nach deiner Themenwahl startet automatisch `produce`: Quelltexte holen → Skript (DE) → Hook-Kritik (max. 2 Runden)
@@ -33,3 +40,8 @@ Manuell starten: Datei `.github/produce-now` ändern. Lokaler Render-Test: `pyth
 
 3. Upload über Scheduler, Wochenrückblick
 4. YouTube-Zahlen zurück in die Hook-Auswahl
+
+## GitHub-Minuten (privates Repo, 2.000/Monat)
+
+Ein Briefing-Lauf pro Tag, Postfach-Prüfung 15×/Tag ohne Setup (1 Minute je Lauf), DE/EN werden parallel gerendert,
+Schrift liegt im Repo (kein apt). Grob: ~1.300 Minuten/Monat bei 2 Videos/Tag.

@@ -390,6 +390,11 @@ Antworte als JSON im selben Schema."""
     return out
 
 
+def _strip_num(x) -> str:
+    """'1. KEV zuerst' -> 'KEV zuerst' (die Nummer zeichnet das Panel selbst)."""
+    return re.sub(r"^\s*(\d+[.)]|[-•*])\s*", "", str(x)).strip()
+
+
 def _clean(s: dict) -> dict:
     scenes = []
     for sc in s.get("scenes", []):
@@ -404,12 +409,12 @@ def _clean(s: dict) -> dict:
             "src": sc.get("src") or [],
             "visual": sc.get("visual") if sc.get("visual") in VISUALS else "mascot",
             "lines": [str(x)[:40] for x in (sc.get("lines") or [])][:5],
-            "steps": [str(x)[:28] for x in (sc.get("steps") or [])][:5],
+            "steps": [_strip_num(x)[:28] for x in (sc.get("steps") or [])][:5],
             "columns": [{"title": str(c.get("title", ""))[:14], "subtitle": str(c.get("subtitle", ""))[:22],
                          "points": [str(p)[:20] for p in (c.get("points") or [])][:2]}
                         for c in (sc.get("columns") or []) if isinstance(c, dict)][:3],
             "list_title": str(sc.get("list_title") or "")[:24],
-            "items": [str(x)[:32] for x in (sc.get("items") or [])][:4],
+            "items": [_strip_num(x)[:32] for x in (sc.get("items") or [])][:4],
         })
     s["scenes"] = scenes
     s["affected"] = [str(x)[:34] for x in (s.get("affected") or [])][:4]

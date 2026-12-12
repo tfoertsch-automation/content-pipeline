@@ -196,6 +196,17 @@ def reveal_times(sc: dict, words: list[dict], items: list[str], sequential: bool
     return [max(0.0, v - sc["start"] - 0.1) for v in out]
 
 
+_STOP4 = {"und", "oder", "auf", "für", "mit", "the", "and", "for", "with", "from", "dein", "deine", "eine", "einen",
+          "nicht", "your", "über", "beim", "dann", "zuerst", "first", "erst"}
+
+
+def _keys4(item: str) -> list[str]:
+    """Alle Wörter ab 4 Zeichen (außer Füllwörter) – das erste davon im Text löst die Einblendung aus."""
+    ks = [_nrm(w) for w in re.split(r"[\s/–-]+", item)]
+    ks = [k for k in ks if len(k) >= 4 and k not in _STOP4]
+    return ks or [_nrm(item)]
+
+
 def reveal_keys(sc: dict, words: list[dict], keylists: list[list[str]], ordered: bool) -> list[float]:
     """Wie reveal_times, aber mit eigenen Schlüsselwörtern (auch kurze wie 'CVSS'); ordered = aufsteigend erzwingen."""
     ws = [w for w in words if sc["start"] - 0.05 <= w["start"] <= sc["end"] + 0.1]
@@ -255,37 +266,33 @@ def _explain_panel(kind: str, sc: dict, lang: str, age: float, p: float, accent:
             y += bh + gap
     elif kind == "compare":
         cols = sc.get("columns") or []
-        n = max(1, len(cols))
-        gap, x0, wtot, y0, h = 20, 70, 940, 640, 400
-        cw = (wtot - gap * (n - 1)) / n
+        x0, w, y, rh, gap = 70, 940, 640, 124, 18
         for i, c in enumerate(cols):
             k = k_of(i)
             if k <= 0:
+                y += rh + gap
                 continue
-            cx = x0 + i * (cw + gap)
-            tsize = 56
-            while _text_w(c.get("title", ""), tsize) > cw - 40 and tsize > 30:
+            title, sub = c.get("title", ""), c.get("subtitle", "")
+            pts = " · ".join(c.get("points", [])[:2])
+            tsize = 54
+            while _text_w(title, tsize) > 230 and tsize > 30:
                 tsize -= 2
-            out.append(f'<g opacity="{k:.2f}"><rect x="{cx:.0f}" y="{y0}" width="{cw:.0f}" height="{h}" rx="22" '
-                       f'fill="#0a1522" stroke="{accent}" stroke-width="4"/>'
-                       f'<text x="{cx+cw/2:.0f}" y="{y0+86}" text-anchor="middle" font-family="{FONT}" font-weight="800" '
-                       f'font-size="{tsize}" fill="{accent}">{escape(c.get("title", ""))}</text>')
-            sub = c.get("subtitle", "")
-            ssize = 30
-            while _text_w(sub, ssize) > cw - 30 and ssize > 20:
+            ssize = 34
+            while _text_w(sub, ssize) > w - 320 and ssize > 22:
                 ssize -= 2
-            out.append(f'<text x="{cx+cw/2:.0f}" y="{y0+136}" text-anchor="middle" font-family="{FONT}" '
-                       f'font-weight="600" font-size="{ssize}" fill="#9fb3c8">{escape(sub)}</text>'
-                       f'<rect x="{cx+30:.0f}" y="{y0+160}" width="{cw-60:.0f}" height="3" fill="{accent}" opacity="0.4"/>')
-            py = y0 + 230
-            for pt in c.get("points", [])[:2]:
-                psize = 34
-                while _text_w(pt, psize) > cw - 40 and psize > 20:
-                    psize -= 2
-                out.append(f'<text x="{cx+cw/2:.0f}" y="{py}" text-anchor="middle" font-family="{FONT}" '
-                           f'font-weight="700" font-size="{psize}" fill="#ffffff">{escape(pt)}</text>')
-                py += 70
-            out.append("</g>")
+            psize = 36
+            while _text_w(pts, psize) > w - 320 and psize > 22:
+                psize -= 2
+            out.append(f'<g opacity="{k:.2f}"><rect x="{x0}" y="{y}" width="{w}" height="{rh}" rx="22" fill="#0a1522" '
+                       f'stroke="{accent}" stroke-width="4"/>'
+                       f'<text x="{x0+30}" y="{y+rh/2+tsize*0.36:.0f}" font-family="{FONT}" font-weight="800" '
+                       f'font-size="{tsize}" fill="{accent}">{escape(title)}</text>'
+                       f'<rect x="{x0+272}" y="{y+22}" width="3" height="{rh-44}" fill="{accent}" opacity="0.45"/>'
+                       f'<text x="{x0+300}" y="{y+52}" font-family="{FONT}" font-weight="600" font-size="{ssize}" '
+                       f'fill="#9fb3c8">{escape(sub)}</text>'
+                       f'<text x="{x0+300}" y="{y+100}" font-family="{FONT}" font-weight="700" font-size="{psize}" '
+                       f'fill="#ffffff">{escape(pts)}</text></g>')
+            y += rh + gap
     elif kind == "list":
         items = sc.get("items") or []
         x0, y0, w = 70, 640, 940
@@ -421,13 +428,13 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             s_["_items"] = [its[i] for i in order]
             s_["_reveal"] = [rv[i] for i in order]
         elif s_.get("visual") == "flow":
-            s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys(x) or [_nrm(x)] for x in s_.get("steps", [])], True)
+            s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys4(x) for x in s_.get("steps", [])], True)
         elif s_.get("visual") == "compare":
             s_["_reveal"] = reveal_keys(s_, meta["words"],
                                         [[_nrm(c.get("title", ""))] + _keys(c.get("subtitle", ""))
                                          for c in s_.get("columns", [])], True)
         elif s_.get("visual") == "list":
-            s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys(x) or [_nrm(x)] for x in s_.get("items", [])], True)
+            s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys4(x) for x in s_.get("items", [])], True)
     silent_video = out_path.with_suffix(".video.mp4")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
