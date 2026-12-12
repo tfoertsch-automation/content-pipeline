@@ -12,7 +12,9 @@ from . import mailer
 
 BERLIN = ZoneInfo("Europe/Berlin")
 STATE = Path(__file__).resolve().parent.parent / "state"
-QUOTE_START = re.compile(r"^(>|-{2,}\s*Original|Am .+ schrieb|On .+ wrote|Von:|From:|Gesendet:|Sent:)", re.I)
+QUOTE_START = re.compile(r"^(>|-{2,}|Am .+ schrieb|On .+ wrote|Von:|From:|Gesendet:|Sent:|"
+                         r"(mit )?(freundlichen|besten|viele|liebe|lg|vg|mfg)\b.*gr(ü|ue)(ß|ss)|gru(ß|ss)\b|"
+                         r"cheers|best regards|von meinem)", re.I)
 
 
 def parse_choice(body: str, n_topics: int) -> dict | None:
