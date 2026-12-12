@@ -230,7 +230,7 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
         if int(age * 2.5) % 2 == 0:
             out.append(f'<rect x="{x0+40}" y="{min(y, y0+h-60)-36}" width="22" height="40" fill="{G}" opacity="0.8"/>')
     else:
-        items = script.get("affected" if kind == "versions" else "mitigations") or []
+        items = sc.get("_items") or script.get("affected" if kind == "versions" else "mitigations") or []
         col = R if kind == "versions" else G
         mark = "✗" if kind == "versions" else "✓"
         out.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="22" fill="#0a1522" stroke="{col}" stroke-width="4"/>'
@@ -291,7 +291,11 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             if fx:
                 s_["_fix_reveal"] = min(reveal_times(s_, meta["words"], fx, sequential=False))
         elif s_.get("visual") == "mitigations":
-            s_["_reveal"] = reveal_times(s_, meta["words"], (script.get("mitigations") or [])[:4], sequential=True)
+            its = (script.get("mitigations") or [])[:4]
+            rv = reveal_times(s_, meta["words"], its, sequential=False)
+            order = sorted(range(len(its)), key=lambda i: rv[i])  # Liste in Sprechreihenfolge
+            s_["_items"] = [its[i] for i in order]
+            s_["_reveal"] = [rv[i] for i in order]
     silent_video = out_path.with_suffix(".video.mp4")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
