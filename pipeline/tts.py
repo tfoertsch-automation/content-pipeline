@@ -13,7 +13,7 @@ from pathlib import Path
 # ruhige, sachliche Männerstimmen mit eher tiefer Stimmlage
 VOICES = {"de": "de-DE-ConradNeural", "en": "en-US-ChristopherNeural"}
 FALLBACK_VOICES = {"de": "de-DE-FlorianMultilingualNeural", "en": "en-US-AndrewMultilingualNeural"}
-RATE = "+2%"
+RATE = "+6%"
 PITCH = "-4Hz"  # etwas tiefer, aber nicht dumpf
 # nur sanfte Aufbereitung: Rumpeln weg, etwas Wärme, gleichmäßige Lautheit
 VOICE_FX = "highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,loudnorm=I=-15:TP=-1.5:LRA=7"

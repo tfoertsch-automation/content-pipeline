@@ -114,10 +114,10 @@ def handle_video(d: Path, day: str, log: dict) -> None:
                          f'Der automatische Upload folgt mit Etappe 3. Bis dahin liegen die Videos hier: '
                          f'<a href="{rel}">{rel}</a></div>', f"Version {version} freigegeben. {rel}")
     else:
-        if len(prod["versions"]) >= 4:
-            mailer.send_html(f"{token} Maximal 4 Versionen erreicht",
-                             '<div style="font-family:Arial,sans-serif">Für heute sind 4 Versionen erreicht. '
-                             'Antworte mit <code>ok</code>, um die letzte freizugeben.</div>', "Max. 4 Versionen.")
+        if len(prod["versions"]) >= 5:
+            mailer.send_html(f"{token} Maximal 5 Versionen erreicht",
+                             '<div style="font-family:Arial,sans-serif">Für heute sind 5 Versionen erreicht. '
+                             'Antworte mit <code>ok</code>, um die letzte freizugeben.</div>', "Max. 5 Versionen.")
             return
         (d / "feedback_pending.json").write_text(json.dumps({"text": text, "received": r["date"]},
                                                             ensure_ascii=False))

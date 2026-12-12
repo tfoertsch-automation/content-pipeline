@@ -25,7 +25,7 @@ Im Tab **Actions** → Workflow wählen → **Run workflow**. (Oder die Datei `.
 Nach deiner Themenwahl startet automatisch `produce`: Quelltexte holen → Skript (DE) → Hook-Kritik (max. 2 Runden)
 → Faktencheck gegen die Quellen → englische Fassung → Stimme (edge-tts, leichter Roboter-Filter) → Rendering
 (KEV-Animation, Keyword-Karten, Wort-Untertitel, 1080×1920) → GitHub-Release mit voller Auflösung → Freigabe-Mail
-mit Vorschauen. Antwort `ok` = freigegeben, alles andere = Änderungswunsch → neue Version (max. 4 pro Tag).
+mit Vorschauen. Antwort `ok` = freigegeben, alles andere = Änderungswunsch → neue Version (max. 5 pro Tag).
 
 Manuell starten: Datei `.github/produce-now` ändern. Lokaler Render-Test: `python tests/render_smoke.py`.
 

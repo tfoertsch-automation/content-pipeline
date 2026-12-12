@@ -36,6 +36,51 @@ def fetch_article(url: str, limit: int = 7000) -> str:
     return t[:limit]
 
 
+def _fmt_range(v: dict) -> str:
+    base = v.get("version", "")
+    if v.get("lessThan"):
+        return f"{base} bis vor {v['lessThan']}" if base not in ("", "0") else f"vor {v['lessThan']}"
+    if v.get("lessThanOrEqual"):
+        return f"{base} bis {v['lessThanOrEqual']}" if base not in ("", "0") else f"bis {v['lessThanOrEqual']}"
+    return base
+
+
+def cve_versions(cve: str) -> str:
+    """Betroffene Versionen aus dem offiziellen CVE-Eintrag (vom Hersteller als CNA gepflegt) und der NVD."""
+    lines = []
+    try:
+        r = requests.get(f"https://cveawg.mitre.org/api/cve/{cve}", headers=UA, timeout=25)
+        if r.ok:
+            for a in r.json().get("containers", {}).get("cna", {}).get("affected", []):
+                vers = [_fmt_range(v) for v in a.get("versions", []) if v.get("status", "affected") == "affected"]
+                vers = [v for v in vers if v and v not in ("n/a", "unspecified")]
+                if vers:
+                    lines.append(f"{a.get('vendor', '')} {a.get('product', '')}: " + "; ".join(vers[:12]))
+    except Exception:  # noqa: BLE001
+        pass
+    if not lines:
+        try:
+            r = requests.get("https://services.nvd.nist.gov/rest/json/cves/2.0", params={"cveId": cve},
+                             headers=UA, timeout=25)
+            for v in (r.json().get("vulnerabilities") or [])[:1]:
+                for conf in v["cve"].get("configurations", []):
+                    for node in conf.get("nodes", []):
+                        for m in node.get("cpeMatch", []):
+                            if not m.get("vulnerable"):
+                                continue
+                            prod = " ".join(m["criteria"].split(":")[3:5])
+                            rng = " ".join(x for x in [
+                                f">= {m['versionStartIncluding']}" if m.get("versionStartIncluding") else "",
+                                f"< {m['versionEndExcluding']}" if m.get("versionEndExcluding") else "",
+                                f"<= {m['versionEndIncluding']}" if m.get("versionEndIncluding") else ""] if x)
+                            lines.append(f"{prod} {rng or m['criteria'].split(':')[5]}")
+        except Exception:  # noqa: BLE001
+            pass
+    if not lines:
+        return ""
+    return f"Offizieller CVE-Eintrag {cve} – betroffene Versionen:\n" + "\n".join(lines[:20])
+
+
 def gather_sources(topic: dict, candidates: list[dict]) -> list[dict]:
     urls = list(dict.fromkeys(topic.get("sources", [])))
     # passende Kandidaten (gleiche CVE) ergänzen
@@ -55,6 +100,11 @@ def gather_sources(topic: dict, candidates: list[dict]) -> list[dict]:
             if c.get("kev") and c["kev"]["url"] == u:
                 snippet = json.dumps(c["kev"], ensure_ascii=False)
         out.append({"n": i, "url": u, "snippet": snippet, "text": fetch_article(u)})
+    for cve in topic.get("cves", [])[:2]:
+        txt = cve_versions(cve)
+        if txt:
+            out.append({"n": len(out) + 1, "url": f"https://www.cve.org/CVERecord?id={cve}",
+                        "snippet": "Betroffene Versionen laut Hersteller (CVE-Eintrag)", "text": txt})
     return out
 
 
@@ -65,7 +115,8 @@ def _src_block(sources: list[dict]) -> str:
 # ---------------------------------------------------------------- Prompts
 STYLE = """KANAL: "KEV" – ein Roboter-Käfer erklärt jeden Morgen den wichtigsten Security-Bug des Tages.
 ZIELGRUPPE: IT-Admins, Security-Leute, technisch interessierte Entscheider.
-TON: knapp, präzise, trocken-humorvoll (max. 1 kleiner Gag), nie reißerisch, keine Panikmache.
+TON: knapp, präzise, sachlich mit trockenem Unterton (max. 1 kleiner Gag), nie reißerisch, keine Panikmache,
+keine Umgangssprache wie "brennt die Hütte".
 FORMAT: Hochkant-Short, 40–55 Sekunden. Gesprochen von KEV in der Ich-Form ("Ich hab da was gefunden …").
 AUFBAU: 1) Hook 2) Was ist passiert 3) So läuft der Angriff (Terminal-Szene) 4) Betroffene Versionen
 5) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 6) Gegenmaßnahmen 7) Abschluss: "Patch it. – KEV".
@@ -118,8 +169,10 @@ def write_script(topic: dict, sources: list[dict], note: str = "", feedback: str
                   f"FEEDBACK: {feedback}\nBISHERIGES SKRIPT: {json.dumps(previous, ensure_ascii=False)}")
     prompt = f"""{STYLE}
 
-Schreibe das deutsche Skript für dieses Thema in 6–8 Szenen, insgesamt 105–135 gesprochene Wörter.
-Wenn die Quellen keine konkreten Versionen nennen, schreibe in "affected" ehrlich z. B. "Versionen: siehe Hersteller-Advisory"
+Schreibe das deutsche Skript für dieses Thema in 6–8 Szenen, insgesamt 95–112 gesprochene Wörter (das Video darf höchstens 58 Sekunden dauern).
+Für "affected" nutze vor allem den offiziellen CVE-Eintrag (Quelle "Betroffene Versionen laut Hersteller"): nenne
+Produkt + Versionsbereich kompakt, z. B. "FortiManager 7.6.0–7.6.2". Im gesprochenen Text reicht eine Kurzform
+("FortiManager ab Version sieben Punkt vier"). Wenn die Quellen keine konkreten Versionen nennen, schreibe in "affected" ehrlich z. B. "Versionen: siehe Hersteller-Advisory"
 und sage das im Text – erfinde nie Versionsnummern.
 Die erste Szene ist der Hook, die letzte Szene endet mit "Patch it. – KEV".
 "src" nennt die Quellennummern, die die Aussagen der Szene belegen.
@@ -137,7 +190,7 @@ Antworte als JSON nach diesem Schema:
 def critique(script: dict) -> dict:
     prompt = f"""Du bist ein strenger Short-Form-Editor für Tech-Content (YouTube Shorts, Reels).
 Bewerte das Skript: Hook-Stärke (stoppt es den Daumen in 1,5 s? Produkt + konkrete Folge, keine Floskel?),
-Klarheit, Tempo, Länge (45–58 s ≈ 105–135 Wörter), Pflicht-Szenen terminal/versions/mitigations vorhanden,
+Klarheit, Tempo, Länge (max. 58 s ≈ 95–112 Wörter; länger = rewrite_needed), Pflicht-Szenen terminal/versions/mitigations vorhanden,
 Nutzen für Admins, Ende. Gib konkrete Änderungen – aber KEINE neuen Fakten.
 {STYLE}
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
