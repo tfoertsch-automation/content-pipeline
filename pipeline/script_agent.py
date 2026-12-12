@@ -179,9 +179,13 @@ REGELN FÜR VERSTÄNDLICHKEIT:
 - Jedes Fachwort beim ersten Auftauchen sofort in einfachen Worten erklären ("Authentifizierung – also: Wer bist du?").
 - Kurze Sätze (max. ~15 Wörter), aktive Sprache, eine Idee pro Satz.
 - Vereinfachen, aber nichts Wichtiges weglassen und nichts Falsches sagen: lieber "vereinfacht gesagt …" als ungenau.
+- Wissenschaftlich fundiert: wenn die QUELLEN wissenschaftliche Arbeiten enthalten, nutze mindestens eine Erkenntnis
+  daraus ("Forschende der <Uni/Institution> haben <Jahr> gezeigt …") – korrekt und ohne Übertreibung.
 - Mindestens EINE aktuelle, belegte Zahl oder Erkenntnis (Studie, Behördenbericht, Datenbank) mit Jahr und Herkunft
   im Text, z. B. "Laut <Quelle> <Jahr> …" – nur aus den QUELLEN bzw. der RECHERCHE.
-- Am Ende: Was heißt das für mich? 2–3 konkrete Tipps für Privatleute UND für Firmen.
+- Am Ende: Was heißt das für mich? 2–3 konkrete Tipps für Privatleute UND für Firmen. Jeder Tipp muss gegen GENAU
+  dieses Problem wirken (Beispiel: gegen einen Authentication Bypass hilft 2FA NICHT, weil die Anmeldung ganz
+  umgangen wird – dort helfen Updates, Admin-Zugänge nicht ins Internet, Zugriff nur über VPN/Zero Trust, Monitoring).
 TON: freundlich, ruhig, sachlich, mit einem Augenzwinkern (max. 1 Gag). Keine Panikmache.
 LÄNGE: 75–95 Sekunden ≈ 170–215 gesprochene Wörter, 8–11 Szenen.
 AUFBAU: 1) Hook: neugierige Frage aus dem Alltag (max. 12 Wörter) 2) Alltagsvergleich einführen
@@ -247,6 +251,61 @@ Nenne nur, was die Suchergebnisse belegen. Kennzeichne ältere Zahlen mit ihrem 
     return text[:6000], urls[:8]
 
 
+def _openalex_abstract(inv: dict | None) -> str:
+    if not inv:
+        return ""
+    pos = sorted((i, w) for w, idx in inv.items() for i in idx)
+    return " ".join(w for _, w in pos)
+
+
+def scholar_sources(query: str, log=print, limit: int = 4) -> list[dict]:
+    """Wissenschaftliche Arbeiten (bevorzugt ab 2022, viel zitiert) aus OpenAlex und Semantic Scholar."""
+    out, seen = [], set()
+    try:
+        r = requests.get("https://api.openalex.org/works", headers=UA, timeout=30, params={
+            "search": query, "per-page": 8, "sort": "cited_by_count:desc",
+            "filter": "from_publication_date:2022-01-01,has_abstract:true",
+            "mailto": "kev-pipeline@users.noreply.github.com"})
+        for w in r.json().get("results", []):
+            title = w.get("display_name") or ""
+            if not title or title.lower() in seen:
+                continue
+            seen.add(title.lower())
+            url = w.get("doi") or (w.get("primary_location") or {}).get("landing_page_url") or w.get("id")
+            venue = ((w.get("primary_location") or {}).get("source") or {}).get("display_name") or ""
+            out.append({"url": url, "text": f"Wissenschaftliche Arbeit: {title} ({w.get('publication_year')}, {venue}, "
+                                            f"{w.get('cited_by_count', 0)} Zitierungen). Abstract: "
+                                            f"{_openalex_abstract(w.get('abstract_inverted_index'))[:2500]}",
+                        "snippet": "OpenAlex"})
+    except Exception as e:  # noqa: BLE001
+        log(f"OpenAlex nicht erreichbar: {e}")
+    try:
+        r = requests.get("https://api.semanticscholar.org/graph/v1/paper/search", headers=UA, timeout=30, params={
+            "query": query, "limit": 8, "year": "2022-",
+            "fields": "title,year,abstract,url,citationCount,venue,externalIds,tldr"})
+        if r.status_code == 200:
+            for p_ in sorted(r.json().get("data", []), key=lambda x: -(x.get("citationCount") or 0)):
+                title = p_.get("title") or ""
+                if not title or title.lower() in seen or not (p_.get("abstract") or p_.get("tldr")):
+                    continue
+                seen.add(title.lower())
+                doi = (p_.get("externalIds") or {}).get("DOI")
+                url = f"https://doi.org/{doi}" if doi else p_.get("url")
+                abstract = p_.get("abstract") or (p_.get("tldr") or {}).get("text", "")
+                out.append({"url": url, "text": f"Wissenschaftliche Arbeit: {title} ({p_.get('year')}, {p_.get('venue', '')}, "
+                                                f"{p_.get('citationCount', 0)} Zitierungen). Abstract: {abstract[:2500]}",
+                            "snippet": "Semantic Scholar"})
+        else:
+            log(f"Semantic Scholar: HTTP {r.status_code}")
+    except Exception as e:  # noqa: BLE001
+        log(f"Semantic Scholar nicht erreichbar: {e}")
+    # relevanteste zuerst: Titel enthält Suchbegriffe
+    terms = [t.lower() for t in query.split() if len(t) > 3]
+    out.sort(key=lambda x: -sum(t in x["text"][:300].lower() for t in terms))
+    log(f"Wissenschaft: {len(out[:limit])} Arbeiten")
+    return out[:limit]
+
+
 def gather_explain_sources(topic: dict, candidates: list[dict], extra_urls: list[str] | None = None) -> list[dict]:
     urls = list(dict.fromkeys(topic.get("sources", []) + (extra_urls or [])))
     for c in candidates:
@@ -265,6 +324,8 @@ def gather_explain_sources(topic: dict, candidates: list[dict], extra_urls: list
         if txt:
             out.append({"n": len(out) + 1, "url": f"https://www.cve.org/CVERecord?id={cve}",
                         "snippet": "Offizieller CVE-Eintrag", "text": txt})
+    for sc_ in scholar_sources(topic.get("scholar_query") or topic.get("title_en") or topic.get("title_de", "")):
+        out.append({"n": len(out) + 1, **sc_})
     return out
 
 
@@ -399,6 +460,8 @@ def critique(script: dict, explain: bool = False) -> dict:
     prompt = f"""Du bist ein strenger Short-Form-Editor für Tech-Content (YouTube Shorts, Reels).
 Bewerte das Skript: Hook-Stärke (stoppt es den Daumen in 1,5 s?), Klarheit, Tempo, {rules}.
 Länger als vorgegeben = rewrite_needed. Nutzen für Admins, Ende. Gib konkrete Änderungen – aber KEINE neuen Fakten.
+WICHTIG: Dein eigenes Wissen kann veraltet sein. Ändere oder bezweifle NIE Fakten, Daten, CVE-Nummern oder Jahreszahlen
+des Skripts (die sind gegen aktuelle Quellen geprüft) – bewerte nur Verständlichkeit, Aufbau und Wirkung.
 {STYLE_EXPLAIN if explain else STYLE}
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 Setze rewrite_needed = true, sobald hook_score < 8 oder eine Pflicht-Szene fehlt.
@@ -412,7 +475,8 @@ def fact_check(script: dict, sources: list[dict]) -> dict:
     explain = script.get("format") == "explain"
     extra = ('\nZusätzlicher Status "grundwissen": allgemein anerkannte Lehrbuch-Definitionen und Abläufe, die korrekt sind, '
              'auch wenn sie nicht wörtlich in den Quellen stehen – gilt als ok. Konkrete Zahlen, Ereignisse, Studien und '
-             'Behauptungen über aktuelle Vorfälle brauchen immer eine Quelle. Prüfe auch die AKTUALITÄT: Zahlen müssen die '
+             'Behauptungen über aktuelle Vorfälle brauchen immer eine Quelle. Prüfe auch die FACHLICHE LOGIK: wirken Tipps/Gegenmaßnahmen wirklich gegen genau dieses Problem? Ein Tipp, der '
+             'gegen das Thema nicht hilft (z. B. 2FA gegen einen Authentication Bypass), ist "falsch". Prüfe auch die AKTUALITÄT: Zahlen müssen die '
              'neueste in den Quellen verfügbare Angabe sein und das richtige Jahr nennen; sonst "teilweise".') if explain else ""
     prompt = f"""Du bist Faktenprüfer. Zerlege das Skript in überprüfbare Einzelaussagen (Zahlen, Namen, Versionen,
 Betroffene, Ausnutzung, Empfehlungen) und prüfe jede NUR gegen die QUELLEN.

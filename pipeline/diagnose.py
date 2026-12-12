@@ -13,8 +13,36 @@ from . import llm, mailer
 OUT = Path(__file__).resolve().parent.parent / "state" / "status" / "diagnose.json"
 
 
+def research_only() -> dict:
+    from . import script_agent, explainers
+    out: dict = {}
+    topic = next(t for t in explainers.BACKLOG if t["id"] == "auth-bypass")
+    logs = []
+    try:
+        brief, urls = script_agent.research_brief(topic, log=logs.append)
+        out["brief_len"], out["brief_start"], out["urls"] = len(brief), brief[:500], urls
+    except Exception as e:  # noqa: BLE001
+        out["brief_error"] = llm.redact(str(e))[:400]
+    try:
+        text, srcs, model = llm.generate_grounded("Was ist ein Authentication Bypass? Antworte in 2 Sätzen.")
+        out["grounding_raw"] = {"model": model, "n_sources": len(srcs), "text": text[:200]}
+    except Exception as e:  # noqa: BLE001
+        out["grounding_raw_error"] = llm.redact(str(e))[:400]
+    sch = script_agent.scholar_sources(topic["scholar_query"], log=logs.append)
+    out["scholar"] = [{"url": x["url"], "text": x["text"][:160]} for x in sch]
+    out["logs"] = logs
+    return out
+
+
 def main() -> int:
     res: dict = {"time": datetime.now(timezone.utc).isoformat()}
+    import os as _o
+    if _o.environ.get("DIAG_ONLY") == "research":
+        res.update(research_only())
+        OUT.parent.mkdir(parents=True, exist_ok=True)
+        OUT.write_text(json.dumps(res, ensure_ascii=False, indent=2))
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
     try:
         models = llm.candidate_models()
         res["gemini"] = {"ok": True, "first_models": models[:5]}

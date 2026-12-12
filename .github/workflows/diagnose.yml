@@ -32,6 +32,7 @@ jobs:
           GMX_USER: ${{ secrets.GMX_USER }}
           GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
           SKIP_MAIL: "1"
+          DIAG_ONLY: research
         run: python -m pipeline.diagnose
       - if: always()
         run: bash scripts/commit-state.sh "Diagnose ${{ github.run_id }}"
