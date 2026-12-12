@@ -1,0 +1,567 @@
+{
+  "de": {
+    "title": "Authentication Bypass erklärt: Rein ohne Passwort!",
+    "scenes": [
+      {
+        "text": "Wie kommt man ganz ohne Ausweis oder Ticket in ein Gebäude?",
+        "keyword": "Rein ohne Ticket?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Stell dir einen Club mit einem strengen Türsteher vor. Normalerweise zeigt man ihm den Ausweis. Authentifizierung bedeutet vereinfacht gesagt nur: Wer bist du?",
+        "keyword": "Der Türsteher",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Ein Authentication Bypass ist nun wie ein offener Lieferanteneingang. Wer diesen Pfad kennt, spaziert einfach am Türsteher vorbei mitten in den Club.",
+        "keyword": "Offene Hintertür",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "In Computerprogrammen passiert das meist durch Logikfehler. Eine spezielle Anfrage umgeht die Abfrage. Die Prüfung wird übersprungen und das System gewährt direkt Zugriff.",
+        "keyword": "Wie der Bypass klappt",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Spezielle Anfrage",
+          "Prüfung übersprungen",
+          "Zugriff gewährt"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Normalerweise prüft das System dein Passwort. Beim Bypass hebelt ein Fehler diese Kontrolle komplett aus. Da hilft dann leider auch kein langes Passwort.",
+        "keyword": "Normal vs. Bypass",
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Passwort-Check",
+            "points": [
+              "Identität prüfen",
+              "Sperre bei Fehler"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "Kontrolle fehlt",
+            "points": [
+              "Schutz umgangen",
+              "Freier Zutritt"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Genau das zeigte die Lücke CVE-2026-147577 bei Fortinet im Dezember 2026. Die US-Behörde CISA stufte die Gefahr mit dem kritischen CVSS-Wert 9,6 ein.",
+        "keyword": "CVE-2026-147577",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Betroffen waren Tools wie FortiManager (z. B. Version 7.6.8). Standen deren Admin-Oberflächen ungeschützt im Internet, genügte Angreifern eine manipulierte HTTPS-Anfrage für die volle Kontrolle.",
+        "keyword": "Admin im Netz",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "POST /api/v2/monitor/... HTTP/1.1",
+          "Host: fortimanager.example.com",
+          "User-Agent: Crafted-Request",
+          "HTTP/1.1 200 OK (Unauthorized Access)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Gegen einen Bypass nützt auch eine Zwei-Faktor-App nichts, da der Anmeldeschritt übersprungen wird. Diese Maßnahmen helfen wirklich:",
+        "keyword": "Schutzmaßnahmen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2,
+          3,
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutz vor Bypass",
+        "items": [
+          "Updates (z. B. 7.6.9 / 8.0.3) ei",
+          "Admin-Interfaces nicht ins Web",
+          "Zugriff nur via VPN"
+        ]
+      },
+      {
+        "text": "Spiele Patches sofort ein und schalte Management-Oberflächen niemals direkt ins offene Internet. Nutze dafür immer ein sicheres VPN. Wieder was gelernt. – KEV.",
+        "keyword": "Sicher abschotten",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Was bedeutet Authentication Bypass (CWE-287/288) und warum hilft hier nicht einmal die beste Zwei-Faktor-Authentifizierung? KEV erklärt an einem einfachen Club-Vergleich und dem echten Fall von Fortinet (CVE-2026-147577), wie Angreifer Anmeldungen umgehen und wie Admins Systeme schützen.",
+    "hashtags": [
+      "#cybersecurity",
+      "#infosec",
+      "#cve",
+      "#fortinet",
+      "#admin"
+    ],
+    "affected": [
+      "FortiManager 7.6.8, 8.0.1-8.0.2",
+      "FortiAnalyzer 7.6.8, 8.0.1-8.0.2",
+      "FortiManager Cloud",
+      "FortiAnalyzer Cloud"
+    ],
+    "mitigations": [
+      "Upgrade auf Version 7.6.9, 8.0.3 o",
+      "Einschränkung des Netzwerkzugriffs",
+      "Verwendung von VPN für Management-"
+    ],
+    "fixed": [
+      "7.6.9",
+      "8.0.3"
+    ],
+    "format": "explain"
+  },
+  "en": {
+    "title": "Authentication Bypass: No Password Required!",
+    "scenes": [
+      {
+        "text": "How do you get into a building without an ID or a ticket?",
+        "keyword": "No ticket?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Think of a club with a strict bouncer. Authentication is simply the process of verifying: 'Who are you?'",
+        "keyword": "The Bouncer",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "An Authentication Bypass is like an open delivery entrance. If you know the path, you just walk past the bouncer into the club.",
+        "keyword": "Backdoor access",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "In software, this is usually caused by logic errors. A specific request bypasses the check, and the system grants access immediately.",
+        "keyword": "How it works",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Crafted request",
+          "Check skipped",
+          "Access granted"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Normally, the system validates your password. A bypass completely voids this control. Even a long password won't help here.",
+        "keyword": "Normal vs. Bypass",
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Password Check",
+            "points": [
+              "Verify identity",
+              "Lock on failure"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "No Control",
+            "points": [
+              "Protection skipped",
+              "Full access"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "This is exactly what CVE-2026-147577 showed in Fortinet products in December 2026. CISA rated the threat with a critical CVSS 9.6.",
+        "keyword": "CVE-2026-147577",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Tools like FortiManager 7.6.8 were affected. If their admin interfaces were exposed to the web, a crafted HTTPS request was enough for full control.",
+        "keyword": "Admin exposed",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "POST /api/v2/monitor/... HTTP/1.1",
+          "Host: fortimanager.example.com",
+          "User-Agent: Crafted-Request",
+          "HTTP/1.1 200 OK (Unauthorized Access)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Against a bypass, even 2FA apps are useless because the login step is skipped. These measures actually help:",
+        "keyword": "Mitigation",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2,
+          3,
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Bypass Protection",
+        "items": [
+          "Apply updates (e.g., 7.6.9 / 8.0",
+          "Hide admin interfaces from web",
+          "Access via VPN only"
+        ]
+      },
+      {
+        "text": "Patch immediately and never expose management interfaces to the open internet. Always use a secure VPN. Now you know. – KEV.",
+        "keyword": "Stay Secure",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "What is an Authentication Bypass (CWE-287/288) and why does even 2FA fail? KEV explains it using a club analogy and the real-world Fortinet case (CVE-2026-147577) to show how attackers skip logins and how admins can protect their systems.",
+    "hashtags": [
+      "#cybersecurity",
+      "#infosec",
+      "#cve",
+      "#fortinet",
+      "#admin"
+    ],
+    "affected": [
+      "FortiManager 7.6.8, 8.0.1-8.0.2",
+      "FortiAnalyzer 7.6.8, 8.0.1-8.0.2",
+      "FortiManager Cloud",
+      "FortiAnalyzer Cloud"
+    ],
+    "mitigations": [
+      "Upgrade to 7.6.9, 8.0.3 or higher",
+      "Restrict network access",
+      "Use VPN for management access"
+    ],
+    "fixed": [
+      "7.6.9",
+      "8.0.3"
+    ],
+    "format": "explain"
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "issues": [
+        "Die Abgrenzung von Tipps für Firmen versus Privatleute könnte noch etwas trennschärfer sein (z. B. Router-Fernzugriff abschalten bei Privatleuten vs. Admin-Konsolen bei Firmen).",
+        "Die Einschränkung des Alltagsvergleichs (wo die Club-Analogie aufhört) wird nur angedeutet, reicht aber für die Kürze der Zeit aus."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Authentifizierung bedeutet vereinfacht gesagt: Wer bist du? (Identitätsprüfung)",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Klassische Definition von Authentifizierung (AuthN) im Gegensatz zur Autorisierung (AuthZ), gestützt durch CWE-287."
+      },
+      {
+        "claim": "Ein Authentication Bypass umgeht die Authentifizierungsprüfung (wie ein alternativer Pfad/Lieferanteneingang).",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Entspricht der Definition von CWE-288 (Authentication Bypass Using an Alternate Path or Channel)."
+      },
+      {
+        "claim": "Bei einem Authentication Bypass hebelt ein Fehler die Passwort-Kontrolle aus; Passwörter und 2FA helfen dabei nicht, da der Prüfschritt übersprungen wird.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Fachlich logisch und korrekt: Da die Authentifizierungsphase umgangen wird, greifen nachgelagerte Faktoren wie Passwörter oder 2FA-Token nicht."
+      },
+      {
+        "claim": "Die Schwachstelle CVE-2026-147577 betraf Fortinet im Dezember 2026.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 belegt Veröffentlichung im Dezember 2026 (datePublished: 2026-12-09) für Fortinet."
+      },
+      {
+        "claim": "Die US-Behörde CISA stufte die Gefahr mit dem kritischen CVSS-Wert 9,6 ein.",
+        "status": "teilweise",
+        "source": "Q3",
+        "note": "Der CVSS-Score von 9.6 (Critical) stammt vom Hersteller Fortinet (CNA). CISA hat die Lücke in den KEV-Katalog aufgenommen und als aktiv ausgenutzt markiert, aber nicht den CVSS-Wert 9.6 vergeben."
+      },
+      {
+        "claim": "Betroffen waren Produkte wie FortiManager (z. B. Version 7.6.8).",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "In Q3 und Q4 explizit als betroffene Version gelistet (u. a. FortiManager 7.6.8 und 8.0.1–8.0.2)."
+      },
+      {
+        "claim": "Angreifern genügte eine manipulierte HTTP/HTTPS-Anfrage über das Netzwerk für Codeausführung / volle Kontrolle ohne Authentifizierung.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 bestätigt: 'allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests' bei Attack Vector Network."
+      },
+      {
+        "claim": "Updates auf Versionen 7.6.9 bzw. 8.0.3 beheben die Lücke.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 und Q4 listen Upgrade auf FortiManager/FortiAnalyzer 7.6.9 oder 8.0.3 (or above) als offizielle Lösung."
+      },
+      {
+        "claim": "Netzwerkisolierung (Admin-Interfaces nicht ins Web, Zugriff nur via VPN) schützt vor netzwerkweiten Angriffen auf Management-Oberflächen.",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Fachlich korrekte Best Practice zur Reduzierung der Angriffsfläche bei netzwerkbasierten Schwachstellen (Attack Vector: Network)."
+      }
+    ],
+    "all_ok": false,
+    "first_pass": [
+      {
+        "claim": "Authentifizierung bedeutet vereinfacht gesagt: Wer bist du?",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Entspricht der Definition von CWE-287 (Identity Claim)."
+      },
+      {
+        "claim": "Ein Authentication Bypass ist wie ein offener Lieferanteneingang (Alternate Path).",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "CWE-288 beschreibt explizit einen 'alternate path or channel that does not require authentication'."
+      },
+      {
+        "claim": "Bypass passiert meist durch Logikfehler, wodurch die Prüfung übersprungen wird.",
+        "status": "grundwissen",
+        "source": "Q1, Q2",
+        "note": "Logikfehler sind die Ursache für das Fehlen oder Umgehen von Kontrollpunkten."
+      },
+      {
+        "claim": "CVE-2026-147577 betraf Fortinet im Dezember 2026.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Veröffentlicht am 09.12.2026."
+      },
+      {
+        "claim": "CISA stufte die Gefahr mit dem CVSS-Wert 9,6 ein.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "CVSS Base Score 9.6 (Critical) ist in den Metadaten hinterlegt."
+      },
+      {
+        "claim": "Betroffen waren FortiManager ab Version 7.6.8.",
+        "status": "teilweise",
+        "source": "Q3, Q4",
+        "note": "Betroffen sind spezifisch 7.6.8 sowie 8.0.1 bis 8.0.2. 'Ab 7.6.8' ist ungenau, da 7.6.9 bereits die Lösung ist."
+      },
+      {
+        "claim": "Eine manipulierte HTTPS-Nachricht genügte für die Kontrolle.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Quelle nennt 'crafted HTTP or HTTPS requests' zur Code-Ausführung."
+      },
+      {
+        "claim": "Visual: POST /api/login ... X-Custom-Auth: bypass",
+        "status": "unbelegt",
+        "source": "Q3",
+        "note": "Die Quelle bestätigt zwar 'crafted requests', nennt aber keine spezifischen Header-Namen wie 'X-Custom-Auth'."
+      },
+      {
+        "claim": "Gegen einen Bypass nützt 2FA nichts, da der Schritt ignoriert wird.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Fachlich korrekt: Wenn der Pfad keine Authentifizierung erfordert (CWE-288), wird auch der zweite Faktor nicht abgefragt."
+      },
+      {
+        "claim": "Empfehlung: Patches einspielen, Admin-Ports nicht ins Web, VPN nutzen.",
+        "status": "belegt",
+        "source": "Q3, Q4",
+        "note": "Upgrades werden explizit gelistet. Die Abschottung von Management-Interfaces ist Standard-Sicherheitslogik gegen Netzwerk-Vektoren."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://cwe.mitre.org/data/definitions/287.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/data/definitions/288.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
+      "fulltext": true
+    }
+  ]
+}

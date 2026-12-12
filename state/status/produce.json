@@ -1,22 +1,22 @@
 {
   "stage": "produce",
   "day": "test-erkl",
-  "started": "2026-12-12T21:41:53.562358+00:00",
+  "started": "2026-12-12T21:59:33.434825+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
       "version": 1,
-      "title": "Authentication Bypass erklärt: Rein ohne Passwort",
+      "title": "Authentication Bypass erklärt: Rein ohne Passwort!",
       "script_only": true,
-      "factcheck_ok": true,
-      "score": 7
+      "factcheck_ok": false,
+      "score": 9
     }
   ],
-  "finished": "2026-12-12T21:56:01.148032+00:00",
+  "finished": "2026-12-12T22:06:27.404487+00:00",
   "version": 1,
-  "title": "Authentication Bypass erklärt: Rein ohne Passwort",
-  "factcheck_ok": true,
-  "score": 7
+  "title": "Authentication Bypass erklärt: Rein ohne Passwort!",
+  "factcheck_ok": false,
+  "score": 9
 }
