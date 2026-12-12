@@ -157,8 +157,10 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
         return ""
     x0, y0, w, h = 70, 640, 940, 500
     fixed = (script.get("fixed") or [])[:3] if kind == "versions" else []
+    n_items = len((script.get("affected") or [])[:4]) if kind == "versions" else 0
     if fixed:
-        h = 560
+        # Höhe so, dass Liste + Update-Box untereinander passen
+        h = 170 + max(0, n_items - 1) * 62 + 40 + 62 + 52 * len(fixed) + 40
     dy = (1 - p) * 40
     title = PANEL_TITLES[lang][kind]
     out = [f'<g opacity="{p:.2f}" transform="translate(0,{dy:.1f})">']
@@ -200,16 +202,16 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
             k = min(1.0, max(0.0, (age - 0.2 - i * 0.3) / 0.25))
             if k <= 0:
                 break
-            size = 46 if not fixed else 42
+            size = 46 if not fixed else 40
             while _text_w(it, size) > w - 170 and size > 30:
                 size -= 2
             out.append(f'<g opacity="{k:.2f}"><text x="{x0+44}" y="{y}" font-family="{FONT}" font-weight="800" font-size="48" '
                        f'fill="{col}">{mark}</text><text x="{x0+110}" y="{y}" font-family="{FONT}" font-weight="700" '
                        f'font-size="{size}" fill="#ffffff">{escape(it)}</text></g>')
-            y += 82 if not fixed else 70
+            y += 82 if not fixed else 62
         if fixed:
             k = min(1.0, max(0.0, (age - 0.3 - len(items[:4]) * 0.3) / 0.25))
-            fy = y0 + h - 40 - 52 * (len(fixed) - 1) - 40
+            fy = y + 48  # direkt unter der letzten Zeile
             bw = w - 290  # rechts Platz für KEV
             out.append(f'<g opacity="{k:.2f}"><rect x="{x0+30}" y="{fy-62}" width="{bw}" height="{52*len(fixed)+50}" '
                        f'rx="16" fill="#06140c" stroke="{G}" stroke-width="3"/>'

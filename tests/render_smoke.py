@@ -5,7 +5,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from pipeline import render, tts
 
 script = {"ampel": "rot", "cve": "CVE-2026-147577", "cvss": "9.8",
-          "affected": ["FortiManager 7.6.0–7.6.2", "FortiManager 7.4.0–7.4.6", "FortiAnalyzer 7.6.0–7.6.1"],
+          "affected": ["FortiManager 8.0.1–8.0.2", "FortiManager 7.6.8", "FortiAnalyzer 8.0.1–8.0.2", "FortiAnalyzer 7.6.8"],
           "fixed": ["FortiManager 7.6.9 / 8.0.3", "FortiAnalyzer 7.6.9 / 8.0.3"],
           "mitigations": ["Update auf 7.6.3 / 7.4.7", "Admin-GUI nicht ins Internet", "Logs auf fremde Geräte prüfen"],
           "scenes": [
