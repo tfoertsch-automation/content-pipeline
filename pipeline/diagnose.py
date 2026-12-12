@@ -37,6 +37,7 @@ def main() -> int:
         res["tts_tries"] = tries
         import traceback as _tb
         from pathlib import Path as _P
+        _P("/tmp/diag_tts").mkdir(parents=True, exist_ok=True)
         try:
             meta = tts._synth_gemini([{"text": "FortiManager im Netz: Angreifer übernehmen Systeme.", "keyword": "x"},
                                       {"text": "Patch it. KEV.", "keyword": "y"}], "de", _P("/tmp/diag_tts"))
