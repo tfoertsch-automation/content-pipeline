@@ -1,4 +1,4 @@
-"""Etappe 1: tägliche Recherche -> Themenvorschläge per Mail.
+"""Etappe 1: tägliches Security Briefing mit Themenvorschlägen per Mail.
 
 Aufruf: python -m pipeline.research   (FORCE=1 ignoriert die 5-Uhr-Prüfung)
 """
@@ -40,8 +40,15 @@ STRENGE REGELN:
   "alert" (Vorfall/Angriff), "ampel" (Patch-Aufruf), "shield" (Entwarnung/Wissen), "question" (Hype prüfen).
 - Hooks: max. 12 Wörter, konkret, kein Clickbait, das erste Wort muss fesseln.
 
+Zusätzlich erstellst du ein kurzes SECURITY-BRIEFING für den Morgen (für den Redakteur selbst):
+- "lage": Gesamtlage heute ("rot" | "gelb" | "gruen")
+- "summary_de": 2–3 Sätze Gesamtlage – was ist heute wirklich wichtig?
+- "headlines": 4–6 WEITERE relevante Meldungen, die NICHT in topics stehen
+  (je "title_de" max. 10 Wörter, "note_de" max. 15 Wörter, "url" aus den KANDIDATEN, "ampel").
+
 Antworte als JSON:
-{{"topics": [{{
+{{"briefing": {{"lage": "...", "summary_de": "...", "headlines": [{{"title_de": "...", "note_de": "...", "url": "https://...", "ampel": "gelb"}}]}},
+ "topics": [{{
   "rank": 1,
   "kind": "cve" | "event" | "basics",
   "ot": false,
@@ -73,25 +80,89 @@ def compact(c: dict, epss: dict, cvss: dict) -> dict:
     }
 
 
-def render_mail(day: str, token: str, topics: list[dict], stats: dict) -> tuple[str, str]:
-    rows, text = [], [f"KEV Themen für {day}", "", "Antworte mit der Nummer (z. B. 2), optional mit Hinweis.", ""]
+def _badge(ampel: str, label: str | None = None) -> str:
+    col, txt = AMPEL.get(ampel, AMPEL["gelb"])
+    return (f'<span style="background:{col};color:#fff;border-radius:4px;padding:2px 8px;'
+            f'font-size:12px;font-weight:bold">{html.escape(label or txt)}</span>')
+
+
+def _h2(title: str) -> str:
+    return (f'<div style="font-size:13px;letter-spacing:1px;color:#5f7891;font-weight:bold;'
+            f'margin:22px 0 8px;border-bottom:2px solid #39ff88;padding-bottom:4px">{title}</div>')
+
+
+def render_mail(day: str, token: str, topics: list[dict], stats: dict,
+                briefing: dict | None = None, kev: list[dict] | None = None) -> tuple[str, str]:
+    briefing, kev = briefing or {}, kev or []
+    lage = briefing.get("lage", "gelb")
+    lage_txt = {"rot": "ROT", "gelb": "GELB", "gruen": "GRÜN"}.get(lage, "GELB")
+    text = [f"KEV Security Briefing {day}", f"Lage: {lage_txt}", briefing.get("summary_de", ""), ""]
+
+    # --- Lage auf einen Blick
+    parts = [_h2("LAGE AUF EINEN BLICK"),
+             f'<div style="font-size:15px;line-height:1.45">{html.escape(briefing.get("summary_de", ""))}</div>',
+             '<table style="width:100%;margin-top:10px;border-collapse:separate;border-spacing:6px 0"><tr>']
+    for val, lab in ((stats["kev"], "neu im KEV-Katalog"), (stats["items"], "Meldungen geprüft"),
+                     (len(topics), "Video-Themen")):
+        parts.append(f'<td style="background:#f1f5f9;border-radius:6px;padding:8px;text-align:center">'
+                     f'<div style="font-size:22px;font-weight:bold;color:#0d1b2a">{val}</div>'
+                     f'<div style="font-size:12px;color:#5f7891">{lab}</div></td>')
+    parts.append("</tr></table>")
+
+    # --- KEV-Tabelle (direkt aus CISA-Daten, ohne KI)
+    if kev:
+        parts.append(_h2("NEU IM KEV-KATALOG (AKTIV AUSGENUTZT)"))
+        parts.append('<table style="width:100%;border-collapse:collapse;font-size:13px">'
+                     '<tr style="color:#5f7891;text-align:left"><th style="padding:4px">CVE</th>'
+                     '<th style="padding:4px">Hersteller / Produkt</th><th style="padding:4px">Ransomware</th>'
+                     '<th style="padding:4px">CISA-Frist</th></tr>')
+        text.append("Neu im KEV-Katalog:")
+        for k in kev[:12]:
+            rw = "ja" if (k.get("ransomware") or "").lower() == "known" else "–"
+            rw_html = '<b style="color:#e53935">ja</b>' if rw == "ja" else "–"
+            parts.append(f'<tr style="border-top:1px solid #e3e8ee"><td style="padding:5px 4px;white-space:nowrap">'
+                         f'<a href="{html.escape(k["url"])}" style="color:#1565c0">{html.escape(k["cve"])}</a></td>'
+                         f'<td style="padding:5px 4px">{html.escape(k.get("vendor") or "")} {html.escape(k.get("product") or "")}</td>'
+                         f'<td style="padding:5px 4px">{rw_html}</td>'
+                         f'<td style="padding:5px 4px;white-space:nowrap">{html.escape(k.get("due_date") or "")}</td></tr>')
+            text.append(f"- {k['cve']} {k.get('vendor','')} {k.get('product','')} (Frist {k.get('due_date','')})")
+        parts.append("</table>")
+        text.append("")
+
+    # --- Weitere Meldungen
+    heads = briefing.get("headlines") or []
+    if heads:
+        parts.append(_h2("WEITERE MELDUNGEN"))
+        text.append("Weitere Meldungen:")
+        for h in heads[:6]:
+            col = AMPEL.get(h.get("ampel", "gelb"), AMPEL["gelb"])[0]
+            link = (f' <a href="{html.escape(h["url"])}" style="color:#1565c0;font-size:12px">Quelle</a>'
+                    if h.get("url") else "")
+            parts.append(f'<div style="margin:6px 0;padding-left:10px;border-left:4px solid {col}">'
+                         f'<b>{html.escape(h.get("title_de", ""))}</b>{link}<br>'
+                         f'<span style="font-size:13px;color:#445">{html.escape(h.get("note_de", ""))}</span></div>')
+            text.append(f"- {h.get('title_de','')}: {h.get('note_de','')} {h.get('url','')}")
+        text.append("")
+
+    # --- Themenauswahl
+    parts.append(_h2("THEMEN FÜR DAS VIDEO – BITTE WÄHLEN"))
+    parts.append('<p style="font-size:14px;margin:4px 0 6px"><b>Antworte einfach auf diese Mail</b> mit der Nummer, '
+                 'z.&nbsp;B. <code>2</code> oder <code>Thema 2 – Fokus Fortinet</code>. Mit <code>nix</code> '
+                 'fällt das Video heute aus.</p><table style="width:100%;border-collapse:collapse">')
+    text += ["Themen für das Video (antworte mit der Nummer):", ""]
     for t in topics:
-        col, label = AMPEL.get(t.get("ampel", "gelb"), AMPEL["gelb"])
         src = " · ".join(f'<a href="{html.escape(u)}" style="color:#1565c0">Quelle {i+1}</a>'
                          for i, u in enumerate(t.get("sources", [])[:4]))
-        tags = []
-        if t.get("ot"):
-            tags.append("OT")
-        if t.get("kind") == "basics":
-            tags.append("Grundlagen")
-        tags += t.get("cves", [])[:3]
-        tag_html = " ".join(f'<span style="background:#eef2f6;border-radius:4px;padding:1px 6px;font-size:12px">{html.escape(x)}</span>' for x in tags)
-        rows.append(f"""
+        tags = (["OT"] if t.get("ot") else []) + (["Grundlagen"] if t.get("kind") == "basics" else []) \
+            + t.get("cves", [])[:3]
+        tag_html = " ".join(f'<span style="background:#eef2f6;border-radius:4px;padding:1px 6px;font-size:12px">'
+                            f'{html.escape(x)}</span>' for x in tags)
+        parts.append(f"""
 <tr><td style="padding:14px 0;border-bottom:1px solid #e3e8ee">
   <div style="font-size:13px;color:#667">THEMA {t['rank']} · Vertrauen: {html.escape(t.get('confidence',''))}</div>
   <div style="font-size:18px;font-weight:bold;margin:4px 0">{html.escape(t.get('title_de',''))}</div>
   <div style="font-size:13px;color:#667;margin-bottom:6px">EN: {html.escape(t.get('title_en',''))}</div>
-  <div><span style="background:{col};color:#fff;border-radius:4px;padding:2px 8px;font-size:12px;font-weight:bold">{label}</span> {tag_html}</div>
+  <div>{_badge(t.get('ampel','gelb'))} {tag_html}</div>
   <div style="margin:8px 0;padding:8px 10px;background:#0d1b2a;color:#39ff88;border-radius:6px;font-family:monospace">Hook: {html.escape(t.get('hook_de',''))}</div>
   <div style="margin:6px 0">{html.escape(t.get('summary_de',''))}</div>
   <div style="margin:6px 0"><b>Tipp:</b> {html.escape(t.get('action_de',''))}</div>
@@ -101,20 +172,21 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict) -> tuple[
         text += [f"{t['rank']}. {t.get('title_de','')} [{t.get('ampel','')}]",
                  f"   Hook: {t.get('hook_de','')}", f"   {t.get('summary_de','')}",
                  "   " + " ".join(t.get("sources", [])[:3]), ""]
-    warn = ""
+    parts.append("</table>")
     if stats.get("errors"):
-        warn = ('<div style="font-size:12px;color:#a66;margin-top:12px">Nicht erreichbar: '
-                + html.escape("; ".join(stats["errors"])) + "</div>")
+        parts.append('<div style="font-size:12px;color:#a66;margin-top:12px">Nicht erreichbar: '
+                     + html.escape("; ".join(stats["errors"])) + "</div>")
+
     body = f"""<div style="font-family:Arial,Helvetica,sans-serif;max-width:640px;color:#1b2a3a">
 <div style="background:#0d1b2a;color:#e8eef4;padding:14px 16px;border-radius:8px">
-  <div style="font-size:20px;font-weight:bold">KEV · Themen für {day}</div>
-  <div style="font-size:13px;color:#9fb3c8">{stats['kev']} neue KEV-Einträge · {stats['items']} Meldungen · {stats['cands']} Kandidaten geprüft</div>
+  <table style="width:100%"><tr><td>
+    <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">KEV · SECURITY BRIEFING</div>
+    <div style="font-size:20px;font-weight:bold">{day}</div></td>
+  <td style="text-align:right;vertical-align:middle">{_badge(lage, "LAGE: " + lage_txt)}</td></tr></table>
 </div>
-<p style="font-size:15px"><b>Antworte einfach auf diese Mail</b> mit der Nummer des Themas, z.&nbsp;B. <code>2</code>.<br>
-Optional mit Hinweis: <code>2 – Fokus auf Fortinet-Kunden</code>. Mit <code>nix</code> fällt das Video heute aus.</p>
-<table style="width:100%;border-collapse:collapse">{''.join(rows)}</table>
-{warn}
-<div style="font-size:11px;color:#99a;margin-top:16px">{token} · Modell: {html.escape(stats.get('model',''))}</div>
+{''.join(parts)}
+<div style="font-size:11px;color:#99a;margin-top:16px">{token} · Modell: {html.escape(stats.get('model',''))} ·
+Quellen: CISA KEV, CISA Advisories, BSI/CERT-Bund, heise, BleepingComputer, The Hacker News, SecurityWeek, FIRST EPSS, NVD</div>
 </div>"""
     return body, "\n".join(text)
 
@@ -131,8 +203,9 @@ def main() -> int:
     if os.environ.get("FORCE") != "1" and local.hour != 5:
         print(f"Nicht 5 Uhr in Berlin ({local:%H:%M}) – übersprungen.")
         return 0
-    day = local.strftime("%Y-%m-%d")
-    token = f"[KEV-{day}]"
+    preview = os.environ.get("PREVIEW") == "1"
+    day = local.strftime("%Y-%m-%d") if not preview else "preview"
+    token = f"[KEV-{local:%Y-%m-%d}]" if not preview else f"[KEV-PREVIEW-{local:%H%M}]"
     status = {"stage": "research", "day": day, "started": now.isoformat(), "ok": False}
     try:
         since = now - timedelta(hours=30)
@@ -151,21 +224,28 @@ def main() -> int:
         for c in cands:
             sources.score(c, epss, cvss)
         cands.sort(key=lambda c: c["score"], reverse=True)
-        top = [compact(c, epss, cvss) for c in cands[:18]]
+        top = [compact(c, epss, cvss) for c in cands[:25]]
         write_state(day, "candidates.json", top)
 
         n = 4
         result, model = llm.generate_json(PROMPT.format(n=n, cands=json.dumps(top, ensure_ascii=False)))
         topics = result.get("topics", [])[:5]
+        briefing = result.get("briefing") or {}
         allowed = {i["url"] for c in top for i in c["news"]} | {c["kev"]["url"] for c in top if c.get("kev")}
         for i, t in enumerate(topics, 1):
             t["rank"] = i
             t["sources"] = [u for u in t.get("sources", []) if u in allowed]  # keine erfundenen Links
-        write_state(day, "topics.json", {"token": token, "model": model, "topics": topics})
+        for h in briefing.get("headlines", []) or []:
+            if h.get("url") not in allowed:
+                h["url"] = ""
+        write_state(day, "topics.json", {"token": token, "model": model, "topics": topics,
+                                         "briefing": briefing, "kev": kev})
 
         stats = {"kev": len(kev), "items": len(items), "cands": len(cands), "errors": errors, "model": model}
-        html_body, text_body = render_mail(local.strftime("%d.%m.%Y"), token, topics, stats)
-        mailer.send_html(f"{token} Themen für heute – bitte wählen", html_body, text_body)
+        html_body, text_body = render_mail(local.strftime("%d.%m.%Y"), token, topics, stats, briefing, kev)
+        lage = {"rot": "ROT", "gelb": "GELB", "gruen": "GRÜN"}.get(briefing.get("lage", ""), "")
+        mailer.send_html(f"{token} Security Briefing{' · Lage ' + lage if lage else ''} – Video-Thema wählen",
+                         html_body, text_body)
         status.update(ok=True, kev=len(kev), items=len(items), candidates=len(cands),
                       topics=[t.get("title_de") for t in topics], model=model, source_errors=errors)
         return 0
@@ -178,7 +258,7 @@ def main() -> int:
     finally:
         status["finished"] = datetime.now(timezone.utc).isoformat()
         (STATE / "status").mkdir(parents=True, exist_ok=True)
-        (STATE / "status" / "research.json").write_text(json.dumps(status, ensure_ascii=False, indent=2))
+        (STATE / "status" / ("preview.json" if os.environ.get("PREVIEW") == "1" else "research.json")).write_text(json.dumps(status, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
