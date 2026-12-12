@@ -170,8 +170,9 @@ def main() -> int:
                       topics=[t.get("title_de") for t in topics], model=model, source_errors=errors)
         return 0
     except Exception as e:  # noqa: BLE001
-        status["error"] = f"{type(e).__name__}: {e}"
-        status["trace"] = traceback.format_exc()[-2000:]
+        status["error"] = llm.redact(f"{type(e).__name__}: {e}")
+        status["trace"] = llm.redact(traceback.format_exc()[-2000:])
+        status["models_available"] = llm.AVAILABLE[:40]
         print(status["trace"], file=sys.stderr)
         return 1
     finally:
