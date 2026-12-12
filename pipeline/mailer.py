@@ -7,7 +7,7 @@ import os
 import smtplib
 from email.header import decode_header, make_header
 from email.message import EmailMessage
-from email.utils import make_msgid
+from email.utils import formatdate, make_msgid
 
 SMTP_HOST, SMTP_PORT = "mail.gmx.net", 587
 IMAP_HOST, IMAP_PORT = "imap.gmx.net", 993
@@ -27,6 +27,7 @@ def send_html(subject: str, html: str, text: str, to: str | None = None) -> str:
     msg["From"] = f"KEV Pipeline <{user}>"
     msg["To"] = to or os.environ.get("MAIL_TO", user)
     msg["Subject"] = subject
+    msg["Date"] = formatdate(localtime=False)
     msg_id = make_msgid(domain="kev-pipeline.local")
     msg["Message-ID"] = msg_id
     msg.set_content(text)
