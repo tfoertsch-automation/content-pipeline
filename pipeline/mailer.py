@@ -43,18 +43,33 @@ def _decode(v: str | None) -> str:
     return str(make_header(decode_header(v or "")))
 
 
+def _html_to_text(h: str) -> str:
+    import html as _h
+    import re
+    h = re.sub(r"(?is)<(head|style|script)[^>]*>.*?</\1>", " ", h)
+    h = re.sub(r"(?is)<blockquote.*", "\n> ", h)  # zitierter Teil abschneiden
+    h = re.sub(r"(?i)<br\s*/?>|</(p|div|tr|li|h\d)>", "\n", h)
+    h = re.sub(r"<[^>]+>", " ", h)
+    return _h.unescape(h)
+
+
 def _body_text(msg: email.message.Message) -> str:
-    if msg.is_multipart():
-        for part in msg.walk():
-            if part.get_content_type() == "text/plain" and not part.get_filename():
-                return part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", "replace")
-        for part in msg.walk():
-            if part.get_content_type() == "text/html":
-                import re
-                html = part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", "replace")
-                return re.sub(r"<[^>]+>", " ", html)
-        return ""
-    return msg.get_payload(decode=True).decode(msg.get_content_charset() or "utf-8", "replace")
+    plain, html = None, None
+    for part in (msg.walk() if msg.is_multipart() else [msg]):
+        if part.get_filename():
+            continue
+        ctype = part.get_content_type()
+        payload = part.get_payload(decode=True)
+        if not payload:
+            continue
+        text = payload.decode(part.get_content_charset() or "utf-8", "replace")
+        if ctype == "text/plain" and plain is None:
+            plain = text
+        elif ctype == "text/html" and html is None:
+            html = text
+    if plain and plain.strip():
+        return plain
+    return _html_to_text(html or "")
 
 
 def find_replies(token: str, since_days: int = 2) -> list[dict]:

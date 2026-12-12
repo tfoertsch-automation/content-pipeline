@@ -5,6 +5,9 @@ on:
     # alle 15 Minuten zwischen ca. 5 und 10 Uhr Berlin
     - cron: "*/15 3-8 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/reply-now"]
 
 permissions:
   contents: write

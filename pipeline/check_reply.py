@@ -50,8 +50,13 @@ def main() -> int:
     data = json.loads(tfile.read_text())
     topics = data["topics"]
     replies = mailer.find_replies(data["token"])
+    log = {"time": datetime.now(timezone.utc).isoformat(), "token": data["token"], "replies": []}
+    (STATE / "status").mkdir(parents=True, exist_ok=True)
     for r in reversed(replies):  # neueste zuerst
         choice = parse_choice(r["body"], len(topics))
+        own = next((l.strip() for l in r["body"].splitlines() if l.strip()), "")[:80]
+        log["replies"].append({"subject": r["subject"][:80], "first_line": own, "parsed": choice})
+        (STATE / "status" / "reply.json").write_text(json.dumps(log, ensure_ascii=False, indent=2))
         if not choice:
             continue
         choice["received"] = r["date"]
@@ -68,6 +73,7 @@ def main() -> int:
                          re.sub(r"<[^>]+>", "\n", msg))
         print("Auswahl gespeichert:", choice)
         return 0
+    (STATE / "status" / "reply.json").write_text(json.dumps(log, ensure_ascii=False, indent=2))
     print(f"{len(replies)} Antwort(en) gefunden, aber keine Auswahl erkennbar.")
     return 0
 
