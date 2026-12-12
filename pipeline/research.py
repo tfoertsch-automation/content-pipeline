@@ -13,7 +13,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import llm, mailer, sources
+from . import explainers, llm, mailer, sources
 
 BERLIN = ZoneInfo("Europe/Berlin")
 ROOT = Path(__file__).resolve().parent.parent
@@ -50,8 +50,14 @@ Zusätzlich erstellst du ein kurzes SECURITY-BRIEFING für den Morgen (für den 
 - "headlines": 4–6 WEITERE relevante Meldungen, die NICHT in topics oder incidents stehen
   (je "title_de" max. 10 Wörter, "note_de" max. 15 Wörter, "url" aus den KANDIDATEN, "ampel").
 
+Zusätzlich: "explainer_of_day" – ein Erklärvideo-Thema (75–95 s, Format "KEV erklärt"), das das KONZEPT hinter
+dem stärksten heutigen Thema erklärt (z. B. "Was ist eine Deserialisierungs-Lücke?"), zeitlos verständlich.
+Je "title_de" (max. 9 Wörter), "title_en", "angle" (2 Sätze: was genau erklärt wird), "cves" (Bezug, optional),
+"sources" (URLs aus den KANDIDATEN, die das Konzept belegen).
+
 Antworte als JSON:
-{{"briefing": {{"lage": "...", "summary_de": "...",
+{{"explainer_of_day": {{"title_de": "...", "title_en": "...", "angle": "...", "cves": [], "sources": []}},
+ "briefing": {{"lage": "...", "summary_de": "...",
    "incidents": [{{"company": "...", "what_de": "...", "impact_de": "...", "url": "https://...", "ampel": "gelb"}}],
    "headlines": [{{"title_de": "...", "note_de": "...", "url": "https://...", "ampel": "gelb"}}]}},
  "topics": [{{
@@ -103,7 +109,8 @@ def _h2(title: str) -> str:
 
 
 def render_mail(day: str, token: str, topics: list[dict], stats: dict,
-                briefing: dict | None = None, kev: list[dict] | None = None) -> tuple[str, str]:
+                briefing: dict | None = None, kev: list[dict] | None = None,
+                explain_opts: list[dict] | None = None) -> tuple[str, str]:
     briefing, kev = briefing or {}, kev or []
     lage = briefing.get("lage", "gelb")
     lage_txt = {"rot": "ROT", "gelb": "GELB", "gruen": "GRÜN"}.get(lage, "GELB")
@@ -204,6 +211,23 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
                  f"   Hook: {t.get('hook_de','')}", f"   {t.get('summary_de','')}",
                  "   " + " ".join(t.get("sources", [])[:3]), ""]
     parts.append("</table>")
+
+    # --- Erklärvideo
+    if explain_opts:
+        parts.append(_h2("ERKLÄRVIDEO FÜR DEN NACHMITTAG – BUCHSTABE WÄHLEN"))
+        parts.append('<p style="font-size:14px;margin:4px 0 8px">Gib den Buchstaben mit an, z.&nbsp;B. '
+                     '<code>2 B</code>. Ohne Buchstaben nehme ich <b>A</b>, mit <code>ohne</code> gibt es heute keins.</p>')
+        text += ["Erklärvideo (Buchstabe mit angeben, z. B. '2 B'; ohne Angabe = A):", ""]
+        for o in explain_opts:
+            tag = "passend zu heute" if o.get("id") == "tagesbezug" else "aus der Themenliste"
+            parts.append(f'<table style="width:100%;margin:6px 0;border-collapse:collapse"><tr>'
+                         f'<td style="width:44px;vertical-align:top;background:#0b3a5a;color:#7fd6ff;font-weight:bold;'
+                         f'font-size:22px;text-align:center;border-radius:6px;padding:6px 0">{o["letter"]}</td>'
+                         f'<td style="vertical-align:top;padding:2px 10px"><b>{html.escape(o.get("title_de", ""))}</b> '
+                         f'<span style="font-size:12px;color:#667">· {tag}</span><br>'
+                         f'<span style="font-size:13px;color:#445">{html.escape(o.get("angle", ""))}</span></td></tr></table>')
+            text.append(f"{o['letter']}. {o.get('title_de','')} – {o.get('angle','')}")
+        text.append("")
     if stats.get("errors"):
         parts.append('<div style="font-size:12px;color:#a66;margin-top:12px">Nicht erreichbar: '
                      + html.escape("; ".join(stats["errors"])) + "</div>")
@@ -231,8 +255,8 @@ def write_state(day: str, name: str, data) -> None:
 def main() -> int:
     now = datetime.now(timezone.utc)
     local = now.astimezone(BERLIN)
-    if os.environ.get("FORCE") != "1" and local.hour != 5:
-        print(f"Nicht 5 Uhr in Berlin ({local:%H:%M}) – übersprungen.")
+    if os.environ.get("FORCE") != "1" and local.hour not in (4, 5, 6):
+        print(f"Ungewöhnliche Uhrzeit ({local:%H:%M}) – übersprungen.")
         return 0
     preview = os.environ.get("PREVIEW") == "1"
     day = local.strftime("%Y-%m-%d") if not preview else "preview"
@@ -250,7 +274,7 @@ def main() -> int:
         cands.sort(key=lambda c: c["score"], reverse=True)
         cve_list = [cv for c in cands[:40] for cv in c["cves"]]
         epss = sources.fetch_epss(cve_list)
-        top_cves = [cv for c in cands[:15] for cv in c["cves"]][:12]
+        top_cves = [cv for c in cands[:10] for cv in c["cves"]][:6]
         cvss = sources.fetch_cvss(top_cves)
         for c in cands:
             sources.score(c, epss, cvss)
@@ -262,6 +286,9 @@ def main() -> int:
         result, model = llm.generate_json(PROMPT.format(n=n, cands=json.dumps(top, ensure_ascii=False)))
         topics = result.get("topics", [])[:5]
         briefing = result.get("briefing") or {}
+        eod = result.get("explainer_of_day") or {}
+        if eod:
+            eod["id"] = "tagesbezug"
         allowed = {i["url"] for c in top for i in c["news"]} | {c["kev"]["url"] for c in top if c.get("kev")}
         for i, t in enumerate(topics, 1):
             t["rank"] = i
@@ -269,13 +296,17 @@ def main() -> int:
         for h in (briefing.get("headlines", []) or []) + (briefing.get("incidents", []) or []):
             if h.get("url") not in allowed:
                 h["url"] = ""
+        if eod:
+            eod["sources"] = [u for u in eod.get("sources", []) if u in allowed]
+        explain_opts = explainers.options(eod)
         write_state(day, "topics.json", {"token": token, "model": model, "topics": topics,
-                                         "briefing": briefing, "kev": kev})
+                                         "briefing": briefing, "kev": kev, "explainers": explain_opts})
 
         stats = {"kev": len(kev), "items": len(items), "cands": len(cands), "errors": errors, "model": model}
-        html_body, text_body = render_mail(local.strftime("%d.%m.%Y"), token, topics, stats, briefing, kev)
+        html_body, text_body = render_mail(local.strftime("%d.%m.%Y"), token, topics, stats, briefing, kev,
+                                            explain_opts)
         lage = {"rot": "ROT", "gelb": "GELB", "gruen": "GRÜN"}.get(briefing.get("lage", ""), "")
-        mailer.send_html(f"{token} Security Briefing{' · Lage ' + lage if lage else ''} – Video-Thema wählen",
+        mailer.send_html(f"{token} Security Briefing{' · Lage ' + lage if lage else ''} – Themen wählen",
                          html_body, text_body)
         status.update(ok=True, kev=len(kev), items=len(items), candidates=len(cands),
                       topics=[t.get("title_de") for t in topics], model=model, source_errors=errors)

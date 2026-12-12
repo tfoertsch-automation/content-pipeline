@@ -30,25 +30,38 @@ def own_text(body: str) -> str:
     return " ".join(lines)[:1000]
 
 
+LETTER = re.compile(r"(?:(?<=\d)|(?<=\s)|(?<=^)|(?<=[,;:+&]))([abcABC])(?=$|\s|[.,;:!)\-–])")
+
+
 def parse_choice(body: str, n_topics: int) -> dict | None:
+    """'2' -> Thema 2 + Erklärvideo A; '2 B' -> + Erklärvideo B; '2 ohne' -> kein Erklärvideo; 'nix' -> nichts;
+    'B' -> nur Erklärvideo B."""
     own = own_text(body)[:500]
     if not own:
         return None
-    if re.match(r"^(nix|nichts|skip|kein|keins|none)\b", own, re.I):
-        return {"skip": True, "note": own}
+    lm = LETTER.search(own)
+    letter = lm.group(1).upper() if lm else None
+    no_explain = re.search(r"\bohne\b|kein(e|en)?\s+erkl", own, re.I) is not None
+    if re.match(r"^(nix|nichts|skip|kein|keins|none)\b", own, re.I) and not re.search(r"\d", own):
+        return {"skip": True, "note": own, "explainer": letter}
     # Füllwörter am Anfang erlauben: "Thema 2", "Nr. 3", "Ich nehme 1", "Nummer 2 bitte"
     own2 = re.sub(r"^(ich\s+nehme|nimm|bitte|gerne|thema|themen|nr\.?|nummer|number|topic|#|\s)+", "", own, flags=re.I)
     m = re.match(r"^\s*([1-9])(?!\d)(?:\s*(?:,|\+|&|und|and)\s*([1-9])(?!\d))*", own2, re.I)
     if m:
         nums = [int(x) for x in re.findall(r"[1-9]", m.group(0)) if 1 <= int(x) <= n_topics]
-        note = own2[m.end():].strip(" -–:,.")
+        note = own2[m.end():]
     else:
         m = re.search(r"(?<!\d)([1-9])(?!\d)", own)
         nums = [int(m.group(1))] if m and 1 <= int(m.group(1)) <= n_topics else []
         note = own
+    if letter:
+        note = LETTER.sub(" ", note, count=1)
+    note = re.sub(r"\bohne\b", "", note, flags=re.I).strip(" -–:,.")
     if not nums:
+        if letter:
+            return {"skip": True, "note": note, "explainer": letter}
         return None
-    return {"skip": False, "ranks": nums, "note": note}
+    return {"skip": False, "ranks": nums, "note": note, "explainer": None if no_explain else (letter or "A")}
 
 
 def _rid(r: dict) -> str:
@@ -67,28 +80,36 @@ def handle_topics(d: Path, data: dict, log: dict) -> None:
             continue
         choice["received"] = r["date"]
         cfile.write_text(json.dumps(choice, ensure_ascii=False, indent=2))
-        if choice["skip"]:
+        ex = next((o for o in data.get("explainers", []) if o.get("letter") == choice.get("explainer")), None)
+        ex_txt = (f"<br>Erklärvideo: <b>{choice['explainer']}. {ex['title_de']}</b>" if ex else
+                  "<br>Heute kein Erklärvideo.")
+        if choice["skip"] and not ex:
             subj, msg = f"{data['token']} Okay – heute kein Video", "Alles klar, heute pausiert die Pipeline."
+        elif choice["skip"]:
+            subj = f"{data['token']} Erklärvideo übernommen"
+            msg = f"Kein Bug des Tages.{ex_txt}<br><br>Das Erklärvideo kommt in ca. 15–25 Minuten zur Freigabe."
         else:
             chosen = [t for t in topics if t["rank"] in choice["ranks"]]
             titles = "<br>".join(f"<b>{t['rank']}. {t['title_de']}</b>" for t in chosen)
             note = f"<br>Dein Hinweis: <i>{choice['note']}</i>" if choice.get("note") else ""
             subj = f"{data['token']} Thema übernommen – Video wird erstellt"
-            msg = (f"Übernommen:<br>{titles}{note}<br><br>Skript, Faktencheck, Stimme und Video entstehen jetzt. "
-                   f"In ca. 15–25 Minuten kommt die Mail zur Freigabe.")
+            msg = (f"Übernommen:<br>{titles}{note}{ex_txt}<br><br>Skript, Faktencheck, Stimme und Video entstehen jetzt. "
+                   f"In ca. 15–35 Minuten kommen die Mails zur Freigabe.")
         mailer.send_html(subj, f'<div style="font-family:Arial,sans-serif">{msg}</div>',
                          re.sub(r"<[^>]+>", "\n", msg))
         return
 
 
-def handle_video(d: Path, day: str, log: dict) -> None:
-    pfile = d / "production.json"
+def handle_video(d: Path, day: str, log: dict, kind: str = "threat") -> None:
+    from .jobs import files, token as tok
+    fl = files(d, kind)
+    pfile = fl["prod"]
     if not pfile.exists():
         return
     prod = json.loads(pfile.read_text())
     seen_f = d / "processed.json"
     seen = set(json.loads(seen_f.read_text())) if seen_f.exists() else set()
-    token = f"[KEV-VIDEO-{day}]"
+    token = tok(kind, day)
     replies = [r for r in mailer.find_replies(token) if _rid(r) not in seen]
     if not replies or prod.get("status") == "approved":
         for r in replies:
@@ -100,7 +121,7 @@ def handle_video(d: Path, day: str, log: dict) -> None:
         seen.add(_rid(x))
     seen_f.write_text(json.dumps(sorted(seen)))
     text = own_text(r["body"])
-    log["replies"].append({"kind": "video", "first_line": text[:80]})
+    log["replies"].append({"kind": kind, "first_line": text[:80]})
     if not text:
         return
     version = len(prod["versions"])
@@ -122,7 +143,7 @@ def handle_video(d: Path, day: str, log: dict) -> None:
         voice_only = (re.search(r"stimme|sprecher|klang|voice|aussprache|robot", text, re.I) is not None
                       and re.search(r"hook|skript|text|szene|titel|quelle|version|cve|terminal|panel|bild|farbe",
                                     re.sub(r"stimme\w*", "", text, flags=re.I), re.I) is None)
-        (d / "feedback_pending.json").write_text(json.dumps({"text": text, "received": r["date"],
+        fl["fb"].write_text(json.dumps({"text": text, "received": r["date"],
                                                              "reuse_script": voice_only}, ensure_ascii=False))
         mailer.send_html(f"{token} Änderung übernommen – Version {version + 1} kommt",
                          f'<div style="font-family:Arial,sans-serif">Dein Feedback: <i>{text}</i><br>'
@@ -138,14 +159,16 @@ def main() -> int:
         data = json.loads(tfile.read_text())
         log["token"] = data["token"]
         handle_topics(d, data, log)
-        handle_video(d, day, log)
+        handle_video(d, day, log, "threat")
+        handle_video(d, day, log, "explain")
     else:
         print("Heute noch kein Briefing.")
-    (STATE / "status").mkdir(parents=True, exist_ok=True)
-    (STATE / "status" / "reply.json").write_text(json.dumps(log, ensure_ascii=False, indent=2))
+    if log["replies"]:  # nur bei neuen Antworten schreiben -> keine leeren Commits
+        (STATE / "status").mkdir(parents=True, exist_ok=True)
+        (STATE / "status" / "reply.json").write_text(json.dumps(log, ensure_ascii=False, indent=2))
 
-    from .jobs import pending_job
-    need = pending_job(day) is not None
+    from .jobs import pending_jobs
+    need = bool(pending_jobs(day))
     print("Produktion nötig:", need)
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:

@@ -18,13 +18,12 @@ from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 from . import llm, mailer, render, script_agent, tts
-from .jobs import pending_job
 
 BERLIN = ZoneInfo("Europe/Berlin")
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
 OUT = ROOT / "out"
-STATUS_COL = {"belegt": "#2e9e5b", "teilweise": "#f5a623", "unbelegt": "#e53935", "falsch": "#e53935"}
+STATUS_COL = {"grundwissen": "#4a90c2", "belegt": "#2e9e5b", "teilweise": "#f5a623", "unbelegt": "#e53935", "falsch": "#e53935"}
 
 
 def log(*a):
@@ -52,16 +51,34 @@ def release(tag: str, title: str, files: list[Path], notes: str) -> str:
     return f"https://github.com/{repo}/releases/tag/{tag}"
 
 
+VIS_LABEL = {"terminal": "Terminal", "versions": "Versionen", "mitigations": "Maßnahmen", "flow": "Ablauf",
+             "compare": "Vergleich", "list": "Liste"}
+
+
+def _panel_text(sc: dict) -> str:
+    v = sc.get("visual")
+    if v == "flow" and sc.get("steps"):
+        return "<br><span style='font-size:12px;color:#0b6e99'>" + " → ".join(html.escape(x) for x in sc["steps"]) + "</span>"
+    if v == "compare" and sc.get("columns"):
+        return "<br><span style='font-size:12px;color:#0b6e99'>" + " | ".join(
+            html.escape(f"{c['title']}: {c.get('subtitle', '')} – {', '.join(c.get('points', []))}") for c in sc["columns"]) + "</span>"
+    if v == "list" and sc.get("items"):
+        return ("<br><span style='font-size:12px;color:#0b6e99'>" + html.escape(sc.get("list_title", "")) + ": "
+                + "; ".join(html.escape(x) for x in sc["items"]) + "</span>")
+    return ""
+
+
 def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, rel_url: str,
-                feedback: str) -> tuple[str, str]:
+                feedback: str, explain: bool = False) -> tuple[str, str]:
     de, en = res["de"], res["en"]
     rows = "".join(
         f'<tr style="border-top:1px solid #e3e8ee"><td style="padding:6px 4px;vertical-align:top;color:#5f7891">{i}</td>'
         f'<td style="padding:6px 4px;vertical-align:top"><span style="background:#0d1b2a;color:#39ff88;border-radius:4px;'
         f'padding:1px 6px;font-size:12px;font-family:monospace">{html.escape(sc["keyword"])}</span><br>'
-        f'{"<span style=\'font-size:11px;color:#667\'> · " + {"terminal": "Terminal", "versions": "Versionen", "mitigations": "Maßnahmen"}[sc["visual"]] + "</span>" if sc.get("visual", "mascot") != "mascot" else ""}<br>'
+        f'{"<span style=\'font-size:11px;color:#667\'> · " + VIS_LABEL.get(sc["visual"], sc["visual"]) + "</span>" if sc.get("visual", "mascot") != "mascot" else ""}<br>'
         f'{html.escape(sc["text"])}'
         f'{"<br><code style=\'font-size:12px;color:#2e7d32\'>" + "<br>".join(html.escape(l) for l in sc.get("lines", [])) + "</code>" if sc.get("lines") else ""}'
+        f'{_panel_text(sc)}'
         f'</td></tr>'
         for i, sc in enumerate(de["scenes"], 1))
     lists = (f'<table style="width:100%;font-size:14px"><tr><td style="vertical-align:top;width:50%"><b style="color:#e53935">Betroffen</b><br>'
@@ -88,7 +105,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
     words = script_agent.word_count(de)
     body = f"""<div style="font-family:Arial,Helvetica,sans-serif;max-width:640px;color:#1b2a3a">
 <div style="background:#0d1b2a;color:#e8eef4;padding:14px 16px;border-radius:8px">
-  <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">KEV · VIDEO ZUR FREIGABE · VERSION {version}</div>
+  <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">KEV · {"ERKLÄRVIDEO" if explain else "VIDEO"} ZUR FREIGABE · VERSION {version}</div>
   <div style="font-size:19px;font-weight:bold;color:#e8eef4;margin-top:4px">{html.escape(de.get('title', ''))}</div>
   <div style="font-size:13px;color:#9fb3c8">{day_h} · DE {words} Wörter · EN: {html.escape(en.get('title', ''))}</div>
 </div>
@@ -97,7 +114,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
 <code>ok</code> → freigeben &nbsp;·&nbsp; oder einfach deinen <b>Änderungswunsch</b>, z.&nbsp;B.
 <code>Hook schärfer, Fortinet-Versionen nennen</code> → neue Version kommt per Mail.</p>
 {h2("SKRIPT (DE)")}<table style="width:100%;border-collapse:collapse;font-size:14px">{rows}</table>
-{h2("EINBLENDUNGEN")}{lists}
+{"" if explain else h2("EINBLENDUNGEN") + lists}
 {h2("FAKTENCHECK – " + ("ALLES BELEGT" if fc_ok else "BITTE PRÜFEN"))}
 <table style="width:100%;border-collapse:collapse">{claims}</table>
 <div style="font-size:12px;color:#667;margin-top:6px">{"Erste Fassung enthielt unbelegte Aussagen – automatisch korrigiert." if res["factcheck"].get("corrected") else ""}</div>
@@ -117,129 +134,174 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
     return body, text
 
 
+def _prepare_audio(res: dict, lang: str, work: Path, prev_audio: Path, max_speech: float) -> dict:
+    sc = res[lang]
+    tj, tw = prev_audio / f"timing_{lang}.json", prev_audio / f"voice_{lang}.wav"
+    if tj.exists() and tw.exists():
+        meta = json.loads(tj.read_text())
+        meta["audio"] = str(tw)
+        if meta.get("heard"):  # mit aktuellem Abgleich neu berechnen
+            toks, owner = [], []
+            for i, s_ in enumerate(sc["scenes"]):
+                for tok in s_["text"].split():
+                    toks.append(tok)
+                    owner.append(i)
+            meta["words"] = tts.align(toks, meta["heard"], meta["duration"])
+            for i, s_ in enumerate(meta["scenes"]):
+                ws = [w for w, o in zip(meta["words"], owner) if o == i]
+                if ws:
+                    s_["start"], s_["end"] = ws[0]["start"], ws[-1]["end"]
+            for i in range(len(meta["scenes"]) - 1):
+                meta["scenes"][i]["end"] = max(meta["scenes"][i]["end"], meta["scenes"][i + 1]["start"] - 0.05)
+        meta["scenes"] = [{**m, **{k: v for k, v in s_.items() if k not in ("start", "end")}}
+                          for m, s_ in zip(meta["scenes"], sc["scenes"])]
+        log(f"Stimme {lang}: aus Vorversion übernommen")
+        return meta
+    log(f"Stimme {lang} …")
+    return tts.synthesize(sc["scenes"], lang, work / f"tts_{lang}", max_speech=max_speech)
+
+
+def run_job(job: dict, day: str, local: datetime) -> dict:
+    from .jobs import files as jfiles, token as jtoken
+    kind = job["kind"]
+    explain = kind == "explain"
+    d = STATE / day
+    fl = jfiles(d, kind)
+    topics = json.loads((d / "topics.json").read_text())
+    cands = json.loads((d / "candidates.json").read_text()) if (d / "candidates.json").exists() else []
+    if explain:
+        letter = job["choice"]["explainer"]
+        topic = next(o for o in topics.get("explainers", []) if o.get("letter") == letter)
+    else:
+        rank = job["choice"]["ranks"][0]
+        topic = next(t for t in topics["topics"] if t["rank"] == rank)
+    prod = job["prod"]
+    version = len(prod["versions"]) + 1
+    previous = None
+    if job["feedback"] and prod["versions"]:
+        previous = json.loads(fl["script"](version - 1).read_text())["de"]
+    log(f"Produziere {kind} {day} v{version}: {topic['title_de']}")
+    if job.get("reuse_script") and prod["versions"]:
+        log("Nur neu vertonen/rendern – Skript bleibt unverändert")
+        res = json.loads(fl["script"](version - 1).read_text())
+    elif explain:
+        res = script_agent.produce_explainer(topic, cands, feedback=job["feedback"], previous=previous, log=log)
+    else:
+        res = script_agent.produce_scripts(topic, cands, note=job["choice"].get("note", ""),
+                                           feedback=job["feedback"], previous=previous, log=log)
+    fl["script"](version).write_text(json.dumps(res, ensure_ascii=False, indent=2))
+    if explain and version == 1:
+        from . import explainers
+        explainers.mark_used(topic.get("id", ""))
+
+    tag_base = f"erkl-{day}" if explain else f"video-{day}"
+    work = OUT / day / kind / f"v{version}"
+    work.mkdir(parents=True, exist_ok=True)
+    date_h = local.strftime("%d.%m.%Y")
+    src_line = _domains([s["url"] for s in res["sources"]])
+    prev_audio = work / "prev_audio"
+    if job.get("reuse_script") and prod["versions"]:
+        try:  # Stimme der Vorversion wiederverwenden (gleicher Klang, schont das Gemini-Kontingent)
+            subprocess.run(["gh", "release", "download", f"{tag_base}-v{version-1}", "-p", "voice_*", "-p",
+                            "timing_*", "-D", str(prev_audio), "--repo", os.environ.get("GITHUB_REPOSITORY", "")],
+                           check=True, capture_output=True)
+        except Exception as e:  # noqa: BLE001
+            log("Keine Stimme der Vorversion verfügbar:", getattr(e, "stderr", e))
+    max_speech = 92.0 if explain else 56.0
+    metas, voices = {}, {}
+    for lang in ("de", "en"):
+        meta = _prepare_audio(res, lang, work, prev_audio, max_speech)
+        voices[lang] = f'{meta.get("engine")} / {meta.get("voice")}' + (
+            f' (Abgleich {meta["align_ratio"]:.0%})' if meta.get("align_ratio") is not None else "")
+        if meta.get("fallback_reason"):
+            voices[lang] += f' [Ersatz, weil: {meta["fallback_reason"][:120]}]'
+        log("Stimme:", voices[lang])
+        metas[lang] = meta
+    # beide Sprachen parallel rendern (spart Laufzeit = GitHub-Minuten)
+    from concurrent.futures import ProcessPoolExecutor
+    stem = f"KEV{'_erklaert' if explain else ''}_{day}_v{version}"
+    with ProcessPoolExecutor(max_workers=2) as ex:
+        futs = {lang: ex.submit(render.render, metas[lang], res[lang], lang, date_h, src_line,
+                                work / f"{stem}_{lang}.mp4") for lang in ("de", "en")}
+        full = {lang: f.result() for lang, f in futs.items()}
+    files, previews, audio_files = [], [], []
+    import shutil
+    for lang in ("de", "en"):
+        files.append(full[lang])
+        keep_w, keep_t = work / f"voice_{lang}.wav", work / f"timing_{lang}.json"
+        if Path(metas[lang]["audio"]).resolve() != keep_w.resolve():
+            shutil.copy(metas[lang]["audio"], keep_w)
+        keep_t.write_text(json.dumps({**metas[lang], "audio": keep_w.name}, ensure_ascii=False))
+        audio_files += [keep_w, keep_t]
+        previews.append(render.preview(full[lang], work / f"Vorschau_{'Erklaer_' if explain else ''}{lang}_v{version}.mp4"))
+    (work / "script.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
+
+    rel_url = ""
+    try:
+        rel_url = release(f"{tag_base}-v{version}",
+                          f"KEV {'erklärt ' if explain else ''}{date_h} v{version}: {res['de'].get('title','')}",
+                          files + [work / "script.json"] + audio_files, res["de"].get("description", ""))
+    except Exception as e:  # noqa: BLE001
+        log("Release fehlgeschlagen:", e)
+
+    token = jtoken(kind, day)
+    res["voices"] = voices
+    body, text = render_mail(date_h, token, version, topic, res, rel_url, job["feedback"], explain=explain)
+    what = "Erklärvideo" if explain else ""
+    mailer.send_html(f"{token} {what + ' ' if what else ''}v{version} zur Freigabe: {res['de'].get('title','')}",
+                     body, text, attachments=[(str(p), "video/mp4") for p in previews])
+    prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(),
+                             "feedback": job["feedback"], "release": rel_url, "topic_id": topic.get("id"),
+                             "title_de": res["de"].get("title"), "title_en": res["en"].get("title")})
+    prod["status"] = "awaiting_approval"
+    fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
+    fl["fb"].unlink(missing_ok=True)
+    fl["fail"].unlink(missing_ok=True)
+    return {"kind": kind, "ok": True, "version": version, "title": res["de"].get("title"), "release": rel_url,
+            "factcheck_ok": res["factcheck"].get("all_ok"), "voices": voices,
+            "score": (res["reviews"] or [{}])[-1].get("score")}
+
+
 def main() -> int:
+    from .jobs import files as jfiles, pending_jobs
     local = datetime.now(timezone.utc).astimezone(BERLIN)
     day = os.environ.get("DAY") or local.strftime("%Y-%m-%d")
     d = STATE / day
-    job = pending_job(day)
-    status = {"stage": "produce", "day": day, "started": datetime.now(timezone.utc).isoformat(), "ok": False}
-    if not job:
+    only = os.environ.get("ONLY_KIND")
+    jobs = [j for j in pending_jobs(day) if not only or j["kind"] == only]
+    status = {"stage": "produce", "day": day, "started": datetime.now(timezone.utc).isoformat(), "ok": False,
+              "jobs": []}
+    if not jobs:
         print("Nichts zu produzieren.")
         return 0
-    try:
-        topics = json.loads((d / "topics.json").read_text())
-        cands = json.loads((d / "candidates.json").read_text()) if (d / "candidates.json").exists() else []
-        rank = job["choice"]["ranks"][0]
-        topic = next(t for t in topics["topics"] if t["rank"] == rank)
-        prod = job["prod"]
-        version = len(prod["versions"]) + 1
-        previous = None
-        if job["feedback"] and prod["versions"]:
-            previous = json.loads((d / f"script_v{version-1}.json").read_text())["de"]
-        log(f"Produziere {day} v{version}: {topic['title_de']}")
-        if job.get("reuse_script") and prod["versions"]:
-            log("Nur neu vertonen/rendern – Skript bleibt unverändert")
-            res = json.loads((d / f"script_v{version-1}.json").read_text())
-        else:
-            res = script_agent.produce_scripts(topic, cands, note=job["choice"].get("note", ""),
-                                               feedback=job["feedback"], previous=previous, log=log)
-        (d / f"script_v{version}.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
-
-        work = OUT / day / f"v{version}"
-        work.mkdir(parents=True, exist_ok=True)
-        date_h = local.strftime("%d.%m.%Y")
-        src_line = _domains([s["url"] for s in res["sources"]])
-        files, previews, voices, audio_files = [], [], {}, []
-        prev_audio = work / "prev_audio"
-        if job.get("reuse_script") and prod["versions"]:
-            try:  # Stimme der Vorversion wiederverwenden (gleicher Klang, schont das Gemini-Kontingent)
-                subprocess.run(["gh", "release", "download", f"video-{day}-v{version-1}", "-p", "voice_*", "-p",
-                                "timing_*", "-D", str(prev_audio), "--repo", os.environ.get("GITHUB_REPOSITORY", "")],
-                               check=True, capture_output=True)
-            except Exception as e:  # noqa: BLE001
-                log("Keine Stimme der Vorversion verfügbar:", getattr(e, "stderr", e))
-        for lang in ("de", "en"):
-            sc = res[lang]
-            meta = None
-            tj, tw = prev_audio / f"timing_{lang}.json", prev_audio / f"voice_{lang}.wav"
-            if tj.exists() and tw.exists():
-                meta = json.loads(tj.read_text())
-                meta["audio"] = str(tw)
-                if meta.get("heard"):  # mit aktuellem Abgleich neu berechnen
-                    toks, owner = [], []
-                    for i, s_ in enumerate(sc["scenes"]):
-                        for tok in s_["text"].split():
-                            toks.append(tok)
-                            owner.append(i)
-                    meta["words"] = tts.align(toks, meta["heard"], meta["duration"])
-                    for i, s_ in enumerate(meta["scenes"]):
-                        ws = [w for w, o in zip(meta["words"], owner) if o == i]
-                        if ws:
-                            s_["start"], s_["end"] = ws[0]["start"], ws[-1]["end"]
-                    for i in range(len(meta["scenes"]) - 1):
-                        meta["scenes"][i]["end"] = max(meta["scenes"][i]["end"], meta["scenes"][i + 1]["start"] - 0.05)
-                meta["scenes"] = [{**m, **{k: v for k, v in s_.items() if k not in ("start", "end")}}
-                                  for m, s_ in zip(meta["scenes"], sc["scenes"])]
-                log(f"Stimme {lang}: aus Vorversion übernommen")
-            else:
-                log(f"Stimme {lang} …")
-                meta = tts.synthesize(sc["scenes"], lang, work / f"tts_{lang}")
-            voices[lang] = f'{meta.get("engine")} / {meta.get("voice")}' + (
-                f' (Abgleich {meta["align_ratio"]:.0%})' if meta.get("align_ratio") is not None else "")
-            if meta.get("fallback_reason"):
-                voices[lang] += f' [Ersatz, weil: {meta["fallback_reason"][:120]}]'
-            log("Stimme:", voices[lang])
-            log(f"Rendern {lang} ({meta['duration']:.1f} s) …")
-            full = render.render(meta, sc, lang, date_h, src_line, work / f"KEV_{day}_v{version}_{lang}.mp4")
-            files.append(full)
-            keep_w, keep_t = work / f"voice_{lang}.wav", work / f"timing_{lang}.json"
-            if Path(meta["audio"]).resolve() != keep_w.resolve():
-                import shutil
-                shutil.copy(meta["audio"], keep_w)
-            keep_t.write_text(json.dumps({**meta, "audio": keep_w.name}, ensure_ascii=False))
-            audio_files += [keep_w, keep_t]
-            previews.append(render.preview(full, work / f"Vorschau_{lang}_v{version}.mp4"))
-        (work / "script.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
-
-        rel_url = ""
+    rc = 0
+    for job in jobs:  # Bug des Tages zuerst, dann Erklärvideo
         try:
-            rel_url = release(f"video-{day}-v{version}", f"KEV {date_h} v{version}: {res['de'].get('title','')}",
-                              files + [work / "script.json"] + audio_files, res["de"].get("description", ""))
+            status["jobs"].append(run_job(job, day, local))
         except Exception as e:  # noqa: BLE001
-            log("Release fehlgeschlagen:", e)
-
-        token = f"[KEV-VIDEO-{day}]"
-        res["voices"] = voices
-        body, text = render_mail(date_h, token, version, topic, res, rel_url, job["feedback"])
-        mailer.send_html(f"{token} v{version} zur Freigabe: {res['de'].get('title','')}", body, text,
-                         attachments=[(str(p), "video/mp4") for p in previews])
-        prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(),
-                                 "feedback": job["feedback"], "release": rel_url,
-                                 "title_de": res["de"].get("title"), "title_en": res["en"].get("title")})
-        prod["status"] = "awaiting_approval"
-        (d / "production.json").write_text(json.dumps(prod, ensure_ascii=False, indent=2))
-        (d / "feedback_pending.json").unlink(missing_ok=True)
-        (d / "produce_failed.json").unlink(missing_ok=True)
-        status.update(ok=True, version=version, title=res["de"].get("title"), release=rel_url,
-                      factcheck_ok=res["factcheck"].get("all_ok"), voices=voices, score=(res["reviews"] or [{}])[-1].get("score"))
-        return 0
-    except Exception as e:  # noqa: BLE001
-        status["error"] = llm.redact(f"{type(e).__name__}: {e}")
-        status["trace"] = llm.redact(traceback.format_exc()[-2500:])
-        print(status["trace"], file=sys.stderr)
-        fail_f = d / "produce_failed.json"
-        cnt = (json.loads(fail_f.read_text()).get("count", 0) if fail_f.exists() else 0) + 1
-        fail_f.write_text(json.dumps({"count": cnt, "error": status["error"]}, ensure_ascii=False))
-        try:
-            mailer.send_html(f"[KEV-FEHLER-{day}] Video-Produktion fehlgeschlagen",
-                             f"<pre>{html.escape(status['error'])}</pre>", status["error"])
-        except Exception:  # noqa: BLE001
-            pass
-        return 1
-    finally:
-        status["finished"] = datetime.now(timezone.utc).isoformat()
-        (STATE / "status").mkdir(parents=True, exist_ok=True)
-        (STATE / "status" / "produce.json").write_text(json.dumps(status, ensure_ascii=False, indent=2))
+            rc = 1
+            err = llm.redact(f"{type(e).__name__}: {e}")
+            trace = llm.redact(traceback.format_exc()[-2500:])
+            print(trace, file=sys.stderr)
+            status["jobs"].append({"kind": job["kind"], "ok": False, "error": err, "trace": trace})
+            fail_f = jfiles(d, job["kind"])["fail"]
+            cnt = (json.loads(fail_f.read_text()).get("count", 0) if fail_f.exists() else 0) + 1
+            fail_f.write_text(json.dumps({"count": cnt, "error": err}, ensure_ascii=False))
+            try:
+                mailer.send_html(f"[KEV-FEHLER-{day}] Produktion ({job['kind']}) fehlgeschlagen",
+                                 f"<pre>{html.escape(err)}</pre>", err)
+            except Exception:  # noqa: BLE001
+                pass
+    status["ok"] = rc == 0
+    status["finished"] = datetime.now(timezone.utc).isoformat()
+    # Kurzfassung des letzten Jobs oben (Kompatibilität)
+    last = status["jobs"][-1] if status["jobs"] else {}
+    for k in ("version", "title", "release", "factcheck_ok", "voices", "score", "error"):
+        if k in last:
+            status[k] = last[k]
+    (STATE / "status").mkdir(parents=True, exist_ok=True)
+    (STATE / "status" / "produce.json").write_text(json.dumps(status, ensure_ascii=False, indent=2))
+    return rc
 
 
 if __name__ == "__main__":

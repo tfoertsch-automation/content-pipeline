@@ -23,6 +23,15 @@ def _creds() -> tuple[str, str]:
 
 def send_html(subject: str, html: str, text: str, to: str | None = None,
               attachments: list[tuple[str, str]] | None = None) -> str:
+    if os.environ.get("MAIL_DRY_RUN") == "1":  # Testlauf: nichts senden, nur ablegen
+        import pathlib
+        import re as _re
+        outbox = pathlib.Path(__file__).resolve().parent.parent / "state" / "outbox"
+        outbox.mkdir(parents=True, exist_ok=True)
+        name = _re.sub(r"[^A-Za-z0-9_-]+", "_", subject)[:80] + ".html"
+        (outbox / name).write_text(html)
+        print("MAIL_DRY_RUN: nicht gesendet:", subject)
+        return "dry-run"
     user, pw = _creds()
     msg = EmailMessage()
     msg["From"] = f"KEV Pipeline <{user}>"

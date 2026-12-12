@@ -15,6 +15,7 @@ from . import llm
 
 UA = {"User-Agent": "Mozilla/5.0 (kev-content-pipeline)"}
 DISPLAYS = ["kev", "cve", "alert", "ampel", "shield", "question"]
+VISUALS = ("mascot", "terminal", "versions", "mitigations", "flow", "compare", "list")
 EXPRESSIONS = ["neutral", "alarm", "relief", "skeptic"]
 
 
@@ -167,6 +168,127 @@ SCHEMA = """{
 }"""
 
 
+STYLE_EXPLAIN = """FORMAT: "KEV erklärt" – KEV, ein Roboter-Käfer, erklärt ein Security-Konzept verständlich und korrekt.
+ZIELGRUPPE: IT-Admins, Security-Einsteiger, technisch interessierte Entscheider.
+TON: ruhig, sachlich, klar, mit einem Beispiel aus der Praxis; trockener Humor erlaubt (max. 1 Gag).
+Ich-Form von KEV ist erlaubt, aber sparsam. Keine Umgangssprache, keine Panikmache.
+LÄNGE: 75–95 Sekunden ≈ 170–215 gesprochene Wörter, 8–11 Szenen.
+AUFBAU: 1) Hook: Frage oder überraschende These (max. 12 Wörter) 2) Warum das wichtig ist
+3) Das Konzept Schritt für Schritt (flow) 4) Gegenüberstellung/Unterscheidung (compare) oder Merkliste (list)
+5) Praxisbeispiel 6) Was du daraus mitnimmst (list) 7) Schluss: "Wieder was gelernt. – KEV".
+VISUALS (Feld "visual"):
+- "flow": 3–5 Schritte in "steps" (je max. 24 Zeichen) – wird Schritt für Schritt eingeblendet, während du sie nennst.
+  Nenne jeden Schritt im Text mit genau dem Schlüsselwort, das im Schritt steht.
+- "compare": 2–3 Spalten in "columns" (title max. 12 Zeichen, subtitle max. 20, 1–2 points à max. 18 Zeichen);
+  nenne die Spaltentitel im Text in dieser Reihenfolge.
+- "list": "list_title" + 2–4 "items" (je max. 30 Zeichen); im Text in gleicher Reihenfolge nennen.
+- "terminal": nur falls ein Angriff gezeigt wird – symbolisch, 3–5 "lines", nur Platzhalter-Hosts (*.example.com),
+  keine funktionsfähigen Exploits.
+- "mascot": alle anderen Szenen.
+Mindestens eine flow-Szene und eine compare- oder list-Szene. Nie zwei Panel-Szenen direkt hintereinander mit gleichem Typ.
+ZAHLEN als Ziffern ("7.6.8", "CVSS 9,8"). Nur Fakten aus den QUELLEN; allgemein anerkanntes Grundlagenwissen ist ok,
+aber keine erfundenen Zahlen, Studien oder Zitate."""
+
+SCHEMA_EXPLAIN = """{
+ "title": "YouTube-Titel max. 70 Zeichen",
+ "scenes": [
+   {"text": "gesprochener Text (1–2 kurze Sätze)", "keyword": "Einblendung oben, max. 22 Zeichen",
+    "visual": "mascot|flow|compare|list|terminal",
+    "steps": ["nur bei flow"], "columns": [{"title": "", "subtitle": "", "points": [""]}],
+    "list_title": "nur bei list", "items": ["nur bei list"], "lines": ["nur bei terminal"],
+    "display": "kev|cve|alert|ampel|shield|question", "expression": "neutral|alarm|relief|skeptic", "src": [1]}
+ ],
+ "cve": "", "cvss": "", "ampel": "gruen",
+ "description": "YouTube-Beschreibung, 2–3 Sätze + 'Quellen:'",
+ "hashtags": ["#cybersecurity", "..."]
+}"""
+
+
+def gather_explain_sources(topic: dict, candidates: list[dict]) -> list[dict]:
+    urls = list(dict.fromkeys(topic.get("sources", [])))
+    for c in candidates:
+        if set(topic.get("cves", [])) & ({c["id"]} | set(c.get("epss") or {})):
+            urls += [n["url"] for n in c.get("news", [])][:2]
+    out = []
+    for i, u in enumerate([u for u in dict.fromkeys(urls) if u][:6], 1):
+        out.append({"n": i, "url": u, "snippet": "", "text": fetch_article(u, limit=6000)})
+    for cve in topic.get("cves", [])[:1]:
+        txt = cve_versions(cve)
+        if txt:
+            out.append({"n": len(out) + 1, "url": f"https://www.cve.org/CVERecord?id={cve}",
+                        "snippet": "Offizieller CVE-Eintrag", "text": txt})
+    return out
+
+
+def write_explainer(topic: dict, sources: list[dict]) -> dict:
+    prompt = f"""{STYLE_EXPLAIN}
+
+Schreibe das deutsche Skript für dieses Erklärvideo.
+THEMA: {topic.get('title_de')}
+BLICKWINKEL: {topic.get('angle', '')}
+
+QUELLEN:
+{_src_block(sources)}
+
+Antworte als JSON nach diesem Schema:
+{SCHEMA_EXPLAIN}"""
+    data, _ = llm.generate_json(prompt)
+    out = _clean(data)
+    out["format"] = "explain"
+    return out
+
+
+def revise_explainer(previous: dict, feedback: str, sources: list[dict]) -> dict:
+    prompt = f"""{STYLE_EXPLAIN}
+
+Hier ist das bisherige Skript. Der Redakteur wünscht NUR folgende Änderungen:
+FEEDBACK: {feedback}
+Ändere AUSSCHLIESSLICH, was das Feedback verlangt; alles andere bleibt wortgleich.
+BISHERIGES SKRIPT: {json.dumps(previous, ensure_ascii=False)}
+QUELLEN:
+{_src_block(sources)}
+Antworte mit dem vollständigen Skript als JSON nach diesem Schema:
+{SCHEMA_EXPLAIN}"""
+    data, _ = llm.generate_json(prompt)
+    out = _clean(data)
+    out["format"] = "explain"
+    return out
+
+
+def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", previous: dict | None = None,
+                      log=print) -> dict:
+    sources = gather_explain_sources(topic, candidates)
+    ok = sum(1 for s in sources if not s["text"].startswith("[nicht"))
+    log(f"Erklär-Quellen: {len(sources)} ({ok} im Volltext)")
+    reviews = []
+    minimal = bool(feedback and previous)
+    script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources)
+    for _ in range(0 if minimal else 2):
+        rev = critique(script, explain=True)
+        reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
+        log(f"Kritik: {rev.get('score')}/10, Hook {rev.get('hook_score')}/10")
+        if rev.get("rewrite_needed") and isinstance(rev.get("improved"), dict) and rev["improved"].get("scenes"):
+            script = _clean(rev["improved"])
+            script["format"] = "explain"
+        else:
+            break
+    if minimal:
+        rev = critique(script, explain=True)
+        reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
+    fc = fact_check(script, sources)
+    if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
+        script = _clean(fc["corrected"])
+        script["format"] = "explain"
+        fc2 = fact_check(script, sources)
+        fc = {"claims": fc2.get("claims", []), "all_ok": fc2.get("all_ok"),
+              "first_pass": fc.get("claims", []), "corrected": True}
+    log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
+    en = translate(script, explain=True)
+    return {"de": script, "en": en, "reviews": reviews, "factcheck": fc,
+            "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
+                        for s in sources]}
+
+
 def write_script(topic: dict, sources: list[dict], note: str = "", feedback: str = "",
                  previous: dict | None = None) -> dict:
     extra = ""
@@ -215,12 +337,16 @@ Antworte mit dem vollständigen Skript als JSON im selben Schema:
     return _clean(data)
 
 
-def critique(script: dict) -> dict:
+def critique(script: dict, explain: bool = False) -> dict:
+    rules = ("Länge 75–95 s ≈ 170–215 Wörter; Pflicht: mind. eine flow-Szene und eine compare- oder list-Szene; "
+             "verständlich für Admins ohne Spezialwissen; ein roter Faden; Hook als Frage oder überraschende These"
+             if explain else
+             "Länge max. 58 s ≈ 95–112 Wörter; Pflicht-Szenen terminal/versions/mitigations vorhanden; "
+             "Hook: Produkt + konkrete Folge, keine Floskel")
     prompt = f"""Du bist ein strenger Short-Form-Editor für Tech-Content (YouTube Shorts, Reels).
-Bewerte das Skript: Hook-Stärke (stoppt es den Daumen in 1,5 s? Produkt + konkrete Folge, keine Floskel?),
-Klarheit, Tempo, Länge (max. 58 s ≈ 95–112 Wörter; länger = rewrite_needed), Pflicht-Szenen terminal/versions/mitigations vorhanden,
-Nutzen für Admins, Ende. Gib konkrete Änderungen – aber KEINE neuen Fakten.
-{STYLE}
+Bewerte das Skript: Hook-Stärke (stoppt es den Daumen in 1,5 s?), Klarheit, Tempo, {rules}.
+Länger als vorgegeben = rewrite_needed. Nutzen für Admins, Ende. Gib konkrete Änderungen – aber KEINE neuen Fakten.
+{STYLE_EXPLAIN if explain else STYLE}
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 Setze rewrite_needed = true, sobald hook_score < 8 oder eine Pflicht-Szene fehlt.
 Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "issues": ["..."], "rewrite_needed": true|false,
@@ -230,29 +356,38 @@ Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "issues": ["..."], "rewr
 
 
 def fact_check(script: dict, sources: list[dict]) -> dict:
+    explain = script.get("format") == "explain"
+    extra = ('\nZusätzlicher Status "grundwissen": allgemein anerkannte Lehrbuch-Definitionen und Abläufe, die korrekt sind, '
+             'auch wenn sie nicht wörtlich in den Quellen stehen – gilt als ok. Konkrete Zahlen, Ereignisse, Studien und '
+             'Behauptungen über aktuelle Vorfälle brauchen immer eine Quelle.') if explain else ""
     prompt = f"""Du bist Faktenprüfer. Zerlege das Skript in überprüfbare Einzelaussagen (Zahlen, Namen, Versionen,
 Betroffene, Ausnutzung, Empfehlungen) und prüfe jede NUR gegen die QUELLEN.
-Status: "belegt" (Quelle sagt es), "teilweise" (ungenau/übertrieben), "unbelegt" (nicht in Quellen), "falsch" (widerspricht).
+Status: "belegt" (Quelle sagt es), "teilweise" (ungenau/übertrieben), "unbelegt" (nicht in Quellen), "falsch" (widerspricht).{extra}
 Wenn etwas nicht "belegt" ist, liefere ein korrigiertes Skript, das nur noch Belegtes enthält (gleiches Schema).
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 QUELLEN:
 {_src_block(sources)}
-Antworte als JSON: {{"claims": [{{"claim": "...", "status": "belegt|teilweise|unbelegt|falsch", "source": "Q1", "note": "..."}}],
+Antworte als JSON: {{"claims": [{{"claim": "...", "status": "belegt|teilweise|unbelegt|falsch|grundwissen", "source": "Q1", "note": "..."}}],
 "all_ok": true|false, "corrected": <Skript oder null>}}"""
     data, _ = llm.generate_json(prompt)
     return data
 
 
-def translate(script: dict) -> dict:
+def translate(script: dict, explain: bool = False) -> dict:
+    ending = '"Now you know. – KEV"' if explain else '"Patch it. – KEV"'
     prompt = f"""Übertrage dieses Skript für den englischsprachigen KEV-Kanal. Nicht wörtlich, sondern natürlich und knackig
-für ein internationales IT-Publikum, gleiche Szenenanzahl, gleiche Fakten, gleiche display/expression/src-Werte.
+für ein internationales IT-Publikum, gleiche Szenenanzahl, gleiche Fakten, gleiche display/expression/src/visual-Werte.
 Versionsnummern und Zahlen als Ziffern ("7.6.8", "CVSS 9.6"), nie als Wörter.
-"affected", "fixed" und "mitigations" auf Englisch, "lines" (Konsole) bleiben englisch/technisch.
-Schluss: "Patch it. – KEV". Titel, Beschreibung und Hashtags auf Englisch.
+ALLE Textfelder auf Englisch: keyword, affected, fixed, mitigations, steps, columns (title/subtitle/points), list_title,
+items. "lines" (Konsole) bleiben englisch/technisch. Fachbegriffe wie CVSS, EPSS, KEV bleiben.
+Schluss: {ending}. Titel, Beschreibung und Hashtags auf Englisch.
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 Antworte als JSON im selben Schema."""
     data, _ = llm.generate_json(prompt)
-    return _clean(data)
+    out = _clean(data)
+    if explain:
+        out["format"] = "explain"
+    return out
 
 
 def _clean(s: dict) -> dict:
@@ -267,8 +402,14 @@ def _clean(s: dict) -> dict:
             "display": sc.get("display") if sc.get("display") in DISPLAYS else "kev",
             "expression": sc.get("expression") if sc.get("expression") in EXPRESSIONS else "neutral",
             "src": sc.get("src") or [],
-            "visual": sc.get("visual") if sc.get("visual") in ("mascot", "terminal", "versions", "mitigations") else "mascot",
+            "visual": sc.get("visual") if sc.get("visual") in VISUALS else "mascot",
             "lines": [str(x)[:40] for x in (sc.get("lines") or [])][:5],
+            "steps": [str(x)[:28] for x in (sc.get("steps") or [])][:5],
+            "columns": [{"title": str(c.get("title", ""))[:14], "subtitle": str(c.get("subtitle", ""))[:22],
+                         "points": [str(p)[:20] for p in (c.get("points") or [])][:2]}
+                        for c in (sc.get("columns") or []) if isinstance(c, dict)][:3],
+            "list_title": str(sc.get("list_title") or "")[:24],
+            "items": [str(x)[:32] for x in (sc.get("items") or [])][:4],
         })
     s["scenes"] = scenes
     s["affected"] = [str(x)[:34] for x in (s.get("affected") or [])][:4]

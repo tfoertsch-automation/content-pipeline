@@ -2,8 +2,7 @@ name: Security Briefing (5 Uhr)
 
 on:
   schedule:
-    # 03:00 und 04:00 UTC = 5 Uhr Berlin in Sommer- bzw. Winterzeit; das Skript prüft die Uhrzeit selbst
-    - cron: "0 3 * * *"
+    # 04:00 UTC = 5 Uhr Berlin (Winterzeit) bzw. 6 Uhr (Sommerzeit) – nur ein Lauf pro Tag spart Minuten
     - cron: "0 4 * * *"
   workflow_dispatch:
   push:

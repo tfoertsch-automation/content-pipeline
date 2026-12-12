@@ -1,0 +1,131 @@
+{
+ "token": "[KEV-2026-12-12]",
+ "model": "gemini-flash-latest",
+ "topics": [
+  {
+   "rank": 1,
+   "kind": "cve",
+   "ot": false,
+   "title_de": "Microsoft IIS: Aktiv ausgenutzte RCE-Schwachstelle",
+   "title_en": "Microsoft IIS: Actively Exploited RCE Vulnerability",
+   "hook_de": "Notfall-Patch: Microsoft schließt aktiv ausgenutzte RCE-Schwachstelle im IIS.",
+   "hook_en": "Emergency: Microsoft patches actively exploited IIS remote code execution vulnerability.",
+   "summary_de": "Microsoft warnt vor einer kritischen Schwachstelle im Internet Information Services (IIS), die bereits aktiv im Netz ausgenutzt wird. Ein nicht authentifizierter Angreifer kann aus der Ferne beliebigen Code ausführen, wenn ASP.NET-Formularauthentifizierung genutzt wird. Die CISA hat die Lücke umgehend in den KEV-Katalog aufgenommen.",
+   "action_de": "Installieren Sie das außerplanmäßige Sicherheitsupdate für Windows und IIS unverzüglich.",
+   "why": "Aktiv ausgenutzte Remote-Code-Execution auf weit verbreiteten Webservern erfordert sofortiges Handeln.",
+   "ampel": "rot",
+   "display": "kev",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "sources": [
+    "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   ],
+   "confidence": "hoch"
+  },
+  {
+   "rank": 2,
+   "kind": "cve",
+   "ot": false,
+   "title_de": "Fortinet: FortiManager und FortiAnalyzer unter Beschuss",
+   "title_en": "Fortinet: FortiManager and FortiAnalyzer Under Active Attack",
+   "hook_de": "Kritisch: Angreifer übernehmen FortiManager und FortiAnalyzer ohne Authentifizierung.",
+   "hook_en": "Critical: Attackers hijack FortiManager and FortiAnalyzer without authentication.",
+   "summary_de": "Fortinet FortiManager und FortiAnalyzer weisen eine kritische Schwachstelle in der Authentifizierung der Verwaltungsoberfläche auf. Nicht authentifizierte Angreifer können administrative Befehle über manipulierte Webanfragen absetzen. Der Hersteller und CISA bestätigen die aktive Ausnutzung in freier Wildbahn.",
+   "action_de": "Aktualisieren Sie FortiManager- und FortiAnalyzer-Instanzen umgehend gemäß den Herstellerangaben.",
+   "why": "Kritische Schwachstelle mit CVSS 9.8 in zentralen Management-Tools für Sicherheitsinfrastruktur.",
+   "ampel": "rot",
+   "display": "kev",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "sources": [
+    "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+   ],
+   "confidence": "hoch"
+  },
+  {
+   "rank": 3,
+   "kind": "cve",
+   "ot": false,
+   "title_de": "Vite: Kritische Code-Injection liefert Havoc-C2-Malware aus",
+   "title_en": "Vite: Critical Code Injection Exploited to Deploy Havoc C2",
+   "hook_de": "Havoc-Malware: Hacker missbrauchen kritische Vite-Schwachstelle für C2-Payloads.",
+   "hook_en": "Havoc malware: Hackers exploit critical Vite vulnerability for C2 deployment.",
+   "summary_de": "Angreifer nutzen eine kritische Schwachstelle im Entwicklungsserver Vite aktiv aus, um Schadcode einzuschleusen. Über manipulierte Modul-Identifikatoren platzieren Bedrohungsakteure einen Shellcode-Loader, um das Havoc-C2-Framework auf Systemen zu installieren. CISA hat die Lücke wegen akuter Ausnutzung in den KEV-Katalog aufgenommen.",
+   "action_de": "Rollen Sie die Hersteller-Patches für betroffene Vite-Installationen unverzüglich aus.",
+   "why": "Aktive Ausnutzung eines weit verbreiteten Frontend-Tools zur Auslieferung von Command-and-Control-Malware.",
+   "ampel": "rot",
+   "display": "kev",
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "sources": [
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+   ],
+   "confidence": "hoch"
+  },
+  {
+   "rank": 4,
+   "kind": "cve",
+   "ot": false,
+   "title_de": "Palo Alto PAN-OS: Aktive Angriffe auf SAML-Signaturprüfung",
+   "title_en": "Palo Alto PAN-OS: Active Attacks Targeting SAML Signature Verification",
+   "hook_de": "Firewall-Alarm: Palo Alto warnt vor aktiven Angriffen auf SAML-Authentifizierung.",
+   "hook_en": "Firewall alert: Palo Alto warns of active attacks on SAML authentication.",
+   "summary_de": "Palo Alto Networks und CISA melden eine aktiv ausgenutzte Schwachstelle in der SAML-Signaturprüfung von PAN-OS. Nicht authentifizierte Angreifer können Firewalls lahmlegen oder das Gerät dazu bringen, unerlaubte Anfragen an interne Dienste zu stellen. Die Lücke betrifft Firewalls und wird mit CVSS 8.3 bewertet.",
+   "action_de": "Wenden Sie die PAN-OS-Sicherheitsupdates und Hersteller-Mitigationen unverzüglich an.",
+   "why": "Aktiv angegriffene Netzwerkgateways bedrohen die Integrität der gesamten Unternehmens- und Netzwerkgrenzen.",
+   "ampel": "rot",
+   "display": "kev",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "sources": [
+    "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+   ],
+   "confidence": "hoch"
+  }
+ ],
+ "explainers": [
+  {
+   "id": "cvss-epss-kev",
+   "title_de": "CVSS, EPSS und KEV: Wie gefährlich ist eine Lücke wirklich?",
+   "title_en": "CVSS, EPSS and KEV: how dangerous is a vulnerability really?",
+   "angle": "Warum eine 9.8 nicht automatisch 'sofort' heißt und eine 7.5 manchmal schon: Schweregrad (CVSS) vs. Ausnutzungs-Wahrscheinlichkeit (EPSS) vs. belegte Ausnutzung (KEV). Praxisregel für die Patch-Reihenfolge.",
+   "sources": [
+    "https://www.first.org/cvss/v4.0/user-guide",
+    "https://www.first.org/cvss/specification-document",
+    "https://www.first.org/epss/",
+    "https://www.first.org/epss/model",
+    "https://www.cisa.gov/known-exploited-vulnerabilities",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "letter": "A"
+  },
+  {
+   "id": "auth-bypass",
+   "title_de": "Authentication Bypass erklärt: Rein ohne Passwort",
+   "title_en": "Authentication bypass explained: getting in without a password",
+   "angle": "Was ein Authentication Bypass ist (CWE-287), typische Ursachen (fehlende Prüfung, alternative Pfade, Logikfehler), warum Admin-Oberflächen im Internet so gefährlich sind; Beispiel: aktuelle Fortinet-Lücke.",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "sources": [
+    "https://cwe.mitre.org/data/definitions/287.html",
+    "https://cwe.mitre.org/data/definitions/288.html",
+    "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/",
+    "https://cveawg.mitre.org/api/cve/CVE-2026-147577"
+   ],
+   "letter": "B"
+  }
+ ]
+}

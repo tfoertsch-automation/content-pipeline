@@ -216,7 +216,7 @@ def _first_script_time(tokens: list[str], heard: list[dict], lang: str = "de") -
     return heard[k]["start"]
 
 
-def _synth_gemini(scenes: list[dict], lang: str, workdir: Path) -> dict:
+def _synth_gemini(scenes: list[dict], lang: str, workdir: Path, max_speech: float = 56.0) -> dict:
     text = " ".join(sc["text"] for sc in scenes)  # ein Fließtext -> kürzere Pausen zwischen Szenen
     tokens, owner = [], []
     for i, sc in enumerate(scenes):
@@ -238,8 +238,8 @@ def _synth_gemini(scenes: list[dict], lang: str, workdir: Path) -> dict:
     final = workdir / f"voice_{lang}.wav"
     _run("-i", padded, "-af", f"{PAUSE_FX},{VOICE_FX}", "-ar", 48000, final)
     total = trim_tail(final)
-    if total > MAX_SPEECH:  # sanft beschleunigen (tonhöhenneutral), max. 12 %
-        tempo = min(1.12, total / MAX_SPEECH)
+    if total > max_speech:  # sanft beschleunigen (tonhöhenneutral), max. 12 %
+        tempo = min(1.12, total / max_speech)
         fast = workdir / "voice_fast.wav"
         _run("-i", final, "-af", f"atempo={tempo:.3f}", fast)
         fast.replace(final)
@@ -318,12 +318,12 @@ def _synth_edge(scenes: list[dict], lang: str, workdir: Path) -> dict:
             "engine": "edge-tts", "voice": used}
 
 
-def synthesize(scenes: list[dict], lang: str, workdir: Path) -> dict:
+def synthesize(scenes: list[dict], lang: str, workdir: Path, max_speech: float = MAX_SPEECH) -> dict:
     workdir.mkdir(parents=True, exist_ok=True)
     meta, reason = None, ""
     if os.environ.get("TTS_ENGINE", "gemini") == "gemini":
         try:
-            meta = _synth_gemini(scenes, lang, workdir)
+            meta = _synth_gemini(scenes, lang, workdir, max_speech)
             if meta.get("align_ratio", 0) < 0.5:
                 print(f"Abgleich unsicher ({meta['align_ratio']}) – Untertitel-Zeiten teils geschätzt")
         except Exception as e:  # noqa: BLE001

@@ -1,0 +1,46 @@
+name: Testlauf Erklärvideo (ohne Mail)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/test-produce-now"]
+
+permissions:
+  contents: write
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Schriften und Werkzeuge
+        run: |
+          mkdir -p ~/.local/share/fonts && cp assets/fonts/*.otf ~/.local/share/fonts/ && fc-cache -f >/dev/null
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - run: pip install -r requirements.txt
+      - name: Whisper-Modell zwischenspeichern
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-base-v1
+      - name: Skript, Faktencheck, Stimme, Video, Freigabe-Mail
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMX_USER: ${{ secrets.GMX_USER }}
+          GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
+          GH_TOKEN: ${{ github.token }}
+          DAY: test-erkl
+          ONLY_KIND: explain
+          MAIL_DRY_RUN: "1"
+        run: python -m pipeline.produce
+      - name: Status speichern
+        if: always()
+        run: bash scripts/commit-state.sh "Testlauf ${{ github.run_id }}"

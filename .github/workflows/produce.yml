@@ -24,8 +24,8 @@ jobs:
           cache: pip
       - name: Schriften und Werkzeuge
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-inter fonts-dejavu-core ffmpeg >/dev/null
+          mkdir -p ~/.local/share/fonts && cp assets/fonts/*.otf ~/.local/share/fonts/ && fc-cache -f >/dev/null
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
       - run: pip install -r requirements.txt
       - name: Whisper-Modell zwischenspeichern
         uses: actions/cache@v4

@@ -26,6 +26,9 @@ PANEL_TITLES = {"de": {"terminal": "kev@sandbox:~ (symbolisch)", "versions": "BE
                        "mitigations": "MITIGATION"}}
 MONO = "DejaVu Sans Mono, monospace"
 AMPEL_COL = {"rot": R, "gelb": A, "gruen": G}
+CY = "#4fc3f7"  # Akzentfarbe "KEV erklärt"
+EXPLAIN_LABELS = {"de": ("ERKLÄRT", "Folge KEV – jeden Tag ein Security-Thema", "Quellen", "Wieder was gelernt."),
+                  "en": ("EXPLAINS", "Follow KEV – one security topic a day", "Sources", "Now you know.")}
 
 
 def _rms_track(wav_path: str, n_frames: int) -> np.ndarray:
@@ -81,28 +84,29 @@ def _chunks(words: list[dict], max_words: int = 3, max_chars: int = 20) -> list[
     return out
 
 
-def _background(t: float, ampel: str) -> str:
+def _background(t: float, ampel: str, accent: str | None = None) -> str:
     off = (t * 40) % 80
     lines = "".join(f'<line x1="0" y1="{y + off:.1f}" x2="{W}" y2="{y + off:.1f}"/>' for y in range(-80, H, 80))
     vlines = "".join(f'<line x1="{x}" y1="0" x2="{x}" y2="{H}"/>' for x in range(0, W + 1, 80))
-    col = AMPEL_COL.get(ampel, A)
+    col = accent or AMPEL_COL.get(ampel, A)
     return f'''<rect width="{W}" height="{H}" fill="url(#bg)"/>
 <g stroke="#1d3550" stroke-width="1.5" opacity="0.55">{lines}{vlines}</g>
 <ellipse cx="540" cy="1000" rx="520" ry="560" fill="url(#halo)"/>
 <rect x="0" y="0" width="{W}" height="8" fill="{col}"/>'''
 
 
-def _topbar(label: str, date: str, ampel: str) -> str:
-    col = AMPEL_COL.get(ampel, A)
+def _topbar(label: str, date: str, ampel: str, accent: str | None = None) -> str:
+    col = accent or AMPEL_COL.get(ampel, A)
+    lab_col = accent or "#9fb3c8"
     return f'''<g font-family="{FONT}">
 <text x="70" y="150" font-size="40" font-weight="800" fill="{G}" letter-spacing="3">KEV</text>
-<text x="170" y="150" font-size="34" font-weight="700" fill="#9fb3c8" letter-spacing="2">· {escape(label)}</text>
+<text x="170" y="150" font-size="34" font-weight="700" fill="{lab_col}" letter-spacing="2">· {escape(label)}</text>
 <circle cx="{W-70-_text_w(date, 34)-34:.0f}" cy="138" r="13" fill="{col}"/>
 <text x="{W-70}" y="150" text-anchor="end" font-size="34" font-weight="700" fill="#9fb3c8">{escape(date)}</text>
 </g>'''
 
 
-def _keyword(text: str, age: float, alarm: bool) -> str:
+def _keyword(text: str, age: float, alarm: bool, accent: str = G) -> str:
     if not text:
         return ""
     k = min(1.0, age / 0.22)
@@ -112,14 +116,14 @@ def _keyword(text: str, age: float, alarm: bool) -> str:
         size -= 4
     bw = _text_w(text, size) + 90
     bh = size + 70
-    border = R if alarm else G
+    border = R if alarm else accent
     return f'''<g opacity="{k:.2f}" transform="translate(540,410) scale({scale:.3f})">
 <rect x="{-bw/2:.0f}" y="{-bh/2:.0f}" width="{bw:.0f}" height="{bh:.0f}" rx="26" fill="#0a1522" stroke="{border}" stroke-width="6"/>
 <text x="0" y="{size*0.36:.0f}" text-anchor="middle" font-family="{FONT}" font-weight="800" font-size="{size}" fill="#ffffff">{escape(text)}</text>
 </g>'''
 
 
-def _subtitle(chunk: list[dict], t: float) -> str:
+def _subtitle(chunk: list[dict], t: float, accent: str = G) -> str:
     if not chunk:
         return ""
     size = 72
@@ -135,7 +139,7 @@ def _subtitle(chunk: list[dict], t: float) -> str:
     for w, wd in zip(chunk, widths):
         active = w["start"] <= t < w["end"] + 0.08
         spans.append(f'<text x="{x:.1f}" y="1455" font-family="{FONT}" font-weight="800" font-size="{size}" '
-                     f'fill="{G if active else "#ffffff"}">{escape(w["text"])}</text>')
+                     f'fill="{accent if active else "#ffffff"}">{escape(w["text"])}</text>')
         x += wd + space
     bw = total + 70
     return (f'<rect x="{540-bw/2:.0f}" y="{1455-size:.0f}" width="{bw:.0f}" height="{size+44:.0f}" rx="22" '
@@ -190,6 +194,120 @@ def reveal_times(sc: dict, words: list[dict], items: list[str], sequential: bool
         if v is None:
             out[i] = sc["start"] + dur * (i + 0.5) / (n + 0.5)
     return [max(0.0, v - sc["start"] - 0.1) for v in out]
+
+
+def reveal_keys(sc: dict, words: list[dict], keylists: list[list[str]], ordered: bool) -> list[float]:
+    """Wie reveal_times, aber mit eigenen Schlüsselwörtern (auch kurze wie 'CVSS'); ordered = aufsteigend erzwingen."""
+    ws = [w for w in words if sc["start"] - 0.05 <= w["start"] <= sc["end"] + 0.1]
+    out: list = []
+    for keys in keylists:
+        keys = [k for k in keys if k]
+        hit = next((w["start"] for w in ws if (nw := _nrm(w["text"])) and
+                    any(k == nw or (len(k) >= 4 and (k in nw or (nw in k and len(nw) >= 4))) for k in keys)), None)
+        out.append(hit)
+    dur = max(0.5, sc["end"] - sc["start"])
+    n = len(keylists)
+    for i, v in enumerate(out):
+        if v is None:
+            out[i] = sc["start"] + dur * (i + 0.5) / (n + 0.5)
+    rel = [max(0.0, v - sc["start"] - 0.1) for v in out]
+    if ordered:
+        for i in range(1, len(rel)):
+            rel[i] = max(rel[i], rel[i - 1] + 0.3)
+    return rel
+
+
+def _explain_panel(kind: str, sc: dict, lang: str, age: float, p: float, accent: str) -> str:
+    if p <= 0.01:
+        return ""
+    dy = (1 - p) * 40
+    rv = sc.get("_reveal") or []
+    k_of = lambda i: min(1.0, max(0.0, (age - (rv[i] if i < len(rv) else 0.3 + i * 0.6)) / 0.25))  # noqa: E731
+    out = [f'<g opacity="{p:.2f}" transform="translate(0,{dy:.1f})">']
+    if kind == "flow":
+        steps = sc.get("steps") or []
+        n = max(1, len(steps))
+        bh, gap, x0, bw = 88, 30, 70, 700
+        y = 650
+        shown = [k_of(i) for i in range(len(steps))]
+        active = max((i for i, k in enumerate(shown) if k > 0.5), default=-1)
+        for i, st in enumerate(steps):
+            k = shown[i]
+            if k <= 0:
+                break
+            fill = "#0f2f45" if i == active else "#0a1522"
+            size = 40
+            while _text_w(st, size) > bw - 150 and size > 26:
+                size -= 2
+            out.append(f'<g opacity="{k:.2f}">'
+                       f'<rect x="{x0}" y="{y}" width="{bw}" height="{bh}" rx="20" fill="{fill}" stroke="{accent}" '
+                       f'stroke-width="{5 if i == active else 3}"/>'
+                       f'<circle cx="{x0+52}" cy="{y+bh/2}" r="28" fill="{accent}"/>'
+                       f'<text x="{x0+52}" y="{y+bh/2+12}" text-anchor="middle" font-family="{FONT}" font-weight="800" '
+                       f'font-size="34" fill="#0a1522">{i+1}</text>'
+                       f'<text x="{x0+104}" y="{y+bh/2+14}" font-family="{FONT}" font-weight="700" font-size="{size}" '
+                       f'fill="#ffffff">{escape(st)}</text></g>')
+            if i < len(steps) - 1 and i + 1 < len(shown) and shown[i + 1] > 0:
+                ax = x0 + 52
+                out.append(f'<path d="M{ax} {y+bh+4} L{ax} {y+bh+gap-6} M{ax-10} {y+bh+gap-16} L{ax} {y+bh+gap-4} '
+                           f'L{ax+10} {y+bh+gap-16}" stroke="{accent}" stroke-width="5" fill="none" '
+                           f'stroke-linecap="round" opacity="{shown[i+1]:.2f}"/>')
+            y += bh + gap
+    elif kind == "compare":
+        cols = sc.get("columns") or []
+        n = max(1, len(cols))
+        gap, x0, wtot, y0, h = 20, 70, 940, 640, 400
+        cw = (wtot - gap * (n - 1)) / n
+        for i, c in enumerate(cols):
+            k = k_of(i)
+            if k <= 0:
+                continue
+            cx = x0 + i * (cw + gap)
+            tsize = 56
+            while _text_w(c.get("title", ""), tsize) > cw - 40 and tsize > 30:
+                tsize -= 2
+            out.append(f'<g opacity="{k:.2f}"><rect x="{cx:.0f}" y="{y0}" width="{cw:.0f}" height="{h}" rx="22" '
+                       f'fill="#0a1522" stroke="{accent}" stroke-width="4"/>'
+                       f'<text x="{cx+cw/2:.0f}" y="{y0+86}" text-anchor="middle" font-family="{FONT}" font-weight="800" '
+                       f'font-size="{tsize}" fill="{accent}">{escape(c.get("title", ""))}</text>')
+            sub = c.get("subtitle", "")
+            ssize = 30
+            while _text_w(sub, ssize) > cw - 30 and ssize > 20:
+                ssize -= 2
+            out.append(f'<text x="{cx+cw/2:.0f}" y="{y0+136}" text-anchor="middle" font-family="{FONT}" '
+                       f'font-weight="600" font-size="{ssize}" fill="#9fb3c8">{escape(sub)}</text>'
+                       f'<rect x="{cx+30:.0f}" y="{y0+160}" width="{cw-60:.0f}" height="3" fill="{accent}" opacity="0.4"/>')
+            py = y0 + 230
+            for pt in c.get("points", [])[:2]:
+                psize = 34
+                while _text_w(pt, psize) > cw - 40 and psize > 20:
+                    psize -= 2
+                out.append(f'<text x="{cx+cw/2:.0f}" y="{py}" text-anchor="middle" font-family="{FONT}" '
+                           f'font-weight="700" font-size="{psize}" fill="#ffffff">{escape(pt)}</text>')
+                py += 70
+            out.append("</g>")
+    elif kind == "list":
+        items = sc.get("items") or []
+        x0, y0, w = 70, 640, 940
+        h = 130 + 82 * max(1, len(items))
+        out.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="22" fill="#0a1522" stroke="{accent}" stroke-width="4"/>'
+                   f'<text x="{x0+40}" y="{y0+72}" font-family="{FONT}" font-weight="800" font-size="40" fill="{accent}" '
+                   f'letter-spacing="2">{escape((sc.get("list_title") or "").upper())}</text>'
+                   f'<rect x="{x0+40}" y="{y0+92}" width="{w-80}" height="3" fill="{accent}" opacity="0.5"/>')
+        y = y0 + 170
+        for i, it in enumerate(items):
+            k = k_of(i)
+            if k <= 0:
+                break
+            size = 44
+            while _text_w(it, size) > w - 170 and size > 28:
+                size -= 2
+            out.append(f'<g opacity="{k:.2f}"><text x="{x0+44}" y="{y}" font-family="{FONT}" font-weight="800" '
+                       f'font-size="44" fill="{accent}">{i+1}.</text><text x="{x0+110}" y="{y}" font-family="{FONT}" '
+                       f'font-weight="700" font-size="{size}" fill="#ffffff">{escape(it)}</text></g>')
+            y += 82
+    out.append("</g>")
+    return "".join(out)
 
 
 def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float, p: float) -> str:
@@ -271,7 +389,13 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
 
 
 def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, out_path: Path) -> Path:
-    label, outro, src_label = LABELS[lang]
+    explain = script.get("format") == "explain"
+    if explain:
+        label, outro, src_label, end_kw = EXPLAIN_LABELS[lang]
+        accent = CY
+    else:
+        label, outro, src_label = LABELS[lang]
+        end_kw, accent = "Patch it.", G
     tail = 1.6
     total = meta["duration"] + tail
     n = int(total * FPS)
@@ -282,7 +406,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
     cve, cvss = script.get("cve", "") or "", str(script.get("cvss", "") or "")
     defs = f'''<defs>{mascot.DEFS}
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1726"/><stop offset="1" stop-color="#132a42"/></linearGradient>
-<radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="{AMPEL_COL.get(ampel, G)}" stop-opacity="0.16"/><stop offset="1" stop-color="#0b1726" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="{CY if explain else AMPEL_COL.get(ampel, G)}" stop-opacity="0.16"/><stop offset="1" stop-color="#0b1726" stop-opacity="0"/></radialGradient>
 </defs>'''
     for s_ in scenes:
         if s_.get("visual") == "versions":
@@ -296,6 +420,14 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             order = sorted(range(len(its)), key=lambda i: rv[i])  # Liste in Sprechreihenfolge
             s_["_items"] = [its[i] for i in order]
             s_["_reveal"] = [rv[i] for i in order]
+        elif s_.get("visual") == "flow":
+            s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys(x) or [_nrm(x)] for x in s_.get("steps", [])], True)
+        elif s_.get("visual") == "compare":
+            s_["_reveal"] = reveal_keys(s_, meta["words"],
+                                        [[_nrm(c.get("title", ""))] + _keys(c.get("subtitle", ""))
+                                         for c in s_.get("columns", [])], True)
+        elif s_.get("visual") == "list":
+            s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys(x) or [_nrm(x)] for x in s_.get("items", [])], True)
     silent_video = out_path.with_suffix(".video.mp4")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
@@ -320,22 +452,25 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             age_s, rest = t - sc["start"], sc["end"] - t
             p = max(0.0, min(1.0, age_s / 0.35, (rest + 0.18) / 0.35))
             p = 1 - (1 - p) ** 3
-        mx, my, ms = 540 + 340 * p, 1000 + 185 * p, 1.72 - 0.87 * p
-        parts = [_background(t, ampel), _topbar(label, date, ampel)]
-        if vis != "mascot" and p > 0:
+        tx, ty, ts = (540, 1215, 0.75) if vis == "compare" else (880, 1185, 0.85)  # Zielposition klein
+        mx, my, ms = 540 + (tx - 540) * p, 1000 + (ty - 1000) * p, 1.72 - (1.72 - ts) * p
+        parts = [_background(t, ampel, CY if explain else None), _topbar(label, date, ampel, CY if explain else None)]
+        if vis in ("flow", "compare", "list") and p > 0:
+            parts.append(_explain_panel(vis, sc, lang, t - sc["start"], p, accent))
+        elif vis != "mascot" and p > 0:
             parts.append(_panel(vis, sc, script, lang, t - sc["start"], sc["end"] - sc["start"], p))
         parts.append(mascot.bug(mx, my + bob * (1 - 0.5 * p), ms, expression=expr, display=disp, cve=cve, cvss=cvss,
                                 ampel=ampel, t=t, talk=float(talk[f]) if not in_tail else 0.0, blink=blink, rot=rot))
-        if not in_tail:
+        if not in_tail and not explain:
             parts.append(_cve_chip(cve, cvss, ampel))
         if in_tail:
             k = min(1.0, (t - meta["duration"]) / 0.3)
-            parts.append(_keyword("Patch it.", t - meta["duration"], False))
+            parts.append(_keyword(end_kw, t - meta["duration"], False, accent))
             parts.append(f'<text x="540" y="1470" text-anchor="middle" font-family="{FONT}" font-weight="700" '
                          f'font-size="46" fill="#ffffff" opacity="{k:.2f}">{escape(outro)}</text>')
         else:
-            parts.append(_keyword(sc.get("keyword", ""), t - sc["start"], sc["expression"] == "alarm"))
-            parts.append(_subtitle(chunk, t))
+            parts.append(_keyword(sc.get("keyword", ""), t - sc["start"], sc["expression"] == "alarm", accent))
+            parts.append(_subtitle(chunk, t, accent))
         if sources_line:
             parts.append(f'<text x="540" y="1640" text-anchor="middle" font-family="{FONT}" font-size="28" '
                          f'fill="#6f88a3">{escape(src_label)}: {escape(sources_line)}</text>')
