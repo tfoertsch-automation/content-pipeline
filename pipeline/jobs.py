@@ -20,7 +20,9 @@ def pending_job(day: str) -> dict | None:
         return None  # nach 2 Fehlversuchen nicht endlos wiederholen
     prod = json.loads(prod_f.read_text()) if prod_f.exists() else {"versions": []}
     if fb_f.exists():
-        return {"choice": choice, "prod": prod, "feedback": json.loads(fb_f.read_text()).get("text", "")}
+        fb = json.loads(fb_f.read_text())
+        return {"choice": choice, "prod": prod, "feedback": fb.get("text", ""),
+                "reuse_script": bool(fb.get("reuse_script"))}
     if not prod["versions"]:
         return {"choice": choice, "prod": prod, "feedback": ""}
     return None

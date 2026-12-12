@@ -4,3 +4,4 @@ numpy>=1.26
 cairosvg>=2.7
 cairocffi>=1.6
 edge-tts>=7.0
+faster-whisper>=1.0

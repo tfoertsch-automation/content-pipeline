@@ -1,39 +1,47 @@
-"""Stimme für KEV: Sprachausgabe mit Wortzeiten (für Untertitel und Szenenwechsel).
+"""Stimme für KEV: natürliche, ruhige Sprachausgabe mit Wortzeiten (für Untertitel und Szenenwechsel).
 
-Primär: edge-tts (neuronale Stimmen, liefert Wortgrenzen). Natürlich, ruhig, etwas tiefer – kein Roboter-Effekt.
-Ersatzweise: gleichmäßig verteilte Wortzeiten, falls keine Grenzen geliefert werden.
+1. Wahl: Gemini-TTS (sehr natürlich, per Regieanweisung steuerbar). Ein Aufruf pro Sprache; die Wortzeiten
+   kommen aus einer Spracherkennung (faster-whisper), die gegen das Skript abgeglichen wird.
+2. Ersatz: edge-tts (neuronale Stimme, liefert Wortgrenzen selbst) – ohne künstliche Tonhöhenänderung.
 """
 from __future__ import annotations
 
 import asyncio
+import base64
+import difflib
 import json
+import os
+import re
 import subprocess
 from pathlib import Path
 
-# ruhige, sachliche Männerstimmen mit eher tiefer Stimmlage
-VOICES = {"de": "de-DE-ConradNeural", "en": "en-US-ChristopherNeural"}
-FALLBACK_VOICES = {"de": "de-DE-FlorianMultilingualNeural", "en": "en-US-AndrewMultilingualNeural"}
-RATE = "+6%"
-PITCH = "-4Hz"  # etwas tiefer, aber nicht dumpf
+import requests
+
+# --- Gemini-TTS
+GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
+GEMINI_VOICE = {"de": "Charon", "en": "Charon"}  # "Informative": ruhig, klar, eher tief
+DIRECTION = {
+    "de": ("Lies den folgenden Text auf Deutsch vor – in klarem, natürlichem Hochdeutsch, ruhig und sachlich, "
+           "wie ein erfahrener Sicherheitsexperte in einem Nachrichtenbeitrag. Eher tiefe, warme Stimme, "
+           "moderates Tempo, natürliche Betonung, kurze Pausen zwischen den Absätzen. Nicht dramatisch:"),
+    "en": ("Read the following text in clear, natural English – calm and factual, like an experienced security "
+           "analyst on a news segment. Warm, slightly low voice, moderate pace, natural emphasis, short pauses "
+           "between paragraphs. Not dramatic:"),
+}
+PREFERRED_TTS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"]
+
+# --- edge-tts (Ersatz)
+VOICES = {"de": "de-DE-FlorianMultilingualNeural", "en": "en-US-AndrewMultilingualNeural"}
+FALLBACK_VOICES = {"de": "de-DE-ConradNeural", "en": "en-US-ChristopherNeural"}
+RATE = "+4%"
+
 # nur sanfte Aufbereitung: Rumpeln weg, etwas Wärme, gleichmäßige Lautheit
 VOICE_FX = "highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,loudnorm=I=-15:TP=-1.5:LRA=7"
+LEAD = 0.35
 
 
-async def _edge(text: str, voice: str, mp3: Path) -> list[dict]:
-    import edge_tts
-    words = []
-    try:
-        comm = edge_tts.Communicate(text, voice, rate=RATE, pitch=PITCH, boundary="WordBoundary")
-    except TypeError:  # ältere Versionen ohne boundary-Parameter
-        comm = edge_tts.Communicate(text, voice, rate=RATE, pitch=PITCH)
-    with open(mp3, "wb") as f:
-        async for chunk in comm.stream():
-            if chunk["type"] == "audio":
-                f.write(chunk["data"])
-            elif chunk["type"] == "WordBoundary":
-                words.append({"text": chunk["text"], "start": chunk["offset"] / 1e7,
-                              "end": (chunk["offset"] + chunk["duration"]) / 1e7})
-    return words
+def _run(*args):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *map(str, args)], check=True)
 
 
 def _duration(path: Path) -> float:
@@ -53,18 +61,148 @@ def _even_words(text: str, dur: float, offset: float) -> list[dict]:
     return out
 
 
-def synthesize(scenes: list[dict], lang: str, workdir: Path) -> dict:
-    """Erzeugt eine WAV mit allen Szenen (+ kurze Pausen) und Szenen-/Wortzeiten."""
-    workdir.mkdir(parents=True, exist_ok=True)
-    pause = 0.18
-    parts, timeline, words_all, t = [], [], [], 0.35  # kleiner Vorlauf
-    silence = workdir / "sil.wav"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
-                    "-t", str(pause), str(silence)], check=True)
-    lead = workdir / "lead.wav"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
-                    "-t", "0.35", str(lead)], check=True)
-    parts.append(lead)
+# ------------------------------------------------------------------ Gemini
+def _tts_models(key: str) -> list[str]:
+    r = requests.get(f"{GEMINI_API}/models", headers={"x-goog-api-key": key}, params={"pageSize": 200}, timeout=30)
+    r.raise_for_status()
+    names = [m["name"].split("/", 1)[1] for m in r.json().get("models", []) if "tts" in m["name"]]
+    return [n for n in PREFERRED_TTS if n in names] + sorted([n for n in names if n not in PREFERRED_TTS],
+                                                             reverse=True)
+
+
+def _gemini_tts(text: str, lang: str, out_wav: Path) -> str:
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("kein GEMINI_API_KEY")
+    errors = []
+    for model in _tts_models(key)[:3]:
+        body = {
+            "contents": [{"parts": [{"text": f"{DIRECTION[lang]}\n\n{text}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {
+                                     "voiceName": GEMINI_VOICE[lang]}}}},
+        }
+        r = requests.post(f"{GEMINI_API}/models/{model}:generateContent", headers={"x-goog-api-key": key},
+                          json=body, timeout=240)
+        if r.status_code != 200:
+            errors.append(f"{model}: HTTP {r.status_code}")
+            continue
+        try:
+            part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+        except (KeyError, IndexError) as e:
+            errors.append(f"{model}: keine Audiodaten ({e})")
+            continue
+        pcm = base64.b64decode(part["data"])
+        m = re.search(r"rate=(\d+)", part.get("mimeType", ""))
+        rate = int(m.group(1)) if m else 24000
+        raw = out_wav.with_suffix(".pcm")
+        raw.write_bytes(pcm)
+        _run("-f", "s16le", "-ar", rate, "-ac", 1, "-i", raw, out_wav)
+        raw.unlink(missing_ok=True)
+        return model
+    raise RuntimeError("Gemini-TTS nicht verfügbar: " + "; ".join(errors))
+
+
+_WHISPER = None
+
+
+def _transcribe_words(wav: Path, lang: str) -> list[dict]:
+    global _WHISPER
+    from faster_whisper import WhisperModel
+    if _WHISPER is None:
+        _WHISPER = WhisperModel(os.environ.get("WHISPER_MODEL", "base"), device="cpu", compute_type="int8")
+    segs, _ = _WHISPER.transcribe(str(wav), language=lang, word_timestamps=True, vad_filter=False, beam_size=1)
+    return [{"text": w.word.strip(), "start": float(w.start), "end": float(w.end)} for s in segs for w in s.words]
+
+
+def _norm(w: str) -> str:
+    return re.sub(r"[^0-9a-zäöüß]+", "", w.lower())
+
+
+def align(script_tokens: list[str], heard: list[dict], total: float) -> list[dict]:
+    """Ordnet jedem Skript-Wort eine Zeit zu (Abgleich mit erkannten Wörtern, Lücken interpoliert)."""
+    a = [_norm(t) for t in script_tokens]
+    b = [_norm(h["text"]) for h in heard]
+    times: list = [None] * len(a)
+    sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
+    for blk in sm.get_matching_blocks():
+        for k in range(blk.size):
+            h = heard[blk.b + k]
+            times[blk.a + k] = (h["start"], h["end"])
+    i = 0
+    while i < len(a):
+        if times[i] is not None:
+            i += 1
+            continue
+        j = i
+        while j < len(a) and times[j] is None:
+            j += 1
+        t0 = times[i - 1][1] if i > 0 else (heard[0]["start"] if heard else LEAD)
+        t1 = times[j][0] if j < len(a) else (heard[-1]["end"] if heard else total)
+        if t1 <= t0:
+            t1 = t0 + 0.25 * (j - i)
+        lens = [len(script_tokens[k]) + 2 for k in range(i, j)]
+        acc = t0
+        for k, ln in zip(range(i, j), lens):
+            d = (t1 - t0) * ln / sum(lens)
+            times[k] = (acc, acc + d * 0.92)
+            acc += d
+        i = j
+    return [{"text": tok, "start": s, "end": e} for tok, (s, e) in zip(script_tokens, times)]
+
+
+def _synth_gemini(scenes: list[dict], lang: str, workdir: Path) -> dict:
+    text = "\n\n".join(sc["text"] for sc in scenes)
+    raw = workdir / "gemini_raw.wav"
+    model = _gemini_tts(text, lang, raw)
+    padded = workdir / "voice_raw.wav"
+    _run("-i", raw, "-af", f"adelay={int(LEAD*1000)}:all=1,apad=pad_dur=0.2", "-ar", 24000, "-ac", 1, padded)
+    final = workdir / f"voice_{lang}.wav"
+    _run("-i", padded, "-af", VOICE_FX, "-ar", 48000, final)
+    total = _duration(final)
+    heard = _transcribe_words(final, lang)
+    tokens, owner = [], []
+    for i, sc in enumerate(scenes):
+        for tok in sc["text"].split():
+            tokens.append(tok)
+            owner.append(i)
+    words = align(tokens, heard, total)
+    timeline = []
+    for i, sc in enumerate(scenes):
+        ws = [w for w, o in zip(words, owner) if o == i]
+        timeline.append({"start": ws[0]["start"] if ws else 0, "end": ws[-1]["end"] if ws else 0, **sc})
+    for i in range(len(timeline) - 1):  # Szenen lückenlos aneinander
+        timeline[i]["end"] = max(timeline[i]["end"], timeline[i + 1]["start"] - 0.05)
+    heard_set = {_norm(h["text"]) for h in heard}
+    matched = sum(1 for t in tokens if _norm(t) in heard_set)
+    return {"audio": str(final), "duration": total, "scenes": timeline, "words": words,
+            "engine": model, "voice": GEMINI_VOICE[lang], "align_ratio": round(matched / max(1, len(tokens)), 2)}
+
+
+# ------------------------------------------------------------------ edge-tts (Ersatz)
+async def _edge(text: str, voice: str, mp3: Path) -> list[dict]:
+    import edge_tts
+    words = []
+    try:
+        comm = edge_tts.Communicate(text, voice, rate=RATE, boundary="WordBoundary")
+    except TypeError:
+        comm = edge_tts.Communicate(text, voice, rate=RATE)
+    with open(mp3, "wb") as f:
+        async for chunk in comm.stream():
+            if chunk["type"] == "audio":
+                f.write(chunk["data"])
+            elif chunk["type"] == "WordBoundary":
+                words.append({"text": chunk["text"], "start": chunk["offset"] / 1e7,
+                              "end": (chunk["offset"] + chunk["duration"]) / 1e7})
+    return words
+
+
+def _synth_edge(scenes: list[dict], lang: str, workdir: Path) -> dict:
+    pause = 0.2
+    silence, lead = workdir / "sil.wav", workdir / "lead.wav"
+    _run("-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", pause, silence)
+    _run("-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", LEAD, lead)
+    parts, timeline, words_all, t, used = [lead], [], [], LEAD, ""
     for i, sc in enumerate(scenes):
         mp3 = workdir / f"s{i}.mp3"
         words = []
@@ -72,19 +210,17 @@ def synthesize(scenes: list[dict], lang: str, workdir: Path) -> dict:
             try:
                 words = asyncio.run(_edge(sc["text"], voice, mp3))
                 if mp3.exists() and mp3.stat().st_size > 1000:
+                    used = voice
                     break
             except Exception as e:  # noqa: BLE001
                 print(f"TTS {voice} fehlgeschlagen: {e}")
         if not mp3.exists() or mp3.stat().st_size <= 1000:
             raise RuntimeError(f"Sprachausgabe fehlgeschlagen ({lang}, Szene {i+1})")
         wav = workdir / f"s{i}.wav"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ar", "24000", "-ac", "1", str(wav)],
-                       check=True)
+        _run("-i", mp3, "-ar", 24000, "-ac", 1, wav)
         dur = _duration(wav)
-        if words:
-            words = [{**w, "start": w["start"] + t, "end": w["end"] + t} for w in words]
-        else:
-            words = _even_words(sc["text"], dur, t)
+        words = [{**w, "start": w["start"] + t, "end": w["end"] + t} for w in words] if words \
+            else _even_words(sc["text"], dur, t)
         timeline.append({"start": t, "end": t + dur, **sc})
         words_all += words
         parts += [wav, silence]
@@ -92,12 +228,25 @@ def synthesize(scenes: list[dict], lang: str, workdir: Path) -> dict:
     concat = workdir / "concat.txt"
     concat.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
     raw = workdir / "voice_raw.wav"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
-                    "-c", "copy", str(raw)], check=True)
+    _run("-f", "concat", "-safe", 0, "-i", concat, "-c", "copy", raw)
     final = workdir / f"voice_{lang}.wav"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", VOICE_FX, "-ar", "48000",
-                    str(final)], check=True)
-    total = _duration(final)
-    meta = {"audio": str(final), "duration": total, "scenes": timeline, "words": words_all}
+    _run("-i", raw, "-af", VOICE_FX, "-ar", 48000, final)
+    return {"audio": str(final), "duration": _duration(final), "scenes": timeline, "words": words_all,
+            "engine": "edge-tts", "voice": used}
+
+
+def synthesize(scenes: list[dict], lang: str, workdir: Path) -> dict:
+    workdir.mkdir(parents=True, exist_ok=True)
+    meta = None
+    if os.environ.get("TTS_ENGINE", "gemini") == "gemini":
+        try:
+            meta = _synth_gemini(scenes, lang, workdir)
+            if meta.get("align_ratio", 0) < 0.5:
+                print(f"Abgleich unsicher ({meta['align_ratio']}) – Untertitel-Zeiten teils geschätzt")
+        except Exception as e:  # noqa: BLE001
+            print(f"Gemini-TTS nicht nutzbar, nehme edge-tts: {e}")
+            meta = None
+    if meta is None:
+        meta = _synth_edge(scenes, lang, workdir)
     (workdir / f"timing_{lang}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
     return meta

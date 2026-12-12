@@ -119,8 +119,11 @@ def handle_video(d: Path, day: str, log: dict) -> None:
                              '<div style="font-family:Arial,sans-serif">Für heute sind 5 Versionen erreicht. '
                              'Antworte mit <code>ok</code>, um die letzte freizugeben.</div>', "Max. 5 Versionen.")
             return
-        (d / "feedback_pending.json").write_text(json.dumps({"text": text, "received": r["date"]},
-                                                            ensure_ascii=False))
+        voice_only = (re.search(r"stimme|sprecher|klang|voice|aussprache|robot", text, re.I) is not None
+                      and re.search(r"hook|skript|text|szene|titel|quelle|version|cve|terminal|panel|bild|farbe",
+                                    re.sub(r"stimme\w*", "", text, flags=re.I), re.I) is None)
+        (d / "feedback_pending.json").write_text(json.dumps({"text": text, "received": r["date"],
+                                                             "reuse_script": voice_only}, ensure_ascii=False))
         mailer.send_html(f"{token} Änderung übernommen – Version {version + 1} kommt",
                          f'<div style="font-family:Arial,sans-serif">Dein Feedback: <i>{text}</i><br>'
                          f'Version {version + 1} kommt in ca. 15–25 Minuten.</div>', f"Feedback: {text}")

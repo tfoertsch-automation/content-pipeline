@@ -108,7 +108,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
 <b>EN:</b> {html.escape(en.get('title', ''))}<br>{html.escape(en.get('description', ''))}</div>
 {h2("QUELLEN")}<div style="font-size:13px">{srcs}</div>
 <div style="font-size:13px;margin-top:14px">Volle Auflösung (1080×1920): {f'<a href="{rel_url}" style="color:#1565c0">GitHub-Release</a>' if rel_url else "im Ordner out/ des Laufs"}</div>
-<div style="font-size:11px;color:#99a;margin-top:16px">{token} · Stimme: KI-Sprachausgabe · Video KI-generiert (bei Upload kennzeichnen)</div>
+<div style="font-size:11px;color:#99a;margin-top:16px">{token} · Stimme: {html.escape(' | '.join(res.get('voices', {}).values()) or 'KI-Sprachausgabe')} · Video KI-generiert (bei Upload kennzeichnen)</div>
 </div>"""
     text = "\n".join([f"KEV Video v{version}: {de.get('title','')}", "Antworte mit ok oder Änderungswunsch.", ""]
                      + [f"{i}. [{sc['keyword']}] {sc['text']}" for i, sc in enumerate(de["scenes"], 1)])
@@ -135,19 +135,26 @@ def main() -> int:
         if job["feedback"] and prod["versions"]:
             previous = json.loads((d / f"script_v{version-1}.json").read_text())["de"]
         log(f"Produziere {day} v{version}: {topic['title_de']}")
-        res = script_agent.produce_scripts(topic, cands, note=job["choice"].get("note", ""),
-                                           feedback=job["feedback"], previous=previous, log=log)
+        if job.get("reuse_script") and prod["versions"]:
+            log("Nur neu vertonen/rendern – Skript bleibt unverändert")
+            res = json.loads((d / f"script_v{version-1}.json").read_text())
+        else:
+            res = script_agent.produce_scripts(topic, cands, note=job["choice"].get("note", ""),
+                                               feedback=job["feedback"], previous=previous, log=log)
         (d / f"script_v{version}.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
 
         work = OUT / day / f"v{version}"
         work.mkdir(parents=True, exist_ok=True)
         date_h = local.strftime("%d.%m.%Y")
         src_line = _domains([s["url"] for s in res["sources"]])
-        files, previews = [], []
+        files, previews, voices = [], [], {}
         for lang in ("de", "en"):
             sc = res[lang]
             log(f"Stimme {lang} …")
             meta = tts.synthesize(sc["scenes"], lang, work / f"tts_{lang}")
+            voices[lang] = f'{meta.get("engine")} / {meta.get("voice")}' + (
+                f' (Abgleich {meta["align_ratio"]:.0%})' if meta.get("align_ratio") is not None else "")
+            log("Stimme:", voices[lang])
             log(f"Rendern {lang} ({meta['duration']:.1f} s) …")
             full = render.render(meta, sc, lang, date_h, src_line, work / f"KEV_{day}_v{version}_{lang}.mp4")
             files.append(full)
@@ -162,6 +169,7 @@ def main() -> int:
             log("Release fehlgeschlagen:", e)
 
         token = f"[KEV-VIDEO-{day}]"
+        res["voices"] = voices
         body, text = render_mail(date_h, token, version, topic, res, rel_url, job["feedback"])
         mailer.send_html(f"{token} v{version} zur Freigabe: {res['de'].get('title','')}", body, text,
                          attachments=[(str(p), "video/mp4") for p in previews])
@@ -173,7 +181,7 @@ def main() -> int:
         (d / "feedback_pending.json").unlink(missing_ok=True)
         (d / "produce_failed.json").unlink(missing_ok=True)
         status.update(ok=True, version=version, title=res["de"].get("title"), release=rel_url,
-                      factcheck_ok=res["factcheck"].get("all_ok"), score=(res["reviews"] or [{}])[-1].get("score"))
+                      factcheck_ok=res["factcheck"].get("all_ok"), voices=voices, score=(res["reviews"] or [{}])[-1].get("score"))
         return 0
     except Exception as e:  # noqa: BLE001
         status["error"] = llm.redact(f"{type(e).__name__}: {e}")
