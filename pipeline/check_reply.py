@@ -27,13 +27,19 @@ def parse_choice(body: str, n_topics: int) -> dict | None:
         return None
     if re.match(r"^(nix|nichts|skip|kein|keins|none)\b", own, re.I):
         return {"skip": True, "note": own}
-    m = re.match(r"^\s*(\d)(?:\s*[,+&und]+\s*(\d))*", own)
-    if not m:
-        return None
-    nums = [int(x) for x in re.findall(r"\d", m.group(0)) if 1 <= int(x) <= n_topics]
+    # Füllwörter am Anfang erlauben: "Thema 2", "Nr. 3", "Ich nehme 1", "Nummer 2 bitte"
+    own2 = re.sub(r"^(ich\s+nehme|nimm|bitte|gerne|thema|themen|nr\.?|nummer|number|topic|#|\s)+", "", own, flags=re.I)
+    m = re.match(r"^\s*([1-9])(?!\d)(?:\s*(?:,|\+|&|und|and)\s*([1-9])(?!\d))*", own2, re.I)
+    if m:
+        nums = [int(x) for x in re.findall(r"[1-9]", m.group(0)) if 1 <= int(x) <= n_topics]
+        note = own2[m.end():].strip(" -–:,.")
+    else:
+        # Notfall: erste einzelne Ziffer im Text, die zu einem Thema passt
+        m = re.search(r"(?<!\d)([1-9])(?!\d)", own)
+        nums = [int(m.group(1))] if m and 1 <= int(m.group(1)) <= n_topics else []
+        note = own
     if not nums:
         return None
-    note = own[m.end():].strip(" -–:,.")
     return {"skip": False, "ranks": nums, "note": note}
 
 
