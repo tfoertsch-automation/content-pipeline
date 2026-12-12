@@ -118,6 +118,8 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat") -> None:
     if not pfile.exists():
         return
     prod = json.loads(pfile.read_text())
+    if prod.get("status") == "approved":  # schon freigegeben -> Postfach nicht mehr anfassen
+        return
     seen_f = d / "processed.json"
     seen = set(json.loads(seen_f.read_text())) if seen_f.exists() else set()
     token = tok(kind, day)
@@ -161,12 +163,31 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat") -> None:
                          f'Version {version + 1} kommt in ca. 15–25 Minuten.</div>', f"Feedback: {text}")
 
 
+def day_done(d: Path) -> bool:
+    """True, wenn Themenwahl getroffen und jedes beauftragte Video freigegeben (oder nicht beauftragt) ist."""
+    cfile = d / "choice.json"
+    if not cfile.exists():
+        return False
+    choice = json.loads(cfile.read_text())
+    from .jobs import files
+    wanted = {"threat": not choice.get("skip"), "explain": bool(choice.get("explainer"))}
+    for kind, want in wanted.items():
+        if not want:
+            continue
+        p = files(d, kind)["prod"]
+        if not p.exists() or json.loads(p.read_text()).get("status") != "approved":
+            return False
+    return True
+
+
 def main() -> int:
     day = datetime.now(timezone.utc).astimezone(BERLIN).strftime("%Y-%m-%d")
     d = STATE / day
     tfile = d / "topics.json"
     log = {"time": datetime.now(timezone.utc).isoformat(), "replies": []}
-    if tfile.exists():
+    if tfile.exists() and day_done(d):
+        print("Heute alles erledigt – Postfach wird nicht geprüft.")
+    elif tfile.exists():
         data = json.loads(tfile.read_text())
         log["token"] = data["token"]
         handle_topics(d, data, log)
