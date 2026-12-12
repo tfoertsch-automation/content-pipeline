@@ -47,6 +47,14 @@
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v6",
       "title_de": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv attackiert",
       "title_en": "Fortinet FortiManager & FortiAnalyzer: Admin Bypass Actively Exploited"
+    },
+    {
+      "version": 7,
+      "created": "2026-12-12T14:29:44.747205+00:00",
+      "feedback": "Einzige Änderungen, Rest bitte wortgleich lassen: 1) Versionsnummern immer als Zahlen ausgeben (z. B. 7.6.8), nie als Worte. 2) Anzeigen und sagen, auf welche Versionen gepatcht werden muss (Feld fixed + Gegenmaßnahmen).",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v7",
+      "title_de": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv attackiert",
+      "title_en": "Fortinet FortiManager & FortiAnalyzer: Admin Bypass Under Active Attack"
     }
   ],
   "status": "awaiting_approval"
