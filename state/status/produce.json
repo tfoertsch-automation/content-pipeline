@@ -1,16 +1,16 @@
 {
   "stage": "produce",
   "day": "2026-12-12",
-  "started": "2026-12-12T14:31:33.830503+00:00",
+  "started": "2026-12-12T14:40:02.912274+00:00",
   "ok": true,
-  "version": 8,
+  "version": 9,
   "title": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv attackiert",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v8",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v9",
   "factcheck_ok": true,
   "voices": {
-    "de": "gemini-2.5-flash-preview-tts / Charon (Abgleich 72%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 87%)"
+    "de": "gemini-2.5-flash-preview-tts / Charon (Abgleich 75%)",
+    "en": "edge-tts / en-US-AndrewMultilingualNeural [Ersatz, weil: RuntimeError: Gemini-TTS nicht verfügbar: gemini-3.8-flash-tts: HTTP 429; gemini-3.8-flash-tts: HTTP 429; gemini-3.8-fla]"
   },
   "score": 9,
-  "finished": "2026-12-12T14:38:01.196360+00:00"
+  "finished": "2026-12-12T14:49:03.178239+00:00"
 }
