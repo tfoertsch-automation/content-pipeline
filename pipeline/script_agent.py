@@ -47,11 +47,14 @@ def _fmt_range(v: dict) -> str:
 
 def cve_versions(cve: str) -> str:
     """Betroffene Versionen aus dem offiziellen CVE-Eintrag (vom Hersteller als CNA gepflegt) und der NVD."""
-    lines = []
+    lines, fixes = [], []
     try:
         r = requests.get(f"https://cveawg.mitre.org/api/cve/{cve}", headers=UA, timeout=25)
         if r.ok:
-            for a in r.json().get("containers", {}).get("cna", {}).get("affected", []):
+            cna = r.json().get("containers", {}).get("cna", {})
+            for sol in cna.get("solutions", []) + cna.get("workarounds", []):
+                fixes += [x.strip() for x in (sol.get("value") or "").splitlines() if x.strip()]
+            for a in cna.get("affected", []):
                 vers = [_fmt_range(v) for v in a.get("versions", []) if v.get("status", "affected") == "affected"]
                 vers = [v for v in vers if v and v not in ("n/a", "unspecified")]
                 if vers:
@@ -76,9 +79,12 @@ def cve_versions(cve: str) -> str:
                             lines.append(f"{prod} {rng or m['criteria'].split(':')[5]}")
         except Exception:  # noqa: BLE001
             pass
-    if not lines:
+    if not lines and not fixes:
         return ""
-    return f"Offizieller CVE-Eintrag {cve} – betroffene Versionen:\n" + "\n".join(lines[:20])
+    txt = f"Offizieller CVE-Eintrag {cve} – betroffene Versionen:\n" + "\n".join(lines[:20])
+    if fixes:
+        txt += "\nLösung/Workaround laut Hersteller:\n" + "\n".join(fixes[:12])
+    return txt
 
 
 def gather_sources(topic: dict, candidates: list[dict]) -> list[dict]:
@@ -172,7 +178,8 @@ def write_script(topic: dict, sources: list[dict], note: str = "", feedback: str
 Schreibe das deutsche Skript für dieses Thema in 6–8 Szenen, insgesamt 95–112 gesprochene Wörter (das Video darf höchstens 58 Sekunden dauern).
 Für "affected" nutze vor allem den offiziellen CVE-Eintrag (Quelle "Betroffene Versionen laut Hersteller"): nenne
 Produkt + Versionsbereich kompakt, z. B. "FortiManager 7.6.0–7.6.2". Im gesprochenen Text reicht eine Kurzform
-("FortiManager ab Version sieben Punkt vier"). Wenn die Quellen keine konkreten Versionen nennen, schreibe in "affected" ehrlich z. B. "Versionen: siehe Hersteller-Advisory"
+("FortiManager ab Version sieben Punkt vier"). Für "mitigations" nenne die konkreten Fix-Versionen aus
+"Lösung/Workaround laut Hersteller" (z. B. "Update auf 7.6.9 / 8.0.3"). Wenn die Quellen keine konkreten Versionen nennen, schreibe in "affected" ehrlich z. B. "Versionen: siehe Hersteller-Advisory"
 und sage das im Text – erfinde nie Versionsnummern.
 Die erste Szene ist der Hook, die letzte Szene endet mit "Patch it. – KEV".
 "src" nennt die Quellennummern, die die Aussagen der Szene belegen.
