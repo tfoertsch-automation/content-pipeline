@@ -67,8 +67,19 @@ STYLE = """KANAL: "KEV" – ein Roboter-Käfer erklärt jeden Morgen den wichtig
 ZIELGRUPPE: IT-Admins, Security-Leute, technisch interessierte Entscheider.
 TON: knapp, präzise, trocken-humorvoll (max. 1 kleiner Gag), nie reißerisch, keine Panikmache.
 FORMAT: Hochkant-Short, 40–55 Sekunden. Gesprochen von KEV in der Ich-Form ("Ich hab da was gefunden …").
-AUFBAU: 1) Hook (max. 12 Wörter, sofort konkret) 2) Was ist passiert 3) Wer ist betroffen
-4) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 5) Was du jetzt tust 6) Abschluss: "Patch it. – KEV" bzw. "Patch it. – KEV."
+AUFBAU: 1) Hook 2) Was ist passiert 3) So läuft der Angriff (Terminal-Szene) 4) Betroffene Versionen
+5) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 6) Gegenmaßnahmen 7) Abschluss: "Patch it. – KEV".
+HOOK: max. 10 Wörter, nennt Produkt UND konkrete Folge, beginnt NICHT mit Begrüßung oder Floskel
+("Hey", "Achtung", "Aufgepasst", "Ich hab da was gefunden"). Muster: "Wer <Produkt> offen im Netz hat, <Folge>."
+oder "<Produkt>: Angreifer <tun gerade X> – ohne <Y>." Kein Clickbait, keine Übertreibung.
+STIMME/TON: ruhig, sachlich, souverän – schildert die Bedrohungslage wie ein erfahrener Incident-Responder.
+PFLICHT-SZENEN (visual):
+- genau eine Szene mit "visual": "terminal": zeigt den Angriffsweg SYMBOLISCH als 3–5 Konsolenzeilen in "lines"
+  (z. B. "$ send-crafted-request fmg.example.com", "[!] auth: bypassed", "[!] admin cmd executed").
+  KEINE funktionsfähigen Exploits, keine echten Payloads, nur Platzhalter-Hosts (*.example.com). Max. 34 Zeichen pro Zeile.
+- genau eine Szene mit "visual": "versions": nennt im Text die betroffenen Versionen (laut Quellen).
+- genau eine Szene mit "visual": "mitigations": nennt im Text die wichtigsten Gegenmaßnahmen (Patch-Version, Workaround).
+- alle anderen Szenen: "visual": "mascot".
 DISPLAY-REGELN: "shield" NUR bei Lösung/Entwarnung/Schluss; "alert" bei Angriff/Gefahr; "cve" wenn die CVE gezeigt wird;
 "kev" wenn es um aktive Ausnutzung/KEV geht; "ampel" beim Handlungsaufruf; "question" bei Zweifel/Hype.
 Expression passend: "alarm" bei Gefahr, "skeptic" bei Zweifel, "relief" nur am Schluss/bei Lösung, sonst "neutral".
@@ -83,11 +94,15 @@ SCHEMA = """{
  "scenes": [
    {"text": "gesprochener Text dieser Szene (1–2 kurze Sätze)",
     "keyword": "Einblendung oben, max. 22 Zeichen",
+    "visual": "mascot|terminal|versions|mitigations",
+    "lines": ["nur bei terminal: 3–5 symbolische Konsolenzeilen"],
     "display": "kev|cve|alert|ampel|shield|question",
     "expression": "neutral|alarm|relief|skeptic",
     "src": [1]}
  ],
  "cve": "CVE-… oder leer", "cvss": "z. B. 9.8 oder leer", "ampel": "rot|gelb|gruen",
+ "affected": ["betroffene Produkte/Versionen laut Quellen, max. 4 Einträge à 30 Zeichen, z. B. 'FortiManager 7.6.0–7.6.2'"],
+ "mitigations": ["Gegenmaßnahmen, max. 4 Einträge à 30 Zeichen, z. B. 'Update auf 7.6.3', 'Admin-GUI nicht ins Internet'"],
  "description": "YouTube-Beschreibung, 2–3 Sätze + Hinweis 'Quellen:'",
  "hashtags": ["#cybersecurity", "..."]
 }"""
@@ -103,7 +118,9 @@ def write_script(topic: dict, sources: list[dict], note: str = "", feedback: str
                   f"FEEDBACK: {feedback}\nBISHERIGES SKRIPT: {json.dumps(previous, ensure_ascii=False)}")
     prompt = f"""{STYLE}
 
-Schreibe das deutsche Skript für dieses Thema in 5–7 Szenen, insgesamt 95–125 gesprochene Wörter.
+Schreibe das deutsche Skript für dieses Thema in 6–8 Szenen, insgesamt 105–135 gesprochene Wörter.
+Wenn die Quellen keine konkreten Versionen nennen, schreibe in "affected" ehrlich z. B. "Versionen: siehe Hersteller-Advisory"
+und sage das im Text – erfinde nie Versionsnummern.
 Die erste Szene ist der Hook, die letzte Szene endet mit "Patch it. – KEV".
 "src" nennt die Quellennummern, die die Aussagen der Szene belegen.
 THEMA: {json.dumps(topic, ensure_ascii=False)}{extra}
@@ -119,10 +136,12 @@ Antworte als JSON nach diesem Schema:
 
 def critique(script: dict) -> dict:
     prompt = f"""Du bist ein strenger Short-Form-Editor für Tech-Content (YouTube Shorts, Reels).
-Bewerte das Skript: Hook-Stärke (stoppt es den Daumen in 1,5 s?), Klarheit, Tempo, Länge (40–55 s ≈ 95–125 Wörter),
+Bewerte das Skript: Hook-Stärke (stoppt es den Daumen in 1,5 s? Produkt + konkrete Folge, keine Floskel?),
+Klarheit, Tempo, Länge (45–58 s ≈ 105–135 Wörter), Pflicht-Szenen terminal/versions/mitigations vorhanden,
 Nutzen für Admins, Ende. Gib konkrete Änderungen – aber KEINE neuen Fakten.
 {STYLE}
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
+Setze rewrite_needed = true, sobald hook_score < 8 oder eine Pflicht-Szene fehlt.
 Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "issues": ["..."], "rewrite_needed": true|false,
 "improved": <vollständiges Skript im selben Schema, nur wenn rewrite_needed>}}"""
     data, _ = llm.generate_json(prompt)
@@ -147,6 +166,7 @@ def translate(script: dict) -> dict:
     prompt = f"""Übertrage dieses Skript für den englischsprachigen KEV-Kanal. Nicht wörtlich, sondern natürlich und knackig
 für ein internationales IT-Publikum, gleiche Szenenanzahl, gleiche Fakten, gleiche display/expression/src-Werte.
 Zahlen im gesprochenen Text so, wie man sie auf Englisch spricht ("CVSS nine point eight").
+"affected" und "mitigations" auf Englisch, "lines" (Konsole) bleiben englisch/technisch.
 Schluss: "Patch it. – KEV". Titel, Beschreibung und Hashtags auf Englisch.
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 Antworte als JSON im selben Schema."""
@@ -166,8 +186,12 @@ def _clean(s: dict) -> dict:
             "display": sc.get("display") if sc.get("display") in DISPLAYS else "kev",
             "expression": sc.get("expression") if sc.get("expression") in EXPRESSIONS else "neutral",
             "src": sc.get("src") or [],
+            "visual": sc.get("visual") if sc.get("visual") in ("mascot", "terminal", "versions", "mitigations") else "mascot",
+            "lines": [str(x)[:40] for x in (sc.get("lines") or [])][:5],
         })
     s["scenes"] = scenes
+    s["affected"] = [str(x)[:34] for x in (s.get("affected") or [])][:4]
+    s["mitigations"] = [str(x)[:34] for x in (s.get("mitigations") or [])][:4]
     if s.get("ampel") not in ("rot", "gelb", "gruen"):
         s["ampel"] = "gelb"
     return s
@@ -183,7 +207,7 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     log(f"Quellen: {len(sources)} ({sum(1 for s in sources if not s['text'].startswith('[nicht'))} im Volltext)")
     script = write_script(topic, sources, note, feedback, previous)
     reviews = []
-    for _ in range(2):
+    for _ in range(3):
         rev = critique(script)
         reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
         log(f"Kritik: {rev.get('score')}/10, Hook {rev.get('hook_score')}/10")

@@ -59,8 +59,15 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
         f'<tr style="border-top:1px solid #e3e8ee"><td style="padding:6px 4px;vertical-align:top;color:#5f7891">{i}</td>'
         f'<td style="padding:6px 4px;vertical-align:top"><span style="background:#0d1b2a;color:#39ff88;border-radius:4px;'
         f'padding:1px 6px;font-size:12px;font-family:monospace">{html.escape(sc["keyword"])}</span><br>'
-        f'{html.escape(sc["text"])}</td></tr>'
+        f'{"<span style=\'font-size:11px;color:#667\'> · " + {"terminal": "Terminal", "versions": "Versionen", "mitigations": "Maßnahmen"}[sc["visual"]] + "</span>" if sc.get("visual", "mascot") != "mascot" else ""}<br>'
+        f'{html.escape(sc["text"])}'
+        f'{"<br><code style=\'font-size:12px;color:#2e7d32\'>" + "<br>".join(html.escape(l) for l in sc.get("lines", [])) + "</code>" if sc.get("lines") else ""}'
+        f'</td></tr>'
         for i, sc in enumerate(de["scenes"], 1))
+    lists = (f'<table style="width:100%;font-size:14px"><tr><td style="vertical-align:top;width:50%"><b style="color:#e53935">Betroffen</b><br>'
+             + "<br>".join("✗ " + html.escape(x) for x in de.get("affected", [])) +
+             '</td><td style="vertical-align:top"><b style="color:#2e9e5b">Gegenmaßnahmen</b><br>'
+             + "<br>".join("✓ " + html.escape(x) for x in de.get("mitigations", [])) + "</td></tr></table>")
     claims = "".join(
         f'<tr style="border-top:1px solid #e3e8ee"><td style="padding:4px"><span style="color:#fff;background:'
         f'{STATUS_COL.get(c.get("status"), "#999")};border-radius:4px;padding:1px 6px;font-size:11px">'
@@ -88,6 +95,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
 <code>ok</code> → freigeben &nbsp;·&nbsp; oder einfach deinen <b>Änderungswunsch</b>, z.&nbsp;B.
 <code>Hook schärfer, Fortinet-Versionen nennen</code> → neue Version kommt per Mail.</p>
 {h2("SKRIPT (DE)")}<table style="width:100%;border-collapse:collapse;font-size:14px">{rows}</table>
+{h2("EINBLENDUNGEN")}{lists}
 {h2("FAKTENCHECK – " + ("ALLES BELEGT" if fc_ok else "BITTE PRÜFEN"))}
 <table style="width:100%;border-collapse:collapse">{claims}</table>
 <div style="font-size:12px;color:#667;margin-top:6px">{"Erste Fassung enthielt unbelegte Aussagen – automatisch korrigiert." if res["factcheck"].get("corrected") else ""}</div>
@@ -100,7 +108,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
 <b>EN:</b> {html.escape(en.get('title', ''))}<br>{html.escape(en.get('description', ''))}</div>
 {h2("QUELLEN")}<div style="font-size:13px">{srcs}</div>
 <div style="font-size:13px;margin-top:14px">Volle Auflösung (1080×1920): {f'<a href="{rel_url}" style="color:#1565c0">GitHub-Release</a>' if rel_url else "im Ordner out/ des Laufs"}</div>
-<div style="font-size:11px;color:#99a;margin-top:16px">{token} · Stimme: synthetisch · Video KI-generiert (bei Upload kennzeichnen)</div>
+<div style="font-size:11px;color:#99a;margin-top:16px">{token} · Stimme: KI-Sprachausgabe · Video KI-generiert (bei Upload kennzeichnen)</div>
 </div>"""
     text = "\n".join([f"KEV Video v{version}: {de.get('title','')}", "Antworte mit ok oder Änderungswunsch.", ""]
                      + [f"{i}. [{sc['keyword']}] {sc['text']}" for i, sc in enumerate(de["scenes"], 1)])

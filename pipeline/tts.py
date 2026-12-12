@@ -1,6 +1,6 @@
 """Stimme für KEV: Sprachausgabe mit Wortzeiten (für Untertitel und Szenenwechsel).
 
-Primär: edge-tts (neuronale Stimmen, liefert Wortgrenzen). Danach leichter Roboter-Filter via ffmpeg.
+Primär: edge-tts (neuronale Stimmen, liefert Wortgrenzen). Natürlich, ruhig, etwas tiefer – kein Roboter-Effekt.
 Ersatzweise: gleichmäßig verteilte Wortzeiten, falls keine Grenzen geliefert werden.
 """
 from __future__ import annotations
@@ -10,20 +10,22 @@ import json
 import subprocess
 from pathlib import Path
 
-VOICES = {"de": "de-DE-FlorianMultilingualNeural", "en": "en-US-AndrewMultilingualNeural"}
-FALLBACK_VOICES = {"de": "de-DE-ConradNeural", "en": "en-US-GuyNeural"}
-RATE = "+8%"
-# dezenter "Roboter": leichter Kammfilter + Höhenanhebung, bleibt gut verständlich
-ROBOT_FX = "aecho=0.8:0.55:7:0.22,highpass=f=90,treble=g=3,loudnorm=I=-15:TP=-1.5:LRA=7"
+# ruhige, sachliche Männerstimmen mit eher tiefer Stimmlage
+VOICES = {"de": "de-DE-ConradNeural", "en": "en-US-ChristopherNeural"}
+FALLBACK_VOICES = {"de": "de-DE-FlorianMultilingualNeural", "en": "en-US-AndrewMultilingualNeural"}
+RATE = "+2%"
+PITCH = "-4Hz"  # etwas tiefer, aber nicht dumpf
+# nur sanfte Aufbereitung: Rumpeln weg, etwas Wärme, gleichmäßige Lautheit
+VOICE_FX = "highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,loudnorm=I=-15:TP=-1.5:LRA=7"
 
 
 async def _edge(text: str, voice: str, mp3: Path) -> list[dict]:
     import edge_tts
     words = []
     try:
-        comm = edge_tts.Communicate(text, voice, rate=RATE, boundary="WordBoundary")
+        comm = edge_tts.Communicate(text, voice, rate=RATE, pitch=PITCH, boundary="WordBoundary")
     except TypeError:  # ältere Versionen ohne boundary-Parameter
-        comm = edge_tts.Communicate(text, voice, rate=RATE)
+        comm = edge_tts.Communicate(text, voice, rate=RATE, pitch=PITCH)
     with open(mp3, "wb") as f:
         async for chunk in comm.stream():
             if chunk["type"] == "audio":
@@ -93,7 +95,7 @@ def synthesize(scenes: list[dict], lang: str, workdir: Path) -> dict:
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
                     "-c", "copy", str(raw)], check=True)
     final = workdir / f"voice_{lang}.wav"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", ROBOT_FX, "-ar", "48000",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", VOICE_FX, "-ar", "48000",
                     str(final)], check=True)
     total = _duration(final)
     meta = {"audio": str(final), "duration": total, "scenes": timeline, "words": words_all}

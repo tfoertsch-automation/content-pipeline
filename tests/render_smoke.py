@@ -4,11 +4,16 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from pipeline import render, tts
 
-script = {"ampel": "rot", "cve": "CVE-2026-147577", "cvss": "9.8", "scenes": [
+script = {"ampel": "rot", "cve": "CVE-2026-147577", "cvss": "9.8",
+          "affected": ["FortiManager 7.6.0–7.6.2", "FortiManager 7.4.0–7.4.6", "FortiAnalyzer 7.6.0–7.6.1"],
+          "mitigations": ["Update auf 7.6.3 / 7.4.7", "Admin-GUI nicht ins Internet", "Logs auf fremde Geräte prüfen"],
+          "scenes": [
     {"text": "Hey Admins, euer FortiManager hat gerade Besuch von Angreifern.", "keyword": "FortiManager", "display": "alert", "expression": "alarm"},
-    {"text": "Eine Lücke erlaubt die Übernahme ganz ohne Anmeldung.", "keyword": "Ohne Login", "display": "cve", "expression": "alarm"},
+    {"text": "Eine Lücke erlaubt die Übernahme ganz ohne Anmeldung.", "keyword": "Ohne Login", "display": "cve", "expression": "alarm",
+     "visual": "terminal", "lines": ["$ send-crafted-request fmg.example.com", "> POST /jsonrpc  (no auth)", "[!] auth: bypassed", "[!] admin cmd executed"]},
+    {"text": "Betroffen sind FortiManager sieben Punkt sechs und sieben Punkt vier.", "keyword": "Betroffen", "display": "alert", "expression": "neutral", "visual": "versions"},
     {"text": "Die CISA hat sie in den KEV-Katalog aufgenommen. Sie wird also aktiv ausgenutzt.", "keyword": "KEV ✓", "display": "kev", "expression": "neutral"},
-    {"text": "Prüft, ob die Verwaltung aus dem Internet erreichbar ist, und patcht sofort.", "keyword": "Jetzt patchen", "display": "ampel", "expression": "skeptic"},
+    {"text": "Prüft, ob die Verwaltung aus dem Internet erreichbar ist, und patcht sofort.", "keyword": "Jetzt patchen", "display": "ampel", "expression": "neutral", "visual": "mitigations"},
     {"text": "Patch it. KEV.", "keyword": "Patch it.", "display": "shield", "expression": "relief"}]}
 wd = Path(sys.argv[1] if len(sys.argv) > 1 else "/tmp/rt"); wd.mkdir(parents=True, exist_ok=True)
 t, scenes, words = 0.35, [], []

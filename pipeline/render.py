@@ -18,6 +18,11 @@ FONT = "Inter, DejaVu Sans, sans-serif"
 G, R, A = mascot.G, mascot.R, mascot.A
 LABELS = {"de": ("BUG DES TAGES", "Folge KEV für tägliche Security-News", "Quellen"),
           "en": ("BUG OF THE DAY", "Follow KEV for daily security news", "Sources")}
+PANEL_TITLES = {"de": {"terminal": "kev@sandbox:~ (symbolisch)", "versions": "BETROFFEN",
+                       "mitigations": "GEGENMASSNAHMEN"},
+                "en": {"terminal": "kev@sandbox:~ (illustrative)", "versions": "AFFECTED",
+                       "mitigations": "MITIGATION"}}
+MONO = "DejaVu Sans Mono, monospace"
 AMPEL_COL = {"rot": R, "gelb": A, "gruen": G}
 
 
@@ -134,6 +139,74 @@ def _subtitle(chunk: list[dict], t: float) -> str:
             f'fill="#000000" opacity="0.55"/>' + "".join(spans))
 
 
+def _cve_chip(cve: str, cvss: str, ampel: str) -> str:
+    if not cve:
+        return ""
+    txt = cve.upper() + (f"  ·  CVSS {cvss}" if cvss else "")
+    size = 44
+    w = _text_w(txt, size) * 1.12 + 70
+    col = AMPEL_COL.get(ampel, A)
+    return (f'<rect x="{540-w/2:.0f}" y="522" width="{w:.0f}" height="74" rx="37" fill="#06140c" stroke="{col}" stroke-width="4"/>'
+            f'<text x="540" y="575" text-anchor="middle" font-family="{MONO}" font-weight="bold" font-size="{size}" '
+            f'fill="{col}">{escape(txt)}</text>')
+
+
+def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float, p: float) -> str:
+    if p <= 0.01:
+        return ""
+    x0, y0, w, h = 70, 640, 940, 500
+    dy = (1 - p) * 40
+    title = PANEL_TITLES[lang][kind]
+    out = [f'<g opacity="{p:.2f}" transform="translate(0,{dy:.1f})">']
+    if kind == "terminal":
+        out.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="22" fill="#05110a" stroke="{G}" stroke-width="4"/>'
+                   f'<rect x="{x0}" y="{y0}" width="{w}" height="62" rx="22" fill="#0d2418"/>'
+                   f'<rect x="{x0}" y="{y0+40}" width="{w}" height="22" fill="#0d2418"/>'
+                   f'<circle cx="{x0+36}" cy="{y0+31}" r="10" fill="{R}"/><circle cx="{x0+68}" cy="{y0+31}" r="10" fill="{A}"/>'
+                   f'<circle cx="{x0+100}" cy="{y0+31}" r="10" fill="{G}"/>'
+                   f'<text x="{x0+130}" y="{y0+42}" font-family="{MONO}" font-size="28" fill="#7fbf98">{escape(title)}</text>')
+        lines = sc.get("lines") or []
+        fs = 40
+        longest = max((len(l) for l in lines), default=1)
+        while longest * fs * 0.61 > w - 90 and fs > 26:
+            fs -= 2
+        total_chars = sum(len(l) for l in lines) or 1
+        typed = int(total_chars * min(1.0, age / max(0.8, dur * 0.75)))
+        y = y0 + 130
+        for line in lines:
+            show = line[:max(0, typed)]
+            typed -= len(line)
+            if not show and typed < 0:
+                break
+            col = R if line.lstrip().startswith(("[!]", "!", "ERR", "[x]")) else (A if line.lstrip().startswith((">", "[*]", "#")) else G)
+            out.append(f'<text x="{x0+40}" y="{y}" font-family="{MONO}" font-weight="bold" font-size="{fs}" fill="{col}">{escape(show)}</text>')
+            y += int(fs * 1.75)
+        if int(age * 2.5) % 2 == 0:
+            out.append(f'<rect x="{x0+40}" y="{min(y, y0+h-60)-36}" width="22" height="40" fill="{G}" opacity="0.8"/>')
+    else:
+        items = script.get("affected" if kind == "versions" else "mitigations") or []
+        col = R if kind == "versions" else G
+        mark = "✗" if kind == "versions" else "✓"
+        out.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="22" fill="#0a1522" stroke="{col}" stroke-width="4"/>'
+                   f'<text x="{x0+40}" y="{y0+72}" font-family="{FONT}" font-weight="800" font-size="40" fill="{col}" '
+                   f'letter-spacing="3">{escape(title)}</text>'
+                   f'<rect x="{x0+40}" y="{y0+92}" width="{w-80}" height="3" fill="{col}" opacity="0.5"/>')
+        y = y0 + 170
+        for i, it in enumerate(items[:4]):
+            k = min(1.0, max(0.0, (age - 0.25 - i * 0.45) / 0.25))
+            if k <= 0:
+                break
+            size = 46
+            while _text_w(it, size) > w - 170 and size > 30:
+                size -= 2
+            out.append(f'<g opacity="{k:.2f}"><text x="{x0+44}" y="{y}" font-family="{FONT}" font-weight="800" font-size="48" '
+                       f'fill="{col}">{mark}</text><text x="{x0+110}" y="{y}" font-family="{FONT}" font-weight="700" '
+                       f'font-size="{size}" fill="#ffffff">{escape(it)}</text></g>')
+            y += 82
+    out.append("</g>")
+    return "".join(out)
+
+
 def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, out_path: Path) -> Path:
     label, outro, src_label = LABELS[lang]
     tail = 1.6
@@ -165,9 +238,21 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         in_tail = t > meta["duration"]
         expr = "relief" if in_tail else sc["expression"]
         disp = "shield" if in_tail else sc["display"]
-        parts = [_background(t, ampel), _topbar(label, date, ampel),
-                 mascot.bug(540, 1000 + bob, 1.72, expression=expr, display=disp, cve=cve, cvss=cvss,
-                            ampel=ampel, t=t, talk=float(talk[f]) if not in_tail else 0.0, blink=blink, rot=rot)]
+        vis = "mascot" if in_tail else sc.get("visual", "mascot")
+        if vis == "mascot":
+            p = 0.0
+        else:
+            age_s, rest = t - sc["start"], sc["end"] - t
+            p = max(0.0, min(1.0, age_s / 0.35, (rest + 0.18) / 0.35))
+            p = 1 - (1 - p) ** 3
+        mx, my, ms = 540 + 340 * p, 1000 + 185 * p, 1.72 - 0.87 * p
+        parts = [_background(t, ampel), _topbar(label, date, ampel)]
+        if vis != "mascot" and p > 0:
+            parts.append(_panel(vis, sc, script, lang, t - sc["start"], sc["end"] - sc["start"], p))
+        parts.append(mascot.bug(mx, my + bob * (1 - 0.5 * p), ms, expression=expr, display=disp, cve=cve, cvss=cvss,
+                                ampel=ampel, t=t, talk=float(talk[f]) if not in_tail else 0.0, blink=blink, rot=rot))
+        if not in_tail:
+            parts.append(_cve_chip(cve, cvss, ampel))
         if in_tail:
             k = min(1.0, (t - meta["duration"]) / 0.3)
             parts.append(_keyword("Patch it.", t - meta["duration"], False))
