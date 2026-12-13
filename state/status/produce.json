@@ -1,15 +1,15 @@
 {
   "stage": "produce",
   "day": "2026-12-13",
-  "started": "2026-12-13T11:29:02.345703+00:00",
+  "started": "2026-12-13T11:56:56.615967+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 2,
+      "version": 3,
       "title": "IIS2Bleed: Scans gegen Windows-Server",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-13-v2",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-13-v3",
       "factcheck_ok": true,
       "voices": {
         "de": "gemini-3.8-flash-tts / Charon (Abgleich 86%)",
@@ -20,9 +20,9 @@
     {
       "kind": "explain",
       "ok": true,
-      "version": 2,
+      "version": 3,
       "title": "Authentication Bypass: Rein ohne Passwort erklärt | KEV erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-13-v2",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-13-v3",
       "factcheck_ok": true,
       "voices": {
         "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
@@ -31,10 +31,10 @@
       "score": 7
     }
   ],
-  "finished": "2026-12-13T11:55:17.398393+00:00",
-  "version": 2,
+  "finished": "2026-12-13T12:06:17.716840+00:00",
+  "version": 3,
   "title": "Authentication Bypass: Rein ohne Passwort erklärt | KEV erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-13-v2",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-13-v3",
   "factcheck_ok": true,
   "voices": {
     "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",

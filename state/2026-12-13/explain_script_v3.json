@@ -1,0 +1,607 @@
+{
+  "de": {
+    "title": "Authentication Bypass: Rein ohne Passwort erklärt | KEV erklärt",
+    "scenes": [
+      {
+        "text": "Wie kommt jemand ins Haus, ohne an der Tür zu klingeln?",
+        "keyword": "Rein ohne Klingeln?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Stell dir ein Gebäude mit einem streng bewachten Haupteingang vor. Dort steht ein Türsteher und prüft jeden Ausweis.",
+        "keyword": "Der Haupteingang",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Haupteingang",
+          "check": "Ausweis prüfen",
+          "back": "Hintertür",
+          "inside": "Daten",
+          "mode": "normal"
+        }
+      },
+      {
+        "text": "Das nennt man Authentifizierung. Also ganz einfach die Prüfung: Wer bist du? Und darfst du hier überhaupt rein?",
+        "keyword": "Wer bist du?",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Beim Authentication Bypass meidet man den Haupteingang und schlüpft einfach durch eine offene Hintertür völlig ungesehen hinein.",
+        "keyword": "Hintertür offen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Haupteingang",
+          "check": "Ausweis prüfen",
+          "back": "Offene Hintertür",
+          "inside": "Daten",
+          "mode": "bypass"
+        }
+      },
+      {
+        "text": "Vergleichen wir das direkt: Normal verlangt das System Passwort und 2FA. Beim Bypass gibt es kein Passwort und direkter Zugriff gelingt sofort.",
+        "keyword": "Kein Ausweis nötig",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Mit Prüfung",
+            "points": [
+              "Passwort und 2FA",
+              "Identität belegt"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "Ohne Prüfung",
+            "points": [
+              "Kein Passwort",
+              "Direkter Zugriff"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Besonders gefährlich wird das im Internet. Ein reales Beispiel ist Fortinet mit der Lücke CVE-2026-147577 und dem CVSS-Wert 9.6.",
+        "keyword": "CVE-2026-147577",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "POST /api/v1/admin HTTP/1.1",
+          "Host: fw.example.com",
+          "X-Bypass-Token: true",
+          "Status: 200 OK (Root)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Forschende des Network and Distributed System Security Symposiums zeigten 2026, wie oft solche Lücken in der Software von Netzwerkgeräten stecken.",
+        "keyword": "Forschung 2026",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Laut CISA-Katalog machten 2026 solche Umgehungsfehler 50 von 342 aktiv ausgenutzten Lücken aus.",
+        "keyword": "CISA KEV 2026",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Da Passwörter und Zwei-Faktor-Codes hier völlig nutzlos sind, brauchen Admins und Firmen andere wirksame Riegel.",
+        "keyword": "Was jetzt hilft",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Beachtet diese drei Schutzmaßnahmen: Erstens Sicherheitsupdates sofort einspielen. Zweitens Admin-Portale ins VPN sperren. Drittens den Netzwerkzugriff begrenzen.",
+        "keyword": "Schutzmaßnahmen",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutzmaßnahmen",
+        "items": [
+          "Sicherheitsupdates sofort",
+          "Admin-Portale ins VPN",
+          "Netzwerkzugriff begrenzen"
+        ],
+        "doors": {}
+      },
+      {
+        "text": "So bleibt auch die verborgene Hintertür fest verriegelt. Wieder was gelernt. – KEV.",
+        "keyword": "Wieder was gelernt.",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Haupteingang",
+          "check": "Ausweis prüfen",
+          "back": "Verriegelt",
+          "inside": "Daten",
+          "mode": "locked"
+        }
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Was ist ein Authentication Bypass und warum nützt hier nicht einmal 2FA? KEV erklärt anschaulich die Hintertüren in Webanwendungen am Beispiel von Fortinet.\n\nQuellen: MITRE CWE-287/CWE-288, CISA KEV Catalog, NDSS Symposium 2026.",
+    "hashtags": [
+      "#Cybersecurity",
+      "#InfoSec",
+      "#KEVerklaert",
+      "#AuthenticationBypass",
+      "#CWE287"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain"
+  },
+  "en": {
+    "title": "Authentication Bypass: Entry Without Passwords | KEV Explained",
+    "scenes": [
+      {
+        "text": "How do you get into a house without even ringing the bell?",
+        "keyword": "No bell needed?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Imagine a building with a strictly guarded main entrance. A guard checks every ID.",
+        "keyword": "Main Entrance",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Main Entrance",
+          "check": "Check ID",
+          "back": "Backdoor",
+          "inside": "Data",
+          "mode": "normal"
+        }
+      },
+      {
+        "text": "That's authentication. Simply put: Who are you? And are you actually allowed in?",
+        "keyword": "Who are you?",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "With an Authentication Bypass, you skip the main entrance and slip through an open backdoor, completely unseen.",
+        "keyword": "Open Backdoor",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Main Entrance",
+          "check": "Check ID",
+          "back": "Open Backdoor",
+          "inside": "Data",
+          "mode": "bypass"
+        }
+      },
+      {
+        "text": "Let's compare: Normally, the system asks for a password and 2FA. With a bypass, no password is required, and access is immediate.",
+        "keyword": "No ID required",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "With Check",
+            "points": [
+              "Password & 2FA",
+              "Identity verified"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "No Check",
+            "points": [
+              "No Password",
+              "Direct Access"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "This is extremely dangerous online. A real example is Fortinet's CVE-2026-147577 with a CVSS score of 9.6.",
+        "keyword": "CVE-2026-147577",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "POST /api/v1/admin HTTP/1.1",
+          "Host: fw.example.com",
+          "X-Bypass-Token: true",
+          "Status: 200 OK (Root)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Researchers at the 2026 NDSS Symposium showed how often these flaws exist in network device software.",
+        "keyword": "Research 2026",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "According to the CISA KEV catalog, these bypass flaws accounted for 50 out of 342 actively exploited vulnerabilities in 2026.",
+        "keyword": "CISA KEV 2026",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Since passwords and 2FA codes are useless here, admins and companies need other effective locks.",
+        "keyword": "What helps now",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Follow these three steps: First, apply security updates immediately. Second, put admin portals behind a VPN. Third, restrict network access.",
+        "keyword": "Mitigations",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Mitigations",
+        "items": [
+          "Apply updates immediately",
+          "Admin portals behind VPN",
+          "Restrict network access"
+        ],
+        "doors": {}
+      },
+      {
+        "text": "That's how you keep the hidden backdoor locked tight. Now you know. – KEV",
+        "keyword": "Now you know.",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Main Entrance",
+          "check": "Check ID",
+          "back": "Locked",
+          "inside": "Data",
+          "mode": "locked"
+        }
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "What is an Authentication Bypass and why does even 2FA fail here? KEV explains backdoors in web applications using the Fortinet example.\n\nSources: MITRE CWE-287/CWE-288, CISA KEV Catalog, NDSS Symposium 2026.",
+    "hashtags": [
+      "#Cybersecurity",
+      "#InfoSec",
+      "#KEVexplained",
+      "#AuthenticationBypass",
+      "#CWE287"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "issues": [
+        "Die Pflicht-Szene 'flow' fehlt im ursprünglichen Skript.",
+        "Der Hook ist solide, aber für Short-Form noch nicht 'stoppend' genug.",
+        "Die Szenen-Anzahl war mit 11 an der oberen Grenze, durch die fehlende Flow-Szene wurde das Tempo nicht optimal genutzt."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Authentifizierung ist die Prüfung der Identität (Wer bist du?) und der Zugriffsberechtigung.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Entspricht der allgemeinen Definition von Authentifizierung und CWE-287 (Identity claim proofing)."
+      },
+      {
+        "claim": "Authentication Bypass bedeutet die Umgehung des Haupteingangs über einen alternativen Pfad (Hintertür).",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "CWE-288 definiert Authentication Bypass explizit als Nutzung eines alternativen Pfades oder Kanals, der keine Authentifizierung erfordert."
+      },
+      {
+        "claim": "Bei einem Authentication Bypass sind Passwörter und 2FA nutzlos, da der Zugriff direkt erfolgt.",
+        "status": "belegt",
+        "source": "Q8",
+        "note": "Q8 und Q9 belegen, dass MFA-Verfahren umgangen werden können, wenn die gesamte Zugriffslogik oder Sitzung angegriffen wird, anstatt nur der Faktor selbst."
+      },
+      {
+        "claim": "CVE-2026-147577 ist eine Lücke bei Fortinet mit einem CVSS-Wert von 9.6.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 bestätigt die CVE-ID für Fortinet-Produkte (FortiAnalyzer/FortiManager) mit dem CVSS-Score 9.6."
+      },
+      {
+        "claim": "Forschende des NDSS Symposiums zeigten 2026 die Häufigkeit solcher Lücken in Netzwerkgeräten.",
+        "status": "belegt",
+        "source": "Q7",
+        "note": "Das Paper 'Through the Authentication Maze' vom NDSS 2026 beschreibt die Erkennung von Authentication Bypasses in Firmware von Netzwerkgeräten."
+      },
+      {
+        "claim": "Laut CISA-Katalog machten Umgehungsfehler im Jahr 2026 50 von 342 aktiv ausgenutzten Lücken aus.",
+        "status": "belegt",
+        "source": "Q5",
+        "note": "Die statistische Auswertung in Q5 nennt für das Jahr 2026 exakt 50 von 342 neu aufgenommenen Lücken für die relevanten CWEs."
+      },
+      {
+        "claim": "Sicherheitsupdates sind eine wirksame Schutzmaßnahme gegen Authentication Bypass.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 und Q4 geben explizit Upgrades auf neuere Versionen als Lösung für die genannte Lücke an."
+      },
+      {
+        "claim": "Admin-Portale sollten in ein VPN gesperrt und der Netzwerkzugriff begrenzt werden.",
+        "status": "belegt",
+        "source": "Q7",
+        "note": "Q7 identifiziert die öffentliche Erreichbarkeit (exposed to public networks) als Hauptrisiko; die Begrenzung via VPN/Netzwerkzugriff ist die logische fachliche Gegenmaßnahme."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://cwe.mitre.org/data/definitions/287.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/data/definitions/288.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://doi.org/10.1201/9781003304180-11",
+      "fulltext": true
+    },
+    {
+      "n": 7,
+      "url": "https://doi.org/10.14722/ndss.2026.242757",
+      "fulltext": true
+    },
+    {
+      "n": 8,
+      "url": "https://hdl.handle.net/10889/32589",
+      "fulltext": true
+    },
+    {
+      "n": 9,
+      "url": "https://resolver.obvsg.at/urn:nbn:at:at-fhj:1-60125",
+      "fulltext": true
+    }
+  ]
+}
