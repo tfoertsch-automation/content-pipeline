@@ -256,9 +256,13 @@ def write_state(day: str, name: str, data) -> None:
 def main() -> int:
     now = datetime.now(timezone.utc)
     local = now.astimezone(BERLIN)
-    if os.environ.get("FORCE") != "1" and local.hour not in (4, 5, 6):
-        print(f"Ungewöhnliche Uhrzeit ({local:%H:%M}) – übersprungen.")
-        return 0
+    if os.environ.get("FORCE") != "1":
+        if not 4 <= local.hour <= 11:  # GitHub verschiebt geplante Läufe teils um Stunden
+            print(f"Ungewöhnliche Uhrzeit ({local:%H:%M}) – übersprungen.")
+            return 0
+        if (STATE / local.strftime("%Y-%m-%d") / "topics.json").exists():
+            print("Briefing für heute schon verschickt – übersprungen.")
+            return 0
     preview = os.environ.get("PREVIEW") == "1"
     day = local.strftime("%Y-%m-%d") if not preview else "preview"
     token = f"[KEV-{local:%Y-%m-%d}]" if not preview else f"[KEV-PREVIEW-{local:%H%M}]"

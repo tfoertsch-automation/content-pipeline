@@ -3,7 +3,9 @@ name: Security Briefing (5 Uhr)
 on:
   schedule:
     # 04:00 UTC = 5 Uhr Berlin (Winterzeit) bzw. 6 Uhr (Sommerzeit) – nur ein Lauf pro Tag spart Minuten
-    - cron: "0 4 * * *"
+    # krumme Minuten werden von GitHub zuverlässiger gestartet; zweiter Termin nur als Absicherung
+    - cron: "17 3 * * *"
+    - cron: "47 5 * * *"
   workflow_dispatch:
   push:
     branches: [main]
