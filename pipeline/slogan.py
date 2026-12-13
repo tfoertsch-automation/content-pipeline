@@ -53,7 +53,7 @@ Antworte als JSON: {{"bewertung": [{{"de": "...", "en": "...", "punkte": 0, "tei
 
 def main():
     seen, scored = list(REJECTED), []
-    for rnd in range(6):
+    for rnd in range(4):
         best = sorted(scored, key=lambda x: -x.get("punkte", 0))[:3]
         cands = generate(seen, [{"de": b["de"], "en": b["en"], "punkte": b["punkte"]} for b in best])
         seen += [c["de"] for c in cands] + [c.get("en", "") for c in cands]
@@ -62,7 +62,11 @@ def main():
             r["runde"] = rnd + 1
         scored += res
         top = [s for s in scored if 85 <= s.get("punkte", 0)]
-        print(f"Runde {rnd+1}: {len(res)} bewertet, bisher {len(top)} mit >= 85 Punkten")
+        print(f"Runde {rnd+1}: {len(res)} bewertet, bisher {len(top)} mit >= 85 Punkten", flush=True)
+        Path(__file__).resolve().parent.parent.joinpath("state", "slogan.json").write_text(json.dumps(
+            {"finalisten": sorted(scored, key=lambda x: -x.get("punkte", 0))[:8], "anzahl_bewertet": len(scored),
+             "alle": sorted(scored, key=lambda x: -x.get("punkte", 0))[:30], "zwischenstand": True},
+            ensure_ascii=False, indent=2))
         if any(x.get("punkte", 0) >= 95 for x in scored) and len(top) >= 5:
             break
     # Gegenprobe: die besten noch einmal unabhängig bewerten (gegen Ausreißer nach oben)
