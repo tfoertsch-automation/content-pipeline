@@ -40,7 +40,7 @@ Sortiere ranking absteigend nach total (Summe), maximal 12 Einträge."""
 
 def main():
     data, model = llm.generate_json(PROMPT.format(playbook=PLAYBOOK, cands=json.dumps(CANDIDATES, ensure_ascii=False),
-                                             rejected=json.dumps(REJECTED, ensure_ascii=False))))
+                                             rejected=json.dumps(REJECTED, ensure_ascii=False)))
     data["model"] = model
     out = Path(__file__).resolve().parent.parent / "state" / "slogan.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2))
