@@ -1,647 +1,616 @@
 {
   "finalisten": [
     {
-      "de": "Diff sauber, Puls ruhig.",
-      "en": "Clean diff, calm pulse.",
+      "de": "Know the bite. Sleep tight.",
+      "en": "Know the bite. Sleep tight.",
       "punkte": 91,
       "teil": {
-        "ohrwurm": 24,
-        "eigen": 19,
-        "bezug": 14,
-        "handeln": 13,
-        "meme": 12,
-        "zweisprachig": 9
-      },
-      "warum": "Meisterhafter Rhythmus, spiegelt die tiefe, beruhigende Art des Roboters wider und verbindet Code-Prüfung direkt mit Seelenfrieden.",
-      "schwaeche": "Erfordert minimales technisches Grundwissen (Diff), was für die Kernzielgruppe der Admins aber kaum eine Hürde darstellt.",
-      "runde": 2,
-      "punkte_2": 88,
-      "punkte_schnitt": 90
-    },
-    {
-      "de": "Uptime gerettet. Vorerst.",
-      "en": "Uptime saved. For now.",
-      "punkte": 88,
-      "teil": {
-        "ohrwurm": 24,
-        "eigen": 17,
-        "bezug": 13,
-        "handeln": 13,
-        "meme": 13,
-        "zweisprachig": 8
-      },
-      "warum": "Brillantes Timing, stoischer Humor und das 'Vorerst' mahnt Admins unterschwellig zur dauerhaften Wachsamkeit.",
-      "schwaeche": "Uptime adressiert eher die allgemeine Serverstabilität als explizit das Einspielen von Security-Patches.",
-      "runde": 2,
-      "punkte_2": 92,
-      "punkte_schnitt": 90
-    },
-    {
-      "de": "Pager stumm. Kaffee heiß.",
-      "en": "Pager silent. Coffee hot.",
-      "punkte": 84,
-      "teil": {
-        "ohrwurm": 23,
-        "eigen": 17,
-        "bezug": 12,
-        "handeln": 9,
-        "meme": 14,
-        "zweisprachig": 9
-      },
-      "warum": "Hervorragende Bildsprache mit starkem Community-Kultfaktor, die perfekt zum morgendlichen Release-Rhythmus passt.",
-      "schwaeche": "Fokussiert den Bereitschaftsdienst statt den konkreten Vorgang des Schließens einer Schwachstelle.",
-      "runde": 3,
-      "punkte_2": 94,
-      "punkte_schnitt": 89
-    },
-    {
-      "de": "Port dicht. Welt still.",
-      "en": "Port closed. World quiet.",
-      "punkte": 86,
-      "teil": {
-        "ohrwurm": 24,
-        "eigen": 17,
-        "bezug": 13,
-        "handeln": 11,
-        "meme": 12,
-        "zweisprachig": 9
-      },
-      "warum": "Hervorragende Stakkato-Metrik, die perfekt zur tiefen Roboterstimme passt und maximale Ruhe nach getaner Arbeit ausstrahlt.",
-      "schwaeche": "Wirkt durch die extreme Reduktion fast schon minimalistisch-kryptisch.",
-      "runde": 2,
-      "punkte_2": 85,
-      "punkte_schnitt": 86
-    },
-    {
-      "de": "Nichts brennt. Noch nicht.",
-      "en": "Nothing's burning. Not yet.",
-      "punkte": 84,
-      "teil": {
-        "ohrwurm": 22,
-        "eigen": 16,
-        "bezug": 11,
-        "handeln": 12,
-        "meme": 14,
-        "zweisprachig": 9
-      },
-      "warum": "Herrlich trockener Fatalismus, der das Lebensgefühl von Sysadmins punktgenau trifft und im Kopf bleibt.",
-      "schwaeche": "Bietet keinen direkten Fachbezug zur konkreten Schwachstelle, sondern rein atmosphärische Spannung.",
-      "runde": 1,
-      "punkte_2": 89,
-      "punkte_schnitt": 86
-    },
-    {
-      "de": "Verstanden. Gefixt. Feierabend.",
-      "en": "Understood. Fixed. Off duty.",
-      "punkte": 89,
-      "teil": {
-        "ohrwurm": 24,
-        "eigen": 16,
-        "bezug": 14,
-        "handeln": 14,
-        "meme": 13,
-        "zweisprachig": 8
-      },
-      "warum": "Perfekter Drei-Schritt-Rhythmus, der direkt an 'Wieder was gelernt' anknüpft und Admins zur sofortigen Tat motiviert.",
-      "schwaeche": "'Off duty' trifft im Englischen den feierlichen Witz von 'Feierabend' nicht ganz mit derselben Wucht.",
-      "runde": 3,
-      "punkte_2": 78,
-      "punkte_schnitt": 84
-    },
-    {
-      "de": "Morgen brennt es woanders.",
-      "en": "Tomorrow burns elsewhere.",
-      "punkte": 85,
-      "teil": {
-        "ohrwurm": 22,
-        "eigen": 17,
-        "bezug": 12,
-        "handeln": 11,
-        "meme": 14,
-        "zweisprachig": 9
-      },
-      "warum": "Perfekter stoischer Zynismus mit hohem Meme-Wert, der den täglichen Rhythmus der Shorts ideal rahmt.",
-      "schwaeche": "Betont eher die Resignation vor der nächsten Welle als den Stolz auf den aktuellen Patch.",
-      "runde": 1,
-      "punkte_2": 82,
-      "punkte_schnitt": 84
-    },
-    {
-      "de": "Käfer raus. Getriebe läuft.",
-      "en": "Bug out. Gears turning.",
-      "punkte": 85,
-      "teil": {
-        "ohrwurm": 21,
-        "eigen": 17,
+        "ohrwurm": 25,
+        "eigen": 18,
         "bezug": 15,
         "handeln": 11,
         "meme": 12,
-        "zweisprachig": 9
+        "zweisprachig": 10
       },
-      "warum": "Geniales Wortspiel mit der Maskottchen-Identität und der Bug-Beseitigung bei zugleich roboterhafter Mechanik.",
-      "schwaeche": "Die englische Übersetzung transportiert den mechanischen Begriff 'Getriebe' idiomatischer als Bild denn als wörtliche Übersetzung.",
-      "runde": 3,
-      "punkte_2": 70,
-      "punkte_schnitt": 78
-    }
-  ],
-  "anzahl_bewertet": 48,
-  "alle": [
-    {
-      "de": "Diff sauber, Puls ruhig.",
-      "en": "Clean diff, calm pulse.",
-      "punkte": 91,
-      "teil": {
-        "ohrwurm": 24,
-        "eigen": 19,
-        "bezug": 14,
-        "handeln": 13,
-        "meme": 12,
-        "zweisprachig": 9
-      },
-      "warum": "Meisterhafter Rhythmus, spiegelt die tiefe, beruhigende Art des Roboters wider und verbindet Code-Prüfung direkt mit Seelenfrieden.",
-      "schwaeche": "Erfordert minimales technisches Grundwissen (Diff), was für die Kernzielgruppe der Admins aber kaum eine Hürde darstellt.",
-      "runde": 2,
-      "punkte_2": 88,
-      "punkte_schnitt": 90
-    },
-    {
-      "de": "Verstanden. Gefixt. Feierabend.",
-      "en": "Understood. Fixed. Off duty.",
-      "punkte": 89,
-      "teil": {
-        "ohrwurm": 24,
-        "eigen": 16,
-        "bezug": 14,
-        "handeln": 14,
-        "meme": 13,
-        "zweisprachig": 8
-      },
-      "warum": "Perfekter Drei-Schritt-Rhythmus, der direkt an 'Wieder was gelernt' anknüpft und Admins zur sofortigen Tat motiviert.",
-      "schwaeche": "'Off duty' trifft im Englischen den feierlichen Witz von 'Feierabend' nicht ganz mit derselben Wucht.",
-      "runde": 3,
-      "punkte_2": 78,
-      "punkte_schnitt": 84
-    },
-    {
-      "de": "Uptime gerettet. Vorerst.",
-      "en": "Uptime saved. For now.",
-      "punkte": 88,
-      "teil": {
-        "ohrwurm": 24,
-        "eigen": 17,
-        "bezug": 13,
-        "handeln": 13,
-        "meme": 13,
-        "zweisprachig": 8
-      },
-      "warum": "Brillantes Timing, stoischer Humor und das 'Vorerst' mahnt Admins unterschwellig zur dauerhaften Wachsamkeit.",
-      "schwaeche": "Uptime adressiert eher die allgemeine Serverstabilität als explizit das Einspielen von Security-Patches.",
-      "runde": 2,
-      "punkte_2": 92,
-      "punkte_schnitt": 90
-    },
-    {
-      "de": "Port dicht. Welt still.",
-      "en": "Port closed. World quiet.",
-      "punkte": 86,
-      "teil": {
-        "ohrwurm": 24,
-        "eigen": 17,
-        "bezug": 13,
-        "handeln": 11,
-        "meme": 12,
-        "zweisprachig": 9
-      },
-      "warum": "Hervorragende Stakkato-Metrik, die perfekt zur tiefen Roboterstimme passt und maximale Ruhe nach getaner Arbeit ausstrahlt.",
-      "schwaeche": "Wirkt durch die extreme Reduktion fast schon minimalistisch-kryptisch.",
-      "runde": 2,
-      "punkte_2": 85,
-      "punkte_schnitt": 86
-    },
-    {
-      "de": "Morgen brennt es woanders.",
-      "en": "Tomorrow burns elsewhere.",
-      "punkte": 85,
-      "teil": {
-        "ohrwurm": 22,
-        "eigen": 17,
-        "bezug": 12,
-        "handeln": 11,
-        "meme": 14,
-        "zweisprachig": 9
-      },
-      "warum": "Perfekter stoischer Zynismus mit hohem Meme-Wert, der den täglichen Rhythmus der Shorts ideal rahmt.",
-      "schwaeche": "Betont eher die Resignation vor der nächsten Welle als den Stolz auf den aktuellen Patch.",
-      "runde": 1,
-      "punkte_2": 82,
-      "punkte_schnitt": 84
-    },
-    {
-      "de": "Käfer raus. Getriebe läuft.",
-      "en": "Bug out. Gears turning.",
-      "punkte": 85,
-      "teil": {
-        "ohrwurm": 21,
-        "eigen": 17,
-        "bezug": 15,
-        "handeln": 11,
-        "meme": 12,
-        "zweisprachig": 9
-      },
-      "warum": "Geniales Wortspiel mit der Maskottchen-Identität und der Bug-Beseitigung bei zugleich roboterhafter Mechanik.",
-      "schwaeche": "Die englische Übersetzung transportiert den mechanischen Begriff 'Getriebe' idiomatischer als Bild denn als wörtliche Übersetzung.",
-      "runde": 3,
-      "punkte_2": 70,
-      "punkte_schnitt": 78
-    },
-    {
-      "de": "Nichts brennt. Noch nicht.",
-      "en": "Nothing's burning. Not yet.",
-      "punkte": 84,
-      "teil": {
-        "ohrwurm": 22,
-        "eigen": 16,
-        "bezug": 11,
-        "handeln": 12,
-        "meme": 14,
-        "zweisprachig": 9
-      },
-      "warum": "Herrlich trockener Fatalismus, der das Lebensgefühl von Sysadmins punktgenau trifft und im Kopf bleibt.",
-      "schwaeche": "Bietet keinen direkten Fachbezug zur konkreten Schwachstelle, sondern rein atmosphärische Spannung.",
-      "runde": 1,
-      "punkte_2": 89,
-      "punkte_schnitt": 86
-    },
-    {
-      "de": "Pager stumm. Kaffee heiß.",
-      "en": "Pager silent. Coffee hot.",
-      "punkte": 84,
-      "teil": {
-        "ohrwurm": 23,
-        "eigen": 17,
-        "bezug": 12,
-        "handeln": 9,
-        "meme": 14,
-        "zweisprachig": 9
-      },
-      "warum": "Hervorragende Bildsprache mit starkem Community-Kultfaktor, die perfekt zum morgendlichen Release-Rhythmus passt.",
-      "schwaeche": "Fokussiert den Bereitschaftsdienst statt den konkreten Vorgang des Schließens einer Schwachstelle.",
-      "runde": 3,
-      "punkte_2": 94,
-      "punkte_schnitt": 89
-    },
-    {
-      "de": "Dienstag gerettet.",
-      "en": "Tuesday saved.",
-      "punkte": 83,
-      "teil": {
-        "ohrwurm": 21,
-        "eigen": 16,
-        "bezug": 13,
-        "handeln": 10,
-        "meme": 14,
-        "zweisprachig": 9
-      },
-      "warum": "Genialer Insider-Verweis auf den gefürchteten 'Patch Tuesday', der Community-Bindung stiftet.",
-      "schwaeche": "Verliert an den anderen vier Wochentagen spürbar an thematischer Treffsicherheit.",
+      "warum": "Perfekter Reim, nutzt die Käfer-Metapher ('bite') und verspricht den Payoff (Ruhe).",
+      "schwaeche": "Könnte für ganz junge Zielgruppen fast ein wenig zu 'niedlich' wirken.",
       "runde": 1
     },
     {
-      "de": "Kein Root für Fremde.",
-      "en": "No root for strangers.",
-      "punkte": 83,
+      "de": "Bug fixed. New bug pending.",
+      "en": "Bug fixed. New bug pending.",
+      "punkte": 91,
       "teil": {
-        "ohrwurm": 22,
-        "eigen": 16,
-        "bezug": 14,
-        "handeln": 12,
-        "meme": 11,
-        "zweisprachig": 8
+        "ohrwurm": 20,
+        "eigen": 18,
+        "bezug": 13,
+        "handeln": 15,
+        "meme": 15,
+        "zweisprachig": 10
       },
-      "warum": "Kompakt, autoritär und bringt das oberste Ziel jeglicher IT-Administration kompromisslos auf den Punkt.",
-      "schwaeche": "Klingt eher nach einer statischen Sicherheitsrichtlinie als nach einem entspannten Fazit am Videoende.",
+      "warum": "Trifft den zynischen Humor der IT-Zielgruppe perfekt und hat hohes Meme-Potenzial.",
+      "schwaeche": "Könnte als leicht demotivierend wahrgenommen werden, ist aber ehrlich.",
+      "runde": 4
+    },
+    {
+      "de": "Brain updated. Systems next.",
+      "en": "Brain updated. Systems next.",
+      "punkte": 89,
+      "teil": {
+        "ohrwurm": 23,
+        "eigen": 16,
+        "bezug": 13,
+        "handeln": 14,
+        "meme": 13,
+        "zweisprachig": 10
+      },
+      "warum": "Perfekter Übergang vom Erklär-Payoff zur sofortigen Admin-Handlung im exakten Rhythmus von 'Wieder was gelernt'.",
+      "schwaeche": "Verliert den Bezug zum physischen Käfer-Maskottchen zugunsten des reinen Wissens- und Sysadmin-Fokus.",
       "runde": 2
     },
     {
-      "de": "Prod überlebt heute.",
-      "en": "Prod survives today.",
+      "de": "Paranoia confirmed. Fix shipped.",
+      "en": "Paranoia confirmed. Fix shipped.",
+      "punkte": 89,
+      "teil": {
+        "ohrwurm": 21,
+        "eigen": 17,
+        "bezug": 13,
+        "handeln": 13,
+        "meme": 15,
+        "zweisprachig": 10
+      },
+      "warum": "Genialer Brückenschlag zur Admin-Mentalität ('Man ist nicht paranoid, wenn sie wirklich angreifen') mit klarer Macher-Attitüde.",
+      "schwaeche": "Könnte für einen extrem sachlich-ruhigen Käfer fast schon eine Nuance zu zynisch klingen.",
+      "runde": 2
+    },
+    {
+      "de": "Bug spotted. Shell hardened.",
+      "en": "Bug spotted. Shell hardened.",
+      "punkte": 89,
+      "teil": {
+        "ohrwurm": 20,
+        "eigen": 18,
+        "bezug": 15,
+        "handeln": 16,
+        "meme": 10,
+        "zweisprachig": 10
+      },
+      "warum": "Geniales Wortspiel mit 'Shell' (Käferpanzer vs. Terminal), das Admins sofort abholt.",
+      "schwaeche": "Rhythmisch etwas holpriger als die reinen Alliterationen.",
+      "runde": 4
+    },
+    {
+      "de": "Even bugs hate bad code.",
+      "en": "Even bugs hate bad code.",
+      "punkte": 88,
+      "teil": {
+        "ohrwurm": 21,
+        "eigen": 19,
+        "bezug": 15,
+        "handeln": 10,
+        "meme": 15,
+        "zweisprachig": 8
+      },
+      "warum": "Starke Persönlichkeit, die den Roboter-Käfer sympathisch und kompetent wirken lässt.",
+      "schwaeche": "Der Satz ist für einen 1-Sekunden-Slogan fast schon an der Grenze der Länge.",
+      "runde": 1
+    },
+    {
+      "de": "Glitch tamed. Friday reclaimed.",
+      "en": "Glitch tamed. Friday reclaimed.",
+      "punkte": 88,
+      "teil": {
+        "ohrwurm": 22,
+        "eigen": 18,
+        "bezug": 13,
+        "handeln": 11,
+        "meme": 15,
+        "zweisprachig": 9
+      },
+      "warum": "Spielt meisterhaft mit dem universellen IT-Meme des zerstörten Feierabends bzw. Read-Only-Fridays.",
+      "schwaeche": "Funktioniert an Montagen oder Dienstagen inhaltlich etwas schwächer als an Tagen vor dem Wochenende.",
+      "runde": 2
+    },
+    {
+      "de": "Sudo first. Panic never.",
+      "en": "Sudo first. Panic never.",
+      "punkte": 88,
+      "teil": {
+        "ohrwurm": 22,
+        "eigen": 19,
+        "bezug": 10,
+        "handeln": 13,
+        "meme": 15,
+        "zweisprachig": 9
+      },
+      "warum": "Ein extrem starker IT-Vibe, der die Gelassenheit des Roboters mit Admin-Alltag kombiniert.",
+      "schwaeche": "Der Bezug zum Käfer-Thema fehlt hier fast vollständig.",
+      "runde": 3
+    }
+  ],
+  "anzahl_bewertet": 64,
+  "alle": [
+    {
+      "de": "Know the bite. Sleep tight.",
+      "en": "Know the bite. Sleep tight.",
+      "punkte": 91,
+      "teil": {
+        "ohrwurm": 25,
+        "eigen": 18,
+        "bezug": 15,
+        "handeln": 11,
+        "meme": 12,
+        "zweisprachig": 10
+      },
+      "warum": "Perfekter Reim, nutzt die Käfer-Metapher ('bite') und verspricht den Payoff (Ruhe).",
+      "schwaeche": "Könnte für ganz junge Zielgruppen fast ein wenig zu 'niedlich' wirken.",
+      "runde": 1
+    },
+    {
+      "de": "Bug fixed. New bug pending.",
+      "en": "Bug fixed. New bug pending.",
+      "punkte": 91,
+      "teil": {
+        "ohrwurm": 20,
+        "eigen": 18,
+        "bezug": 13,
+        "handeln": 15,
+        "meme": 15,
+        "zweisprachig": 10
+      },
+      "warum": "Trifft den zynischen Humor der IT-Zielgruppe perfekt und hat hohes Meme-Potenzial.",
+      "schwaeche": "Könnte als leicht demotivierend wahrgenommen werden, ist aber ehrlich.",
+      "runde": 4
+    },
+    {
+      "de": "Brain updated. Systems next.",
+      "en": "Brain updated. Systems next.",
+      "punkte": 89,
+      "teil": {
+        "ohrwurm": 23,
+        "eigen": 16,
+        "bezug": 13,
+        "handeln": 14,
+        "meme": 13,
+        "zweisprachig": 10
+      },
+      "warum": "Perfekter Übergang vom Erklär-Payoff zur sofortigen Admin-Handlung im exakten Rhythmus von 'Wieder was gelernt'.",
+      "schwaeche": "Verliert den Bezug zum physischen Käfer-Maskottchen zugunsten des reinen Wissens- und Sysadmin-Fokus.",
+      "runde": 2
+    },
+    {
+      "de": "Paranoia confirmed. Fix shipped.",
+      "en": "Paranoia confirmed. Fix shipped.",
+      "punkte": 89,
+      "teil": {
+        "ohrwurm": 21,
+        "eigen": 17,
+        "bezug": 13,
+        "handeln": 13,
+        "meme": 15,
+        "zweisprachig": 10
+      },
+      "warum": "Genialer Brückenschlag zur Admin-Mentalität ('Man ist nicht paranoid, wenn sie wirklich angreifen') mit klarer Macher-Attitüde.",
+      "schwaeche": "Könnte für einen extrem sachlich-ruhigen Käfer fast schon eine Nuance zu zynisch klingen.",
+      "runde": 2
+    },
+    {
+      "de": "Bug spotted. Shell hardened.",
+      "en": "Bug spotted. Shell hardened.",
+      "punkte": 89,
+      "teil": {
+        "ohrwurm": 20,
+        "eigen": 18,
+        "bezug": 15,
+        "handeln": 16,
+        "meme": 10,
+        "zweisprachig": 10
+      },
+      "warum": "Geniales Wortspiel mit 'Shell' (Käferpanzer vs. Terminal), das Admins sofort abholt.",
+      "schwaeche": "Rhythmisch etwas holpriger als die reinen Alliterationen.",
+      "runde": 4
+    },
+    {
+      "de": "Even bugs hate bad code.",
+      "en": "Even bugs hate bad code.",
+      "punkte": 88,
+      "teil": {
+        "ohrwurm": 21,
+        "eigen": 19,
+        "bezug": 15,
+        "handeln": 10,
+        "meme": 15,
+        "zweisprachig": 8
+      },
+      "warum": "Starke Persönlichkeit, die den Roboter-Käfer sympathisch und kompetent wirken lässt.",
+      "schwaeche": "Der Satz ist für einen 1-Sekunden-Slogan fast schon an der Grenze der Länge.",
+      "runde": 1
+    },
+    {
+      "de": "Glitch tamed. Friday reclaimed.",
+      "en": "Glitch tamed. Friday reclaimed.",
+      "punkte": 88,
+      "teil": {
+        "ohrwurm": 22,
+        "eigen": 18,
+        "bezug": 13,
+        "handeln": 11,
+        "meme": 15,
+        "zweisprachig": 9
+      },
+      "warum": "Spielt meisterhaft mit dem universellen IT-Meme des zerstörten Feierabends bzw. Read-Only-Fridays.",
+      "schwaeche": "Funktioniert an Montagen oder Dienstagen inhaltlich etwas schwächer als an Tagen vor dem Wochenende.",
+      "runde": 2
+    },
+    {
+      "de": "Sudo first. Panic never.",
+      "en": "Sudo first. Panic never.",
+      "punkte": 88,
+      "teil": {
+        "ohrwurm": 22,
+        "eigen": 19,
+        "bezug": 10,
+        "handeln": 13,
+        "meme": 15,
+        "zweisprachig": 9
+      },
+      "warum": "Ein extrem starker IT-Vibe, der die Gelassenheit des Roboters mit Admin-Alltag kombiniert.",
+      "schwaeche": "Der Bezug zum Käfer-Thema fehlt hier fast vollständig.",
+      "runde": 3
+    },
+    {
+      "de": "Antennae up. Exploits down.",
+      "en": "Antennae up. Exploits down.",
+      "punkte": 88,
+      "teil": {
+        "ohrwurm": 23,
+        "eigen": 19,
+        "bezug": 15,
+        "handeln": 11,
+        "meme": 10,
+        "zweisprachig": 10
+      },
+      "warum": "Exzellenter visueller Bezug zum Käfer-Charakter (Antennen) und klarer IT-Nutzen.",
+      "schwaeche": "Der Handlungsaufruf zum Patchen ist eher implizit als direkt.",
+      "runde": 4
+    },
+    {
+      "de": "CVE noted. Danger muted.",
+      "en": "CVE noted. Danger muted.",
+      "punkte": 87,
+      "teil": {
+        "ohrwurm": 23,
+        "eigen": 16,
+        "bezug": 15,
+        "handeln": 13,
+        "meme": 10,
+        "zweisprachig": 10
+      },
+      "warum": "Verwendet das Fachwort 'CVE' und hat einen sehr befriedigenden, mechanischen Klang.",
+      "schwaeche": "Klingt sehr nach einer reinen Statusmeldung eines Bots.",
+      "runde": 1
+    },
+    {
+      "de": "Quiet logs. Sound sleep.",
+      "en": "Quiet logs. Sound sleep.",
+      "punkte": 86,
+      "teil": {
+        "ohrwurm": 22,
+        "eigen": 18,
+        "bezug": 12,
+        "handeln": 11,
+        "meme": 14,
+        "zweisprachig": 9
+      },
+      "warum": "Formuliert poetisch und präzise die ultimative Sehnsucht jedes Admins und passt perfekt zur tiefen, ruhigen Stimme.",
+      "schwaeche": "Nennt die Bedrohung oder den Patch-Vorgang nicht direkt beim Namen, sondern setzt rein auf das Resultat.",
+      "runde": 2
+    },
+    {
+      "de": "Shell secured. Peace ensured.",
+      "en": "Shell secured. Peace ensured.",
+      "punkte": 86,
+      "teil": {
+        "ohrwurm": 23,
+        "eigen": 18,
+        "bezug": 15,
+        "handeln": 10,
+        "meme": 12,
+        "zweisprachig": 8
+      },
+      "warum": "Genialer Doppelsinn von 'Shell' (Käferpanzer und Terminal) kombiniert mit Ruhe.",
+      "schwaeche": "Der Handlungsaspekt ist eher passiv formuliert.",
+      "runde": 3
+    },
+    {
+      "de": "Bug exposed. Uptime protected.",
+      "en": "Bug exposed. Uptime protected.",
+      "punkte": 86,
+      "teil": {
+        "ohrwurm": 20,
+        "eigen": 15,
+        "bezug": 15,
+        "handeln": 16,
+        "meme": 10,
+        "zweisprachig": 10
+      },
+      "warum": "Uptime ist das Heiligste für Admins; der Slogan verspricht den Erhalt dieses Zustands.",
+      "schwaeche": "Funktioniert gut, ist aber emotional etwas kühler als die Top-Kandidaten.",
+      "runde": 4
+    },
+    {
+      "de": "Broken code, unbroken calm.",
+      "en": "Broken code, unbroken calm.",
+      "punkte": 85,
+      "teil": {
+        "ohrwurm": 23,
+        "eigen": 17,
+        "bezug": 12,
+        "handeln": 10,
+        "meme": 13,
+        "zweisprachig": 10
+      },
+      "warum": "Hervorragende Alliteration und spiegelt die 'tiefe Stimme' und Ruhe perfekt wider.",
+      "schwaeche": "Das Wort 'unbroken' ist phonetisch im Deutschen etwas schwerer zu greifen.",
+      "runde": 1
+    },
+    {
+      "de": "Parsed. Patched. Peace.",
+      "en": "Parsed. Patched. Peace.",
+      "punkte": 85,
+      "teil": {
+        "ohrwurm": 21,
+        "eigen": 16,
+        "bezug": 14,
+        "handeln": 15,
+        "meme": 9,
+        "zweisprachig": 10
+      },
+      "warum": "Harter, technischer Rhythmus, der die Arbeitsweise eines Admins perfekt abbildet.",
+      "schwaeche": "Das Wort 'Parsed' könnte für Nicht-Entwickler unter den Admins etwas zu spezifisch sein.",
+      "runde": 4
+    },
+    {
+      "de": "Peace through paranoia.",
+      "en": "Peace through paranoia.",
+      "punkte": 84,
+      "teil": {
+        "ohrwurm": 22,
+        "eigen": 18,
+        "bezug": 10,
+        "handeln": 9,
+        "meme": 15,
+        "zweisprachig": 10
+      },
+      "warum": "Ein klassisches Security-Mantra, das in der Nische extrem hohes Identifikationspotenzial hat.",
+      "schwaeche": "Etwas düsterer als der restliche Vibe des Kanals.",
+      "runde": 1
+    },
+    {
+      "de": "Ticket closed. Heartbeat steady.",
+      "en": "Ticket closed. Heartbeat steady.",
+      "punkte": 84,
+      "teil": {
+        "ohrwurm": 21,
+        "eigen": 16,
+        "bezug": 12,
+        "handeln": 13,
+        "meme": 12,
+        "zweisprachig": 10
+      },
+      "warum": "Kombiniert den Admin-Alltag ('Ticket') mit der physischen Reaktion auf Stress.",
+      "schwaeche": "Das Wort 'steady' könnte für Nicht-Muttersprachler minimal holprig sein.",
+      "runde": 1
+    },
+    {
+      "de": "Coffee earned. Breach denied.",
+      "en": "Coffee earned. Breach denied.",
+      "punkte": 84,
+      "teil": {
+        "ohrwurm": 20,
+        "eigen": 15,
+        "bezug": 10,
+        "handeln": 14,
+        "meme": 15,
+        "zweisprachig": 10
+      },
+      "warum": "Hoher Identifikationsfaktor durch das Kaffee-Meme der IT-Szene.",
+      "schwaeche": "Etwas klischeehaft, aber für Shorts extrem wirkungsvoll.",
+      "runde": 3
+    },
+    {
+      "de": "The crawl stops here.",
+      "en": "The crawl stops here.",
+      "punkte": 84,
+      "teil": {
+        "ohrwurm": 19,
+        "eigen": 18,
+        "bezug": 15,
+        "handeln": 12,
+        "meme": 10,
+        "zweisprachig": 10
+      },
+      "warum": "Sehr charakterstark und passt perfekt zur langsamen, ruhigen Art des Käfers.",
+      "schwaeche": "Klingt eher nach einer Drohung als nach einer hilfreichen Zusammenfassung.",
+      "runde": 4
+    },
+    {
+      "de": "From one bug to another.",
+      "en": "From one bug to another.",
+      "punkte": 83,
+      "teil": {
+        "ohrwurm": 20,
+        "eigen": 20,
+        "bezug": 15,
+        "handeln": 8,
+        "meme": 15,
+        "zweisprachig": 5
+      },
+      "warum": "Exzellenter Meta-Humor, der den Charakter des Roboters perfekt mit der Materie verknüpft.",
+      "schwaeche": "Bietet wenig direkten Handlungsdruck für den Admin nach dem Video.",
+      "runde": 1
+    },
+    {
+      "de": "Blame DNS. Fix this first.",
+      "en": "Blame DNS. Fix this first.",
+      "punkte": 82,
+      "teil": {
+        "ohrwurm": 20,
+        "eigen": 14,
+        "bezug": 10,
+        "handeln": 15,
+        "meme": 18,
+        "zweisprachig": 5
+      },
+      "warum": "Nutzt den größten Running-Gag der IT-Welt, was die Kommentarsektion befeuern wird.",
+      "schwaeche": "Lenkt thematisch vom eigentlichen Bug des Videos ab.",
+      "runde": 1
+    },
+    {
+      "de": "Antenna down. Shields up.",
+      "en": "Antenna down. Shields up.",
+      "punkte": 82,
+      "teil": {
+        "ohrwurm": 21,
+        "eigen": 18,
+        "bezug": 15,
+        "handeln": 10,
+        "meme": 10,
+        "zweisprachig": 8
+      },
+      "warum": "Hervorragender visueller Bezug zum Käfer (Antennen) und zur Security (Shields).",
+      "schwaeche": "Der Handlungsaufruf für den Admin ist eher metaphorisch als konkret.",
+      "runde": 3
+    },
+    {
+      "de": "Bug briefed. Breach blocked.",
+      "en": "Bug briefed. Breach blocked.",
       "punkte": 82,
       "teil": {
         "ohrwurm": 22,
         "eigen": 15,
-        "bezug": 13,
-        "handeln": 11,
-        "meme": 13,
-        "zweisprachig": 8
-      },
-      "warum": "Fasst den täglichen Überlebenskampf in der IT prägnant zusammen und besitzt hohes Meme-Potenzial in den Kommentaren.",
-      "schwaeche": "Klingt ein wenig nach chaotischem Notbetrieb statt nach professioneller, kontrollierter Systemsicherheit.",
-      "runde": 2
-    },
-    {
-      "de": "Zurück in die Shell.",
-      "en": "Back to the shell.",
-      "punkte": 80,
-      "teil": {
-        "ohrwurm": 20,
-        "eigen": 17,
-        "bezug": 14,
-        "handeln": 8,
-        "meme": 12,
-        "zweisprachig": 9
-      },
-      "warum": "Exzellente Doppelbedeutung aus Chitin-Panzer des Käfers und CLI-Shell, die trocken und markant sitzt.",
-      "schwaeche": "Klingt eher nach Rückzug und Passivität als nach einer klaren Handlungsaufforderung zum Patchen.",
-      "runde": 1
-    },
-    {
-      "de": "Ruhe im Root.",
-      "en": "Silence in root.",
-      "punkte": 78,
-      "teil": {
-        "ohrwurm": 21,
-        "eigen": 17,
-        "bezug": 13,
-        "handeln": 8,
-        "meme": 11,
-        "zweisprachig": 8
-      },
-      "warum": "Schöne Alliteration im Deutschen, die perfekte Ruhe und maximale Kontrolle ausstrahlt.",
-      "schwaeche": "Im Englischen geht der Alliterationsklang verloren, wodurch die Wirkung leicht abflacht.",
-      "runde": 1
-    },
-    {
-      "de": "Wieder ein Angreifer arbeitslos.",
-      "en": "Another hacker unemployed.",
-      "punkte": 77,
-      "teil": {
-        "ohrwurm": 20,
-        "eigen": 16,
         "bezug": 12,
-        "handeln": 9,
-        "meme": 12,
-        "zweisprachig": 8
-      },
-      "warum": "Herrlich zynischer Triumph nach einem erfolgreichen Patch, der Admins ein direktes Erfolgsgefühl schenkt.",
-      "schwaeche": "Ist etwas zu langatmig für einen 1-Sekunden-Abschluss und wirkt für den stoisch-ruhigen Roboter-Käfer fast zu schadenfroh.",
-      "runde": 2
-    },
-    {
-      "de": "Schlüssel rotiert. Schotten zu.",
-      "en": "Keys rotated. Hatches down.",
-      "punkte": 77,
-      "teil": {
-        "ohrwurm": 20,
-        "eigen": 15,
-        "bezug": 13,
-        "handeln": 11,
-        "meme": 10,
-        "zweisprachig": 8
-      },
-      "warum": "Verbindet State-of-the-Art-Security (Key-Rotation) mit kerniger U-Boot-Atmosphäre.",
-      "schwaeche": "Im Englischen lautet die geläufige Phrase 'batten down the hatches', wodurch die Eins-zu-eins-Kürze leidet.",
-      "runde": 3
-    },
-    {
-      "de": "Ticket wartet. Ich nicht.",
-      "en": "Tickets wait. I don't.",
-      "punkte": 76,
-      "teil": {
-        "ohrwurm": 20,
-        "eigen": 14,
-        "bezug": 9,
         "handeln": 13,
-        "meme": 12,
-        "zweisprachig": 8
-      },
-      "warum": "Starker zackiger Rhythmus mit hohem Identifikationspotenzial für den genervten IT-Alltag.",
-      "schwaeche": "Verliert den Bezug zur Käfer-Identität und wirkt eher wie ein generischer Spruch über Büro-Bürokratie.",
-      "runde": 1
-    },
-    {
-      "de": "Exit-Code: Null.",
-      "en": "Exit code: zero.",
-      "punkte": 76,
-      "teil": {
-        "ohrwurm": 21,
-        "eigen": 15,
-        "bezug": 12,
-        "handeln": 8,
-        "meme": 11,
-        "zweisprachig": 9
-      },
-      "warum": "Extrem passend für eine Roboterstimme und das universelle Nerd-Signal für einen fehlerfreien Abschluss.",
-      "schwaeche": "Für reine Gelegenheitszuschauer zu abstrakt und liefert keinen echten emotionalen Payoff.",
-      "runde": 2
-    },
-    {
-      "de": "Prod atmet durch.",
-      "en": "Prod breathes out.",
-      "punkte": 76,
-      "teil": {
-        "ohrwurm": 21,
-        "eigen": 15,
-        "bezug": 13,
-        "handeln": 8,
-        "meme": 12,
-        "zweisprachig": 7
-      },
-      "warum": "Trockener Admin-Humor mit herrlich lakonischer Entlastung nach dem Patch.",
-      "schwaeche": "Im Englischen ist 'breathes out' unüblicher als 'breathes easy' und die Handlungsaufforderung fehlt fast völlig.",
-      "runde": 3
-    },
-    {
-      "de": "Status zweihundert. Weitermachen.",
-      "en": "Status two hundred. Carry on.",
-      "punkte": 76,
-      "teil": {
-        "ohrwurm": 21,
-        "eigen": 14,
-        "bezug": 11,
-        "handeln": 10,
-        "meme": 12,
-        "zweisprachig": 8
-      },
-      "warum": "Militärisch-ruhiger Tonfall des Roboters, der den Zuschauern eine klare Freigabe für den Tag erteilt.",
-      "schwaeche": "HTTP 200 ist generischer Web-Standard und hat keinen spezifischen Bezug zu Patches oder Exploits.",
-      "runde": 3
-    },
-    {
-      "de": "Kernel entspannt. Admin auch.",
-      "en": "Kernel relaxed. Admin too.",
-      "punkte": 75,
-      "teil": {
-        "ohrwurm": 20,
-        "eigen": 14,
-        "bezug": 13,
-        "handeln": 8,
-        "meme": 12,
-        "zweisprachig": 8
-      },
-      "warum": "Charmante Parallelisierung von Maschine und Mensch, die ideal zur tiefen Roboter-Persona passt.",
-      "schwaeche": "Sehr passiv formuliert und reduziert das Themenspektrum stark auf die Kernel-Ebene.",
-      "runde": 3
-    },
-    {
-      "de": "Schotten dicht. Durchatmen.",
-      "en": "Hatch sealed. Breathe easy.",
-      "punkte": 74,
-      "teil": {
-        "ohrwurm": 21,
-        "eigen": 13,
-        "bezug": 11,
-        "handeln": 11,
         "meme": 10,
-        "zweisprachig": 8
-      },
-      "warum": "Sehr angenehmes Staccato, das die Erleichterung nach dem Absichern spürbar macht.",
-      "schwaeche": "Eine maritime Metapher statt Tech-Jargon, die etwas beliebig für jede Krisensituation funktioniert.",
-      "runde": 1
-    },
-    {
-      "de": "Käfer stirbt, Server lebt.",
-      "en": "Bug dies, server survives.",
-      "punkte": 74,
-      "teil": {
-        "ohrwurm": 18,
-        "eigen": 14,
-        "bezug": 13,
-        "handeln": 10,
-        "meme": 11,
-        "zweisprachig": 8
-      },
-      "warum": "Guter Gegensatz, der den Kern von Security-Fixes mit harter Kürze auf den Punkt bringt.",
-      "schwaeche": "Erzeugt Irritation beim Zuschauer, da der eigene Sympathieträger KEV selbst ein Käfer ist.",
-      "runde": 1
-    },
-    {
-      "de": "Terminal zu. Welt sicher.",
-      "en": "Terminal closed. World safe.",
-      "punkte": 74,
-      "teil": {
-        "ohrwurm": 19,
-        "eigen": 13,
-        "bezug": 12,
-        "handeln": 10,
-        "meme": 11,
-        "zweisprachig": 9
-      },
-      "warum": "Guter Kontrast zwischen kleinem Administrator-Schritt und globaler Wirkung.",
-      "schwaeche": "Etwas pathetisch für den sonst bewusst ruhigen und nüchternen Charakter.",
-      "runde": 1
-    },
-    {
-      "de": "Stack intakt. Kopf frei.",
-      "en": "Stack intact. Mind clear.",
-      "punkte": 73,
-      "teil": {
-        "ohrwurm": 20,
-        "eigen": 14,
-        "bezug": 11,
-        "handeln": 9,
-        "meme": 10,
-        "zweisprachig": 9
-      },
-      "warum": "Symmetrischer, kühler Zweitakt, der die emotionale Erleichterung von Admins präzise einfängt.",
-      "schwaeche": "Wirkt eher wie eine Meditations-App für Entwickler als eine unverwechselbare Signatur für Security-Lücken.",
-      "runde": 3
-    },
-    {
-      "de": "Tag null überstanden.",
-      "en": "Zero-day survived.",
-      "punkte": 72,
-      "teil": {
-        "ohrwurm": 18,
-        "eigen": 13,
-        "bezug": 14,
-        "handeln": 9,
-        "meme": 10,
-        "zweisprachig": 8
-      },
-      "warum": "Nutzt mit dem Zero-Day-Jargon ein erstklassiges Keyword der Zielgruppe.",
-      "schwaeche": "Funktioniert inhaltlich nur an Tagen mit echten Zero-Days und passt schlecht zu regulären CVEs.",
-      "runde": 1
-    },
-    {
-      "de": "Payload verhungert.",
-      "en": "Payload starved.",
-      "punkte": 71,
-      "teil": {
-        "ohrwurm": 17,
-        "eigen": 15,
-        "bezug": 13,
-        "handeln": 8,
-        "meme": 11,
-        "zweisprachig": 7
-      },
-      "warum": "Schöne biologisch-technische Bildsprache, die subtil zum Insekten-Thema passt.",
-      "schwaeche": "Wirkt als Slogan etwas sperrig und erzeugt keinen direkten Handlungsdruck beim Admin.",
-      "runde": 1
-    },
-    {
-      "de": "Die Bereitschaft darf schlafen.",
-      "en": "On-call may sleep.",
-      "punkte": 71,
-      "teil": {
-        "ohrwurm": 18,
-        "eigen": 14,
-        "bezug": 12,
-        "handeln": 10,
-        "meme": 12,
-        "zweisprachig": 5
-      },
-      "warum": "Trifft den größten Schmerzpunkt der Admin-Zielgruppe punktgenau und erzeugt sofortige emotionale Erleichterung.",
-      "schwaeche": "Die englische Übersetzung wirkt hölzern und grammatikalisch ungelenk für einen viralen Catchphrase.",
-      "runde": 2
-    },
-    {
-      "de": "Nichts schwappt über.",
-      "en": "Nothing overflows.",
-      "punkte": 70,
-      "teil": {
-        "ohrwurm": 19,
-        "eigen": 14,
-        "bezug": 14,
-        "handeln": 7,
-        "meme": 8,
-        "zweisprachig": 8
-      },
-      "warum": "Clevere Anspielung auf den klassischen Buffer-Overflow, die Nerds beim ersten Hören schmunzeln lässt.",
-      "schwaeche": "Im Deutschen etwas hölzern formuliert und beschränkt sich thematisch auf eine einzige Exploit-Klasse.",
-      "runde": 2
-    },
-    {
-      "de": "Alles grün. Bis morgen.",
-      "en": "All green. Until tomorrow.",
-      "punkte": 70,
-      "teil": {
-        "ohrwurm": 22,
-        "eigen": 11,
-        "bezug": 11,
-        "handeln": 7,
-        "meme": 9,
         "zweisprachig": 10
       },
-      "warum": "Extrem flüssig gesprochen, etabliert mühelos die tägliche Sehdauer des Formats.",
-      "schwaeche": "Zu austauschbar und ohne echtes Alleinstellungsmerkmal gegenüber gewöhnlichen Monitoring-Claims.",
-      "runde": 3
+      "warum": "Starke Alliteration mit dem Buchstaben B, die Autorität und Sicherheit vermittelt.",
+      "schwaeche": "Etwas generisch und erinnert an klassische Antivirus-Slogans.",
+      "runde": 4
     },
     {
-      "de": "Perimeter steht. Tag gerettet.",
-      "en": "Perimeter holds. Day saved.",
-      "punkte": 70,
+      "de": "Your weekend thanks you.",
+      "en": "Your weekend thanks you.",
+      "punkte": 81,
+      "teil": {
+        "ohrwurm": 19,
+        "eigen": 15,
+        "bezug": 10,
+        "handeln": 15,
+        "meme": 12,
+        "zweisprachig": 10
+      },
+      "warum": "Trifft den emotionalen Schmerzpunkt jedes Admins (Freizeitverlust durch Notfall-Patches).",
+      "schwaeche": "Der direkte Bezug zum 'Bug' oder zum Charakter KEV fehlt hier völlig.",
+      "runde": 1
+    },
+    {
+      "de": "Zero trust. Absolute calm.",
+      "en": "Zero trust. Absolute calm.",
+      "punkte": 81,
+      "teil": {
+        "ohrwurm": 21,
+        "eigen": 16,
+        "bezug": 14,
+        "handeln": 9,
+        "meme": 11,
+        "zweisprachig": 10
+      },
+      "warum": "Verschmilzt das wichtigste moderne Sicherheits-Paradigma organisch mit dem tiefenentspannten Wesen des Roboters.",
+      "schwaeche": "Bleibt ein statisches Zustands-Statement und erzeugt wenig unmittelbaren Handlungsdruck beim Zuschauer.",
+      "runde": 2
+    },
+    {
+      "de": "Learned today. Shielded tonight.",
+      "en": "Learned today. Shielded tonight.",
+      "punkte": 80,
       "teil": {
         "ohrwurm": 20,
         "eigen": 12,
         "bezug": 12,
-        "handeln": 8,
-        "meme": 9,
-        "zweisprachig": 9
+        "handeln": 14,
+        "meme": 12,
+        "zweisprachig": 10
       },
-      "warum": "Gibt dem Admin das gute Gefühl einer uneinnehmbaren Festung zum Start in den Tag.",
-      "schwaeche": "'Tag gerettet' schlägt ins Pathos um und beißt sich mit dem versprochenen, tiefenentspannten Grundton des Käfers.",
+      "warum": "Die direkteste Entsprechung zu 'Wieder was gelernt' mit klarem Sicherheitsfokus.",
+      "schwaeche": "Etwas brav und konventionell im Vergleich zu den 'Bug'-Wortspielen.",
+      "runde": 1
+    },
+    {
+      "de": "Bug unmasked. Shift finished.",
+      "en": "Bug unmasked. Shift finished.",
+      "punkte": 80,
+      "teil": {
+        "ohrwurm": 20,
+        "eigen": 15,
+        "bezug": 15,
+        "handeln": 12,
+        "meme": 13,
+        "zweisprachig": 5
+      },
+      "warum": "Verbindet das Maskottchen ('Bug') mit dem Feierabend-Wunsch der Zielgruppe.",
+      "schwaeche": "Funktioniert morgens (wenn das Video erscheint) logisch nicht ganz perfekt.",
       "runde": 3
+    },
+    {
+      "de": "Exoskeleton strong. Code stronger.",
+      "en": "Exoskeleton strong. Code stronger.",
+      "punkte": 80,
+      "teil": {
+        "ohrwurm": 18,
+        "eigen": 18,
+        "bezug": 15,
+        "handeln": 10,
+        "meme": 9,
+        "zweisprachig": 10
+      },
+      "warum": "Starke Bildsprache, die das Roboter-Käfer-Thema ideal aufgreift.",
+      "schwaeche": "Etwas langatmig in der Aussprache für einen schnellen Short-Abschluss.",
+      "runde": 4
+    },
+    {
+      "de": "Lesson logged. Threat gone.",
+      "en": "Lesson logged. Threat gone.",
+      "punkte": 79,
+      "teil": {
+        "ohrwurm": 18,
+        "eigen": 15,
+        "bezug": 14,
+        "handeln": 12,
+        "meme": 10,
+        "zweisprachig": 10
+      },
+      "warum": "Das Wort 'logged' ist ein schöner technischer Insider, der gut zum Lern-Aspekt passt.",
+      "schwaeche": "Der Rhythmus ist durch die harten Konsonanten etwas abgehackt.",
+      "runde": 1
+    },
+    {
+      "de": "Chitin locked. Attack blocked.",
+      "en": "Chitin locked. Attack blocked.",
+      "punkte": 79,
+      "teil": {
+        "ohrwurm": 21,
+        "eigen": 17,
+        "bezug": 14,
+        "handeln": 9,
+        "meme": 11,
+        "zweisprachig": 7
+      },
+      "warum": "Brillanter Bezug zum Panzer des Robot-Käfers, der einen starken visuellen Anker für den Kanal setzt.",
+      "schwaeche": "Der biologische Begriff Chitin ist im IT-Alltag ungewohnt und bremst den Handlungsbezug zum Patchen aus.",
+      "runde": 2
     }
-  ]
+  ],
+  "zwischenstand": true
 }
