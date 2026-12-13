@@ -101,6 +101,32 @@ def trim_tail(wav: Path) -> float:
     return _duration(wav)
 
 
+def cut_after_last_word(wav: Path, last_end: float) -> float:
+    """Alles nach dem letzten Skript-Wort entfernen (TTS hängt manchmal Laute/Rauschen an, auch nach einer Pause):
+    an der ersten Stille (>= 60 ms unter -45 dB) nach dem Wortende schneiden und kurz ausblenden."""
+    import numpy as np
+    a, sr = _env(wav)
+    hop = sr // 100
+    n = len(a) // hop
+    env = 20 * np.log10(np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1)) + 1e-9)
+    i0 = max(0, int((last_end - 0.05) * 100))
+    cut, run = None, 0
+    for k in range(i0, min(n, i0 + 60)):
+        run = run + 1 if env[k] < -45 else 0
+        if run >= 6:
+            cut = (k - run + 1) * 0.01 + 0.03
+            break
+    if cut is None:
+        cut = last_end + 0.35
+    total = _duration(wav)
+    if cut >= total - 0.05:
+        return total
+    tmp = wav.with_name(wav.stem + "_end.wav")
+    _run("-i", wav, "-t", f"{cut:.3f}", "-af", f"afade=t=out:st={max(0, cut - 0.08):.3f}:d=0.08,apad=pad_dur=0.05", tmp)
+    tmp.replace(wav)
+    return _duration(wav)
+
+
 def snap_words(words: list[dict], wav: Path) -> list[dict]:
     """Whisper setzt Wortanfänge oft in die Sprechpause davor (bis 0,7 s zu früh) -> auf den
     tatsächlichen Stimmeinsatz innerhalb des Worts verschieben, damit Bild und Ton synchron sind."""
@@ -282,6 +308,10 @@ def _synth_gemini(scenes: list[dict], lang: str, workdir: Path, max_speech: floa
         total = _duration(final)
     heard = _transcribe_words(final, lang)
     words = align(tokens, heard, total)
+    if words:  # Artefakte nach dem letzten Wort entfernen
+        total = cut_after_last_word(final, max(w["end"] for w in words[-3:]))
+        words = [{**w, "end": min(w["end"], total)} for w in words]
+        heard = [h for h in heard if h["start"] < total]
     timeline = []
     for i, sc in enumerate(scenes):
         ws = [w for w, o in zip(words, owner) if o == i]

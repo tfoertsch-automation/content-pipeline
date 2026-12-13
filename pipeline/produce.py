@@ -145,6 +145,10 @@ def _prepare_audio(res: dict, lang: str, work: Path, prev_audio: Path, max_speec
     if tj.exists() and tw.exists():
         meta = json.loads(tj.read_text())
         meta["audio"] = str(tw)
+        if meta.get("heard"):  # Wortanfänge auf Stimmeinsatz, Artefakte am Ende entfernen
+            meta["heard"] = tts.snap_words(meta["heard"], tw)
+            meta["duration"] = tts.cut_after_last_word(tw, meta["heard"][-1]["end"])
+            meta["heard"] = [h for h in meta["heard"] if h["start"] < meta["duration"]]
         if meta.get("heard"):  # mit aktuellem Abgleich neu berechnen
             toks, owner = [], []
             for i, s_ in enumerate(sc["scenes"]):
