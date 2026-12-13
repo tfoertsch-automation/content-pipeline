@@ -56,6 +56,46 @@ VIS_LABEL = {"terminal": "Terminal", "versions": "Versionen", "mitigations": "Ma
              "doors": "Gebäude-Grafik"}
 
 
+def _agents_html(res: dict, rev: dict, fc_ok) -> str:
+    """Wer hat was gemacht – Status jedes Agenten mit Ampel."""
+    def row(ok, name, txt):
+        col = {True: "#2e9e5b", False: "#e53935", None: "#f0a500"}[ok]
+        sym = {True: "✓", False: "!", None: "~"}[ok]
+        return (f'<tr><td style="padding:3px 6px;vertical-align:top"><span style="color:#fff;background:{col};'
+                f'border-radius:10px;padding:0 7px;font-size:12px">{sym}</span></td><td style="padding:3px 6px;'
+                f'font-size:13px;vertical-align:top"><b>{name}</b><br><span style="color:#556">{txt}</span></td></tr>')
+    rows = []
+    vr = (res.get("viral") or [])
+    if vr:
+        first, last = vr[0], vr[-1]
+        sc = last.get("viral_score", 0)
+        hooks = "; ".join(html.escape(h) for h in (last.get("hook_variants") or [])[:3])
+        rows.append(row(sc >= 75 if sc else None, "Viralitäts-Experte",
+                        f"{first.get('viral_score')} → {sc}/100 in {len(vr)} Runde(n)"
+                        + (f"<br>Alternative Hooks: {hooks}" if hooks else "")
+                        + (f"<br>Absprung-Risiko: {html.escape('; '.join(last.get('retention_risks') or [])[:300])}"
+                           if last.get("retention_risks") else "")))
+    rows.append(row((rev.get("score") or 0) >= 7 if rev else None, "Redakteur (Skript-Kritik)",
+                    f"{rev.get('score', '–')}/10, Hook {rev.get('hook_score', '–')}/10"))
+    rows.append(row(bool(fc_ok), "Faktenprüfer", "alles belegt" if fc_ok else "Hinweise – siehe Faktencheck unten"))
+    bf = res.get("brand") or []
+    rows.append(row(True, "Marken-Wächter", ("Korrigiert: " + html.escape("; ".join(bf))[:500]) if bf else "alles markenkonform"))
+    for lang, q in (res.get("qa") or {}).items():
+        a, v = q.get("audio", {}), q.get("vision", {})
+        bits = [f"Sync max. {a.get('sync_max_s')} s", f"Lautheit {a.get('lufs')} LUFS", f"{a.get('duration')} s"]
+        if a.get("fixed"):
+            bits.append("Ton selbst repariert: " + "; ".join(a["fixed"]))
+        bits += a.get("critical", []) + a.get("warnings", [])
+        iss = [f"Bild {i.get('frame')}: {i.get('issue')}" + (" (kritisch)" if i.get("severity") == "critical" else "")
+               for i in v.get("issues", [])]
+        if v.get("error"):
+            iss.append("Bildprüfung nicht möglich: " + v["error"][:80])
+        rows.append(row(q.get("ok") if v.get("ok") is not None else (None if not a.get("critical") else False),
+                        f"Video-Prüfer {lang.upper()}", html.escape(" · ".join(bits))
+                        + ("<br>" + html.escape("; ".join(iss))[:600] if iss else "<br>Standbilder ohne Befund")))
+    return f'<table style="width:100%;border-collapse:collapse">{"".join(rows)}</table>'
+
+
 def _panel_text(sc: dict) -> str:
     v = sc.get("visual")
     if v == "flow" and sc.get("steps"):
@@ -108,6 +148,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
     h2 = lambda t: (f'<div style="font-size:13px;letter-spacing:1px;color:#5f7891;font-weight:bold;margin:20px 0 8px;'  # noqa: E731
                     f'border-bottom:2px solid #39ff88;padding-bottom:4px">{t}</div>')
     words = script_agent.word_count(de)
+    agents_html = _agents_html(res, rev, fc_ok)
     body = f"""<div style="font-family:Arial,Helvetica,sans-serif;max-width:640px;color:#1b2a3a">
 <div style="background:#0d1b2a;color:#e8eef4;padding:14px 16px;border-radius:8px">
   <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">KEV · {"ERKLÄRVIDEO" if explain else "VIDEO"} ZUR FREIGABE · VERSION {version}</div>
@@ -118,6 +159,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
 <p style="font-size:15px"><b>Die Vorschauen hängen an (DE und EN).</b> Antworte auf diese Mail mit<br>
 <code>ok</code> → freigeben &nbsp;·&nbsp; oder einfach deinen <b>Änderungswunsch</b>, z.&nbsp;B.
 <code>Hook schärfer, Fortinet-Versionen nennen</code> → neue Version kommt per Mail.</p>
+{h2("AGENTEN-KETTE")}{agents_html}
 {h2("SKRIPT (DE)")}<table style="width:100%;border-collapse:collapse;font-size:14px">{rows}</table>
 {"" if explain else h2("EINBLENDUNGEN") + lists}
 {h2("FAKTENCHECK – " + ("ALLES BELEGT" if fc_ok else "BITTE PRÜFEN"))}
@@ -219,7 +261,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     prev_audio = work / "prev_audio"
     if job.get("reuse_script") and prod["versions"]:
         try:  # Stimme der Vorversion wiederverwenden (gleicher Klang, schont das Gemini-Kontingent)
-            subprocess.run(["gh", "release", "download", f"{tag_base}-v{version-1}", "-p", "voice_*", "-p",
+            subprocess.run(["gh", "release", "download", os.environ.get("REUSE_TAG") or f"{tag_base}-v{version-1}", "-p", "voice_*", "-p",
                             "timing_*", "-D", str(prev_audio), "--repo", os.environ.get("GITHUB_REPOSITORY", "")],
                            check=True, capture_output=True)
         except Exception as e:  # noqa: BLE001
@@ -241,6 +283,13 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         futs = {lang: ex.submit(render.render, metas[lang], res[lang], lang, date_h, src_line,
                                 work / f"{stem}_{lang}.mp4") for lang in ("de", "en")}
         full = {lang: f.result() for lang, f in futs.items()}
+    from . import qa
+    res["qa"] = {}
+    for lang in ("de", "en"):
+        try:
+            res["qa"][lang] = qa.check(full[lang], metas[lang], res[lang], kind, lang, log=log)
+        except Exception as e:  # noqa: BLE001
+            log(f"Video-Prüfer {lang} fehlgeschlagen: {llm.redact(str(e))[:150]}")
     files, previews, audio_files = [], [], []
     import shutil
     for lang in ("de", "en"):
@@ -255,6 +304,8 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
 
     rel_url = ""
     try:
+        if os.environ.get("NO_RELEASE") == "1":
+            raise RuntimeError("Testlauf ohne Release")
         rel_url = release(f"{tag_base}-v{version}",
                           f"KEV {'erklärt ' if explain else ''}{date_h} v{version}: {res['de'].get('title','')}",
                           files + [work / "script.json"] + audio_files, res["de"].get("description", ""))
@@ -265,7 +316,8 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     res["voices"] = voices
     body, text = render_mail(date_h, token, version, topic, res, rel_url, job["feedback"], explain=explain)
     what = "Erklärvideo" if explain else ""
-    mailer.send_html(f"{token} {what + ' ' if what else ''}v{version} zur Freigabe: {res['de'].get('title','')}",
+    warn = "⚠ Prüfer-Hinweis · " if any(q.get("ok") is False for q in res["qa"].values()) else ""
+    mailer.send_html(f"{token} {warn}{what + ' ' if what else ''}v{version} zur Freigabe: {res['de'].get('title','')}",
                      body, text, attachments=[(str(p), "video/mp4") for p in previews])
     prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(),
                              "feedback": job["feedback"], "release": rel_url, "topic_id": topic.get("id"),
@@ -276,7 +328,9 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     fl["fail"].unlink(missing_ok=True)
     return {"kind": kind, "ok": True, "version": version, "title": res["de"].get("title"), "release": rel_url,
             "factcheck_ok": res["factcheck"].get("all_ok"), "voices": voices,
-            "score": (res["reviews"] or [{}])[-1].get("score")}
+            "score": (res["reviews"] or [{}])[-1].get("score"),
+            "viral": ((res.get("viral") or [{}])[-1]).get("viral_score"),
+            "qa": {l: q.get("ok") for l, q in (res.get("qa") or {}).items()}}
 
 
 def main() -> int:
@@ -313,7 +367,7 @@ def main() -> int:
     status["finished"] = datetime.now(timezone.utc).isoformat()
     # Kurzfassung des letzten Jobs oben (Kompatibilität)
     last = status["jobs"][-1] if status["jobs"] else {}
-    for k in ("version", "title", "release", "factcheck_ok", "voices", "score", "error"):
+    for k in ("version", "title", "release", "factcheck_ok", "voices", "score", "viral", "qa", "error"):
         if k in last:
             status[k] = last[k]
     (STATE / "status").mkdir(parents=True, exist_ok=True)

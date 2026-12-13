@@ -184,7 +184,64 @@ def build_candidates(kev: list[dict], items: list[dict]) -> list[dict]:
     return list(cands.values())
 
 
-def score(c: dict, epss: dict, cvss: dict) -> float:
+COMMUNITY = [  # was Praktiker gerade diskutieren (Interesse-Signal wie "Reddit/Foren" im Video)
+    ("r/netsec", "https://www.reddit.com/r/netsec/top/.rss?t=day"),
+    ("r/cybersecurity", "https://www.reddit.com/r/cybersecurity/top/.rss?t=day"),
+    ("r/sysadmin", "https://www.reddit.com/r/sysadmin/top/.rss?t=day"),
+]
+
+
+def fetch_community() -> tuple[list[dict], list[str]]:
+    """Titel, die heute in der Community viel Aufmerksamkeit bekommen (Reddit-Top, Hacker News)."""
+    import feedparser
+    out, errors = [], []
+    for name, url in COMMUNITY:
+        try:
+            r = requests.get(url, headers={"User-Agent": "kev-content-pipeline/1.0 (security news shorts)"}, timeout=20)
+            r.raise_for_status()
+            for rank, e in enumerate(feedparser.parse(r.content).entries[:25]):
+                out.append({"src": name, "title": e.get("title", ""), "weight": max(1.0, 3.0 - rank * 0.1)})
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{name}: {type(e).__name__}")
+    try:
+        r = requests.get("https://hn.algolia.com/api/v1/search", timeout=20, params={
+            "tags": "story", "numericFilters": f"created_at_i>{int(__import__('time').time()) - 36 * 3600},points>40",
+            "query": "", "hitsPerPage": 100})
+        for h in r.json().get("hits", []):
+            t = h.get("title") or ""
+            out.append({"src": "Hacker News", "title": t, "weight": 1.0 + min(4.0, (h.get("points") or 0) / 150)})
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"Hacker News: {type(e).__name__}")
+    return out, errors
+
+
+_STOP = {"the", "and", "for", "with", "from", "this", "that", "über", "und", "der", "die", "das", "mit", "von", "security",
+         "vulnerability", "vulnerabilities", "attack", "attacks", "update", "updates", "patch", "flaw", "critical", "new",
+         "exploit", "exploited", "lücke", "angriff", "server", "users", "data"}
+
+
+def community_interest(c: dict, community: list[dict]) -> tuple[float, list[str]]:
+    """Wie stark wird das Thema in der Community diskutiert? CVE-Nummer oder Hersteller/Produkt im Titel."""
+    keys = {cv.lower() for cv in c["cves"]}
+    if c["kev"]:
+        for f in ("vendor", "product"):
+            for w in re.findall(r"[a-z0-9][a-z0-9.\-]{3,}", (c["kev"].get(f) or "").lower()):
+                if w not in _STOP:
+                    keys.add(w)
+    for i in c["items"][:3]:
+        for w in re.findall(r"\b[A-Z][A-Za-z0-9]{3,}\b", i["title"]):  # Eigennamen (Produkte, Firmen)
+            if w.lower() not in _STOP:
+                keys.add(w.lower())
+    pts, hits = 0.0, []
+    for p in community:
+        t = p["title"].lower()
+        if any(k in t for k in keys):
+            pts += p["weight"]
+            hits.append(f'{p["src"]}: {p["title"][:90]}')
+    return pts, hits[:4]
+
+
+def score(c: dict, epss: dict, cvss: dict, community: list[dict] | None = None) -> float:
     s = 0.0
     text = " ".join([(c["kev"] or {}).get("vendor", "") or "", (c["kev"] or {}).get("product", "") or ""]
                     + [i["title"] + " " + i["summary"] for i in c["items"]]).lower()
@@ -205,5 +262,9 @@ def score(c: dict, epss: dict, cvss: dict) -> float:
         s += 8
     if any(i["lang"] == "de" for i in c["items"]):
         s += 4  # DACH-Bezug
+    if community:
+        pts, hits = community_interest(c, community)
+        c["community"] = hits
+        s += min(25.0, pts * 4)  # Interesse der Leute, gedeckelt (Relevanz bleibt wichtiger als Hype)
     c["score"] = round(s, 1)
     return s

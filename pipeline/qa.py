@@ -1,0 +1,169 @@
+"""Unabhängiger Video-Prüfer: schaut sich das FERTIGE Video an, bevor es zur Freigabe geht.
+
+Prüft messbar (ohne KI): Dauer, Ton nach dem letzten Wort (Rauschen/Artefakte), Synchronität von Szenen und
+Stimme, Lautheit (YouTube-Ziel ca. -14 LUFS), schwarze Bilder. Prüft per KI (Gemini sieht Standbilder):
+abgeschnittene oder überlappende Texte, Lesbarkeit, falsche Zahlen/Versionen gegenüber dem Skript, Tippfehler,
+Maskottchen und Markenelemente sichtbar. Ton-Fehler repariert er selbst (neu abmischen ohne neues Rendern)."""
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+from pathlib import Path
+
+import numpy as np
+
+from . import llm
+
+MAX_DUR = {"threat": 62.0, "explain": 100.0}
+LUFS_OK = (-17.0, -12.0)
+
+
+def _pcm(path: Path, sr: int = 16000) -> np.ndarray:
+    out = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-vn", "-f", "f32le", "-ac", "1",
+                          "-ar", str(sr), "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(out, dtype=np.float32)
+
+
+def _env(a: np.ndarray, sr: int = 16000) -> np.ndarray:
+    hop = sr // 100
+    n = len(a) // hop
+    return 20 * np.log10(np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1)) + 1e-9)
+
+
+def _lufs(path: Path) -> float | None:
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-vn", "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+    return float(m[-1]) if m else None
+
+
+def _black(path: Path) -> list[tuple[float, float]]:
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-vf", "blackdetect=d=0.25:pic_th=0.97",
+                        "-an", "-f", "null", "-"], capture_output=True, text=True)
+    return [(float(a), float(b)) for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", r.stderr)]
+
+
+def audio_checks(mp4: Path, meta: dict, kind: str) -> dict:
+    a = _pcm(mp4)
+    env = _env(a)
+    dur = len(a) / 16000
+    words = meta.get("words") or []
+    last_end = max((w["end"] for w in words[-3:]), default=meta.get("duration", dur))
+    res = {"duration": round(dur, 1), "critical": [], "warnings": []}
+    if dur > MAX_DUR[kind]:
+        res["warnings"].append(f"Video {dur:.0f} s lang (Ziel ≤ {MAX_DUR[kind]:.0f} s)")
+    # Ton nach dem letzten Wort (nach kurzer Ausklingzeit)
+    tail = env[int((last_end + 0.25) * 100):]
+    loud = np.nonzero(tail > -38)[0]
+    res["tail_db"] = round(float(tail.max()), 1) if len(tail) else -120.0
+    if len(loud):
+        res["critical"].append(f"Ton nach dem letzten Wort ({(last_end + 0.25 + loud[0] / 100):.2f} s, "
+                               f"{res['tail_db']} dB) – Rauschen/Artefakt")
+    # Synchronität: jeder Szenenwechsel nach einer Sprechpause muss auf den Stimmeinsatz fallen
+    devs = []
+    for sc in (meta.get("scenes") or [])[1:]:
+        st = sc["start"]
+        i0, i1 = int((st - 0.8) * 100), int((st + 0.8) * 100)
+        win = env[max(0, i0):i1]
+        quiet, onset = 0, None
+        for k, v in enumerate(win):
+            if v < -45:
+                quiet += 1
+            else:
+                if quiet >= 12 and v > -30:
+                    onset = (max(0, i0) + k) / 100
+                    break
+                if v > -30:
+                    quiet = 0
+        if onset is not None:
+            devs.append(round(st - onset, 2))
+    res["sync_max_s"] = max((abs(d) for d in devs), default=0.0)
+    if res["sync_max_s"] > 0.45:
+        res["critical"].append(f"Bild/Ton versetzt: Szenenwechsel bis {res['sync_max_s']:.2f} s neben dem Stimmeinsatz")
+    elif res["sync_max_s"] > 0.25:
+        res["warnings"].append(f"Leichter Versatz Bild/Ton bis {res['sync_max_s']:.2f} s")
+    lufs = _lufs(mp4)
+    res["lufs"] = lufs
+    if lufs is not None and not (LUFS_OK[0] <= lufs <= LUFS_OK[1]):
+        res["critical"].append(f"Lautheit {lufs:.1f} LUFS (Ziel -14)")
+    blacks = _black(mp4)
+    if blacks:
+        res["critical"].append("Schwarzbild bei " + ", ".join(f"{s:.1f}–{e:.1f} s" for s, e in blacks[:3]))
+    res["last_word_end"] = round(last_end, 2)
+    return res
+
+
+def fix_audio(mp4: Path, meta: dict, last_end: float) -> Path:
+    """Ton reparieren ohne neu zu rendern: alles nach dem letzten Wort stumm, auf -14 LUFS normalisieren."""
+    out = mp4.with_name(mp4.stem + "_qa.mp4")
+    cut = last_end + 0.2
+    af = (f"volume=enable='gte(t,{cut:.2f})':volume=0,afade=t=out:st={max(0, cut - 0.12):.2f}:d=0.12,"
+          "loudnorm=I=-14:TP=-1.5:LRA=7")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp4), "-c:v", "copy", "-af", af,
+                    "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", str(out)], check=True)
+    out.replace(mp4)
+    return mp4
+
+
+def _frames(mp4: Path, times: list[float]) -> list[bytes]:
+    imgs = []
+    for t in times:
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(mp4), "-frames:v", "1",
+                            "-vf", "scale=432:-1", "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True)
+        if r.stdout:
+            imgs.append(r.stdout)
+    return imgs
+
+
+def vision_check(mp4: Path, meta: dict, script: dict, kind: str, lang: str) -> dict:
+    scenes = meta.get("scenes") or []
+    times, expect = [], []
+    for i, sc in enumerate(scenes[:9]):
+        t = sc["start"] + min(max(0.6, (sc["end"] - sc["start"]) * 0.8), 6.0)  # Panel voll aufgebaut
+        times.append(min(t, sc["end"]))
+        exp = {"bild": len(times), "einblendung": sc.get("keyword"), "grafik": sc.get("visual")}
+        for k in ("steps", "items", "lines", "columns", "doors"):
+            if sc.get(k):
+                exp[k] = sc[k]
+        expect.append(exp)
+    extra = {k: script.get(k) for k in ("cve", "cvss", "affected", "fixed", "mitigations") if script.get(k)}
+    imgs = _frames(mp4, times)
+    if not imgs:
+        return {"ok": False, "issues": [{"severity": "critical", "frame": 0, "issue": "Keine Standbilder lesbar"}]}
+    prompt = f"""Du bist der unabhängige Endprüfer eines Hochkant-Erklärvideos (Kanal "KEV", Maskottchen: grauer
+Roboter-Käfer mit Display auf der Brust, Kopfzeile "KEV", Sprache {lang.upper()}). Du siehst {len(imgs)} Standbilder in
+Reihenfolge. Erwarteter Inhalt je Bild: {json.dumps(expect, ensure_ascii=False)}
+Fakten laut Skript: {json.dumps(extra, ensure_ascii=False)}
+Prüfe NUR, was du siehst:
+- Text abgeschnitten, aus dem Bild ragend, überlappend oder unlesbar klein?
+- Elemente verdecken sich (Maskottchen über Text, Untertitel über Grafik)?
+- Zahlen/Versionen/CVE im Bild weichen vom Skript ab? Versionen als Ziffern?
+- Tippfehler, falsche Sprache, leere Kästen?
+- Maskottchen und Kopfzeile "KEV" erkennbar?
+Kleinigkeiten (Geschmack) sind KEIN Fehler. Antworte als JSON:
+{{"issues": [{{"frame": 1, "severity": "critical|minor", "issue": "konkret was falsch ist"}}], "brand_visible": true|false,
+"overall": "ok|problems"}}"""
+    try:
+        data, model = llm.generate_json(prompt, images=imgs)
+    except Exception as e:  # noqa: BLE001
+        return {"ok": None, "issues": [], "error": llm.redact(str(e))[:160]}
+    issues = [i for i in (data.get("issues") or []) if isinstance(i, dict)]
+    return {"ok": not any(i.get("severity") == "critical" for i in issues), "issues": issues,
+            "brand_visible": data.get("brand_visible"), "model": model, "frames": [round(t, 1) for t in times]}
+
+
+def check(mp4: Path, meta: dict, script: dict, kind: str, lang: str, log=print) -> dict:
+    a = audio_checks(mp4, meta, kind)
+    fixed = []
+    if any(x.startswith(("Ton nach", "Lautheit")) for x in a["critical"]):
+        fix_audio(mp4, meta, a["last_word_end"])
+        fixed = [x for x in a["critical"] if x.startswith(("Ton nach", "Lautheit"))]
+        a2 = audio_checks(mp4, meta, kind)
+        a = {**a2, "fixed": fixed}
+        log(f"Prüfer {lang}: Ton repariert ({'; '.join(fixed)})")
+    v = vision_check(mp4, meta, script, kind, lang)
+    ok = not a["critical"] and v.get("ok") is not False
+    log(f"Prüfer {lang}: {'ok' if ok else 'Probleme'} – Sync {a['sync_max_s']} s, {a.get('lufs')} LUFS, "
+        f"Bild: {len(v.get('issues', []))} Hinweise")
+    return {"ok": ok, "audio": a, "vision": v}

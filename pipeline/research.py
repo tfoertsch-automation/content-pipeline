@@ -27,7 +27,8 @@ Jeden Morgen erscheint ein 45–60-Sekunden-Short auf Deutsch und Englisch für 
 
 Aufgabe: Wähle aus den KANDIDATEN die {n} besten Themen für das heutige Video aus und ordne sie nach Eignung.
 Kriterien: echte Relevanz (aktiv ausgenutzt, viele Betroffene, verbreitete Produkte), Neuigkeitswert,
-konkreter Handlungsbedarf, Story-Potenzial für einen starken Hook. Mindestens ein Thema soll – wenn vorhanden –
+konkreter Handlungsbedarf, Story-Potenzial für einen starken Hook, und Publikums-Interesse: "community" zeigt,
+ob Praktiker das Thema heute auf Reddit/Hacker News diskutieren (gutes Zeichen für Klicks, aber nie wichtiger als Relevanz). Mindestens ein Thema soll – wenn vorhanden –
 OT/Industrie betreffen oder als solches markiert sein ("ot": true). Fasse Meldungen zum selben Vorfall zusammen.
 Gibt es weniger als {n} brauchbare Kandidaten, ergänze zeitlose Grundlagenthemen (kind = "basics").
 
@@ -87,6 +88,7 @@ def compact(c: dict, epss: dict, cvss: dict) -> dict:
         "kev": c["kev"],
         "epss": {cv: epss.get(cv) for cv in c["cves"] if cv in epss} or None,
         "cvss": {cv: cvss.get(cv) for cv in c["cves"] if cv in cvss} or None,
+        "community": c.get("community") or None,
         "news": [{"source": i["source"], "title": i["title"], "summary": i["summary"][:350],
                   "url": i["url"], "published": i["published"]} for i in c["items"][:5]],
     }
@@ -273,6 +275,8 @@ def main() -> int:
         items, errors = sources.fetch_feeds(since)
         if kev_err:
             errors.append(kev_err)
+        community, c_err = sources.fetch_community()
+        errors += c_err
         cands = sources.build_candidates(kev, items)
         for c in cands:
             sources.score(c, {}, {})
@@ -282,7 +286,7 @@ def main() -> int:
         top_cves = [cv for c in cands[:10] for cv in c["cves"]][:6]
         cvss = sources.fetch_cvss(top_cves)
         for c in cands:
-            sources.score(c, epss, cvss)
+            sources.score(c, epss, cvss, community)
         cands.sort(key=lambda c: c["score"], reverse=True)
         top = [compact(c, epss, cvss) for c in cands[:32]]
         write_state(day, "candidates.json", top)

@@ -58,9 +58,13 @@ def candidate_models() -> list[str]:
     return out
 
 
-def generate_json(prompt: str, retries: int = 3) -> tuple[dict, str]:
+def generate_json(prompt: str, retries: int = 3, images: list[bytes] | None = None) -> tuple[dict, str]:
+    """images: optionale PNG-Bilder (z. B. Standbilder für den Video-Prüfer)."""
+    import base64
+    parts = [{"text": prompt}] + [{"inline_data": {"mime_type": "image/png", "data": base64.b64encode(b).decode()}}
+                                  for b in (images or [])]
     body = {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "contents": [{"role": "user", "parts": parts}],
         "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
     }
     errors = []

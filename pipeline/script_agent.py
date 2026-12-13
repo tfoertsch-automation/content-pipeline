@@ -11,7 +11,7 @@ import re
 
 import requests
 
-from . import llm
+from . import brand, llm, virality
 
 UA = {"User-Agent": "Mozilla/5.0 (kev-content-pipeline)"}
 DISPLAYS = ["kev", "cve", "alert", "ampel", "shield", "question"]
@@ -126,7 +126,7 @@ TON: knapp, präzise, sachlich mit trockenem Unterton (max. 1 kleiner Gag), nie 
 keine Umgangssprache wie "brennt die Hütte".
 FORMAT: Hochkant-Short, 40–55 Sekunden. Gesprochen von KEV in der Ich-Form ("Ich hab da was gefunden …").
 AUFBAU: 1) Hook 2) Was ist passiert 3) So läuft der Angriff (Terminal-Szene) 4) Betroffene Versionen
-5) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 6) Gegenmaßnahmen 7) Abschluss: "Patch it. – KEV".
+5) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 6) Gegenmaßnahmen 7) Abschluss: "Patch it. – KEV" (der Satz davor fordert nicht schon selbst zum Patchen auf – keine Dopplung).
 HOOK: max. 10 Wörter, nennt Produkt UND konkrete Folge, beginnt NICHT mit Begrüßung oder Floskel
 ("Hey", "Achtung", "Aufgepasst", "Ich hab da was gefunden"). Muster: "Wer <Produkt> offen im Netz hat, <Folge>."
 oder "<Produkt>: Angreifer <tun gerade X> – ohne <Y>." Kein Clickbait, keine Übertreibung.
@@ -437,6 +437,7 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     if minimal:
         rev = critique(script, explain=True)
         reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
+    script, viral = _viral(script, True, minimal, log)
     fc = fact_check(script, sources)
     if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
         script = _clean(fc["corrected"])
@@ -445,8 +446,11 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
         fc = {"claims": fc2.get("claims", []), "all_ok": fc2.get("all_ok"),
               "first_pass": fc.get("claims", []), "corrected": True}
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
+    brand_fixes = brand.enforce(script, "explain", "de")
     en = translate(script, explain=True)
+    brand_fixes += ["EN: " + x for x in brand.enforce(en, "explain", "en")]
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "research": brief,
+            "viral": viral, "brand": brand_fixes,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
                         for s in sources]}
 
@@ -604,6 +608,12 @@ def _clean(s: dict) -> dict:
     return s
 
 
+def _viral(script: dict, explain: bool, minimal: bool, log) -> tuple[dict, list]:
+    """Viralitäts-Experte: bei Erstfassung verhandeln, bei Änderungswünschen nur bewerten (dein Feedback hat Vorrang)."""
+    style, schema = (STYLE_EXPLAIN, SCHEMA_EXPLAIN) if explain else (STYLE, SCHEMA)
+    return virality.negotiate(script, explain, style, schema, _clean, log=log, rounds=0 if minimal else 2)
+
+
 def word_count(s: dict) -> int:
     return sum(len(sc["text"].split()) for sc in s.get("scenes", []))
 
@@ -626,6 +636,7 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     if minimal:
         rev = critique(script)
         reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
+    script, viral = _viral(script, False, minimal, log)
     fc = fact_check(script, sources)
     if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
         script = _clean(fc["corrected"])
@@ -633,7 +644,9 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
         fc = {"claims": fc2.get("claims", []), "all_ok": fc2.get("all_ok"),
               "first_pass": fc.get("claims", []), "corrected": True}
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
+    brand_fixes = brand.enforce(script, "threat", "de")
     en = translate(script)
-    return {"de": script, "en": en, "reviews": reviews, "factcheck": fc,
+    brand_fixes += ["EN: " + x for x in brand.enforce(en, "threat", "en")]
+    return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "viral": viral, "brand": brand_fixes,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
                         for s in sources]}

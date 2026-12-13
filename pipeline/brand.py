@@ -1,0 +1,85 @@
+"""Marken-Wächter: sorgt dafür, dass jedes Video sofort als KEV erkennbar ist.
+
+Regelbasiert (keine KI nötig, damit es zuverlässig ist): fester Abschluss, Titel-Signatur, Pflicht-Hashtags,
+Länge der Einblendungen, verbotene Floskeln, Maskottchen am Anfang und Ende. Korrigiert automatisch und
+protokolliert jede Korrektur für die Freigabe-Mail."""
+from __future__ import annotations
+
+import re
+
+SIGNOFF = {("threat", "de"): "Patch it. – KEV.", ("threat", "en"): "Patch it. – KEV.",
+           ("explain", "de"): "Wieder was gelernt. – KEV.", ("explain", "en"): "Now you know. – KEV."}
+TITLE_TAG = {("threat", "de"): "KEV", ("threat", "en"): "KEV",
+             ("explain", "de"): "KEV erklärt", ("explain", "en"): "KEV explains"}
+HASHTAGS = {("threat", "de"): ["#KEV", "#cybersecurity", "#itsicherheit"], ("threat", "en"): ["#KEV", "#cybersecurity", "#infosec"],
+            ("explain", "de"): ["#KEVerklärt", "#cybersecurity", "#itsicherheit"],
+            ("explain", "en"): ["#KEVexplains", "#cybersecurity", "#infosec"]}
+FLOSKELN = {"de": [r"\bin der heutigen zeit\b", r"\bheute geht es um\b", r"\bhallo (und )?willkommen\b",
+                   r"\bliebe zuschauer\b", r"\bvergiss nicht zu abonnieren\b", r"\bin diesem video\b"],
+            "en": [r"\bin today'?s video\b", r"\bhey guys\b", r"\bwelcome back\b", r"\bdon'?t forget to subscribe\b",
+                   r"\bin this video\b"]}
+KEYWORD_MAX = 22
+
+
+def _strip_signoff(text: str) -> str:
+    # vorhandene (auch abgewandelte) Abschlüsse entfernen, damit genau einer übrig bleibt
+    return re.sub(r"\s*(patch it\.?|wieder was gelernt\.?|now you know\.?)?\s*[–-]+\s*KEV\.?\s*$", "", text,
+                  flags=re.I).rstrip()
+
+
+def enforce(script: dict, kind: str, lang: str) -> list[str]:
+    """Korrigiert das Skript in place, gibt die Liste der Korrekturen zurück."""
+    fixes: list[str] = []
+    scenes = script.get("scenes") or []
+    if not scenes:
+        return fixes
+    key = (kind, lang)
+    # 1) fester Abschluss
+    last = scenes[-1]
+    want = SIGNOFF[key]
+    if not last["text"].rstrip().endswith(want):
+        base = _strip_signoff(last["text"])
+        if base and not base.endswith((".", "!", "?")):
+            base += "."
+        last["text"] = f"{base} {want}".strip()
+        fixes.append(f"Abschluss vereinheitlicht: „{want}“")
+    last["display"], last["expression"] = "shield", "relief"
+    # 2) Floskeln
+    for sc in scenes:
+        for pat in FLOSKELN[lang]:
+            if re.search(pat, sc["text"], re.I):
+                fixes.append(f"Floskel gefunden (bitte prüfen): „{re.search(pat, sc['text'], re.I).group(0)}“")
+    # 3) Einblendungen kurz halten
+    for i, sc in enumerate(scenes, 1):
+        kw = sc.get("keyword", "")
+        if len(kw) > KEYWORD_MAX:
+            cut = kw[:KEYWORD_MAX].rsplit(" ", 1)[0].rstrip(" ,:–-")
+            sc["keyword"] = cut
+            fixes.append(f"Einblendung Szene {i} gekürzt: „{cut}“")
+    # 4) erste Szene: Maskottchen groß (Wiedererkennung in der ersten Sekunde)
+    if scenes[0].get("visual", "mascot") != "mascot":
+        scenes[0]["visual"] = "mascot"
+        fixes.append("Szene 1 zeigt jetzt KEV groß (Wiedererkennung)")
+    # 5) Titel-Signatur
+    tag = TITLE_TAG[key]
+    title = (script.get("title") or "").strip()
+    while True:  # vorhandene Signaturen (auch doppelte) entfernen
+        t2 = re.sub(r"\s*[|–-]\s*KEV( erklärt| explains)?\s*$", "", title, flags=re.I)
+        if t2 == title:
+            break
+        title = t2
+    if len(title) + len(tag) + 3 > 70:
+        title = title[: 70 - len(tag) - 3].rsplit(" ", 1)[0]
+    new_title = f"{title} | {tag}"
+    if new_title != script.get("title"):
+        script["title"] = new_title
+        fixes.append(f"Titel mit Signatur: „{new_title}“")
+    # 6) Pflicht-Hashtags
+    tags = [t if t.startswith("#") else "#" + t for t in (script.get("hashtags") or [])]
+    low = {t.lower() for t in tags}
+    added = [h for h in HASHTAGS[key] if h.lower() not in low]
+    script["hashtags"] = (HASHTAGS[key][:1] + [t for t in tags if t.lower() != HASHTAGS[key][0].lower()]
+                          + [h for h in added if h != HASHTAGS[key][0]])[:8]
+    if added:
+        fixes.append("Pflicht-Hashtags ergänzt: " + " ".join(added))
+    return fixes
