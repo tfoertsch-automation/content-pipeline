@@ -1,0 +1,22 @@
+name: Slogan-Bewertung (Viralitäts-Experte)
+on:
+  push:
+    branches: [main]
+    paths: [".github/slogan-now"]
+permissions:
+  contents: write
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+jobs:
+  slogan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 -m pipeline.slogan
+      - if: always()
+        run: bash scripts/commit-state.sh "Slogan ${{ github.run_id }}"
