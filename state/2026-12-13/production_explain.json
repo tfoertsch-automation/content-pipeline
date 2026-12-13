@@ -8,6 +8,15 @@
       "topic_id": "auth-bypass",
       "title_de": "Authentication Bypass: Rein ohne Passwort erklärt | KEV erklärt",
       "title_en": "Authentication Bypass Explained: Breaking In Without a Password | KEV"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-13T11:55:17.397052+00:00",
+      "feedback": "Schärfe die Hook und die Story. Mache noch passendere Grafiken für den Bypass Vorgang mit Haupteingang Hintertür usw",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-13-v2",
+      "topic_id": "auth-bypass",
+      "title_de": "Authentication Bypass: Rein ohne Passwort erklärt | KEV erklärt",
+      "title_en": "Authentication Bypass: Entry Without Passwords | KEV Explained"
     }
   ],
   "status": "awaiting_approval"

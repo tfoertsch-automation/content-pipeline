@@ -1,0 +1,413 @@
+{
+  "de": {
+    "title": "IIS2Bleed: Scans gegen Windows-Server",
+    "scenes": [
+      {
+        "text": "Windows HTTP.sys: Angreifer scannen gezielt nach vertraulichen Server-Speicherdaten.",
+        "keyword": "IIS2Bleed im Visier",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Sicherheitsforscher registrieren Scans auf Decoy-Honeypots. Die Lücke namens IIS2Bleed erlaubt das Auslesen von vertraulichem Arbeitsspeicher.",
+        "keyword": "Treiber-Lücke",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Über manipulierte Anfragen wird ein Speicherlesefehler im Treiber HTTP.sys provoziert. So fließen Daten aus dem Speicher ab.",
+        "keyword": "Angriff per HTTP",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ probe-target win.example.com",
+          "[+] HTTP.sys response received",
+          "[!] out-of-bounds read triggered",
+          "[!] leaking memory contents"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Betroffen sind Windows 10, 11 sowie Server 2019 bis 2025. Aktualisiert auf die neuen Builds, etwa 10.0.20348.6016 für Server 2022.",
+        "keyword": "Betroffene Systeme",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Die Schwachstelle ist mit CVSS 7,5 bewertet, während Angreifer laut Forschern bereits aktiv nach verwundbaren Zielen suchen.",
+        "keyword": "CVSS 7,5 & Scans",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Installiert die Microsoft-Sicherheitsupdates für HTTP.sys, um die Lücke zu schließen.",
+        "keyword": "Updates einspielen",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Lasst eure Server nicht ausbluten. Patcht eure Systeme jetzt.",
+        "keyword": "Jetzt absichern",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "CVE-2026-145705",
+    "cvss": "7.5",
+    "ampel": "rot",
+    "affected": [
+      "Win Server 2019/2022/2025",
+      "Windows 10 (1809, 21H2, 22H2)",
+      "Windows 11 (24H2 bis 26H2)"
+    ],
+    "fixed": [
+      "Server 2022: 10.0.20348.6016",
+      "Server 2025: 10.0.26100.34029",
+      "Win 10/11: Neueste Builds"
+    ],
+    "mitigations": [
+      "Microsoft HTTP.sys Patch",
+      "Aktuelle Windows-Updates"
+    ],
+    "description": "Angreifer scannen nach der IIS2Bleed-Schwachstelle in Windows HTTP.sys, um Speicherinhalte abzugreifen. Betroffen sind Windows 10, 11 und Windows Server.",
+    "hashtags": [
+      "#cybersecurity",
+      "#windows",
+      "#infosec",
+      "#patchday",
+      "#cve"
+    ]
+  },
+  "en": {
+    "title": "IIS2Bleed: Active Scans Target Windows Servers",
+    "scenes": [
+      {
+        "text": "Windows HTTP.sys under fire: Threat actors are actively probing for sensitive server memory contents.",
+        "keyword": "IIS2Bleed Targeted",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Researchers have detected scans against decoy honeypots. Dubbed IIS2Bleed, the flaw enables unauthenticated memory leakage.",
+        "keyword": "Driver Flaw",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Crafted HTTP requests trigger an out-of-bounds read in the HTTP.sys driver, siphoning confidential memory back to the attacker.",
+        "keyword": "HTTP Exploitation",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ probe-target win.example.com",
+          "[+] HTTP.sys response received",
+          "[!] out-of-bounds read triggered",
+          "[!] leaking memory contents"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Vulnerable platforms include Windows 10, 11, and Server 2019 through 2025. Upgrade to patched builds like 10.0.20348.6016 for Server 2022.",
+        "keyword": "Affected Systems",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "With a CVSS score of 7.5, threat actors are already in the wild hunting for unpatched instances.",
+        "keyword": "CVSS 7.5 & In the Wild",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Deploy Microsoft's official security updates for HTTP.sys immediately to plug the leak.",
+        "keyword": "Apply Patches",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Don't let your servers bleed memory. Patch it. – KEV",
+        "keyword": "Secure Now",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "CVE-2026-145705",
+    "cvss": "7.5",
+    "ampel": "rot",
+    "affected": [
+      "Windows Server 2019/2022/2025",
+      "Windows 10 (1809, 21H2, 22H2)",
+      "Windows 11 (24H2 to 26H2)"
+    ],
+    "fixed": [
+      "Server 2022: 10.0.20348.6016",
+      "Server 2025: 10.0.26100.34029",
+      "Win 10/11: Latest builds"
+    ],
+    "mitigations": [
+      "Microsoft HTTP.sys security update",
+      "Latest cumulative Windows updates"
+    ],
+    "description": "Threat actors are actively scanning for the IIS2Bleed vulnerability in Windows HTTP.sys to exfiltrate sensitive memory contents. Affected systems include Windows 10, 11, and Windows Server.",
+    "hashtags": [
+      "#cybersecurity",
+      "#windows",
+      "#infosec",
+      "#patchday",
+      "#cve"
+    ]
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 7,
+      "issues": [
+        "Hook überschreitet das Limit von 10 Wörtern (11 Wörter).",
+        "Hook-Struktur weicht leicht vom Muster ab (Produkt + Folge).",
+        "Szene 5 sollte das Display-Tag 'kev' nutzen, da es um aktive Ausnutzung/Scans geht."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Angreifer scannen nach einer Schwachstelle namens IIS2Bleed im Windows-Treiber HTTP.sys.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 berichtet: 'Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed'."
+      },
+      {
+        "claim": "Die Aktivität wurde von Sicherheitsforschern auf Decoy-Honeypots registriert.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass Previdian Aktivität gegen Decoy-Honeypots festgestellt hat."
+      },
+      {
+        "claim": "Bei der Schwachstelle handelt es sich um einen Out-of-Bounds Read (Speicherlesefehler) im HTTP.sys-Treiber.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 beschreibt die Lücke als 'high-severity out-of-bounds read in the Windows HTTP.sys driver'."
+      },
+      {
+        "claim": "Die Schwachstelle trägt die Kennung CVE-2026-145705 und hat einen CVSS-Score von 7,5.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 nennt explizit CVE-2026-145705 und den CVSS-Score 7.5."
+      },
+      {
+        "claim": "Betroffen sind Windows 10 (1809, 21H2, 22H2), Windows 11 sowie Windows Server 2019, 2022 und 2025.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 listet alle diese Versionen als betroffen auf."
+      },
+      {
+        "claim": "Für Windows Server 2022 schließt Build 10.0.20348.6016 die Schwachstelle.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 gibt an: '10.0.20348.0 bis vor 10.0.20348.6016'."
+      },
+      {
+        "claim": "Microsoft hat Sicherheitsupdates für die Lücke bereitgestellt.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bezeichnet die Lücke als 'newly patched Microsoft HTTP.sys vulnerability'."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Angreifer scannen nach einer Schwachstelle im Windows-Treiber HTTP.sys namens IIS2Bleed (CVE-2026-145705).",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 berichtet, dass Bedrohungsakteure nach der neu gepatchten HTTP.sys-Schwachstelle namens IIS2Bleed (CVE-2026-145705) suchen."
+      },
+      {
+        "claim": "Sicherheitsforscher registrieren Scans nach der Lücke auf Decoy-Honeypots.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Previdian stellte laut Q1 Aktivitäten gegen CVE-2026-145705 auf eigenen Decoy-Honeypots fest."
+      },
+      {
+        "claim": "Die Lücke ist ein Out-of-bounds Read im HTTP.sys-Treiber, der Speicherdaten betrifft.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 stuft die Schwachstelle als High-Severity Out-of-bounds Read im Windows HTTP.sys-Treiber ein."
+      },
+      {
+        "claim": "Betroffen sind Windows 10, Windows 11 sowie Windows Server 2019 bis 2025; Server 2022 wird ab Build 10.0.20348.6016 abgesichert.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 führt die betroffenen Versionen und Build-Stände detailliert auf."
+      },
+      {
+        "claim": "Die Schwachstelle ist mit einem CVSS-Score von 7,5 bewertet.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 nennt explizit 'CVSS score: 7.5'."
+      },
+      {
+        "claim": "Über 3.200 Systeme geraten ins Visier von Scans nach der Schwachstelle.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Die Zahl von über 3.200 Servern bezieht sich in Q1 auf NemesIIS-Angriffe ('as NemesIIS Attacks Hit Over 3,200 Servers'), während die IIS2Bleed-Sondierungen an Decoy-Honeypots registriert wurden."
+      },
+      {
+        "claim": "Microsoft stellt Sicherheitsupdates für HTTP.sys bereit, um die Lücke zu beheben.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 bezeichnet die Lücke als 'newly patched' und Q2 listet die Patch-Builds auf."
+      }
+    ],
+    "corrected": true
+  },
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145705",
+      "fulltext": true
+    }
+  ]
+}
