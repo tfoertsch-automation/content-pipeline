@@ -1,18 +1,18 @@
 {
   "stage": "research",
-  "day": "2026-12-12",
-  "started": "2026-12-12T05:46:45.813790+00:00",
+  "day": "2026-12-13",
+  "started": "2026-12-13T05:58:52.202866+00:00",
   "ok": true,
-  "kev": 5,
-  "items": 317,
-  "candidates": 237,
+  "kev": 1,
+  "items": 308,
+  "candidates": 217,
   "topics": [
-    "Microsoft IIS: Aktiv ausgenutzte RCE-Schwachstelle",
-    "Fortinet: FortiManager und FortiAnalyzer unter Beschuss",
-    "Vite: Kritische Code-Injection liefert Havoc-C2-Malware aus",
-    "Palo Alto PAN-OS: Aktive Angriffe auf SAML-Signaturprüfung"
+    "Vite: Aktive Ausnutzung für Havoc-Malware",
+    "IIS2Bleed: Massive Scans gegen Windows-Server",
+    "Citrix NetScaler: Root-Zugriff durch Lücken",
+    "F5 F5OS: DoS-Gefahr für Netzwerkinfrastruktur"
   ],
-  "model": "gemini-flash-latest",
+  "model": "gemini-3-flash-preview",
   "source_errors": [],
-  "finished": "2026-12-12T05:48:30.062378+00:00"
+  "finished": "2026-12-13T06:01:36.072878+00:00"
 }
