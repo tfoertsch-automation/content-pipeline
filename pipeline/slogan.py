@@ -10,11 +10,12 @@ REJECTED = ["Patch it.", "Stay patched.", "Bug found. Bug fixed.", "Squash the b
             "Don't feed the bugs.", "Patch before they hack.", "Bug off. Patch on.", "Patch now. Sleep later.",
             "Bug erkannt, Bug gebannt.", "One bug down.", "Scan. Patch. Repeat.", "Erst patchen, dann Kaffee.",
             "Lücke zu. Kaffee auf.", "Lücke zu. Ruhe rein.", "Kein Reboot, kein Mitleid.", "Euer Port, eure Pflicht.",
-            "Update läuft. Angreifer nicht.", "Root bleibt sicher.", "Patchen ist Pflicht.", "Der Bug ist raus."]
+            "Update läuft. Angreifer nicht.", "Root bleibt sicher.", "Patchen ist Pflicht.", "Der Bug ist raus."] + ["Clean diff, calm pulse.", "Understood. Fixed. Off duty.", "Uptime saved. For now.", "Port closed. World quiet.", "Tomorrow burns elsewhere.", "Bug out. Gears turning.", "Nothing's burning. Not yet.", "Pager silent. Coffee hot.", "Tuesday saved.", "No root for strangers.", "Prod survives today.", "Back to the shell.", "Silence in root.", "Another hacker unemployed.", "Keys rotated. Hatches down.", "Tickets wait. I don't.", "Exit code: zero.", "Prod breathes out.", "Status two hundred. Carry on.", "Kernel relaxed. Admin too.", "Hatch sealed. Breathe easy.", "Bug dies, server survives.", "Terminal closed. World safe.", "Stack intact. Mind clear.", "Zero-day survived.", "Payload starved.", "On-call may sleep.", "Nothing overflows.", "All green. Until tomorrow.", "Perimeter holds. Day saved."]
 
 CONTEXT = """KANAL: YouTube Shorts "KEV" – ein ruhiger Roboter-Käfer (Bug) mit tiefer Stimme stellt jeden Morgen den
 wichtigsten Security-Bug des Tages vor (Zielgruppe Admins/IT, deutscher und englischer Kanal). Jedes Video endet mit
-einem festen Slogan (Signature-Line, gesprochen in 1–2 s, ohne den Namen "KEV"). Das Erklärvideo endet mit
+einem festen Slogan (Signature-Line, gesprochen in 1–2 s, ohne den Namen "KEV"). NEU: EIN englischer Slogan für
+BEIDE Kanäle (auch deutsche Admins verstehen und zitieren ihn, IT-Englisch ist dort Alltag). Das Erklärvideo endet mit
 "Wieder was gelernt." – der neue Slogan soll dazu passen (ähnlich kurz, aber eigener Charakter)."""
 
 RUBRIC = """BEWERTUNG 0–100, STRENG wie ein Werbetexter-Juror. Kalibrierung (Referenz, nicht vorschlagen):
@@ -22,13 +23,13 @@ RUBRIC = """BEWERTUNG 0–100, STRENG wie ein Werbetexter-Juror. Kalibrierung (R
 "Have a break, have a KitKat." = 92, "Patch it." = 50, "Bleib sicher." = 30.
 Kriterien: Ohrwurm/Rhythmus/Kürze (25), eigenständig & unverwechselbar (20), Bezug zu Bug/Lücke/Patch und zum
 ruhigen Käfer (15), bringt Admins zum Handeln (15), Zitier-/Meme-Potenzial in Kommentaren (15), funktioniert auf
-Deutsch UND Englisch natürlich (10). Abzug für Floskel, Clickbait, Angstmache, Holprigkeit, Verwechslung mit
+IT-Leuten in Deutschland und international sofort verständlich, kein Übersetzen nötig (10). Abzug für Floskel, Clickbait, Angstmache, Holprigkeit, Verwechslung mit
 bekannten Claims (Plagiat = 0)."""
 
 
 def generate(seen: list[str], best: list[dict], n: int = 16) -> list[dict]:
     prompt = f"""{CONTEXT}
-Du bist ein preisgekrönter Werbetexter. Erfinde {n} NEUE Slogan-Paare (DE + EN), sehr unterschiedliche Ansätze:
+Du bist ein preisgekrönter Werbetexter. Erfinde {n} NEUE englische Slogans (Feld "de" = gleicher englischer Text), sehr unterschiedliche Ansätze:
 Wortspiel mit Bug/Käfer, Mini-Reim, trockener Admin-Humor, Zwei-Wort-Befehl, Paradox, Insider (Patchday, Reboot,
 Zero-Day), Gegenstück zu "Wieder was gelernt.". Max. 5 Wörter, natürlich gesprochen.
 NICHT verwenden (abgelehnt/schon bewertet): {json.dumps(seen, ensure_ascii=False)}
@@ -52,7 +53,7 @@ Antworte als JSON: {{"bewertung": [{{"de": "...", "en": "...", "punkte": 0, "tei
 
 def main():
     seen, scored = list(REJECTED), []
-    for rnd in range(5):
+    for rnd in range(6):
         best = sorted(scored, key=lambda x: -x.get("punkte", 0))[:3]
         cands = generate(seen, [{"de": b["de"], "en": b["en"], "punkte": b["punkte"]} for b in best])
         seen += [c["de"] for c in cands] + [c.get("en", "") for c in cands]
@@ -62,7 +63,7 @@ def main():
         scored += res
         top = [s for s in scored if 85 <= s.get("punkte", 0)]
         print(f"Runde {rnd+1}: {len(res)} bewertet, bisher {len(top)} mit >= 85 Punkten")
-        if len(top) >= 5:
+        if any(x.get("punkte", 0) >= 95 for x in scored) and len(top) >= 5:
             break
     # Gegenprobe: die besten noch einmal unabhängig bewerten (gegen Ausreißer nach oben)
     finalists = sorted(scored, key=lambda x: -x.get("punkte", 0))[:8]
