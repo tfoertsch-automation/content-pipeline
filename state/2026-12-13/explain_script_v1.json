@@ -1,0 +1,511 @@
+{
+  "de": {
+    "title": "Authentication Bypass: Rein ohne Passwort erklärt | KEV erklärt",
+    "scenes": [
+      {
+        "text": "Wie kommt ein Einbrecher eigentlich ohne Schlüssel durch eine verschlossene Sicherheitstür?",
+        "keyword": "Rein ohne Schlüssel?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Stell dir einen beliebten Club vor. Am Haupteingang steht ein strenger Türsteher. Er prüft jeden Ausweis ganz genau.",
+        "keyword": "Der Haupteingang",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Das nennt man Authentifizierung. Also ganz einfach die Prüfung: Wer bist du? Und darfst du hier überhaupt rein?",
+        "keyword": "Wer bist du?",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Beim Authentication Bypass läuft es so: Zuerst Haupteingang meiden, dann eine offene Lieferantentür finden und schließlich völlig ungesehen hinein schlüpfen.",
+        "keyword": "Hintertür offen",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Haupteingang meiden",
+          "Lieferantentür finden",
+          "Ungesehen hinein"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Vergleichen wir das direkt: Normal verlangt das System Passwort und 2FA. Beim Bypass gibt es kein Passwort und direkter Zugriff gelingt sofort.",
+        "keyword": "Kein Ausweis nötig",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Mit Prüfung",
+            "points": [
+              "Passwort und 2FA",
+              "Identität belegt"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "Ohne Prüfung",
+            "points": [
+              "Kein Passwort",
+              "Direkter Zugriff"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Besonders gefährlich wird das im Internet. Ein reales Beispiel ist Fortinet mit der Lücke CVE-2026-147577 und dem CVSS-Wert 9.6.",
+        "keyword": "CVE-2026-147577",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "POST /api/v1/admin HTTP/1.1",
+          "Host: fw.example.com",
+          "X-Bypass-Token: true",
+          "Status: 200 OK (Root)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Angreifer übernahmen fremde Systeme komplett ohne jede Anmeldung. Laut CISA-Katalog machten 2026 solche Umgehungsfehler 50 von 342 aktiv ausgenutzten Lücken aus.",
+        "keyword": "CISA KEV 2026",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Da Passwörter und Zwei-Faktor-Codes hier völlig nutzlos sind, brauchen Admins und Firmen andere wirksame Riegel.",
+        "keyword": "Was jetzt hilft",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Beachtet diese drei Schutzmaßnahmen: Erstens Sicherheitsupdates sofort einspielen. Zweitens Admin-Portale ins VPN sperren. Drittens den Netzwerkzugriff begrenzen.",
+        "keyword": "Schutzmaßnahmen",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutzmaßnahmen",
+        "items": [
+          "Sicherheitsupdates sofort",
+          "Admin-Portale ins VPN",
+          "Netzwerkzugriff begrenzen"
+        ]
+      },
+      {
+        "text": "So bleibt auch die verborgene Lieferantentür fest verriegelt. Wieder was gelernt. – KEV.",
+        "keyword": "Wieder was gelernt.",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Was ist ein Authentication Bypass und warum nützt hier nicht einmal 2FA? KEV erklärt anschaulich die Hintertüren in Webanwendungen am Beispiel von Fortinet.\n\nQuellen: MITRE CWE-287/CWE-288, CISA KEV Catalog, CVE-2026-147577.",
+    "hashtags": [
+      "#Cybersecurity",
+      "#InfoSec",
+      "#KEVerklaert",
+      "#AuthenticationBypass",
+      "#CWE287"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain"
+  },
+  "en": {
+    "title": "Authentication Bypass Explained: Breaking In Without a Password | KEV",
+    "scenes": [
+      {
+        "text": "How does an intruder break through a locked security door without a key?",
+        "keyword": "No key needed?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Picture a busy club with a strict bouncer at the main entrance, thoroughly verifying every single ID.",
+        "keyword": "The front door",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "That is authentication in action: confirming who you are and whether you are allowed inside.",
+        "keyword": "Who are you?",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "With an authentication bypass, attackers avoid the front entrance, find an unlocked delivery door, and slip straight in unseen.",
+        "keyword": "Open back door",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Avoid front entrance",
+          "Find delivery door",
+          "Slip in unseen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Side by side: standard logins require passwords and 2FA, while a bypass skips credentials entirely for instant access.",
+        "keyword": "No ID required",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Standard",
+            "subtitle": "Verified access",
+            "points": [
+              "Password and 2FA",
+              "Identity verified"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "Unverified access",
+            "points": [
+              "No password",
+              "Instant access"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Online, this poses severe risks. A prominent real-world example is Fortinet flaw CVE-2026-147577 with a critical CVSS 9.6.",
+        "keyword": "CVE-2026-147577",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "POST /api/v1/admin HTTP/1.1",
+          "Host: fw.example.com",
+          "X-Bypass-Token: true",
+          "Status: 200 OK (Root)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Threat actors fully hijacked target systems without logging in. In 2026, CISA recorded 50 authentication bypasses out of 342 actively exploited vulnerabilities.",
+        "keyword": "CISA KEV 2026",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Since passwords and two-factor codes cannot stop a bypass, security teams need alternative controls.",
+        "keyword": "Effective defense",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      },
+      {
+        "text": "Focus on these 3 defenses: apply security updates immediately, place admin consoles behind a VPN, and limit network exposure.",
+        "keyword": "Mitigations",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Mitigations",
+        "items": [
+          "Apply security updates immediate",
+          "Admin consoles behind VPN",
+          "Limit network exposure"
+        ]
+      },
+      {
+        "text": "That keeps hidden side entrances locked tight. Now you know. – KEV",
+        "keyword": "Now you know.",
+        "display": "kev",
+        "expression": "relief",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": []
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "What is an authentication bypass and why does 2FA fail to protect you against it? KEV breaks down application backdoors using Fortinet as an example.\n\nSources: MITRE CWE-287/CWE-288, CISA KEV Catalog, CVE-2026-147577.",
+    "hashtags": [
+      "#Cybersecurity",
+      "#InfoSec",
+      "#KEVexplains",
+      "#AuthenticationBypass",
+      "#CWE287"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain"
+  },
+  "reviews": [
+    {
+      "score": 6,
+      "hook_score": 9,
+      "issues": [
+        "Länge: Mit ca. 147 Wörtern deutlich zu kurz für das Ziel von 170-215 Wörtern (75-95s).",
+        "Satzlänge: Einige Sätze überschreiten die 15-Wort-Grenze (z.B. Szene 5 und 10).",
+        "Struktur: Die Erklärung des 'Warum' (Warum nützt 2FA nichts?) könnte für Laien noch etwas bildlicher gestreckt werden, um die Zeitvorgabe zu füllen.",
+        "Tipps: Die Trennung zwischen Tipps für Privatleute und Admins ist im Text vermischt."
+      ]
+    },
+    {
+      "score": 6,
+      "hook_score": 8,
+      "issues": [
+        "Das Skript hat 13 Szenen; vorgegeben sind maximal 8–11 Szenen.",
+        "In der Flow-Szene (Szene 4) wurden die Schlüsselwörter der Schritte ('Haupteingang meiden', 'Lieferantentür finden', 'Ungesehen rein') im gesprochenen Text nicht aufgegriffen.",
+        "In der List-Szene (Szene 12) fehlt das dritte Item ('Netzwerkzugriff begrenzen') im gesprochenen Text."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Authentifizierung ist die Identitätsprüfung ('Wer bist du?').",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "CWE-287 definiert Authentifizierung als Nachweis der Identität ('When an actor claims to have a given identity, the product proves that the claim is correct'). Die Abgrenzung zur Autorisierung ('Darfst du rein?') ist umgangssprachlich vereinfacht, im Erklärkontext als Grundwissen korrekt."
+      },
+      {
+        "claim": "Beim Authentication Bypass wird die Authentifizierung über alternative Pfade/Lieferantentüren umgangen, ohne gültige Anmeldedaten.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "CWE-288 definiert dies explizit: 'The product requires authentication, but the product has an alternate path or channel that does not require authentication'."
+      },
+      {
+        "claim": "Normalerweise verlangt das System Passwort/2FA; beim Bypass gelingt der Zugriff direkt ohne Anmeldedaten.",
+        "status": "grundwissen",
+        "source": "Q1, Q2",
+        "note": "Logische Konsequenz eines Authentication Bypass: Da die Prüfung umgangen wird, greifen Schutzmechanismen wie Passwörter und 2FA an dieser Stelle nicht."
+      },
+      {
+        "claim": "Fortinet hatte mit CVE-2026-147577 eine entsprechende Lücke mit CVSS-Wert 9.6.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "In Q3 exakt so angegeben: CVE-2026-147577 von Fortinet, CWE-287, CVSS 3.1 BaseScore 9.6 (CRITICAL)."
+      },
+      {
+        "claim": "Angreifer konnten fremde Systeme ohne Authentifizierung über HTTP/HTTPS-Anfragen komplett übernehmen.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 belegt: 'allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests' sowie SSVC Technical Impact: total."
+      },
+      {
+        "claim": "Im CISA-KEV-Katalog machten Umgehungsfehler 2026 50 von 342 neu aufgenommenen Lücken aus.",
+        "status": "belegt",
+        "source": "Q5",
+        "note": "Q5 nennt für 2026 exakt: 50 von 342 neu aufgenommenen Lücken für CWE-287, 288, 306, 290, 863."
+      },
+      {
+        "claim": "Passwörter und 2FA helfen gegen einen Authentication Bypass nicht; wirksam sind Sicherheitsupdates, Admin-Portale ins VPN sperren und Netzwerkzugriff begrenzen.",
+        "status": "grundwissen",
+        "source": "Q2, Q3, Q4",
+        "note": "Fachlich vollkommen korrekt: Wenn die Authentifizierungsschicht umgangen wird, sind Passwörter/2FA wirkungslos. Patches beheben die Lücke (Q3/Q4), Netzwerkeinschränkungen/VPN reduzieren die Angriffsfläche (Q2 Funnel access/Mitigation)."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://cwe.mitre.org/data/definitions/287.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/data/definitions/288.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "fulltext": true
+    }
+  ]
+}
