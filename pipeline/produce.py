@@ -290,6 +290,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
             res["qa"][lang] = qa.check(full[lang], metas[lang], res[lang], kind, lang, log=log)
         except Exception as e:  # noqa: BLE001
             log(f"Video-Prüfer {lang} fehlgeschlagen: {llm.redact(str(e))[:150]}")
+    fl["script"](version).write_text(json.dumps(res, ensure_ascii=False, indent=2))  # inkl. Prüfer-Ergebnis
     files, previews, audio_files = [], [], []
     import shutil
     for lang in ("de", "en"):

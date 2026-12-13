@@ -23,8 +23,12 @@ KEYWORD_MAX = 22
 
 def _strip_signoff(text: str) -> str:
     # vorhandene (auch abgewandelte) Abschlüsse entfernen, damit genau einer übrig bleibt
-    return re.sub(r"\s*(patch it\.?|wieder was gelernt\.?|now you know\.?)?\s*[–-]+\s*KEV\.?\s*$", "", text,
-                  flags=re.I).rstrip()
+    prev = None
+    while prev != text:  # auch mehrfach/ohne "– KEV" (z. B. "Patch it. Patch it.")
+        prev = text
+        text = re.sub(r"\s*(patch it[.!]?|wieder was gelernt[.!]?|now you know[.!]?)?\s*([–-]+\s*KEV\.?)?\s*$", "", text,
+                      flags=re.I).rstrip()
+    return text
 
 
 def enforce(script: dict, kind: str, lang: str) -> list[str]:

@@ -120,8 +120,7 @@ def vision_check(mp4: Path, meta: dict, script: dict, kind: str, lang: str) -> d
     scenes = meta.get("scenes") or []
     times, expect = [], []
     for i, sc in enumerate(scenes[:9]):
-        t = sc["start"] + min(max(0.6, (sc["end"] - sc["start"]) * 0.8), 6.0)  # Panel voll aufgebaut
-        times.append(min(t, sc["end"]))
+        times.append(max(sc["start"] + 0.3, sc["end"] - 0.35))  # Ende der Szene: Panel/Tipp-Animation fertig
         exp = {"bild": len(times), "einblendung": sc.get("keyword"), "grafik": sc.get("visual")}
         for k in ("steps", "items", "lines", "columns", "doors"):
             if sc.get(k):

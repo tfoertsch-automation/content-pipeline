@@ -425,7 +425,7 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     reviews = []
     minimal = bool(feedback and previous)
     script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources, brief)
-    for _ in range(0 if minimal else 2):
+    for _ in range(0 if minimal else 1):
         rev = critique(script, explain=True)
         reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
         log(f"Kritik: {rev.get('score')}/10, Hook {rev.get('hook_score')}/10")
@@ -611,7 +611,7 @@ def _clean(s: dict) -> dict:
 def _viral(script: dict, explain: bool, minimal: bool, log) -> tuple[dict, list]:
     """Viralitäts-Experte: bei Erstfassung verhandeln, bei Änderungswünschen nur bewerten (dein Feedback hat Vorrang)."""
     style, schema = (STYLE_EXPLAIN, SCHEMA_EXPLAIN) if explain else (STYLE, SCHEMA)
-    return virality.negotiate(script, explain, style, schema, _clean, log=log, rounds=0 if minimal else 2)
+    return virality.negotiate(script, explain, style, schema, _clean, log=log, rounds=0 if minimal else 1)
 
 
 def word_count(s: dict) -> int:
@@ -625,7 +625,7 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     reviews = []
     minimal = bool(feedback and previous)
     script = revise_minimal(previous, feedback, sources) if minimal else write_script(topic, sources, note)
-    for _ in range(0 if minimal else 3):
+    for _ in range(0 if minimal else 1):  # Feinschliff übernimmt danach der Viralitäts-Experte
         rev = critique(script)
         reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
         log(f"Kritik: {rev.get('score')}/10, Hook {rev.get('hook_score')}/10")

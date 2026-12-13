@@ -45,3 +45,19 @@ Manuell starten: Datei `.github/produce-now` ändern. Lokaler Render-Test: `pyth
 
 Ein Briefing-Lauf pro Tag, Postfach-Prüfung 15×/Tag ohne Setup (1 Minute je Lauf), DE/EN werden parallel gerendert,
 Schrift liegt im Repo (kein apt). Grob: ~1.300 Minuten/Monat bei 2 Videos/Tag.
+
+
+## Agenten-Kette
+
+| Agent | Datei | Aufgabe |
+|---|---|---|
+| Ideen-Agent | `research.py`, `sources.py` | CISA KEV, News-Feeds, EPSS/CVSS, Community-Interesse (Reddit, Hacker News) → Morgen-Briefing |
+| Skript-Agent | `script_agent.py` | schreibt das Skript aus Quellen (Threat / Erklärvideo) |
+| Redakteur | `script_agent.critique` | Verständlichkeit, Pflicht-Szenen, Länge |
+| Viralitäts-Experte | `virality.py` | Score 0–100, Hook-Varianten, Absprung-Risiken; verhandelt mit dem Skript-Agenten bis ≥ 75 |
+| Faktenprüfer | `script_agent.fact_check` | jede Aussage gegen die Quellen |
+| Marken-Wächter | `brand.py` | fester Abschluss „– KEV“, Titel-Signatur, Pflicht-Hashtags, kurze Einblendungen, KEV groß in Szene 1 |
+| Stimme | `tts.py` | Gemini TTS „Charon“, Wortzeiten auf Stimmeinsatz, Artefakte am Ende entfernt |
+| Animation/Schnitt | `render.py` | Grafiken, Maskottchen, Untertitel |
+| Video-Prüfer | `qa.py` | prüft das fertige Video: Ton am Ende, Sync, Lautheit, Schwarzbild, Standbilder per KI; repariert Ton selbst |
+| Du | Mail | Freigabe oder Änderungswunsch |
