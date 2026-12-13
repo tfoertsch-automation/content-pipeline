@@ -52,7 +52,8 @@ def release(tag: str, title: str, files: list[Path], notes: str) -> str:
 
 
 VIS_LABEL = {"terminal": "Terminal", "versions": "Versionen", "mitigations": "Maßnahmen", "flow": "Ablauf",
-             "compare": "Vergleich", "list": "Liste"}
+             "compare": "Vergleich", "list": "Liste",
+             "doors": "Gebäude-Grafik"}
 
 
 def _panel_text(sc: dict) -> str:
@@ -62,6 +63,10 @@ def _panel_text(sc: dict) -> str:
     if v == "compare" and sc.get("columns"):
         return "<br><span style='font-size:12px;color:#0b6e99'>" + " | ".join(
             html.escape(f"{c['title']}: {c.get('subtitle', '')} – {', '.join(c.get('points', []))}") for c in sc["columns"]) + "</span>"
+    if v == "doors" and sc.get("doors"):
+        d = sc["doors"]
+        return ("<br><span style='font-size:12px;color:#0b6e99'>" + html.escape(
+            f"{d.get('mode')}: {d.get('main')} ({d.get('check')}) | {d.get('back')} | drinnen: {d.get('inside')}") + "</span>")
     if v == "list" and sc.get("items"):
         return ("<br><span style='font-size:12px;color:#0b6e99'>" + html.escape(sc.get("list_title", "")) + ": "
                 + "; ".join(html.escape(x) for x in sc["items"]) + "</span>")

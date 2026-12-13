@@ -15,7 +15,7 @@ from . import llm
 
 UA = {"User-Agent": "Mozilla/5.0 (kev-content-pipeline)"}
 DISPLAYS = ["kev", "cve", "alert", "ampel", "shield", "question"]
-VISUALS = ("mascot", "terminal", "versions", "mitigations", "flow", "compare", "list")
+VISUALS = ("mascot", "terminal", "versions", "mitigations", "flow", "compare", "list", "doors")
 EXPRESSIONS = ["neutral", "alarm", "relief", "skeptic"]
 
 
@@ -203,13 +203,21 @@ Mindestens eine flow-Szene und eine compare- oder list-Szene.
 ZAHLEN als Ziffern ("7.6.8", "CVSS 9,8"). Fakten nur aus QUELLEN/RECHERCHE oder gesichertem Lehrbuchwissen;
 keine erfundenen Zahlen, Studien oder Zitate; bei Zahlen immer die NEUESTE verfügbare Angabe nutzen.- Ordne Zahlen der richtigen Stelle zu: CVSS-Werte vergibt der Hersteller bzw. die NVD, nicht die CISA; die CISA führt aktiv ausgenutzte Lücken im KEV-Katalog.
 - Nutze die Auswertung des KEV-Katalogs (falls vorhanden) für eine aktuelle Zahl mit Jahr, z. B. wie viele aktiv ausgenutzte Lücken dieser Art es dieses Jahr gab.
+- Bildliche Analogie als Grafik: Für Zugangs-/Umgehungs-Themen nutze visual "doors" (Gebäude mit bewachtem Haupteingang
+  und Hintertür, animiert). Typische Story in 2–3 Szenen: "normal" (Besucher wird am Haupteingang geprüft) ->
+  "bypass" (Angreifer meidet die Kontrolle, schlüpft durch die Hintertür) -> optional am Ende "locked" (Update/Abschottung
+  verriegelt die Hintertür). Beschriftungen kurz (max. 24 Zeichen), die Wörter müssen auch gesprochen werden.
+- Story-Bogen: Hook = überraschende Frage oder konkrete Szene; dann Alltagsbild; dann wie es in der IT aussieht; dann
+  echtes Beispiel mit Zahl; dann was hilft. Jede Szene treibt die Geschichte voran, keine Wiederholungen.
 """
 
 SCHEMA_EXPLAIN = """{
  "title": "YouTube-Titel max. 70 Zeichen",
  "scenes": [
    {"text": "gesprochener Text (1–2 kurze Sätze)", "keyword": "Einblendung oben, max. 22 Zeichen",
-    "visual": "mascot|flow|compare|list|terminal",
+    "visual": "mascot|doors|flow|compare|list|terminal",
+    "doors": {"main": "nur bei doors: Beschriftung Haupteingang", "check": "was dort geprüft wird", "back": "Beschriftung Hintertür/Nebeneingang",
+              "inside": "was drinnen geschützt ist", "mode": "normal|bypass|locked"},
     "steps": ["nur bei flow"], "columns": [{"title": "", "subtitle": "", "points": [""]}],
     "list_title": "nur bei list", "items": ["nur bei list"], "lines": ["nur bei terminal"],
     "display": "kev|cve|alert|ampel|shield|question", "expression": "neutral|alarm|relief|skeptic", "src": [1]}
@@ -539,7 +547,7 @@ def translate(script: dict, explain: bool = False) -> dict:
 für ein internationales IT-Publikum, gleiche Szenenanzahl, gleiche Fakten, gleiche display/expression/src/visual-Werte.
 Versionsnummern und Zahlen als Ziffern ("7.6.8", "CVSS 9.6"), nie als Wörter.
 ALLE Textfelder auf Englisch: keyword, affected, fixed, mitigations, steps, columns (title/subtitle/points), list_title,
-items. "lines" (Konsole) bleiben englisch/technisch. Fachbegriffe wie CVSS, EPSS, KEV bleiben.
+items, doors (main/check/back/inside; mode bleibt). "lines" (Konsole) bleiben englisch/technisch. Fachbegriffe wie CVSS, EPSS, KEV bleiben.
 Schluss: {ending}. Titel, Beschreibung und Hashtags auf Englisch.
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 Antworte als JSON im selben Schema."""
@@ -553,6 +561,14 @@ Antworte als JSON im selben Schema."""
 def _strip_num(x) -> str:
     """'1. KEV zuerst' -> 'KEV zuerst' (die Nummer zeichnet das Panel selbst)."""
     return re.sub(r"^\s*(\d+[.)]|[-•*])\s*", "", str(x)).strip()
+
+
+def _clean_doors(d) -> dict:
+    if not isinstance(d, dict):
+        return {}
+    out = {k: str(d.get(k) or "").strip()[:24] for k in ("main", "check", "back", "inside")}
+    out["mode"] = d.get("mode") if d.get("mode") in ("normal", "bypass", "locked") else "bypass"
+    return out if out["main"] or out["back"] else {}
 
 
 def _clean(s: dict) -> dict:
@@ -575,7 +591,10 @@ def _clean(s: dict) -> dict:
                         for c in (sc.get("columns") or []) if isinstance(c, dict)][:3],
             "list_title": str(sc.get("list_title") or "")[:24],
             "items": [_strip_num(x)[:32] for x in (sc.get("items") or [])][:4],
+            "doors": _clean_doors(sc.get("doors")),
         })
+        if scenes[-1]["visual"] == "doors" and not scenes[-1]["doors"]:
+            scenes[-1]["visual"] = "mascot"
     s["scenes"] = scenes
     s["affected"] = [str(x)[:34] for x in (s.get("affected") or [])][:4]
     s["mitigations"] = [str(x)[:34] for x in (s.get("mitigations") or [])][:4]

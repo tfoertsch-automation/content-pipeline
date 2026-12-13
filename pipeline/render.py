@@ -317,6 +317,122 @@ def _explain_panel(kind: str, sc: dict, lang: str, age: float, p: float, accent:
     return "".join(out)
 
 
+def _person(x: float, y: float, col: str, hood: bool = False, k: float = 1.0) -> str:
+    """Einfache Figur (Fußpunkt x/y). hood = Angreifer mit Kapuze."""
+    head = (f'<path d="M{x-26} {y-118} Q{x} {y-170} {x+26} {y-118} L{x+22} {y-96} L{x-22} {y-96} Z" fill="{col}"/>'
+            f'<circle cx="{x}" cy="{y-112}" r="16" fill="#0a1522"/>' if hood else
+            f'<circle cx="{x}" cy="{y-118}" r="22" fill="{col}"/>')
+    return (f'<g opacity="{k:.2f}"><rect x="{x-26}" y="{y-92}" width="52" height="70" rx="22" fill="{col}"/>'
+            f'<rect x="{x-20}" y="{y-30}" width="14" height="30" rx="6" fill="{col}"/>'
+            f'<rect x="{x+6}" y="{y-30}" width="14" height="30" rx="6" fill="{col}"/>{head}</g>')
+
+
+def _doors_panel(sc: dict, age: float, dur: float, p: float, accent: str) -> str:
+    """Bildliche Analogie: Gebäude mit bewachtem Haupteingang und Hintertür.
+
+    mode normal: Besucher wird am Haupteingang geprüft (Haken) und darf rein.
+    mode bypass: Angreifer meidet den Haupteingang und schlüpft durch die offene Hintertür.
+    mode locked: Hintertür ist verriegelt (Update), Angreifer prallt ab."""
+    d = sc.get("doors") or {}
+    mode = d.get("mode", "bypass")
+    rv = sc.get("_reveal") or []
+    lab = lambda i: min(1.0, max(0.0, (age - (rv[i] if i < len(rv) else 0.2 + i * 0.5)) / 0.3))  # noqa: E731
+    gy, bx0, bx1, by0 = 1000, 300, 960, 690          # Boden, Gebäude
+    mdx, bdx = 520, 860                                 # Haupttür / Hintertür (Mitte)
+    RED, GRN = "#ff5a5f", "#4caf50"
+    out = [f'<g opacity="{p:.2f}" transform="translate(0,{(1-p)*40:.1f})">']
+    # Gebäude
+    out.append(f'<rect x="{bx0}" y="{by0}" width="{bx1-bx0}" height="{gy-by0}" rx="14" fill="#0e2034" stroke="{accent}" stroke-width="4"/>'
+               f'<path d="M{bx0-20} {by0+4} L{(bx0+bx1)/2} {by0-90} L{bx1+20} {by0+4} Z" fill="#0a1522" stroke="{accent}" stroke-width="4"/>'
+               f'<line x1="60" y1="{gy}" x2="1020" y2="{gy}" stroke="#2c4a66" stroke-width="5"/>')
+    inside = d.get("inside", "")
+    if inside:
+        size = 34
+        while _text_w(inside, size) > 420 and size > 22:
+            size -= 2
+        out.append(f'<text x="{(bx0+bx1)/2}" y="{by0-14}" text-anchor="middle" font-family="{FONT}" font-weight="800" '
+                   f'font-size="{size}" fill="#ffffff" opacity="{lab(2):.2f}">{escape(inside)}</text>')
+    # Haupttür mit Kontrollposten
+    out.append(f'<rect x="{mdx-60}" y="{gy-190}" width="120" height="190" rx="10" fill="#183a5a" stroke="{accent}" stroke-width="4"/>'
+               f'<circle cx="{mdx+38}" cy="{gy-95}" r="7" fill="{accent}"/>')
+    # Wächter-Schild links der Tür
+    shx, shy = mdx - 130, gy - 150
+    out.append(f'<path d="M{shx} {shy-40} L{shx+38} {shy-26} L{shx+38} {shy+10} Q{shx+38} {shy+42} {shx} {shy+58} '
+               f'Q{shx-38} {shy+42} {shx-38} {shy+10} L{shx-38} {shy-26} Z" fill="{accent}" opacity="0.9"/>')
+    # Hintertür (unbewacht)
+    open_ = mode != "locked"
+    door_col = RED if mode == "bypass" else ("#2c4a66" if mode == "normal" else GRN)
+    out.append(f'<rect x="{bdx-45}" y="{gy-150}" width="90" height="150" rx="8" fill="#0a1522" stroke="{door_col}" '
+               f'stroke-width="4" stroke-dasharray="{"10 8" if open_ else "0"}"/>')
+    if open_:
+        glow = 0.35 + 0.25 * math.sin(age * 5) if mode == "bypass" else 0.25
+        out.append(f'<path d="M{bdx-45} {gy-150} L{bdx+10} {gy-135} L{bdx+10} {gy-12} L{bdx-45} {gy}" fill="#1d3b57"/>'
+                   f'<rect x="{bdx+12}" y="{gy-146}" width="30" height="144" fill="#ffd54f" opacity="{glow:.2f}"/>')
+    else:
+        out.append(f'<rect x="{bdx-22}" y="{gy-88}" width="44" height="36" rx="6" fill="{GRN}"/>'
+                   f'<path d="M{bdx-13} {gy-88} L{bdx-13} {gy-102} Q{bdx} {gy-122} {bdx+13} {gy-102} L{bdx+13} {gy-88}" '
+                   f'stroke="{GRN}" stroke-width="7" fill="none"/>')
+    # Beschriftungen unter dem Boden
+    for i, (txt, x, col) in enumerate(((d.get("main", ""), mdx - 40, accent), (d.get("back", ""), bdx, door_col))):
+        if not txt:
+            continue
+        size = 34
+        while _text_w(txt, size) > 330 and size > 22:
+            size -= 2
+        out.append(f'<text x="{x}" y="{gy+52}" text-anchor="middle" font-family="{FONT}" font-weight="800" font-size="{size}" '
+                   f'fill="{col}" opacity="{lab(i):.2f}">{escape(txt)}</text>')
+    chk = d.get("check", "")
+    if chk:
+        size = 30
+        while _text_w(chk, size) > 360 and size > 20:
+            size -= 2
+        out.append(f'<text x="{shx-60}" y="{shy-60}" text-anchor="start" font-family="{FONT}" font-weight="700" '
+                   f'font-size="{size}" fill="#9fb3c8" opacity="{lab(0):.2f}">{escape(chk)}</text>')
+    # Figur und Bewegung (über die Szene verteilt, Start nach erster Einblendung)
+    t0 = (rv[0] if rv else 0.3) + 0.2
+    span = max(1.2, dur - t0 - 0.6)
+    q = min(1.0, max(0.0, (age - t0) / span))
+    if mode == "normal":
+        # zum Posten, kurz warten (Prüfung), dann durch die Haupttür
+        if q < 0.45:
+            x, k = 110 + (shx + 60 - 110) * (q / 0.45), 1.0
+        elif q < 0.7:
+            x, k = shx + 60, 1.0
+        else:
+            x, k = shx + 60 + (mdx - shx - 60) * min(1, (q - 0.7) / 0.2), max(0.0, 1 - (q - 0.9) / 0.1)
+        out.append(_person(x, gy, GRN, k=k))
+        if q >= 0.45:
+            out.append(f'<g opacity="{min(1, (q - 0.45) / 0.08):.2f}"><circle cx="{shx}" cy="{shy-110}" r="34" fill="{GRN}"/>'
+                       f'<path d="M{shx-16} {shy-110} L{shx-4} {shy-96} L{shx+18} {shy-124}" stroke="#ffffff" '
+                       f'stroke-width="8" fill="none" stroke-linecap="round"/></g>')
+    else:
+        # Angreifer kommt von der anderen Seite und meidet den Haupteingang komplett
+        x_start, x_door = 1060, bdx + 10
+        out.append(f'<path d="M{x_start} {gy-20} L{x_door+40} {gy-20}" stroke="{RED}" stroke-width="5" '
+                   f'stroke-dasharray="14 12" fill="none" opacity="{0.6*min(1, q*4):.2f}"/>')
+        if mode == "bypass":
+            qq = min(1.0, q / 0.75)
+            x = x_start + (x_door - x_start) * qq
+            k = min(1.0, q * 8) * max(0.0, 1 - (q - 0.8) / 0.15)
+        else:
+            qq = min(1.0, q / 0.65)
+            x = x_start + (x_door + 60 - x_start) * qq
+            if q > 0.65:  # abprallen
+                x += 40 * math.sin(min(1, (q - 0.65) / 0.25) * math.pi)
+            k = min(1.0, q * 8)
+        y = gy
+        out.append(_person(x, y, RED, hood=True, k=k))
+        if mode == "bypass" and q > 0.3:  # Wächter merkt nichts
+            out.append(f'<text x="{shx}" y="{shy-90}" text-anchor="middle" font-family="{FONT}" font-weight="800" '
+                       f'font-size="60" fill="#9fb3c8" opacity="{min(1, (q - 0.3) / 0.1):.2f}">?</text>')
+        if mode == "locked" and q > 0.7:
+            out.append(f'<g opacity="{min(1, (q - 0.7) / 0.1):.2f}"><circle cx="{bdx+70}" cy="{gy-200}" r="34" fill="{RED}"/>'
+                       f'<path d="M{bdx+56} {gy-214} L{bdx+84} {gy-186} M{bdx+84} {gy-214} L{bdx+56} {gy-186}" '
+                       f'stroke="#ffffff" stroke-width="8" stroke-linecap="round"/></g>')
+    out.append("</g>")
+    return "".join(out)
+
+
 def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float, p: float) -> str:
     if p <= 0.01:
         return ""
@@ -435,6 +551,9 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
                                          for c in s_.get("columns", [])], True)
         elif s_.get("visual") == "list":
             s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys4(x) for x in s_.get("items", [])], True)
+        elif s_.get("visual") == "doors":
+            dd = s_.get("doors") or {}
+            s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys4(dd.get(k, "") or "x") for k in ("main", "back", "inside")], False)
     silent_video = out_path.with_suffix(".video.mp4")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
@@ -459,10 +578,13 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             age_s, rest = t - sc["start"], sc["end"] - t
             p = max(0.0, min(1.0, age_s / 0.35, (rest + 0.18) / 0.35))
             p = 1 - (1 - p) ** 3
-        tx, ty, ts = (540, 1215, 0.75) if vis == "compare" else (880, 1185, 0.85)  # Zielposition klein
+        tx, ty, ts = ((540, 1260, 0.62) if vis == "doors" else (540, 1215, 0.75) if vis == "compare"
+                      else (880, 1185, 0.85))  # Zielposition klein
         mx, my, ms = 540 + (tx - 540) * p, 1000 + (ty - 1000) * p, 1.72 - (1.72 - ts) * p
         parts = [_background(t, ampel, CY if explain else None), _topbar(label, date, ampel, CY if explain else None)]
-        if vis in ("flow", "compare", "list") and p > 0:
+        if vis == "doors" and p > 0:
+            parts.append(_doors_panel(sc, t - sc["start"], sc["end"] - sc["start"], p, accent))
+        elif vis in ("flow", "compare", "list") and p > 0:
             parts.append(_explain_panel(vis, sc, lang, t - sc["start"], p, accent))
         elif vis != "mascot" and p > 0:
             parts.append(_panel(vis, sc, script, lang, t - sc["start"], sc["end"] - sc["start"], p))

@@ -31,7 +31,7 @@ FALLBACK_VOICES = {"de": "de-DE-ConradNeural", "en": "en-US-ChristopherNeural"}
 RATE = "+4%"
 
 # nur sanfte Aufbereitung: Rumpeln weg, etwas Wärme, gleichmäßige Lautheit
-VOICE_FX = "highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,loudnorm=I=-15:TP=-1.5:LRA=7"
+VOICE_FX = "highpass=f=70,lowpass=f=11000,equalizer=f=180:t=q:w=1:g=1.5,loudnorm=I=-15:TP=-1.5:LRA=7"
 # lange Sprechpausen auf max. ~0,3 s kürzen (Shorts-Tempo), kurze Pausen bleiben natürlich
 PAUSE_FX = "silenceremove=stop_periods=-1:stop_duration=0.32:stop_threshold=-42dB:stop_silence=0.28"
 LEAD = 0.35
@@ -59,36 +59,71 @@ def _even_words(text: str, dur: float, offset: float) -> list[dict]:
     return out
 
 
-def trim_tail(wav: Path) -> float:
-    """Schneidet Rauschen/Atmer nach dem letzten gesprochenen Wort ab und blendet kurz aus.
-
-    Sprache = Frames mit Pegel > -38 dB und geringer spektraler Flachheit (Rauschen ist "flach")."""
+def _env(wav: Path, sr: int = 16000):
     import numpy as np
-    sr = 16000
     pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(wav), "-f", "f32le", "-ac", "1", "-ar", str(sr), "-"],
                          capture_output=True, check=True).stdout
-    a = np.frombuffer(pcm, dtype=np.float32)
-    hop = sr // 20  # 50 ms
+    return np.frombuffer(pcm, dtype=np.float32), sr
+
+
+def trim_tail(wav: Path) -> float:
+    """Schneidet alles nach dem letzten stimmhaften Laut ab und blendet weich aus.
+
+    Stimmhaft = Pegel > -36 dB, geringe spektrale Flachheit UND Schwerpunkt < 3,5 kHz. Rauschen/Zischen
+    (TTS-Artefakte, Atmer) liegt hoch und ist flach. Danach bleiben max. 90 ms für einen Endkonsonanten,
+    der mit ausgeblendet wird."""
+    import numpy as np
+    a, sr = _env(wav)
+    hop = sr // 50  # 20 ms
+    freqs = np.fft.rfftfreq(hop, 1 / sr)
     last = 0
     for i in range(0, len(a) - hop, hop):
         seg = a[i:i + hop]
         rms = 20 * np.log10(np.sqrt(float(np.mean(seg * seg))) + 1e-9)
-        if rms < -38:
+        if rms < -36:
             continue
         sp = np.abs(np.fft.rfft(seg * np.hanning(len(seg)))) + 1e-9
         flat = float(np.exp(np.mean(np.log(sp))) / np.mean(sp))
-        if flat < 0.5:
+        cen = float((sp ** 2 * freqs).sum() / (sp ** 2).sum())
+        if flat < 0.45 and cen < 3500:
             last = i + hop
     if last == 0:
         return _duration(wav)
-    end = last / sr + 0.12
+    end = last / sr + 0.09
     total = _duration(wav)
-    if end >= total - 0.05:
-        return total
+    if end >= total - 0.02:
+        end = total
     tmp = wav.with_name(wav.stem + "_cut.wav")
-    _run("-i", wav, "-t", f"{end:.3f}", "-af", f"afade=t=out:st={max(0, end - 0.12):.3f}:d=0.12", tmp)
+    fade = 0.14
+    _run("-i", wav, "-t", f"{end:.3f}", "-af",
+         f"afade=t=out:st={max(0, end - fade):.3f}:d={fade},apad=pad_dur=0.05", tmp)
     tmp.replace(wav)
     return _duration(wav)
+
+
+def snap_words(words: list[dict], wav: Path) -> list[dict]:
+    """Whisper setzt Wortanfänge oft in die Sprechpause davor (bis 0,7 s zu früh) -> auf den
+    tatsächlichen Stimmeinsatz innerhalb des Worts verschieben, damit Bild und Ton synchron sind."""
+    import numpy as np
+    a, sr = _env(wav)
+    hop = sr // 100  # 10 ms
+    n = len(a) // hop
+    env = 20 * np.log10(np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1)) + 1e-9)
+    out = []
+    for w in words:
+        i0, i1 = int(w["start"] * 100), max(int(w["start"] * 100) + 1, int(w["end"] * 100))
+        seg = env[i0:min(i1, n)]
+        # Pause (>= 120 ms unter -45 dB) im ersten Teil des Worts? -> Wort beginnt erst danach
+        k0, run = 0, 0
+        for k, v in enumerate(seg[: max(1, int(len(seg) * 0.7))]):
+            run = run + 1 if v < -45 else 0
+            if run >= 12:
+                k0 = k + 1
+        loud = np.nonzero(seg[k0:] > -30)[0]
+        st = w["start"] + ((k0 + loud[0]) * 0.01 if len(loud) else 0)
+        st = min(st, w["end"] - 0.05) if w["end"] - w["start"] > 0.1 else st
+        out.append({**w, "start": round(max(w["start"], st), 3)})
+    return out
 
 
 # ------------------------------------------------------------------ Gemini
@@ -153,7 +188,8 @@ def _transcribe_words(wav: Path, lang: str) -> list[dict]:
                          capture_output=True, check=True).stdout
     audio = np.frombuffer(pcm, dtype=np.float32).copy()
     segs, _ = _WHISPER.transcribe(audio, language=lang, word_timestamps=True, vad_filter=False, beam_size=1)
-    return [{"text": w.word.strip(), "start": float(w.start), "end": float(w.end)} for s in segs for w in s.words]
+    words = [{"text": w.word.strip(), "start": float(w.start), "end": float(w.end)} for s in segs for w in s.words]
+    return snap_words(words, wav)
 
 
 def _norm(w: str) -> str:
