@@ -1,176 +1,203 @@
 {
   "ranking": [
     {
-      "slogan_de": "Bug weg. Patch drauf. – KEV",
-      "slogan_en": "Bug off. Patch on. – KEV",
+      "slogan_de": "Lücke zu. Kaffee auf.",
+      "slogan_en": "Hole closed. Coffee poured.",
       "scores": {
-        "merkfaehig": 10,
+        "merkfaehig": 9,
         "marke": 9,
         "aufforderung": 9,
         "meme": 10,
-        "gesprochen": 9,
-        "zweisprachig": 10,
+        "gesprochen": 10,
+        "zweisprachig": 8,
         "eigenstaendig": 9
       },
-      "total": 66,
-      "warum": "Extrem hoher Ohrwurm-Faktor durch Wortspiel und perfekten Rhythmus für die tiefe Stimme.",
-      "risiko": "Gering; 'Bug off' ist eine gängige Redewendung, die hier clever umgedeutet wird."
+      "total": 64,
+      "warum": "Verbindet die Pflicht der Admins trocken mit ihrer ultimativen Belohnung und erzeugt starken Kommentar-Kult.",
+      "risiko": "Leichte thematische Nähe zu Kaffee, aber durch 'Lücke zu' präziser und belohnend statt belehrend."
     },
     {
-      "slogan_de": "Erst patchen, dann schlafen. – KEV",
-      "slogan_en": "Patch now. Sleep later. – KEV",
+      "slogan_de": "Lücke zu. Ruhe rein.",
+      "slogan_en": "Flaw sealed. Peace restored.",
       "scores": {
         "merkfaehig": 9,
-        "marke": 7,
-        "aufforderung": 10,
-        "meme": 9,
-        "gesprochen": 9,
-        "zweisprachig": 8,
-        "eigenstaendig": 8
-      },
-      "total": 60,
-      "warum": "Spielt direkt auf den Pain-Point von Admins an und erzeugt hohe Relevanz.",
-      "risiko": "Könnte als Verherrlichung von Überstunden (Crunch) missverstanden werden."
-    },
-    {
-      "slogan_de": "Zerquetsch den Bug. – KEV",
-      "slogan_en": "Squash the bug. – KEV",
-      "scores": {
-        "merkfaehig": 8,
-        "marke": 10,
+        "marke": 8,
         "aufforderung": 8,
-        "meme": 9,
-        "gesprochen": 8,
-        "zweisprachig": 8,
-        "eigenstaendig": 8
-      },
-      "total": 59,
-      "warum": "Maximaler Markenbezug zum Käfer-Maskottchen und ein etablierter Tech-Begriff.",
-      "risiko": "Etwas generisch in der Tech-Welt, aber durch das Maskottchen visuell gestützt."
-    },
-    {
-      "slogan_de": "Bug erkannt, Bug gebannt. – KEV",
-      "slogan_en": "Bug found. Bug bound. – KEV",
-      "scores": {
-        "merkfaehig": 9,
-        "marke": 8,
-        "aufforderung": 7,
-        "meme": 8,
-        "gesprochen": 9,
-        "zweisprachig": 7,
-        "eigenstaendig": 9
-      },
-      "total": 57,
-      "warum": "Klassischer Reim mit hoher Autorität, der Sicherheit und Kontrolle vermittelt.",
-      "risiko": "Die englische Version 'Bug bound' ist weniger natürlich als das deutsche Original."
-    },
-    {
-      "slogan_de": "Ein Bug weniger. – KEV",
-      "slogan_en": "One bug down. – KEV",
-      "scores": {
-        "merkfaehig": 8,
-        "marke": 8,
-        "aufforderung": 7,
         "meme": 8,
         "gesprochen": 10,
         "zweisprachig": 8,
-        "eigenstaendig": 7
+        "eigenstaendig": 9
       },
-      "total": 56,
-      "warum": "Sehr trocken und cool, perfekt für eine tiefe Roboterstimme am Ende eines Shorts.",
-      "risiko": "Sehr minimalistisch, könnte in der Masse an Content untergehen."
+      "total": 60,
+      "warum": "Extrem ruhige Alliteration mit stoischer Autorität, die perfekt zur tiefen Stimme des Roboter-Käfers passt.",
+      "risiko": "Klingt eher beruhigend als hochgradig alarmierend, passt aber exakt zum seriösen Tech-Ton."
     },
     {
-      "slogan_de": "Füttere keine Bugs. – KEV",
-      "slogan_en": "Don't feed the bugs. – KEV",
+      "slogan_de": "Kein Reboot, kein Mitleid.",
+      "slogan_en": "No reboot, no mercy.",
+      "scores": {
+        "merkfaehig": 9,
+        "marke": 8,
+        "aufforderung": 8,
+        "meme": 10,
+        "gesprochen": 9,
+        "zweisprachig": 9,
+        "eigenstaendig": 7
+      },
+      "total": 60,
+      "warum": "Trockener Admin-Zynismus mit enormem Meme-Faktor, der Admins direkt an ihrer Berufsehre packt.",
+      "risiko": "Etwas martialisch im Ton; setzt technischen Kontext voraus."
+    },
+    {
+      "slogan_de": "Euer Port, eure Pflicht.",
+      "slogan_en": "Your port, your duty.",
+      "scores": {
+        "merkfaehig": 8,
+        "marke": 9,
+        "aufforderung": 9,
+        "meme": 8,
+        "gesprochen": 9,
+        "zweisprachig": 8,
+        "eigenstaendig": 9
+      },
+      "total": 60,
+      "warum": "Kompakter Befehlston mit starkem Rhythmus, der Admins direkt in die persönliche Verantwortung nimmt.",
+      "risiko": "Könnte für Helpdesk-Admins etwas zu autoritär klingen."
+    },
+    {
+      "slogan_de": "Log prüfen. Lücke dicht.",
+      "slogan_en": "Check the log. Seal the bug.",
+      "scores": {
+        "merkfaehig": 8,
+        "marke": 9,
+        "aufforderung": 10,
+        "meme": 8,
+        "gesprochen": 9,
+        "zweisprachig": 7,
+        "eigenstaendig": 8
+      },
+      "total": 59,
+      "warum": "Konkreteste Handlungsanweisung des Sets, spricht die tägliche Admin-Routine unmittelbar an.",
+      "risiko": "Rein sachlich-technisch, etwas weniger emotionaler Ohrwurm-Charakter."
+    },
+    {
+      "slogan_de": "Zu, bevor sie reinkommen.",
+      "slogan_en": "Shut, before they drop in.",
+      "scores": {
+        "merkfaehig": 8,
+        "marke": 8,
+        "aufforderung": 9,
+        "meme": 7,
+        "gesprochen": 9,
+        "zweisprachig": 8,
+        "eigenstaendig": 8
+      },
+      "total": 57,
+      "warum": "Kompakte Dringlichkeit ohne Hysterie, erzeugt spürbaren Handlungsdruck.",
+      "risiko": "Könnte bei zu dramatischer Betonung leicht in die FUD-Ecke (Angstmache) rutschen."
+    },
+    {
+      "slogan_de": "Update läuft. Angreifer nicht.",
+      "slogan_en": "Patch deployed. Threat denied.",
+      "scores": {
+        "merkfaehig": 8,
+        "marke": 8,
+        "aufforderung": 7,
+        "meme": 8,
+        "gesprochen": 8,
+        "zweisprachig": 9,
+        "eigenstaendig": 9
+      },
+      "total": 57,
+      "warum": "Smarter Antithese-Wortwitz, der Überlegenheit und Souveränität vermittelt.",
+      "risiko": "Setzt den Patch voraus, statt zwingend zum aktiven Tun anzutreiben."
+    },
+    {
+      "slogan_de": "Root bleibt sicher.",
+      "slogan_en": "Root stays locked.",
       "scores": {
         "merkfaehig": 8,
         "marke": 9,
         "aufforderung": 7,
         "meme": 9,
-        "gesprochen": 8,
-        "zweisprachig": 8,
-        "eigenstaendig": 7
-      },
-      "total": 56,
-      "warum": "Erzeugt ein starkes mentales Bild und hat hohes Potenzial für Merchandise/Kommentare.",
-      "risiko": "Die Handlungsaufforderung zum Patchen ist nur indirekt enthalten."
-    },
-    {
-      "slogan_de": "Schnell patchen. Sicher bleiben. – KEV",
-      "slogan_en": "Patch fast. Stay safe. – KEV",
-      "scores": {
-        "merkfaehig": 7,
-        "marke": 6,
-        "aufforderung": 9,
-        "meme": 6,
         "gesprochen": 9,
-        "zweisprachig": 9,
-        "eigenstaendig": 6
+        "zweisprachig": 7,
+        "eigenstaendig": 8
       },
-      "total": 52,
-      "warum": "Professionell und direkt, funktioniert in beiden Sprachen absolut natürlich.",
-      "risiko": "Sehr nah an Standard-Sicherheitsfloskeln, wenig Alleinstellungsmerkmal."
+      "total": 57,
+      "warum": "Tiefes Admin-Insider-Vokabular mit ikonischer Kürze, gesprochen in unter einer Sekunde.",
+      "risiko": "Verfehlt Nicht-Linux-/Windows-spezifische Admins im Wording minimal."
     },
     {
-      "slogan_de": "Patch drauf. – KEV",
-      "slogan_en": "Patch it. – KEV",
+      "slogan_de": "Heute gepatcht ist morgen nicht gehackt.",
+      "slogan_en": "Patched today, not pwned tomorrow.",
       "scores": {
-        "merkfaehig": 7,
-        "marke": 6,
-        "aufforderung": 8,
-        "meme": 6,
-        "gesprochen": 8,
-        "zweisprachig": 9,
-        "eigenstaendig": 5
-      },
-      "total": 49,
-      "warum": "Der aktuelle Standard: kurz und schmerzlos, aber ohne echte 'Sticky'-Qualität.",
-      "risiko": "Austauschbar mit jedem anderen Security-Kanal."
-    },
-    {
-      "slogan_de": "Scannen. Patchen. Wiederholen. – KEV",
-      "slogan_en": "Scan. Patch. Repeat. – KEV",
-      "scores": {
-        "merkfaehig": 7,
-        "marke": 6,
+        "merkfaehig": 9,
+        "marke": 7,
         "aufforderung": 8,
         "meme": 7,
         "gesprochen": 7,
         "zweisprachig": 8,
-        "eigenstaendig": 6
+        "eigenstaendig": 8
       },
-      "total": 49,
-      "warum": "Nutzt das bekannte 'Eat Sleep Rave Repeat' Muster, was gelernt und eingängig ist.",
-      "risiko": "Wirkt durch die Meme-Referenz etwas unoriginell."
+      "total": 54,
+      "warum": "Gängiger Reimrhythmus mit starker Verankerung im Gedächtnis.",
+      "risiko": "Mit 7 Wörtern recht lang für die 1–2 s Abspannzeit; reimt sich im Englischen nicht nativ."
     },
     {
-      "slogan_de": "Erst patchen, dann Kaffee. – KEV",
-      "slogan_en": "Patch first, coffee later. – KEV",
+      "slogan_de": "Ein Exploit weniger.",
+      "slogan_en": "One less exploit.",
       "scores": {
-        "merkfaehig": 8,
-        "marke": 6,
-        "aufforderung": 8,
+        "merkfaehig": 7,
+        "marke": 9,
+        "aufforderung": 6,
         "meme": 8,
-        "gesprochen": 7,
-        "zweisprachig": 7,
-        "eigenstaendig": 5
+        "gesprochen": 9,
+        "zweisprachig": 8,
+        "eigenstaendig": 7
       },
-      "total": 49,
-      "warum": "Sympathisch und menschlich, baut eine Brücke zum Admin-Alltag.",
-      "risiko": "Kaffee-Memes sind in der IT-Nische bereits extrem übernutzt."
+      "total": 54,
+      "warum": "Minimalistisch, staubtrocken und perfekt für die stoische Roboterstimme nach getaner Analyse.",
+      "risiko": "Fehlt der klare Call-to-Action; ähnelt dem abgelehnten 'One bug down'."
+    },
+    {
+      "slogan_de": "Der Bug ist raus.",
+      "slogan_en": "Bug neutralized.",
+      "scores": {
+        "merkfaehig": 7,
+        "marke": 8,
+        "aufforderung": 6,
+        "meme": 7,
+        "gesprochen": 9,
+        "zweisprachig": 7,
+        "eigenstaendig": 7
+      },
+      "total": 51,
+      "warum": "Sehr natürlicher deutscher Satz, der Erleichterung signalisiert.",
+      "risiko": "Klingt passiv nach Rückblick, treibt den Admin nicht aktiv an die Tastatur."
+    },
+    {
+      "slogan_de": "Patchen ist Pflicht.",
+      "slogan_en": "Patching is mandatory.",
+      "scores": {
+        "merkfaehig": 7,
+        "marke": 7,
+        "aufforderung": 8,
+        "meme": 6,
+        "gesprochen": 8,
+        "zweisprachig": 6,
+        "eigenstaendig": 6
+      },
+      "total": 48,
+      "warum": "Schlichte Alliteration mit unmissverständlicher Botschaft.",
+      "risiko": "Wirkt belehrend und trocken wie ein Beamtenerlass statt wie ein viraler Community-Slogan."
     }
   ],
   "empfehlung": {
-    "slogan_de": "Bug weg. Patch drauf. – KEV",
-    "slogan_en": "Bug off. Patch on. – KEV",
-    "begruendung": "Dieser Slogan ist der klare Sieger, da er das Wortspiel 'Bug off' (Verzieh dich) perfekt mit der Handlungsaufforderung kombiniert. Er ist kurz, rhythmisch ideal für eine tiefe Stimme und besitzt durch die Parallelität (Weg/Drauf, Off/On) einen extrem hohen Wiedererkennungswert."
+    "slogan_de": "Lücke zu. Ruhe rein.",
+    "slogan_en": "Flaw sealed. Peace restored.",
+    "begruendung": "Dieser Slogan transportiert mit stoischer Eleganz genau das Kernversprechen des ruhigen Roboter-Käfers: Technische Ordnung gegen das tägliche Zero-Day-Chaos. Er funktioniert rhythmisch perfekt in unter zwei Sekunden, verzichtet völlig auf abgedroschene Phrasen und vermeidet billige Panikmache. Für Admins verkörpert er das ultimative Ziel jedes Incident-Morgens: Ein abgesichertes System und ein ruhiger Arbeitstag."
   },
-  "erklaervideo": {
-    "behalten": false,
-    "alternative_de": "Wissen schützt. – KEV",
-    "alternative_en": "Knowledge shields. – KEV",
-    "begruendung": "Der aktuelle Slogan ist zu generisch. Die Alternative schlägt die Brücke von der Erklärung zur Sicherheit und klingt autoritärer."
-  },
-  "model": "gemini-3-flash-preview"
+  "erklaervideo_en": "Now you know.",
+  "model": "gemini-flash-latest"
 }
