@@ -96,12 +96,24 @@ def find_replies(token: str, since_days: int = 2) -> list[dict]:
     with imaplib.IMAP4_SSL(IMAP_HOST, IMAP_PORT) as m:
         m.login(user, pw)
         m.select("INBOX", readonly=True)
-        typ, data = m.search(None, "SINCE", since)
-        for num in (data[0] or b"").split()[-200:]:
-            typ, raw = m.fetch(num, "(RFC822)")
-            msg = email.message_from_bytes(raw[0][1])
-            subj = _decode(msg.get("Subject"))
-            if token not in subj or not subj.lower().lstrip().startswith(("re:", "aw:", "antw:")):
+        typ, data = m.uid("SEARCH", None, "SINCE", since)
+        for uid in (data[0] or b"").split()[-300:]:
+            try:
+                # erst nur den Betreff holen (schnell), Mails können zwischendurch gelöscht werden
+                typ, raw = m.uid("FETCH", uid, "(BODY.PEEK[HEADER.FIELDS (SUBJECT)])")
+                part = next((x for x in (raw or []) if isinstance(x, tuple)), None)
+                if not part:
+                    continue
+                subj = _decode(email.message_from_bytes(part[1]).get("Subject"))
+                if token not in subj or not subj.lower().lstrip().startswith(("re:", "aw:", "antw:")):
+                    continue
+                typ, raw = m.uid("FETCH", uid, "(BODY.PEEK[])")
+                part = next((x for x in (raw or []) if isinstance(x, tuple)), None)
+                if not part:
+                    continue
+                msg = email.message_from_bytes(part[1])
+            except (imaplib.IMAP4.error, OSError, ValueError) as e:
+                print("Mail übersprungen:", type(e).__name__)
                 continue
             out.append({"subject": subj, "from": _decode(msg.get("From")),
                         "date": msg.get("Date"), "body": _body_text(msg)})
