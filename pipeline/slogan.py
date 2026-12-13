@@ -48,7 +48,8 @@ SLOGANS: {json.dumps(cands, ensure_ascii=False)}
 Antworte als JSON: {{"bewertung": [{{"de": "...", "en": "...", "punkte": 0, "teil": {{"ohrwurm": 0, "eigen": 0,
 "bezug": 0, "handeln": 0, "meme": 0, "zweisprachig": 0}}, "warum": "1 Satz", "schwaeche": "1 Satz"}}]}}"""
     data, _ = llm.generate_json(prompt)
-    return [b for b in data.get("bewertung", []) if isinstance(b, dict)]
+    items = data if isinstance(data, list) else data.get("bewertung", [])
+    return [b for b in items if isinstance(b, dict)]
 
 
 def main():
