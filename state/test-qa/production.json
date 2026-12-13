@@ -8,6 +8,15 @@
       "topic_id": null,
       "title_de": "IIS2Bleed: Scans gegen Windows-Server",
       "title_en": "IIS2Bleed: Active Scans Against Windows Servers"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-13T12:56:33.465596+00:00",
+      "feedback": "Testlauf Prüfer",
+      "release": "",
+      "topic_id": null,
+      "title_de": "IIS2Bleed: Scans gegen Windows-Server",
+      "title_en": "IIS2Bleed: Active Scans Target Windows Servers"
     }
   ],
   "status": "awaiting_approval"
