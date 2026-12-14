@@ -1,22 +1,22 @@
 {
   "stage": "produce",
   "day": "2026-12-14",
-  "started": "2026-12-14T07:21:36.653267+00:00",
+  "started": "2026-12-14T11:03:19.288036+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 1,
+      "version": 2,
       "title": "ShadowWraith: Turla kompiliert C#-Backdoor im RAM | KEV",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-14-v1",
-      "factcheck_ok": true,
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-14-v2",
+      "factcheck_ok": false,
       "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 74%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 84%)"
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 80%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 91%)"
       },
-      "score": 8,
-      "viral": 72,
+      "score": 6,
+      "viral": 62,
       "qa": {
         "de": true,
         "en": true
@@ -25,35 +25,35 @@
     {
       "kind": "explain",
       "ok": true,
-      "version": 1,
+      "version": 2,
       "title": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v1",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v2",
       "factcheck_ok": true,
       "voices": {
         "de": "gemini-3.8-flash-tts / Charon (Abgleich 90%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 94%)"
       },
-      "score": 7,
-      "viral": 85,
+      "score": 6,
+      "viral": 65,
       "qa": {
         "de": true,
-        "en": true
+        "en": false
       }
     }
   ],
-  "finished": "2026-12-14T08:09:22.482084+00:00",
-  "version": 1,
+  "finished": "2026-12-14T11:51:10.831667+00:00",
+  "version": 2,
   "title": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v1",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v2",
   "factcheck_ok": true,
   "voices": {
     "de": "gemini-3.8-flash-tts / Charon (Abgleich 90%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 94%)"
   },
-  "score": 7,
-  "viral": 85,
+  "score": 6,
+  "viral": 65,
   "qa": {
     "de": true,
-    "en": true
+    "en": false
   }
 }

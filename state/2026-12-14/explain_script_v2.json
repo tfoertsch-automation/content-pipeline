@@ -1,0 +1,445 @@
+{
+  "de": {
+    "title": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
+    "scenes": [
+      {
+        "text": "Wie bricht man ein, ohne Spuren an der Tür zu hinterlassen?",
+        "keyword": "Spurenloser Einbruch",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Das nennt man In-Memory-Codeausführung. Ein Programm läuft dabei, ohne jemals als Datei auf der Festplatte zu landen.",
+        "keyword": "Datei-los",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Festplatte",
+          "check": "Viren-Scan",
+          "back": "Arbeitsspeicher",
+          "inside": "Code",
+          "mode": "bypass"
+        }
+      },
+      {
+        "text": "Forschende zeigten 2026 bei Research Square, wie Java-Programme über neue Schnittstellen Maschinencode direkt in den Speicher schreiben und ausführen können.",
+        "keyword": "Direkt-Zugriff",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Speicher reservieren",
+          "Maschinencode kopieren",
+          "Direkt ausführen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Selbst hochsichere Bereiche sind nicht immun. Eine SANER-Studie 2026 an 241 Projekten für isolierte Speicherbereiche (TEEs) fand bei 25,3 % Sicherheitsmängel.",
+        "keyword": "Sicherheitslücken",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "TEE-Studie 2026",
+        "items": [
+          "241 Projekte geprüft",
+          "25,3 % unsicher",
+          "Oft falsche Anwendung"
+        ],
+        "doors": {}
+      },
+      {
+        "text": "Was hilft? Klassische Scanner reichen nicht. Firmen brauchen EDR-Systeme, die das Verhalten im Speicher live überwachen. Wieder was gelernt.",
+        "keyword": "EDR als Schutz",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Virenscanner",
+            "subtitle": "Prüft Dateien",
+            "points": [
+              "Statisch"
+            ]
+          },
+          {
+            "title": "EDR-System",
+            "subtitle": "Prüft Verhalten",
+            "points": [
+              "Dynamisch"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "KEV erklärt, wie Code direkt im Arbeitsspeicher ausgeführt werden kann und warum klassische Scanner hier oft versagen. Quellen: Research Square (2026) zur FFM API und SANER (2026) zur Sicherheit von Trusted Execution Environments.",
+    "hashtags": [
+      "#KEVerklärt",
+      "#cybersecurity",
+      "#infosec",
+      "#edr",
+      "#java",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [
+      "EDR-Systeme einsetzen",
+      "Speicher-Monitoring aktivieren",
+      "Sichere Programmierung von TEEs"
+    ],
+    "fixed": [],
+    "format": "explain"
+  },
+  "en": {
+    "title": "Code in Mind: The Danger in RAM | KEV explains",
+    "scenes": [
+      {
+        "text": "How do you break in without leaving a single trace at the door?",
+        "keyword": "Ghost Entry",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "It is called In-Memory Code Execution. A program runs without ever hitting the disk as a file.",
+        "keyword": "Fileless",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Disk",
+          "check": "AV Scan",
+          "back": "RAM",
+          "inside": "Code",
+          "mode": "bypass"
+        }
+      },
+      {
+        "text": "In 2026, researchers at Research Square demonstrated how Java programs use new APIs to write and execute machine code directly in memory.",
+        "keyword": "Direct Access",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Allocate memory",
+          "Copy machine code",
+          "Execute directly"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Even high-security zones aren't immune. A 2026 SANER study of 241 Trusted Execution Environment (TEE) projects found vulnerabilities in 25.3%.",
+        "keyword": "Security Flaws",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "2026 TEE Study",
+        "items": [
+          "241 projects audited",
+          "3% insecure",
+          "Often misapplied"
+        ],
+        "doors": {}
+      },
+      {
+        "text": "The fix? Traditional scanners aren't enough. Organizations need EDR systems to monitor live memory behavior. Now you know.",
+        "keyword": "EDR Protection",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "AV Scanner",
+            "subtitle": "Scans files",
+            "points": [
+              "Static"
+            ]
+          },
+          {
+            "title": "EDR System",
+            "subtitle": "Scans behavior",
+            "points": [
+              "Dynamic"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "KEV explains how code can be executed directly in memory and why traditional scanners often fail. Sources: Research Square (2026) on FFM API and SANER (2026) on the security of Trusted Execution Environments.",
+    "hashtags": [
+      "#KEVexplains",
+      "#cybersecurity",
+      "#infosec",
+      "#edr",
+      "#java",
+      "#infosecurity"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Deploy EDR systems",
+      "Enable memory monitoring",
+      "Secure TEE programming"
+    ],
+    "fixed": [],
+    "format": "explain"
+  },
+  "reviews": [
+    {
+      "score": 6,
+      "hook_score": 7,
+      "issues": [
+        "Redakteur: Das Skript ist mit ca. 85 Wörtern viel zu kurz für die geforderten 75–95 Sekunden (Ziel: 170–215 Wörter).",
+        "Redakteur: Der Alltagsvergleich (Einbruch) wird im Text kaum ausgeführt, die 'doors'-Metapher wird im Dialog nicht lebendig.",
+        "Redakteur: Fachbegriffe wie 'Maschinencode' oder 'EDR' werden nicht für Laien erklärt.",
+        "Viralitäts-Experte: Der Hook ist okay, aber die Retention wird durch die zu hohe Informationsdichte bei zu wenig Sprechzeit einbrechen."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "In-Memory-Codeausführung bedeutet, dass ein Programm läuft, ohne als Datei auf der Festplatte zu landen.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Allgemein anerkannte Definition von 'fileless malware' bzw. speicherresidenter Codeausführung."
+      },
+      {
+        "claim": "Forschende zeigten 2026 bei Research Square, wie Java-Programme über die Foreign Function and Memory (FFM) API Maschinencode direkt in den Speicher schreiben und ausführen können.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Die Quelle beschreibt 'FpuDirect', eine Library, die x86-Maschinencode über die FFM API in ausführbare Speicherseiten kopiert und aufruft."
+      },
+      {
+        "claim": "Eine SANER-Studie 2026 untersuchte 241 Open-Source-Projekte für Trusted Execution Environments (TEEs).",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Die Studie analysierte exakt 241 Projekte von GitHub, die Intel SGX und ARM TrustZone nutzen."
+      },
+      {
+        "claim": "Die SANER-Studie fand bei 25,3 % der untersuchten TEE-Projekte Sicherheitsmängel.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Die Quelle bestätigt, dass 61 von 241 Projekten (25,3 %) unsicheres Kodierverhalten aufwiesen."
+      },
+      {
+        "claim": "Häufige Mängel in TEE-Projekten sind falsche Anwendung wie hardcodierte Secrets oder fehlende Input-Validierung.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Die Quelle nennt explizit 'hardcoded secrets and missing input validation' als Beispiele für unsicheres Verhalten."
+      },
+      {
+        "claim": "EDR-Systeme helfen gegen In-Memory-Attacken, da sie das Verhalten im Speicher live überwachen, während klassische Scanner oft nur statische Dateien prüfen.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Fachlich korrekte Logik: Da In-Memory-Code keine Datei auf der Disk hinterlässt, versagen signaturbasierte Dateiscanner; verhaltensbasierte EDR-Systeme (Endpoint Detection and Response) sind die Standard-Gegenmaßnahme."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 65,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 2: Der Sprung von 'Einbruch' zu 'In-Memory' ist zu abstrakt ohne Zwischenschritt.",
+        "Szene 3: Java-Schnittstellen und Maschinencode ohne Erklärung überfordern Laien sofort."
+      ],
+      "hook_variants": [
+        "Wie stiehlt man Daten, ohne eine Datei zu berühren?",
+        "Euer PC hat ein Geheimnis in seinem Kurzzeitgedächtnis.",
+        "Virenscanner blind? So tricksen Hacker Profis aus."
+      ],
+      "title_variants": [
+        "Unsichtbare Gefahr: Hacker im Arbeitsspeicher",
+        "Warum Virenscanner manchmal versagen | KEV erklärt"
+      ],
+      "changes": [
+        "Wortzahl auf ca. 190 Wörter erhöht, um das Tempo zu drosseln und Erklärungen zu vertiefen.",
+        "Alltagsvergleich 'Büro & Briefe' eingeführt, um Festplatte vs. Arbeitsspeicher zu erklären.",
+        "Fachbegriffe (Maschinencode, EDR, TEE) sofort bei Erwähnung für Laien übersetzt.",
+        "Szenen-Struktur angepasst, um den 'doors'-Visual-Bogen textlich zu stützen."
+      ]
+    }
+  ],
+  "brand": [
+    "EN: Titel mit Signatur: „Code in Mind: The Danger in RAM | KEV explains“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://doi.org/10.48550/arxiv.2604.24222",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://doi.org/10.21203/rs.3.rs-12005672/v1",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1109/saner67736.2026.00034",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 42.4,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.03,
+        "lufs": -16.4,
+        "last_word_end": 40.62,
+        "fixed": [
+          "Lautheit -17.7 LUFS (Ziel -14)"
+        ]
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 4,
+            "severity": "minor",
+            "issue": "Das schwarze Textfeld 'Sicherheitsmängel.' überlagert das Maskottchen im unteren Bereich."
+          },
+          {
+            "frame": 5,
+            "severity": "minor",
+            "issue": "Das Textfeld 'Wieder was gelernt.' überlagert die Beine des Maskottchens."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          3.3,
+          10.4,
+          19.7,
+          32.2,
+          40.3
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 40.7,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -140.2,
+        "sync_max_s": 0.01,
+        "lufs": -16.1,
+        "last_word_end": 38.86
+      },
+      "vision": {
+        "ok": false,
+        "issues": [
+          {
+            "frame": 2,
+            "severity": "minor",
+            "issue": "The subtitle box 'a file.' overlaps and partially covers the mascot."
+          },
+          {
+            "frame": 3,
+            "severity": "critical",
+            "issue": "The text in step 3 'Execute directly' has extremely low contrast and is nearly unreadable."
+          },
+          {
+            "frame": 4,
+            "severity": "critical",
+            "issue": "Data contradiction: The subtitle shows '25.3%.' while the list and script specify '3% insecure'. Additionally, the subtitle box overlaps the mascot."
+          },
+          {
+            "frame": 5,
+            "severity": "minor",
+            "issue": "The subtitle box 'Now you know.' overlaps the mascot."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          3.8,
+          10.0,
+          19.0,
+          30.8,
+          38.5
+        ]
+      }
+    }
+  }
+}
