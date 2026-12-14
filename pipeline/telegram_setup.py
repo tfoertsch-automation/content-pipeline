@@ -10,7 +10,13 @@ def main() -> int:
         return 1
     me = telegram._call("getMe")
     print("Bot:", "@" + me.get("username", "?"))
-    telegram.updates()
+    wh = telegram._call("getWebhookInfo")
+    if wh.get("url"):  # Webhook blockiert getUpdates
+        print("Webhook gesetzt – wird entfernt.")
+        telegram._call("deleteWebhook")
+    print("Ausstehende Updates laut Telegram:", wh.get("pending_update_count"))
+    ups = telegram.updates()
+    print("Abgeholte Nachrichten:", len(ups))
     if not telegram.enabled():
         print("Noch keine Nachricht an den Bot gefunden – bitte dem Bot 'Hallo' schreiben und erneut starten.")
         return 1
