@@ -1,18 +1,13 @@
 {
-  "time": "2026-12-14T06:21:46.774596+00:00",
+  "time": "2026-12-14T11:02:30.528217+00:00",
   "replies": [
     {
-      "kind": "topic",
-      "first_line": "Thema 1 Thema C",
-      "parsed": {
-        "skip": false,
-        "ranks": [
-          1
-        ],
-        "note": "Thema",
-        "explainer": "C",
-        "received": "Mon, 14 Dec 2026 07:18:31 +0100"
-      }
+      "kind": "threat",
+      "first_line": "Hook schärfen"
+    },
+    {
+      "kind": "explain",
+      "first_line": "Hook schärfen"
     }
   ],
   "token": "[KEV-2026-12-14]"
