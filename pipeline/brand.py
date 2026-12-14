@@ -7,8 +7,9 @@ from __future__ import annotations
 
 import re
 
-SIGNOFF = {("threat", "de"): "Patch it. – KEV.", ("threat", "en"): "Patch it. – KEV.",
-           ("explain", "de"): "Wieder was gelernt. – KEV.", ("explain", "en"): "Now you know. – KEV."}
+SLOGAN = "Know the bite. Sleep tight."  # ein Slogan für beide Kanäle (gewählt 14.12.2026)
+SIGNOFF = {("threat", "de"): SLOGAN, ("threat", "en"): SLOGAN,
+           ("explain", "de"): "Wieder was gelernt.", ("explain", "en"): "Now you know."}
 TITLE_TAG = {("threat", "de"): "KEV", ("threat", "en"): "KEV",
              ("explain", "de"): "KEV erklärt", ("explain", "en"): "KEV explains"}
 HASHTAGS = {("threat", "de"): ["#KEV", "#cybersecurity", "#itsicherheit"], ("threat", "en"): ["#KEV", "#cybersecurity", "#infosec"],
@@ -26,7 +27,7 @@ def _strip_signoff(text: str) -> str:
     prev = None
     while prev != text:  # auch mehrfach/ohne "– KEV" (z. B. "Patch it. Patch it.")
         prev = text
-        text = re.sub(r"\s*(patch it[.!]?|wieder was gelernt[.!]?|now you know[.!]?)?\s*([–-]+\s*KEV\.?)?\s*$", "", text,
+        text = re.sub(r"\s*(patch it[.!]?|know the bite[.!,]?\s*sleep tight[.!]?|sleep tight[.!]?|wieder was gelernt[.!]?|now you know[.!]?)?\s*([–-]+\s*KEV\.?)?\s*$", "", text,
                       flags=re.I).rstrip()
     return text
 

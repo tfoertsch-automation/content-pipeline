@@ -126,7 +126,7 @@ TON: knapp, präzise, sachlich mit trockenem Unterton (max. 1 kleiner Gag), nie 
 keine Umgangssprache wie "brennt die Hütte".
 FORMAT: Hochkant-Short, 40–55 Sekunden. Gesprochen von KEV in der Ich-Form ("Ich hab da was gefunden …").
 AUFBAU: 1) Hook 2) Was ist passiert 3) So läuft der Angriff (Terminal-Szene) 4) Betroffene Versionen
-5) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 6) Gegenmaßnahmen 7) Abschluss: "Patch it. – KEV" (der Satz davor fordert nicht schon selbst zum Patchen auf – keine Dopplung).
+5) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 6) Gegenmaßnahmen 7) Abschluss: der feste Slogan "Know the bite. Sleep tight." (auch im deutschen Kanal englisch; der Satz davor ist die konkrete Handlungsaufforderung).
 HOOK: max. 10 Wörter, nennt Produkt UND konkrete Folge, beginnt NICHT mit Begrüßung oder Floskel
 ("Hey", "Achtung", "Aufgepasst", "Ich hab da was gefunden"). Muster: "Wer <Produkt> offen im Netz hat, <Folge>."
 oder "<Produkt>: Angreifer <tun gerade X> – ohne <Y>." Kein Clickbait, keine Übertreibung.
@@ -190,7 +190,7 @@ TON: freundlich, ruhig, sachlich, mit einem Augenzwinkern (max. 1 Gag). Keine Pa
 LÄNGE: 75–95 Sekunden ≈ 170–215 gesprochene Wörter, 8–11 Szenen.
 AUFBAU: 1) Hook: neugierige Frage aus dem Alltag (max. 12 Wörter) 2) Alltagsvergleich einführen
 3) Wie es technisch funktioniert – Schritt für Schritt (flow) 4) Unterscheidung (compare) 5) Echtes Beispiel/aktuelle Zahl
-6) Was du tun kannst (list) 7) Schluss: "Wieder was gelernt. – KEV".
+6) Was du tun kannst (list) 7) Schluss: "Wieder was gelernt."
 VISUALS (Feld "visual"):
 - "flow": 3–5 Schritte in "steps" (je max. 24 Zeichen, einfache Worte) – im Text mit denselben Schlüsselwörtern nennen.
 - "compare": 2–3 Zeilen in "columns" (title max. 12 Zeichen, subtitle max. 20, 1–2 points à max. 18 Zeichen);
@@ -471,7 +471,7 @@ Produkt + Versionsbereich kompakt, z. B. "FortiManager 7.6.0–7.6.2". Im gespro
 ("FortiManager ab Version sieben Punkt vier"). Für "mitigations" nenne die konkreten Fix-Versionen aus
 "Lösung/Workaround laut Hersteller" (z. B. "Update auf 7.6.9 / 8.0.3"). Wenn die Quellen keine konkreten Versionen nennen, schreibe in "affected" ehrlich z. B. "Versionen: siehe Hersteller-Advisory"
 und sage das im Text – erfinde nie Versionsnummern.
-Die erste Szene ist der Hook, die letzte Szene endet mit "Patch it. – KEV".
+Die erste Szene ist der Hook, die letzte Szene endet mit "Know the bite. Sleep tight."
 "src" nennt die Quellennummern, die die Aussagen der Szene belegen.
 THEMA: {json.dumps(topic, ensure_ascii=False)}{extra}
 
@@ -546,7 +546,7 @@ Antworte als JSON: {{"claims": [{{"claim": "...", "status": "belegt|teilweise|un
 
 
 def translate(script: dict, explain: bool = False) -> dict:
-    ending = '"Now you know. – KEV"' if explain else '"Patch it. – KEV"'
+    ending = '"Now you know."' if explain else '"Know the bite. Sleep tight." (bleibt englisch)'
     prompt = f"""Übertrage dieses Skript für den englischsprachigen KEV-Kanal. Nicht wörtlich, sondern natürlich und knackig
 für ein internationales IT-Publikum, gleiche Szenenanzahl, gleiche Fakten, gleiche display/expression/src/visual-Werte.
 Versionsnummern und Zahlen als Ziffern ("7.6.8", "CVSS 9.6"), nie als Wörter.

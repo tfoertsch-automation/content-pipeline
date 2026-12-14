@@ -68,7 +68,7 @@ def main() -> int:
         _P("/tmp/diag_tts").mkdir(parents=True, exist_ok=True)
         try:
             meta = tts._synth_gemini([{"text": "FortiManager im Netz: Angreifer übernehmen Systeme.", "keyword": "x"},
-                                      {"text": "Patch it. KEV.", "keyword": "y"}], "de", _P("/tmp/diag_tts"))
+                                      {"text": "Know the bite. Sleep tight.", "keyword": "y"}], "de", _P("/tmp/diag_tts"))
             res["tts_full"] = {k: meta.get(k) for k in ("engine", "voice", "duration", "align_ratio")}
             res["tts_words"] = meta["words"][:8]
         except Exception:  # noqa: BLE001

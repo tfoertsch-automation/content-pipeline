@@ -518,7 +518,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         accent = CY
     else:
         label, outro, src_label = LABELS[lang]
-        end_kw, accent = "Patch it.", G
+        end_kw, accent = "Know the bite. Sleep tight.", G
     tail = 1.6
     total = meta["duration"] + tail
     n = int(total * FPS)
