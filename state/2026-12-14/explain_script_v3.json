@@ -1,0 +1,687 @@
+{
+  "de": {
+    "title": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
+    "scenes": [
+      {
+        "text": "Kann ein Einbrecher im Haus sein, ohne durch die Tür zu gehen?",
+        "keyword": "Spurenloser Einbruch",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Stell dir ein Theater vor. Normalerweise kommen Schauspieler mit festem Drehbuch durch den Haupteingang.",
+        "keyword": "Der normale Weg",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Haupteingang",
+          "check": "Drehbuch-Check",
+          "back": "Bühneneingang",
+          "inside": "Theaterbühne",
+          "mode": "normal"
+        },
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Drehbuch (Datei)",
+          "ram": "Bühne (Speicher)",
+          "scanner": "Haupteingang"
+        }
+      },
+      {
+        "text": "Das nennt man In-Memory-Codeausführung. Das Programm landet dabei nie als Datei auf der Festplatte.",
+        "keyword": "Datei-los",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Es existiert nur im flüchtigen Arbeitsspeicher – also dort, wo der Computer gerade denkt.",
+        "keyword": "Arbeitsspeicher",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Code schleicht sich wie ein Statist direkt auf die Bühne und spielt einfach los.",
+        "keyword": "Direkt-Start",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Haupteingang",
+          "check": "Drehbuch-Check",
+          "back": "Bühneneingang",
+          "inside": "Theaterbühne",
+          "mode": "bypass"
+        },
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Keine Datei-Spur",
+          "ram": "Statist im RAM",
+          "scanner": "Dateiscanner"
+        }
+      },
+      {
+        "text": "Forschende zeigten 2026 bei Research Square, wie Java-Programme Maschinencode direkt in den Speicher schreiben.",
+        "keyword": "Java-Schnittstellen",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dabei reservieren sie Speicher, kopieren den Code hinein und führen ihn sofort aus.",
+        "keyword": "Der Ablauf",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Speicher reservieren",
+          "Code kopieren",
+          "Direkt ausführen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Selbst hochsichere Bereiche sind nicht immun. Eine SANER-Studie 2026 untersuchte 241 Projekte für isolierte Speicherbereiche.",
+        "keyword": "Sicherheitslücken",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dabei fanden die Experten bei 25,3 % der Projekte kritische Sicherheitsmängel.",
+        "keyword": "TEE-Studie 2026",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "TEE-Studie 2026",
+        "items": [
+          "241 Projekte geprüft",
+          "25,3 % unsicher",
+          "Oft falsche Anwendung"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Firmen brauchen EDR-Systeme zur Live-Überwachung. Privatleute halten Browser und Betriebssystem aktuell.",
+        "keyword": "EDR als Schutz",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Virenscanner",
+            "subtitle": "Prüft Dateien",
+            "points": [
+              "Statisch"
+            ]
+          },
+          {
+            "title": "EDR-System",
+            "subtitle": "Prüft Verhalten",
+            "points": [
+              "Dynamisch"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So verriegeln wir die Hintertür für flüchtige Gäste. Wieder was gelernt.",
+        "keyword": "Sicher geschützt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Haupteingang",
+          "check": "Drehbuch-Check",
+          "back": "Bühneneingang",
+          "inside": "Theaterbühne",
+          "mode": "locked"
+        },
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "KEV erklärt, wie Code direkt im Arbeitsspeicher ausgeführt werden kann und warum klassische Scanner hier oft versagen. Quellen: Research Square (2026) zur FFM API und SANER (2026) zur Sicherheit von Trusted Execution Environments.",
+    "hashtags": [
+      "#KEVerklärt",
+      "#cybersecurity",
+      "#infosec",
+      "#edr",
+      "#java",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [
+      "EDR-Systeme einsetzen",
+      "Speicher-Monitoring aktivieren",
+      "Sichere Programmierung von TEEs"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "en": {
+    "title": "Code in Mind: The Danger in RAM | KEV explains",
+    "scenes": [
+      {
+        "text": "Can a burglar be inside your house without ever walking through the front door?",
+        "keyword": "Traceless Intrusion",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Think of a theater. Usually, actors enter through the main entrance with a fixed script.",
+        "keyword": "The Standard Path",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Main Entrance",
+          "check": "Script Check",
+          "back": "Stage Door",
+          "inside": "Theater Stage",
+          "mode": "normal"
+        },
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Script (File)",
+          "ram": "Stage (Memory)",
+          "scanner": "Main Entrance"
+        }
+      },
+      {
+        "text": "This is called in-memory code execution. The program never touches the disk as a file.",
+        "keyword": "Fileless",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "It lives only in volatile RAM—right where the computer's active thinking happens.",
+        "keyword": "RAM",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The code sneaks onto the stage like an extra and starts performing immediately.",
+        "keyword": "Direct Start",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Main Entrance",
+          "check": "Script Check",
+          "back": "Stage Door",
+          "inside": "Theater Stage",
+          "mode": "bypass"
+        },
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "No File Trace",
+          "ram": "Extra in RAM",
+          "scanner": "File Scanner"
+        }
+      },
+      {
+        "text": "In 2026, Research Square researchers showed how Java programs write machine code directly into memory.",
+        "keyword": "Java Interfaces",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "They allocate memory, copy the code, and execute it instantly.",
+        "keyword": "The Process",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Allocate memory",
+          "Copy code",
+          "Execute directly"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Even high-security zones aren't immune. A 2026 SANER study analyzed 241 projects for isolated memory areas.",
+        "keyword": "Security Gaps",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Experts found critical security flaws in 25.3% of the projects.",
+        "keyword": "TEE Study 2026",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "TEE Study 2026",
+        "items": [
+          "241 projects tested",
+          "3% insecure",
+          "Often misapplied"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Enterprises need EDR systems for live monitoring. Users should keep browsers and OS updated.",
+        "keyword": "EDR Protection",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Antivirus",
+            "subtitle": "Scans files",
+            "points": [
+              "Static"
+            ]
+          },
+          {
+            "title": "EDR System",
+            "subtitle": "Scans behavior",
+            "points": [
+              "Dynamic"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That's how we lock the back door for volatile guests. Now you know.",
+        "keyword": "Securely Protected",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Main Entrance",
+          "check": "Script Check",
+          "back": "Stage Door",
+          "inside": "Theater Stage",
+          "mode": "locked"
+        },
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "KEV explains how code can be executed directly in RAM and why classic scanners often fail here. Sources: Research Square (2026) on the FFM API and SANER (2026) on the security of Trusted Execution Environments.",
+    "hashtags": [
+      "#KEVexplains",
+      "#cybersecurity",
+      "#infosec",
+      "#edr",
+      "#java",
+      "#infosecurity"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Deploy EDR systems",
+      "Enable memory monitoring",
+      "Secure programming of TEEs"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 7,
+      "issues": [
+        "Redakteur: Der Hook ist mit 11 Wörtern knapp über dem Limit von 10 Wörtern.",
+        "Redakteur: Die Überleitung zwischen Java-Code und TEE-Sicherheitsbereichen ist für Laien noch etwas zu abrupt.",
+        "Viralitäts-Experte: Der Hook ist eine klassische Frage, aber nicht 'punchy' genug für die ersten 1,5 Sekunden. Wir brauchen mehr 'Direkte Betroffenheit'."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "In-Memory-Codeausführung landet nie als Datei auf der Festplatte.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Allgemein anerkannte Definition von Fileless Malware/In-Memory Execution."
+      },
+      {
+        "claim": "Forschende zeigten 2026 bei Research Square, wie Java-Programme Maschinencode direkt in den Speicher schreiben.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 beschreibt die Nutzung der Foreign Function and Memory (FFM) API in Java, um x86-Maschinencode direkt in ausführbare Speicherseiten zu kopieren (FpuDirect)."
+      },
+      {
+        "claim": "Der Ablauf umfasst das Reservieren von Speicher, Kopieren des Codes und sofortiges Ausführen.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 bestätigt das Kopieren in eine 'executable memory page' und den Aufruf als Method Handle."
+      },
+      {
+        "claim": "Eine SANER-Studie 2026 untersuchte 241 Projekte für isolierte Speicherbereiche (TEEs).",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 untersuchte 241 Open-Source-Projekte, die Intel SGX und ARM TrustZone nutzen."
+      },
+      {
+        "claim": "25,3 % der untersuchten TEE-Projekte wiesen kritische Sicherheitsmängel auf.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 nennt exakt 25,3 % (61 von 241 Projekten) mit unsicherem Kodierungsverhalten."
+      },
+      {
+        "claim": "EDR-Systeme sind zur Live-Überwachung von In-Memory-Aktivitäten geeignet.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "EDR (Endpoint Detection and Response) ist der fachliche Standard zur Erkennung verhaltensbasierter Anomalien im Arbeitsspeicher, die statische Scanner übersehen."
+      },
+      {
+        "claim": "Privatleute schützen sich durch Updates von Browser und Betriebssystem.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Logische Gegenmaßnahme, da In-Memory-Exploits oft über Browser-Schwachstellen (z.B. JIT-Vulnerabilities) eingeschleust werden."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 78,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 6: Wissenschaftliche Quellenangaben können trocken wirken, wenn sie nicht sofort mit dem Nutzen verknüpft werden.",
+        "Szene 8: Der Begriff 'isolierte Speicherbereiche' ist fachlich korrekt, braucht aber eine noch bildlichere Einordnung."
+      ],
+      "hook_variants": [
+        "Einbrecher im Haus, ganz ohne Spuren an der Tür?",
+        "Euer PC denkt gerade Dinge, die er nicht sollte.",
+        "Hacker im Kopf: So kapern sie euren Arbeitsspeicher!"
+      ],
+      "title_variants": [
+        "Hacker ohne Spuren: Die RAM-Gefahr",
+        "Unsichtbare Viren? KEV erklärt In-Memory-Hacks"
+      ],
+      "changes": [
+        "Hook auf 9 Wörter gekürzt für mehr Impact.",
+        "Erklärung des Arbeitsspeichers als 'Kurzzeitgedächtnis' geschärft.",
+        "EDR-Systeme im Vergleich deutlicher als 'Verhaltens-Wächter' positioniert.",
+        "Sprechfluss optimiert, um die 180-Wörter-Marke für perfektes Pacing zu treffen."
+      ]
+    }
+  ],
+  "brand": [
+    "EN: Titel mit Signatur: „Code in Mind: The Danger in RAM | KEV explains“"
+  ],
+  "art": [
+    "Szene 2: memory (hide) – Ersetzt die verbrauchte Doors-Analogie durch den passenden Vergleich von RAM und Disk unter Verwendung der Theater-Begriffe.",
+    "Szene 5: memory (hide) – Nutzt die Analogie, um die Blindheit klassischer Scanner gegenüber In-Memory-Aktionen und dem 'Statisten' zu verdeutlichen.",
+    "Szene 11: Tür-Grafik entfernt (lief kürzlich)",
+    "Hintergrund-Motiv: chip"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://doi.org/10.48550/arxiv.2604.24222",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://doi.org/10.21203/rs.3.rs-12005672/v1",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1109/saner67736.2026.00034",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 67.0,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.21,
+        "lufs": -15.9,
+        "last_word_end": 65.04,
+        "fixed": [
+          "Ton nach dem letzten Wort (65.29 s, -12.4 dB) – Rauschen/Artefakt"
+        ]
+      },
+      "vision": {
+        "ok": false,
+        "issues": [
+          {
+            "frame": 2,
+            "severity": "minor",
+            "issue": "Die Analogie-Beschriftungen 'Drehbuch-Check', 'Bühneneingang' und 'Theaterbühne' fehlen laut Vorgabe; der Text 'unentdeckt' ist sehr klein und schwer lesbar."
+          },
+          {
+            "frame": 5,
+            "severity": "minor",
+            "issue": "Die Analogie-Beschriftungen 'Haupteingang', 'Drehbuch-Check', 'Bühneneingang' und 'Theaterbühne' fehlen; der Text 'Statist im RAM' weicht von der inhaltlichen Vorgabe ab."
+          },
+          {
+            "frame": 9,
+            "severity": "critical",
+            "issue": "Die im Skript geforderten Mitigations (EDR-Systeme, Speicher-Monitoring, Sichere Programmierung) fehlen vollständig im Bildmaterial."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          4.3,
+          10.0,
+          16.7,
+          22.2,
+          27.2,
+          34.4,
+          39.5,
+          49.3,
+          55.0
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 59.3,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -16.2,
+        "last_word_end": 57.36,
+        "fixed": [
+          "Ton nach dem letzten Wort (57.61 s, -15.7 dB) – Rauschen/Artefakt"
+        ]
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

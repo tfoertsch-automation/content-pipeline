@@ -1,41 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-14",
-  "started": "2026-12-14T12:15:34.537017+00:00",
+  "started": "2026-12-14T14:31:17.405872+00:00",
   "ok": true,
   "jobs": [
     {
-      "kind": "threat",
+      "kind": "explain",
       "ok": true,
       "version": 3,
-      "title": "ShadowWraith: Turla kompiliert C#-Backdoor im RAM | KEV",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-14-v3",
+      "title": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v3",
       "factcheck_ok": true,
       "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 79%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 87%)"
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
       },
-      "score": 9,
-      "viral": 88,
+      "score": 8,
+      "viral": 78,
       "qa": {
-        "de": true,
+        "de": false,
         "en": true
       }
     }
   ],
-  "finished": "2026-12-14T12:29:46.127637+00:00",
+  "finished": "2026-12-14T14:56:29.143980+00:00",
   "version": 3,
-  "title": "ShadowWraith: Turla kompiliert C#-Backdoor im RAM | KEV",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-14-v3",
+  "title": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v3",
   "factcheck_ok": true,
   "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 79%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 87%)"
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
   },
-  "score": 9,
-  "viral": 88,
+  "score": 8,
+  "viral": 78,
   "qa": {
-    "de": true,
+    "de": false,
     "en": true
   }
 }
