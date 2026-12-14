@@ -33,6 +33,7 @@ jobs:
         env:
           GMX_USER: ${{ secrets.GMX_USER }}
           GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           # Abschlussprüfung 12 Uhr: Commit-Nachricht enthält [final] -> Erinnerung, wenn noch etwas offen ist
           FINAL_CHECK: ${{ contains(github.event.head_commit.message, '[final]') && '1' || '0' }}
         run: python3 -m pipeline.check_reply

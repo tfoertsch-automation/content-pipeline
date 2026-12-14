@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import mailer
+from . import mailer, notify, telegram
 
 BERLIN = ZoneInfo("Europe/Berlin")
 STATE = Path(__file__).resolve().parent.parent / "state"
@@ -84,7 +84,8 @@ def handle_topics(d: Path, data: dict, log: dict) -> None:
     if cfile.exists():
         return
     topics = data["topics"]
-    for r in reversed(mailer.find_replies(data["token"])):  # neueste zuerst
+    tg = [{"body": e["text"], "date": e["when"]} for e in (data.get("_tg") or []) if e.get("kind") == "topic"]
+    for r in list(reversed(tg)) + list(reversed(mailer.find_replies(data["token"]))):  # neueste zuerst
         choice = parse_choice(r["body"], len(topics))
         log["replies"].append({"kind": "topic", "first_line": own_text(r["body"])[:80], "parsed": choice})
         if not choice:
@@ -106,61 +107,108 @@ def handle_topics(d: Path, data: dict, log: dict) -> None:
             subj = f"{data['token']} Thema übernommen – Video wird erstellt"
             msg = (f"Übernommen:<br>{titles}{note}{ex_txt}<br><br>Skript, Faktencheck, Stimme und Video entstehen jetzt. "
                    f"In ca. 15–35 Minuten kommen die Mails zur Freigabe.")
-        mailer.send_html(subj, f'<div style="font-family:Arial,sans-serif">{msg}</div>',
-                         re.sub(r"<[^>]+>", "\n", msg))
+        notify.send(subj, msg.replace("Mails zur Freigabe", "Videos zur Freigabe"), re.sub(r"<[^>]+>", "\n", msg))
         return
 
 
-def handle_video(d: Path, day: str, log: dict, kind: str = "threat") -> None:
+def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | None = None) -> None:
+    """Freigabe/Änderung für ein Video – per Mail-Antwort oder Telegram (Knopf oder Text)."""
     from .jobs import files, token as tok
     fl = files(d, kind)
     pfile = fl["prod"]
     if not pfile.exists():
         return
     prod = json.loads(pfile.read_text())
-    if prod.get("status") == "approved":  # schon freigegeben -> Postfach nicht mehr anfassen
+    if prod.get("status") == "approved":  # schon freigegeben -> nichts mehr abfragen
         return
     seen_f = d / "processed.json"
     seen = set(json.loads(seen_f.read_text())) if seen_f.exists() else set()
     token = tok(kind, day)
-    replies = [r for r in mailer.find_replies(token) if _rid(r) not in seen]
-    if not replies or prod.get("status") == "approved":
-        for r in replies:
-            seen.add(_rid(r))
-        seen_f.write_text(json.dumps(sorted(seen)))
-        return
-    r = replies[-1]  # nur die neueste unbearbeitete Antwort zählt
-    for x in replies:
-        seen.add(_rid(x))
+    cands = [(r["date"], own_text(r["body"]), _rid(r)) for r in mailer.find_replies(token) if _rid(r) not in seen]
+    for ev in (tg or []):
+        if ev.get("kind") == kind and ev.get("day") == day:
+            cands.append((ev["when"], ev["text"], f"tg{ev['id']}"))
+    for c in cands:
+        seen.add(c[2])
     seen_f.write_text(json.dumps(sorted(seen)))
-    text = own_text(r["body"])
+    if not cands:
+        return
+    received, text, _ = cands[-1]  # nur die neueste Antwort zählt
     log["replies"].append({"kind": kind, "first_line": text[:80]})
     if not text:
         return
     version = len(prod["versions"])
+    name = "Erklärvideo" if kind == "explain" else "Bug des Tages"
     if APPROVE.match(text) and len(text) < 60:
         prod["status"] = "approved"
-        prod["approved"] = {"version": version, "received": r["date"], "note": text}
+        prod["approved"] = {"version": version, "received": received, "note": text}
         pfile.write_text(json.dumps(prod, ensure_ascii=False, indent=2))
         rel = prod["versions"][-1].get("release", "")
-        mailer.send_html(f"{token} Version {version} freigegeben ✔",
-                         f'<div style="font-family:Arial,sans-serif">Version {version} ist freigegeben.<br>'
-                         f'Der automatische Upload folgt mit Etappe 3. Bis dahin liegen die Videos hier: '
-                         f'<a href="{rel}">{rel}</a></div>', f"Version {version} freigegeben. {rel}")
+        notify.send(f"✅ {name} v{version} freigegeben",
+                    f'Der automatische Upload folgt mit Etappe 3. Bis dahin liegen die Videos hier: <a href="{rel}">Release</a>',
+                    f"{token} Version {version} freigegeben. {rel}")
+    elif text == "__edit__":
+        notify.send(f"✏️ Änderung für {name} v{version}",
+                    "Antworte auf <b>diese</b> Nachricht (wischen → Antworten) und schreib, was anders werden soll.",
+                    "Änderung", ref={"kind": kind, "day": day})
     else:
         if len(prod["versions"]) >= 5:
-            mailer.send_html(f"{token} Maximal 5 Versionen erreicht",
-                             '<div style="font-family:Arial,sans-serif">Für heute sind 5 Versionen erreicht. '
-                             'Antworte mit <code>ok</code>, um die letzte freizugeben.</div>', "Max. 5 Versionen.")
+            notify.send(f"{name}: maximal 5 Versionen erreicht",
+                        "Für heute sind 5 Versionen erreicht. Tippe bei der letzten auf ✅ Freigeben.", "Max. 5 Versionen.")
             return
         voice_only = (re.search(r"stimme|sprecher|klang|voice|aussprache|robot", text, re.I) is not None
                       and re.search(r"hook|skript|text|szene|titel|quelle|version|cve|terminal|panel|bild|farbe",
                                     re.sub(r"stimme\w*", "", text, flags=re.I), re.I) is None)
-        fl["fb"].write_text(json.dumps({"text": text, "received": r["date"],
-                                                             "reuse_script": voice_only}, ensure_ascii=False))
-        mailer.send_html(f"{token} Änderung übernommen – Version {version + 1} kommt",
-                         f'<div style="font-family:Arial,sans-serif">Dein Feedback: <i>{text}</i><br>'
-                         f'Version {version + 1} kommt in ca. 15–25 Minuten.</div>', f"Feedback: {text}")
+        fl["fb"].write_text(json.dumps({"text": text, "received": received,
+                                        "reuse_script": voice_only}, ensure_ascii=False))
+        notify.send(f"🔄 {name}: Änderung übernommen – v{version + 1} kommt",
+                    f"Dein Feedback: <i>{_esc(text)}</i>\nVersion {version + 1} kommt in ca. 15–25 Minuten.",
+                    f"{token} Feedback: {text}")
+
+
+def _esc(t: str) -> str:
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def telegram_events(day: str, d: Path) -> list[dict]:
+    """Telegram-Klicks/Nachrichten abholen und einem Video (oder der Themenwahl) zuordnen."""
+    if not os.environ.get("TELEGRAM_BOT_TOKEN"):
+        return []
+    try:
+        ups = telegram.updates()
+    except Exception as e:  # noqa: BLE001
+        print("Telegram nicht erreichbar:", e)
+        return []
+    from .jobs import files
+    out = []
+    for u in ups:
+        when = datetime.fromtimestamp(u.get("date") or 0, timezone.utc).isoformat()
+        if u["type"] == "button":
+            parts = u["data"].split("|")  # ok|kind|day  oder  edit|kind|day
+            if len(parts) >= 3:
+                out.append({"kind": parts[1], "day": parts[2], "id": u["message_id"], "when": when,
+                            "text": "ok" if parts[0] == "ok" else "__edit__"})
+            continue
+        txt = u["text"].strip()
+        if txt.startswith("/start"):
+            telegram.send("👋 Hallo! Hier kommen ab jetzt deine KEV-Videos zur Freigabe.")
+            continue
+        ref = telegram.ref_of(u.get("reply_to"))
+        if ref:
+            out.append({**ref, "id": u["message_id"], "when": when, "text": txt})
+            continue
+        # ohne Bezug: Themenwahl, falls offen – sonst das einzige wartende Video
+        if (d / "topics.json").exists() and not (d / "choice.json").exists():
+            out.append({"kind": "topic", "day": day, "id": u["message_id"], "when": when, "text": txt})
+            continue
+        waiting = [k for k in ("threat", "explain") if files(d, k)["prod"].exists()
+                   and json.loads(files(d, k)["prod"].read_text()).get("status") == "awaiting_approval"]
+        if len(waiting) == 1:
+            out.append({"kind": waiting[0], "day": day, "id": u["message_id"], "when": when, "text": txt})
+        else:
+            telegram.send("Bitte <b>antworte direkt auf das Video</b>, das du meinst (wischen → Antworten), "
+                          "oder nutze die Knöpfe darunter.")
+    return out
 
 
 def day_done(d: Path) -> bool:
@@ -210,13 +258,11 @@ def final_reminder(day: str, d: Path) -> None:
     if not items:
         print("Abschlussprüfung: nichts offen.")
         return
-    from . import mailer
     tok = json.loads((d / "topics.json").read_text()).get("token", f"[KEV-{day}]")
     li = "".join(f"<li>{x}</li>" for x in items)
-    html = (f"<div style='font-family:Arial,sans-serif;font-size:15px'><p><b>Heute ist noch offen:</b></p><ul>{li}</ul>"
-            f"<p>Antworte einfach auf die jeweilige Mail (z. B. „1“, „ok“ oder deine Änderung). "
-            f"Ohne Antwort wird heute nichts veröffentlicht.</p></div>")
-    mailer.send_html(f"{tok} Erinnerung: noch offen – " + ", ".join(items), html, "Heute noch offen: " + ", ".join(items))
+    html = (f"<b>Heute ist noch offen:</b><ul>{li}</ul>Themenwahl: Antwort auf die Briefing-Mail (z. B. „1 B“). "
+            f"Videos: ✅ unter dem Video oder Antwort mit deiner Änderung. Ohne Antwort wird heute nichts veröffentlicht.")
+    notify.send(f"⏰ {tok} Erinnerung: noch offen", html, "Heute noch offen: " + ", ".join(items))
     print("Erinnerung verschickt:", items)
 
 
@@ -230,9 +276,10 @@ def main() -> int:
     elif tfile.exists():
         data = json.loads(tfile.read_text())
         log["token"] = data["token"]
-        handle_topics(d, data, log)
-        handle_video(d, day, log, "threat")
-        handle_video(d, day, log, "explain")
+        tg = telegram_events(day, d)
+        handle_topics(d, {**data, "_tg": tg}, log)
+        handle_video(d, day, log, "threat", tg)
+        handle_video(d, day, log, "explain", tg)
     else:
         print("Heute noch kein Briefing.")
     if log["replies"]:  # nur bei neuen Antworten schreiben -> keine leeren Commits

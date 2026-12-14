@@ -1,0 +1,21 @@
+name: Telegram einrichten
+on:
+  push:
+    branches: [main]
+    paths: [".github/telegram-now"]
+permissions:
+  contents: write
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 -m pipeline.telegram_setup
+      - if: always()
+        run: bash scripts/commit-state.sh "Telegram ${{ github.run_id }}"

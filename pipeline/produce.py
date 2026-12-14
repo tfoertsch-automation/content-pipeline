@@ -318,8 +318,9 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     body, text = render_mail(date_h, token, version, topic, res, rel_url, job["feedback"], explain=explain)
     what = "Erklärvideo" if explain else ""
     warn = "⚠ Prüfer-Hinweis · " if any(q.get("ok") is False for q in res["qa"].values()) else ""
-    mailer.send_html(f"{token} {warn}{what + ' ' if what else ''}v{version} zur Freigabe: {res['de'].get('title','')}",
-                     body, text, attachments=[(str(p), "video/mp4") for p in previews])
+    subject = f"{token} {warn}{what + ' ' if what else ''}v{version} zur Freigabe: {res['de'].get('title','')}"
+    if not _send_telegram(kind, day, version, res, previews, body, warn, rel_url, job["feedback"]):
+        mailer.send_html(subject, body, text, attachments=[(str(p), "video/mp4") for p in previews])
     prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(),
                              "feedback": job["feedback"], "release": rel_url, "topic_id": topic.get("id"),
                              "title_de": res["de"].get("title"), "title_en": res["en"].get("title")})
@@ -332,6 +333,40 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
             "score": (res["reviews"] or [{}])[-1].get("score"),
             "viral": ((res.get("viral") or [{}])[-1]).get("viral_score"),
             "qa": {l: q.get("ok") for l, q in (res.get("qa") or {}).items()}}
+
+
+def _send_telegram(kind, day, version, res, previews, body_html, warn, rel_url, feedback) -> bool:
+    """Freigabe per Telegram: Video DE mit Knöpfen, Video EN, ausführlicher Bericht als HTML-Datei."""
+    from . import telegram
+    if not telegram.enabled():
+        return False
+    try:
+        name = "Erklärvideo" if kind == "explain" else "Bug des Tages"
+        ref = {"kind": kind, "day": day}
+        last_v = (res.get("viral") or [{}])[-1]
+        qa = res.get("qa") or {}
+        qa_txt = " · ".join(f"{l.upper()} {'✅' if q.get('ok') else '⚠️'}" for l, q in qa.items()) or "–"
+        fc = "✅ belegt" if res["factcheck"].get("all_ok") else "⚠️ Hinweise"
+        cap = (f"<b>{html.escape(name)} v{version} zur Freigabe</b>{' ⚠️' if warn else ''}\n"
+               f"{html.escape(res['de'].get('title', ''))}\n\n"
+               f"Viralität {last_v.get('viral_score', '–')}/100 · Fakten {fc} · Prüfer {qa_txt}"
+               + (f"\nDein Feedback: <i>{html.escape(feedback[:200])}</i>" if feedback else "")
+               + "\n\n✅ freigeben · ✏️ ändern · oder einfach auf das Video antworten")
+        buttons = [[("✅ Freigeben", f"ok|{kind}|{day}"), ("✏️ Ändern", f"edit|{kind}|{day}")]]
+        de = next((p for p in previews if "_de_" in p.name), previews[0])
+        en = next((p for p in previews if "_en_" in p.name), None)
+        telegram.send_file(de, cap, "video", buttons=buttons, ref=ref)
+        if en:
+            telegram.send_file(en, f"🇬🇧 {html.escape(res['en'].get('title', ''))}", "video", ref=ref)
+        rep = Path(previews[0]).parent / f"Bericht_{'Erklaer' if kind == 'explain' else 'Bug'}_{day}_v{version}.html"
+        rep.write_text(f"<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' "
+                       f"content='width=device-width'></head><body>{body_html}</body></html>")
+        telegram.send_file(rep, "📄 Skript, Faktencheck, Agenten-Kette, YouTube-Texte"
+                           + (f" · <a href=\"{rel_url}\">Release</a>" if rel_url else ""), "document", ref=ref)
+        return True
+    except Exception as e:  # noqa: BLE001
+        print("Telegram-Freigabe fehlgeschlagen, nutze Mail:", llm.redact(str(e)))
+        return False
 
 
 def main() -> int:
@@ -360,8 +395,9 @@ def main() -> int:
             cnt = (json.loads(fail_f.read_text()).get("count", 0) if fail_f.exists() else 0) + 1
             fail_f.write_text(json.dumps({"count": cnt, "error": err}, ensure_ascii=False))
             try:
-                mailer.send_html(f"[KEV-FEHLER-{day}] Produktion ({job['kind']}) fehlgeschlagen",
-                                 f"<pre>{html.escape(err)}</pre>", err)
+                from . import notify
+                notify.send(f"❌ [KEV-FEHLER-{day}] Produktion ({job['kind']}) fehlgeschlagen",
+                            f"<code>{html.escape(err[:1500])}</code>", err)
             except Exception:  # noqa: BLE001
                 pass
     status["ok"] = rc == 0
