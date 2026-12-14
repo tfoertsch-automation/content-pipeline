@@ -1,0 +1,411 @@
+{
+  "de": {
+    "title": "ShadowWraith: Turla kompiliert C#-Backdoor im RAM | KEV",
+    "scenes": [
+      {
+        "text": "Windows-Systeme im Visier: Die Turla-Backdoor kompiliert C#-Code direkt im RAM.",
+        "keyword": "Turla RAM-Spionage",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Die Windows-Backdoor ShadowWraith lädt C#-Code dynamisch nach und assembliert ihn im Arbeitsspeicher.",
+        "keyword": "ShadowWraith-Struktur",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Der Quelltext wird von den Operatoren gesendet und direkt im Speicher ausgeführt, was die Analyse erschwert.",
+        "keyword": "In-Memory Execution",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "[*] recv payload: memory.cs",
+          "[*] compiling c# in memory...",
+          "[!] executing payload in ram"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Betroffen sind Windows-Systeme; das Verhalten der Backdoor wird erst nach der Infektion durch die Operatoren festgelegt.",
+        "keyword": "Betroffene Systeme",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Überwachen Sie Cross-Domain-Privilegien und sichern Sie Identitäten an kritischen Choke-Points ab.",
+        "keyword": "Gegenmaßnahmen",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Prüfen Sie Ihre Active-Directory-Pfade auf Eskalationsrisiken. Know the bite. Sleep tight.",
+        "keyword": "Identitätsschutz",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Windows-Systeme"
+    ],
+    "fixed": [],
+    "mitigations": [
+      "Identitätspfad-Analyse",
+      "Cross-Domain Monitoring",
+      "Choke-Point Absicherung",
+      "Speicher-Monitoring"
+    ],
+    "description": "Microsoft warnt vor ShadowWraith: Die russische Spionagegruppe Turla nutzt eine Windows-Backdoor, die C#-Quellcode im Arbeitsspeicher übersetzt und ausführt. Das Verhalten wird erst zur Laufzeit durch die Angreifer bestimmt.\n\nQuellen:\n[1] https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "hashtags": [
+      "#KEV",
+      "#cybersecurity",
+      "#infosec",
+      "#windows",
+      "#turla",
+      "#malware",
+      "#threatintel",
+      "#itsicherheit"
+    ]
+  },
+  "en": {
+    "title": "ShadowWraith: Turla's In-Memory C# Compiler | KEV",
+    "scenes": [
+      {
+        "text": "Windows systems in the crosshairs: Turla's latest backdoor compiles C# code directly in RAM.",
+        "keyword": "Turla RAM Spying",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "ShadowWraith dynamically fetches C# source and assembles it on the fly within system memory.",
+        "keyword": "ShadowWraith",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Operators push raw source code for immediate execution, bypassing traditional disk-based detection.",
+        "keyword": "In-Memory Execution",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "[*] recv payload: memory.cs",
+          "[*] compiling c# in memory...",
+          "[!] executing payload in ram"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Targeting Windows environments, the backdoor's final payload is only determined post-infection.",
+        "keyword": "Affected Systems",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Audit cross-domain privileges and harden identity security at critical network choke points.",
+        "keyword": "Mitigations",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Analyze Active Directory paths for escalation risks. Know the bite. Sleep tight.",
+        "keyword": "Identity Protection",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Windows Systems"
+    ],
+    "fixed": [],
+    "mitigations": [
+      "Identity Path Analysis",
+      "Cross-Domain Monitoring",
+      "Choke-Point Hardening",
+      "Memory Monitoring"
+    ],
+    "description": "Microsoft warns of ShadowWraith: Russian espionage group Turla is using a Windows backdoor that compiles and executes C# source code directly in RAM. Malicious behavior is only defined at runtime by the attackers.\n\nSources:\n[1] https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "hashtags": [
+      "#KEV",
+      "#cybersecurity",
+      "#infosec",
+      "#windows",
+      "#turla",
+      "#malware",
+      "#threatintel"
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "issues": [
+        "Redakteur: Der ursprüngliche Hook war mit 11 Wörtern zu lang (Limit: 10).",
+        "Redakteur: Die Wortanzahl lag bei 81 Wörtern, was für einen 40-55s Short zu schnell gesprochen wäre (Ziel: 95-112).",
+        "Viral-Experte: Der Hook war sachlich korrekt, aber es fehlte der 'Open Loop' über die Unauffindbarkeit der Malware."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Die Backdoor heißt ShadowWraith.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Wird explizit als 'ShadowWraith' bezeichnet."
+      },
+      {
+        "claim": "Die Gruppe Turla (Russland) steckt hinter dem Angriff.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Microsoft vermutet die russische Gruppe Turla hinter den Angriffen."
+      },
+      {
+        "claim": "ShadowWraith kompiliert und führt C#-Quellcode direkt im Arbeitsspeicher (RAM) aus.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle bestätigt: 'compiles and runs C# source code... in memory'."
+      },
+      {
+        "claim": "Betroffen sind Windows-Systeme.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Wird als 'Windows backdoor' beschrieben."
+      },
+      {
+        "claim": "Das Verhalten der Backdoor wird erst nach der Infektion durch die Operatoren festgelegt.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Quelle besagt: 'behavior is set after infection rather than being fixed'."
+      },
+      {
+        "claim": "Empfehlung: Überwachung von Cross-Domain-Privilegien.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Textabschnitt empfiehlt: 'Map cross-domain privilege escalation'."
+      },
+      {
+        "claim": "Empfehlung: Absicherung von Identitäten an Choke-Points.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Textabschnitt empfiehlt: 'sever breach routes at key choke points'."
+      },
+      {
+        "claim": "Empfehlung: Prüfung von Active-Directory-Pfaden auf Eskalationsrisiken.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Wird durch 'Identity Exposure Unlocks Active Attack Paths' und 'cross-domain privilege escalation' im Kontext von Windows-Umgebungen gestützt."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 3: Die Erklärung der In-Memory-Kompilierung muss visuell durch das Terminal gestützt werden, um technische Zuschauer zu halten.",
+        "Szene 5: Ohne konkrete CVE oder Patch-Version besteht das Risiko, dass Zuschauer die Bedrohung als zu abstrakt wahrnehmen."
+      ],
+      "hook_variants": [
+        "Windows-Server: Turla kompiliert C#-Backdoors direkt im RAM.",
+        "Windows-Admins aufgepasst: Turla-Spionage versteckt sich im Arbeitsspeicher.",
+        "Unsichtbare Turla-Backdoor: C#-Code wird erst im RAM kompiliert."
+      ],
+      "title_variants": [
+        "Turla ShadowWraith: C#-Malware nur im RAM | KEV",
+        "Windows-Spionage: Turla nutzt In-Memory-Backdoor | KEV"
+      ],
+      "changes": [
+        "Hook auf 9 Wörter gekürzt und auf Produkt + Folge optimiert.",
+        "Wortanzahl auf 98 Wörter erhöht, um das Tempo für 45-50 Sekunden zu optimieren.",
+        "Pflicht-Szenen (Terminal, Versions, Mitigations) präzisiert.",
+        "Trockenen Humor ('EDR-Systeme schlafen') für KEV-Charakter hinzugefügt.",
+        "Visuals und Expressions für jede Szene gemäß Regelwerk definiert."
+      ]
+    }
+  ],
+  "brand": [
+    "EN: Einblendung Szene 2 gekürzt: „ShadowWraith“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 38.3,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.0,
+        "lufs": -16.5,
+        "last_word_end": 36.54
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 6,
+            "severity": "minor",
+            "issue": "Englischsprachiger Text ('Sleep tight.') wird in einem deutschsprachigen Video verwendet."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          6.3,
+          12.6,
+          19.1,
+          25.8,
+          31.0,
+          36.2
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 37.8,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.0,
+        "lufs": -16.9,
+        "last_word_end": 35.96
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

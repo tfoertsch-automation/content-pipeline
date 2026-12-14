@@ -17,6 +17,15 @@
       "topic_id": null,
       "title_de": "ShadowWraith: Turla kompiliert C#-Backdoor im RAM | KEV",
       "title_en": "ShadowWraith: Turla Compiles C# Backdoor in RAM | KEV"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-14T12:29:46.126527+00:00",
+      "feedback": "Hier gibt es wieder keine mitigierende Maßnahmen",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-14-v3",
+      "topic_id": null,
+      "title_de": "ShadowWraith: Turla kompiliert C#-Backdoor im RAM | KEV",
+      "title_en": "ShadowWraith: Turla's In-Memory C# Compiler | KEV"
     }
   ],
   "status": "awaiting_approval"
