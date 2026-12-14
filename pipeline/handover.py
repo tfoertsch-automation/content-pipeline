@@ -10,7 +10,7 @@ from pathlib import Path
 
 from . import telegram
 
-CHANNEL = {"de": "Bitey - Bug Security erklärt", "en": "Bitey - Bug Security of the Day"}
+CHANNEL = {"de": "Bitey - Security erklärt", "en": "Bitey - Bug Security of the Day"}
 WHEN = {"threat": "heute 7:30 Uhr (bzw. sofort, falls schon später)", "explain": "heute 16:00 Uhr (bzw. sofort, falls schon später)"}
 
 
