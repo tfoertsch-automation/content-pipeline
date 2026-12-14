@@ -1,0 +1,14 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "created": "2026-12-14T08:09:22.481673+00:00",
+      "feedback": "",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v1",
+      "topic_id": "tagesbezug",
+      "title_de": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
+      "title_en": "Code in Mind: The Danger in RAM | KEV Explained | KEV explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

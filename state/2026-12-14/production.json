@@ -1,0 +1,14 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "created": "2026-12-14T07:27:37.247528+00:00",
+      "feedback": "",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-14-v1",
+      "topic_id": null,
+      "title_de": "ShadowWraith: Turla kompiliert C#-Backdoor im RAM | KEV",
+      "title_en": "ShadowWraith: Turla Compiles C# Backdoor in RAM | KEV"
+    }
+  ],
+  "status": "awaiting_approval"
+}

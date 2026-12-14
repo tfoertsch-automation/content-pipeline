@@ -1,0 +1,501 @@
+{
+  "de": {
+    "title": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
+    "scenes": [
+      {
+        "text": "Virenscanner haben oft ein Problem: Sie suchen nach Dateien, aber Angreifer nutzen immer öfter direkt den RAM.",
+        "keyword": "RAM-Gefahr",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Das nennt man In-Memory-Codeausführung. Ein Programm läuft dabei, ohne jemals als Datei auf der Festplatte zu landen.",
+        "keyword": "Datei-los",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Festplatte",
+          "check": "Viren-Scan",
+          "back": "Arbeitsspeicher",
+          "inside": "Code",
+          "mode": "bypass"
+        }
+      },
+      {
+        "text": "Forschende zeigten 2026 bei Research Square, wie Java-Programme über neue Schnittstellen Maschinencode direkt in den Speicher schreiben und ausführen können.",
+        "keyword": "Direkt-Zugriff",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Speicher reservieren",
+          "Maschinencode kopieren",
+          "Direkt ausführen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Selbst hochsichere Bereiche sind nicht immun. Eine SANER-Studie 2026 an 241 Projekten für isolierte Speicherbereiche (TEEs) fand bei 25,3 % Sicherheitsmängel.",
+        "keyword": "Sicherheitslücken",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "TEE-Studie 2026",
+        "items": [
+          "241 Projekte geprüft",
+          "25,3 % unsicher",
+          "Oft falsche Anwendung"
+        ],
+        "doors": {}
+      },
+      {
+        "text": "Was hilft? Klassische Scanner reichen nicht. Firmen brauchen EDR-Systeme, die das Verhalten im Speicher live überwachen. Wieder was gelernt.",
+        "keyword": "EDR als Schutz",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Virenscanner",
+            "subtitle": "Prüft Dateien",
+            "points": [
+              "Statisch"
+            ]
+          },
+          {
+            "title": "EDR-System",
+            "subtitle": "Prüft Verhalten",
+            "points": [
+              "Dynamisch"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "KEV erklärt, wie Code direkt im Arbeitsspeicher ausgeführt werden kann und warum klassische Scanner hier oft versagen. Quellen: Research Square (2026) zur FFM API und SANER (2026) zur Sicherheit von Trusted Execution Environments.",
+    "hashtags": [
+      "#KEVerklärt",
+      "#cybersecurity",
+      "#infosec",
+      "#edr",
+      "#java",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [
+      "EDR-Systeme einsetzen",
+      "Speicher-Monitoring aktivieren",
+      "Sichere Programmierung von TEEs"
+    ],
+    "fixed": [],
+    "format": "explain"
+  },
+  "en": {
+    "title": "Code in Mind: The Danger in RAM | KEV Explained | KEV explains",
+    "scenes": [
+      {
+        "text": "Antivirus tools often miss a major blind spot: they scan files, but attackers increasingly target the RAM directly.",
+        "keyword": "RAM Danger",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "This is called in-memory code execution. A program runs successfully without ever touching the hard drive as a file.",
+        "keyword": "Fileless",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [],
+        "visual": "doors",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {
+          "main": "Hard Drive",
+          "check": "AV Scan",
+          "back": "RAM",
+          "inside": "Code",
+          "mode": "bypass"
+        }
+      },
+      {
+        "text": "In 2026, researchers at Research Square showed how Java programs can leverage new APIs to write and execute machine code directly in memory.",
+        "keyword": "Direct Access",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Allocate memory",
+          "Copy machine code",
+          "Execute directly"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Even high-security zones are not immune. A 2026 SANER study analyzing 241 projects for Trusted Execution Environments (TEEs) found security flaws in 25,3 % of them.",
+        "keyword": "Flawed TEEs",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "TEE Study 2026",
+        "items": [
+          "241 projects audited",
+          "25,3 % insecure",
+          "Often misconfigured"
+        ],
+        "doors": {}
+      },
+      {
+        "text": "What helps? Traditional scanners are not enough. Companies need EDR solutions that monitor in-memory behavior live. Now you know.",
+        "keyword": "EDR Protection",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Antivirus",
+            "subtitle": "Checks files",
+            "points": [
+              "Static"
+            ]
+          },
+          {
+            "title": "EDR",
+            "subtitle": "Checks behavior",
+            "points": [
+              "Dynamic"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "KEV explains how code can be executed directly inside the RAM and why traditional scanners often fail. Sources: Research Square (2026) on the FFM API and SANER (2026) on Trusted Execution Environment security.",
+    "hashtags": [
+      "#KEVexplains",
+      "#KEVexplained",
+      "#cybersecurity",
+      "#infosec",
+      "#edr",
+      "#java",
+      "#memorysafety"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Deploy EDR systems",
+      "Enable memory monitoring",
+      "Secure TEE development"
+    ],
+    "fixed": [],
+    "format": "explain"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "issues": [
+        "Wortzahl zu niedrig (151 Wörter), Zielbereich ist 170–215 Wörter.",
+        "Fachwort 'Arbeitsspeicher' wurde nicht kindgerecht erklärt (z. B. Kurzzeitgedächtnis).",
+        "Der Hinweis, wo der Alltagsvergleich aufhört zu passen, fehlt.",
+        "Der Nutzen für Admins wird nicht explizit genug hervorgehoben."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Virenscanner suchen nach Dateien, aber Angreifer nutzen immer öfter direkt den RAM.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemein anerkannte Funktionsweise von klassischen Antivirenprogrammen und bekannter Ansatz bei fortgeschrittenen Angriffen (Fileless Malware)."
+      },
+      {
+        "claim": "In-Memory-Codeausführung bezeichnet ein Programm, das läuft, ohne jemals als Datei auf der Festplatte zu landen.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Standarddefinition für Fileless Malware in der IT-Sicherheit."
+      },
+      {
+        "claim": "Forschende zeigten 2026 bei Research Square, wie Java-Programme über neue Schnittstellen Maschinencode direkt in den Speicher schreiben und ausführen können.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Belegt durch Q2 (Research Square 2026, FFM API, Maschinencode-Ausführung in Speicher)."
+      },
+      {
+        "claim": "Eine SANER-Studie 2026 an 241 Projekten für isolierte Speicherbereiche (TEEs) fand bei 25,3 % Sicherheitsmängel.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Exakt belegt durch Q3 (241 Projekte, 25,3% unsicheres Coding bei TEEs, SANER 2026)."
+      },
+      {
+        "claim": "Klassische Scanner reichen oft nicht; Firmen brauchen EDR-Systeme, die das Verhalten im Speicher live überwachen.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Fachlich logische und etablierte Maßnahme zur Erkennung von speicherbasierten Aktivitäten, die statische Dateiscanner umgehen."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Virenscanner sind blind gegen diesen RAM-Hack.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Klassische signaturbasierte Virenscanner prüfen primär Dateien auf der Festplatte. Fileless Malware im RAM ist ein bekanntes Problem, das statische Scans umgeht."
+      },
+      {
+        "claim": "In-Memory-Codeausführung startet ohne Datei auf der Festplatte.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 beschreibt die Ausführung von Maschinencode direkt aus einem Speicherbereich (FFM API) ohne Nutzung von JNI oder C-Compilern/Dateien."
+      },
+      {
+        "claim": "Ablauf: Platz reservieren, Code kopieren, Code ausführen.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 beschreibt exakt diesen Prozess: 'copies pre assembled x86 machine code into an executable memory page [...] and calls it'."
+      },
+      {
+        "claim": "Forschende von Research Square zeigten 2026: Maschinencode schlüpft unbemerkt direkt in den Speicher.",
+        "status": "teilweise",
+        "source": "Q2",
+        "note": "Die Quelle (Research Square 2026) existiert, aber es geht um eine Bibliothek (FpuDirect) zur Optimierung von Java-Berechnungen, nicht um ein 'unbemerktes Schlüpfen' im Sinne eines Angriffs."
+      },
+      {
+        "claim": "Virenscanner prüfen statisch, EDR dynamisch.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Dies entspricht der gängigen Definition der Funktionsweise von Endpoint Detection and Response im Vergleich zu klassischer AV-Software."
+      },
+      {
+        "claim": "Laut SANER 2026 wiesen 25.3 Prozent von 241 Sicherheitsprojekten Speicher-Fehler auf.",
+        "status": "falsch",
+        "source": "Q3",
+        "note": "Q3 nennt zwar 25,3 % (61 von 241), aber es handelt sich um 'insecure coding behaviors' wie hartkodierte Geheimnisse oder fehlende Validierung in TEE-Projekten, nicht um 'Speicher-Fehler' im Sinne von RAM-Exploits."
+      },
+      {
+        "claim": "Empfehlung: EDR nutzen und Speicher-Scan aktivieren hilft gegen In-Memory-Hacks.",
+        "status": "belegt",
+        "source": "n/a",
+        "note": "Fachlich logisch korrekt für das Thema In-Memory-Codeausführung, da EDR Verhaltensanalysen im laufenden Betrieb durchführt."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 72,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 5 & 6: Die Definition von Arbeitsspeicher und In-Memory-Code wirkt zu akademisch und bremst das Tempo.",
+        "Szene 9: Die explizite Nennung von 'Forschende der Research Square' unterbricht den narrativen Flow.",
+        "Szene 11: Statistische Daten ohne visuellen 'Punch' führen oft zum Abbruch."
+      ],
+      "hook_variants": [
+        "Virenscanner sind blind: So hacken Profis euren RAM.",
+        "Einbruch ohne Spuren? Euer Arbeitsspeicher macht es möglich!",
+        "Warum klassische Antivirenprogramme bei diesem Trick versagen."
+      ],
+      "title_variants": [
+        "Hack ohne Dateien? So geht's!",
+        "Virenscanner nutzlos? Die RAM-Gefahr"
+      ],
+      "changes": [
+        "Hook (Szene 1) ersetzen durch: 'Virenscanner sind blind gegen diesen RAM-Hack.' (Direkter, bedrohlicher).",
+        "Szene 5 & 6 straffen: 'RAM ist euer Kurzzeitgedächtnis – und das perfekte Versteck für Hacker.'",
+        "Szene 9 umformulieren: '2026 wurde bewiesen: Maschinencode schlüpft unbemerkt direkt in den Speicher.' (Aktiv-Satz).",
+        "Szene 11 visualisieren: Statt nur Text eine Grafik zeigen, die 'Jedes 4. Projekt' hervorhebt.",
+        "Füllwörter wie 'leider' (Szene 8) und 'eigentlich' streichen.",
+        "In Szene 7 die Schritte schneller hintereinander einblenden (Musterunterbrechung)."
+      ],
+      "verdict": "revise"
+    },
+    {
+      "viral_score": 85,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: Der Begriff 'In-Memory-Codeausführung' ist ein Zungenbrecher und zu technisch für den schnellen Einstieg.",
+        "Szene 8: Quellenangaben wirken im Short-Format oft wie ein Bremser, wenn sie zu trocken vorgetragen werden.",
+        "Szene 10: '25.3 Prozent von 241' ist zu kleinteilig für das Gehirn beim Scrollen."
+      ],
+      "hook_variants": [
+        "Hacker verstecken sich dort, wo kein Virenscanner sucht.",
+        "Dein Virenscanner ist blind für diesen RAM-Angriff.",
+        "Nutzt du Windows? Hacker nutzen jetzt dein Kurzzeitgedächtnis."
+      ],
+      "title_variants": [
+        "Hacker-Versteck RAM: Warum Virenscanner versagen",
+        "Die unsichtbare Gefahr in deinem PC"
+      ],
+      "changes": [
+        "Szene 5: Text kürzen auf 'Das ist ein dateiloser Angriff – direkt im Speicher.' Das Wort 'In-Memory-Codeausführung' nur als Keyword einblenden, nicht sprechen.",
+        "Szene 10: Den Satz vereinfachen zu 'Jedes vierte Sicherheitsprojekt hat diese Lücke.' Die exakte Zahl 25.3% nur grafisch einblenden.",
+        "Szene 6: Die drei Schritte (reservieren, kopieren, ausführen) schneller hintereinander schneiden (0.5s pro Schritt), um das Tempo zu erhöhen.",
+        "Szene 1: Visuelles 'Alert' muss sofort knallen, vielleicht mit einem durchgestrichenen Virenscanner-Icon."
+      ],
+      "verdict": "approve"
+    }
+  ],
+  "brand": [
+    "Abschluss vereinheitlicht: „Wieder was gelernt.“",
+    "Titel mit Signatur: „Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt“",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Titel mit Signatur: „Code in Mind: The Danger in RAM | KEV Explained | KEV explains“",
+    "EN: Pflicht-Hashtags ergänzt: #KEVexplains"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://doi.org/10.48550/arxiv.2604.24222",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://doi.org/10.21203/rs.3.rs-12005672/v1",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1109/saner67736.2026.00034",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 47.3,
+        "critical": [],
+        "warnings": [
+          "Leichter Versatz Bild/Ton bis 0.41 s"
+        ],
+        "tail_db": -180.0,
+        "sync_max_s": 0.41,
+        "lufs": -16.9,
+        "last_word_end": 45.54
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 4,
+            "severity": "minor",
+            "issue": "Der Untertitel-Kasten 'Sicherheitsmängel.' überlappt leicht mit der linken Antenne des Maskottchens."
+          },
+          {
+            "frame": 5,
+            "severity": "minor",
+            "issue": "Der Untertitel-Kasten 'Wieder was gelernt.' verdeckt den unteren Körperbereich und die Beine des Maskottchens."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-latest",
+        "frames": [
+          6.8,
+          14.0,
+          23.8,
+          37.1,
+          45.2
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 48.7,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.0,
+        "lufs": -16.4,
+        "last_word_end": 47.02
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 5,
+            "severity": "minor",
+            "issue": "Der Untertitel-Kasten ('Now you know.') verdeckt teilweise den unteren Bereich des Maskottchens (Untertitel über Grafik)."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-latest",
+        "frames": [
+          8.5,
+          15.7,
+          24.9,
+          38.6,
+          46.7
+        ]
+      }
+    }
+  }
+}
