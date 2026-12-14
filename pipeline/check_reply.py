@@ -180,6 +180,46 @@ def day_done(d: Path) -> bool:
     return True
 
 
+def open_items(d: Path) -> list[str]:
+    """Was wartet heute noch auf eine Antwort von dir?"""
+    if not (d / "topics.json").exists():
+        return []
+    if not (d / "choice.json").exists():
+        return ["Themenwahl im Security Briefing"]
+    choice = json.loads((d / "choice.json").read_text())
+    from .jobs import files
+    out = []
+    for kind, want, name in (("threat", not choice.get("skip"), "Bug des Tages"),
+                             ("explain", bool(choice.get("explainer")), "Erklärvideo")):
+        if not want:
+            continue
+        p = files(d, kind)["prod"]
+        if p.exists():
+            st = json.loads(p.read_text()).get("status")
+            if st != "approved" and not files(d, kind)["fb"].exists():
+                out.append(f"Freigabe {name} (Version {len(json.loads(p.read_text()).get('versions', []))})")
+    return out
+
+
+def final_reminder(day: str, d: Path) -> None:
+    """Abschlussprüfung 12 Uhr: wenn noch etwas offen ist, Erinnerung per Mail + Status für die Push-Nachricht."""
+    items = open_items(d)
+    (STATE / "status").mkdir(parents=True, exist_ok=True)
+    (STATE / "status" / "final.json").write_text(json.dumps(
+        {"day": day, "open": items, "time": datetime.now(timezone.utc).isoformat()}, ensure_ascii=False, indent=2))
+    if not items:
+        print("Abschlussprüfung: nichts offen.")
+        return
+    from . import mailer
+    tok = json.loads((d / "topics.json").read_text()).get("token", f"[KEV-{day}]")
+    li = "".join(f"<li>{x}</li>" for x in items)
+    html = (f"<div style='font-family:Arial,sans-serif;font-size:15px'><p><b>Heute ist noch offen:</b></p><ul>{li}</ul>"
+            f"<p>Antworte einfach auf die jeweilige Mail (z. B. „1“, „ok“ oder deine Änderung). "
+            f"Ohne Antwort wird heute nichts veröffentlicht.</p></div>")
+    mailer.send_html(f"{tok} Erinnerung: noch offen – " + ", ".join(items), html, "Heute noch offen: " + ", ".join(items))
+    print("Erinnerung verschickt:", items)
+
+
 def main() -> int:
     day = datetime.now(timezone.utc).astimezone(BERLIN).strftime("%Y-%m-%d")
     d = STATE / day
@@ -198,6 +238,9 @@ def main() -> int:
     if log["replies"]:  # nur bei neuen Antworten schreiben -> keine leeren Commits
         (STATE / "status").mkdir(parents=True, exist_ok=True)
         (STATE / "status" / "reply.json").write_text(json.dumps(log, ensure_ascii=False, indent=2))
+
+    if os.environ.get("FINAL_CHECK") == "1":
+        final_reminder(day, d)
 
     from .jobs import pending_jobs
     need = bool(pending_jobs(day))
