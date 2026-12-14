@@ -154,9 +154,14 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
         prod["approved"] = {"version": version, "received": received, "note": text}
         pfile.write_text(json.dumps(prod, ensure_ascii=False, indent=2))
         rel = prod["versions"][-1].get("release", "")
-        notify.send(f"✅ {name} v{version} freigegeben",
-                    f'Der automatische Upload folgt mit Etappe 3. Bis dahin liegen die Videos hier: <a href="{rel}">Release</a>',
+        notify.send(f"✅ {name} v{version} freigegeben", "Gleich kommen Videos und Texte zum Hochladen.",
                     f"{token} Version {version} freigegeben. {rel}")
+        try:
+            from . import handover
+            handover.send(kind, day, prod, json.loads(fl["script"](version).read_text()))
+        except Exception as e:  # noqa: BLE001
+            print("Übergabe fehlgeschlagen:", e)
+            notify.send(f"⚠️ Übergabe {name} fehlgeschlagen", f'Videos liegen hier: <a href="{rel}">Release</a>', rel)
     elif text == "__edit__":
         notify.send(f"✏️ Änderung für {name} v{version}",
                     "Antworte auf <b>diese</b> Nachricht (wischen → Antworten) und schreib, was anders werden soll.",
