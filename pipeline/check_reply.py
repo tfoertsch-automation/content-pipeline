@@ -85,7 +85,12 @@ def handle_topics(d: Path, data: dict, log: dict) -> None:
         return
     topics = data["topics"]
     tg = [{"body": e["text"], "date": e["when"]} for e in (data.get("_tg") or []) if e.get("kind") == "topic"]
-    for r in list(reversed(tg)) + list(reversed(mailer.find_replies(data["token"]))):  # neueste zuerst
+    try:
+        mails = mailer.find_replies(data["token"])
+    except Exception as e:  # noqa: BLE001
+        print("Postfach nicht erreichbar:", type(e).__name__)
+        mails = []
+    for r in list(reversed(tg)) + list(reversed(mails)):  # neueste zuerst
         choice = parse_choice(r["body"], len(topics))
         log["replies"].append({"kind": "topic", "first_line": own_text(r["body"])[:80], "parsed": choice})
         if not choice:
@@ -124,7 +129,12 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
     seen_f = d / "processed.json"
     seen = set(json.loads(seen_f.read_text())) if seen_f.exists() else set()
     token = tok(kind, day)
-    cands = [(r["date"], own_text(r["body"]), _rid(r)) for r in mailer.find_replies(token) if _rid(r) not in seen]
+    try:
+        mails = mailer.find_replies(token)
+    except Exception as e:  # noqa: BLE001  Postfach-Störung darf Telegram-Antworten nicht verschlucken
+        print("Postfach nicht erreichbar:", type(e).__name__)
+        mails = []
+    cands = [(r["date"], own_text(r["body"]), _rid(r)) for r in mails if _rid(r) not in seen]
     for ev in (tg or []):
         if ev.get("kind") == kind and ev.get("day") == day:
             cands.append((ev["when"], ev["text"], f"tg{ev['id']}"))

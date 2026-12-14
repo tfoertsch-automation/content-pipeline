@@ -92,11 +92,13 @@ def gather_sources(topic: dict, candidates: list[dict]) -> list[dict]:
     urls = list(dict.fromkeys(topic.get("sources", [])))
     # passende Kandidaten (gleiche CVE) ergänzen
     for c in candidates:
-        if set(topic.get("cves", [])) & set([c["id"]] + [x for x in (c.get("epss") or {})]):
+        same_cve = set(topic.get("cves", [])) & set([c["id"]] + [x for x in (c.get("epss") or {})])
+        same_story = set(topic.get("sources", [])) & {n["url"] for n in c.get("news", [])}  # Themen ohne CVE
+        if same_cve or same_story:
             urls += [n["url"] for n in c.get("news", [])]
             if c.get("kev"):
                 urls.append(c["kev"]["url"])
-    urls = [u for u in dict.fromkeys(urls) if u][:5]
+    urls = [u for u in dict.fromkeys(urls) if u][:7]
     out = []
     for i, u in enumerate(urls, 1):
         snippet = ""
@@ -427,7 +429,8 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources, brief)
     script, reviews, viral = _review(script, True, minimal, log)
     fc = fact_check(script, sources)
-    if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
+    if (not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes")
+            and _accept_correction(script, _clean(fc["corrected"]), True)):
         script = _clean(fc["corrected"])
         script["format"] = "explain"
         fc2 = fact_check(script, sources)
@@ -596,6 +599,16 @@ def _clean(s: dict) -> dict:
     return s
 
 
+def _accept_correction(orig: dict, corr: dict, explain: bool) -> bool:
+    """Faktenprüfer darf korrigieren, aber nicht das Video zerlegen (Pflicht-Szenen, Länge)."""
+    need = {"flow"} if explain else {"terminal", "versions", "mitigations"}
+    have_o = {sc.get("visual") for sc in orig.get("scenes", [])}
+    have_c = {sc.get("visual") for sc in corr.get("scenes", [])}
+    if (need & have_o) - have_c:
+        return False
+    return word_count(corr) >= 0.75 * word_count(orig)
+
+
 def _rules(explain: bool) -> str:
     return ("Länge 75–95 s ≈ 170–215 Wörter; Pflicht: mind. eine flow-Szene und eine compare-, list- oder doors-Szene; "
             "verständlich für Laien, jedes Fachwort sofort erklärt, Alltagsvergleich korrekt, mind. eine belegte Zahl mit Jahr"
@@ -645,8 +658,12 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     script, reviews, viral = _review(script, False, minimal, log)
     fc = fact_check(script, sources)
     if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
-        script = _clean(fc["corrected"])  # korrigierte Fassung enthält nur Belegtes (spart zweiten Prüflauf)
-        fc = {"claims": fc.get("claims", []), "all_ok": False, "corrected": True}
+        corr = _clean(fc["corrected"])
+        if _accept_correction(script, corr, False):
+            script = corr  # korrigierte Fassung enthält nur Belegtes (spart zweiten Prüflauf)
+            fc = {"claims": fc.get("claims", []), "all_ok": False, "corrected": True}
+        else:
+            log("Korrektur des Faktenprüfers verworfen (hätte Pflicht-Szenen/Länge entfernt) – Hinweise bleiben in der Freigabe")
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
     brand_fixes = brand.enforce(script, "threat", "de")
     en = translate(script)

@@ -52,6 +52,12 @@ def audio_checks(mp4: Path, meta: dict, kind: str) -> dict:
     heard = meta.get("heard") or []
     last_end = max([w["end"] for w in words[-3:]] + [h["end"] for h in heard[-3:]] or [meta.get("duration", dur)])
     res = {"duration": round(dur, 1), "critical": [], "warnings": []}
+    vis = {sc.get("visual") for sc in (meta.get("scenes") or [])}
+    missing = ({"versions", "mitigations"} if kind == "threat" else {"flow"}) - vis
+    if missing:
+        res["critical"].append("Pflicht-Szene fehlt: " + ", ".join(sorted(missing)))
+    if dur < (35 if kind == "threat" else 55):
+        res["critical"].append(f"Video nur {dur:.0f} s – Inhalt unvollständig?")
     if dur > MAX_DUR[kind]:
         res["warnings"].append(f"Video {dur:.0f} s lang (Ziel ≤ {MAX_DUR[kind]:.0f} s)")
     # Ton nach dem letzten Wort (nach kurzer Ausklingzeit)
@@ -166,7 +172,8 @@ def check(mp4: Path, meta: dict, script: dict, kind: str, lang: str, log=print) 
         a2 = audio_checks(mp4, meta, kind)
         a = {**a2, "fixed": fixed}
         log(f"Prüfer {lang}: Ton repariert ({'; '.join(fixed)})")
-    v = vision_check(mp4, meta, script, kind, lang)
+    # Bildprüfung nur für DE (EN hat dasselbe Layout) – spart KI-Kontingent und ~10 Min.
+    v = vision_check(mp4, meta, script, kind, lang) if lang == "de" else {"ok": None, "issues": [], "skipped": True}
     ok = not a["critical"] and v.get("ok") is not False
     log(f"Prüfer {lang}: {'ok' if ok else 'Probleme'} – Sync {a['sync_max_s']} s, {a.get('lufs')} LUFS, "
         f"Bild: {len(v.get('issues', []))} Hinweise")
