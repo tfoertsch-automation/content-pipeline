@@ -3,8 +3,9 @@ name: Antwort auswerten + Video produzieren
 on:
   schedule:
     # sparsam: alle 30 Min. ca. 5–10:30 Uhr Berlin, danach 12, 15 und 18 Uhr (je Lauf = 1 GitHub-Minute)
-    - cron: "*/30 4-9 * * *"
-    - cron: "0 11,14,17 * * *"
+    # Hauptprüfung stößt ein externer geplanter Auftrag stündlich an (.github/reply-now);
+    # diese Zeiten sind nur Absicherung, falls er ausfällt (spart Actions-Minuten)
+    - cron: "45 6,9,12,15 * * *"
   workflow_dispatch:
   push:
     branches: [main]
