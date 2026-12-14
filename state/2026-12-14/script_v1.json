@@ -1,0 +1,319 @@
+{
+  "de": {
+    "title": "ShadowWraith: Turla kompiliert C#-Backdoor im RAM | KEV",
+    "scenes": [
+      {
+        "text": "Microsoft warnt: Turla kompiliert C#-Code direkt im RAM.",
+        "keyword": "Turla RAM-Spionage",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Die Windows-Backdoor ShadowWraith lädt C#-Code dynamisch nach und assembliert ihn im Arbeitsspeicher.",
+        "keyword": "ShadowWraith-Struktur",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Der Quelltext wird von den Operatoren gesendet und direkt im Speicher ausgeführt.",
+        "keyword": "In-Memory Execution",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "[*] recv payload: memory.cs",
+          "[*] compiling c# in memory...",
+          "[!] executing payload in ram"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Betroffen sind Windows-Systeme, auf denen die ShadowWraith-Backdoor eingesetzt wird. Know the bite. Sleep tight.",
+        "keyword": "Windows-Systeme",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Windows-Endpunkte"
+    ],
+    "fixed": [],
+    "mitigations": [],
+    "description": "Microsoft warnt vor ShadowWraith: Die russische Spionagegruppe Turla nutzt eine Windows-Backdoor, die C#-Quellcode im Arbeitsspeicher übersetzt und ausführt. Quellen: [1] Microsoft Threat Intelligence via The Hacker News.",
+    "hashtags": [
+      "#KEV",
+      "#cybersecurity",
+      "#infosec",
+      "#windows",
+      "#turla",
+      "#malware",
+      "#threatintel",
+      "#itsicherheit"
+    ]
+  },
+  "en": {
+    "title": "ShadowWraith: Turla Compiles C# Backdoor in RAM | KEV",
+    "scenes": [
+      {
+        "text": "Microsoft warns: Turla compiles C# code directly in RAM.",
+        "keyword": "Turla RAM Espionage",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "The Windows backdoor ShadowWraith dynamically loads C# code and assembles it in memory.",
+        "keyword": "ShadowWraith Structure",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Operators send the source code, which is then executed straight from memory.",
+        "keyword": "In-Memory Execution",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "[*] recv payload: memory.cs",
+          "[*] compiling c# in memory...",
+          "[!] executing payload in ram"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      },
+      {
+        "text": "Affected are Windows systems where the ShadowWraith backdoor is deployed. Know the bite. Sleep tight.",
+        "keyword": "Windows Systems",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {}
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Windows Endpoints"
+    ],
+    "fixed": [],
+    "mitigations": [],
+    "description": "Microsoft warns about ShadowWraith: Russian threat group Turla is using a Windows backdoor that compiles and executes C# source code directly in RAM. Sources: [1] Microsoft Threat Intelligence via The Hacker News.",
+    "hashtags": [
+      "#KEV",
+      "#cybersecurity",
+      "#infosec",
+      "#windows",
+      "#turla",
+      "#malware",
+      "#threatintel",
+      "#itsicherheit"
+    ]
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 9,
+      "issues": [
+        "Das Skript liegt mit 113 Wörtern leicht über dem Limit von 112 Wörtern.",
+        "Die Ich-Form ('Ich hab da was gefunden') fehlt im Text, obwohl sie für den Charakter KEV gefordert ist.",
+        "Der Hook ist gut, kann aber durch Nennung des Akteurs (Turla) noch präziser werden."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Microsoft warnt vor einer Windows-Backdoor namens ShadowWraith, die der mutmaßlich russischen Spionagegruppe Turla zugeschrieben wird.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass Microsoft Details über die Turla zugeschriebene Windows-Backdoor ShadowWraith veröffentlicht hat."
+      },
+      {
+        "claim": "ShadowWraith empfängt C#-Quellcode von den Operatoren und kompiliert/führt diesen direkt im Arbeitsspeicher (RAM) der infizierten Maschine aus.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 besagt: 'compiles and runs C# source code sent by its operators in memory on an infected machine'."
+      },
+      {
+        "claim": "Betroffen sind Windows-Systeme / Windows-Endpunkte.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 beschreibt ShadowWraith explizit als 'Windows backdoor'."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Turla kompiliert Code direkt im RAM / ShadowWraith lädt C#-Code dynamisch nach und assembliert ihn flüchtig im Arbeitsspeicher",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Quelle bestätigt, dass Turla eine Windows-Backdoor namens ShadowWraith nutzt, die C#-Quellcode im Arbeitsspeicher kompiliert und ausführt."
+      },
+      {
+        "claim": "Der Quelltext wird erst zur Laufzeit empfangen und direkt im Speicher ausgeführt",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Quelle besagt, dass der C#-Quellcode von den Operatoren gesendet und im Speicher auf der infizierten Maschine ausgeführt wird."
+      },
+      {
+        "claim": "Betroffen sind Windows-Systeme generell; die dateilose Natur hebelt herkömmliche Versionsgrenzen aus.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Windows-Systeme/Backdoor wird genannt, aber die spezifische Formulierung 'hebelt herkömmliche Versionsgrenzen aus' ist eine Interpretation."
+      },
+      {
+        "claim": "Ohne Datei auf der Festplatte bleibt der Angriff für Signatur-Scanner unsichtbar.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "In-Memory-Ausführung wird erwähnt, die absolute Unsichtbarkeit für Signatur-Scanner ist eine logische Schlussfolgerung (Grundwissen/Sicherheitsimplikation)."
+      },
+      {
+        "claim": "Nutzt EDR-Erkennung für In-Memory-Kompilierung und überwacht .NET-Prozessaktivitäten. / Telemetrie schärfen",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Konkrete Empfehlungen zur EDR-Nutzung oder Telemetrieschärfung stehen nicht in der kurzen Quelle, sind aber branchenübliche Abhilfemaßnahmen."
+      }
+    ],
+    "corrected": true
+  },
+  "viral": [
+    {
+      "viral_score": 68,
+      "hook_score": 5,
+      "retention_risks": [
+        "Szene 2: 'Ich hab da was gefunden' ist ein klassischer Füllsatz und bricht das Tempo.",
+        "Szene 4: Die Aussage 'generell betroffen' ohne konkrete Versionen wirkt für Admins oft zu vage und lädt zum Weiterswipen ein.",
+        "Szene 5: Erklärt das Risiko zu spät – der 'Aha-Moment' muss früher kommen."
+      ],
+      "hook_variants": [
+        "Virenscanner sehen nichts: Turla kompiliert Spionage-Code direkt im RAM.",
+        "Keine Dateien auf Disk: Turla versteckt Backdoor im RAM.",
+        "Turla hackt Windows-RAM: Spionage-Code ohne eine einzige Spur."
+      ],
+      "title_variants": [
+        "Unsichtbare RAM-Backdoor: Turla ShadowWraith",
+        "Virenscanner machtlos? Turla hackt den RAM"
+      ],
+      "changes": [
+        "Szene 2 streichen: Den Satz 'Ich hab da was gefunden' und 'Microsoft warnt' entfernen. Direkt mit dem Mechanismus weitermachen.",
+        "Hook verschärfen: Nicht mit 'Windows-Endpunkte' starten, sondern mit der Unsichtbarkeit (Muster-Unterbrechung).",
+        "Tempo erhöhen: Szene 1 und 2 kombinieren. 'ShadowWraith lädt C#-Code dynamisch nach – direkt in den RAM.'",
+        "In Szene 4 die 'dateilose' Natur als Gefahr betonen, statt nur zu sagen, dass es keine Versionsgrenzen gibt.",
+        "Visueller Wechsel: In Szene 2 das Maskottchen gegen eine Grafik der 'ShadowWraith'-Struktur tauschen, um den 3-Sekunden-Takt zu halten."
+      ],
+      "verdict": "revise"
+    },
+    {
+      "viral_score": 72,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 1: 'Ich sehe' ist ein Füllwort-Start und verzögert den Impact.",
+        "Szene 2: Zu technischer Einstieg ('dynamisch nachladen', 'assembliert'), Zuschauer ohne tiefes C#-Wissen steigen aus.",
+        "Szene 5: 'Für mich ist klar' ist eine unnötige Einleitung, die das Tempo drosselt."
+      ],
+      "hook_variants": [
+        "Virenscanner blind: Turla kompiliert Code direkt im RAM!",
+        "Keine Datei, kein Alarm: Turla hackt nur im RAM.",
+        "Eure Virenscanner sehen nichts: Turla nutzt ShadowWraith."
+      ],
+      "title_variants": [
+        "Turla: Unsichtbare Backdoor im RAM",
+        "ShadowWraith: Virenscanner-Killer enttarnt"
+      ],
+      "changes": [
+        "Szene 1: Kürzen auf 'Virenscanner blind: Turla kompiliert Code direkt im RAM!' (Hook-Power).",
+        "Szene 2: 'ShadowWraith schreibt keine Dateien. Alles passiert flüchtig im Arbeitsspeicher.' (Klarheit).",
+        "Szene 3: Terminal-Visual früher bringen, um die technische Komplexität visuell zu stützen.",
+        "Szene 5: Streiche 'Für mich ist klar'. Direkt mit 'Ohne Datei auf der Festplatte bleibt der Angriff unsichtbar' starten.",
+        "Szene 6 & 7: Zusammenfassen für mehr Speed am Ende. 'Schärft EDR auf In-Memory-Kompilierung und überwacht .NET-Prozesse.'"
+      ],
+      "verdict": "revise"
+    }
+  ],
+  "brand": [
+    "Abschluss vereinheitlicht: „Know the bite. Sleep tight.“",
+    "Titel mit Signatur: „ShadowWraith: Turla kompiliert C#-Backdoor im RAM | KEV“",
+    "Pflicht-Hashtags ergänzt: #KEV #itsicherheit"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "fulltext": true
+    }
+  ]
+}
