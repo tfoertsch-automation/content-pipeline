@@ -15,7 +15,7 @@ from . import brand, llm, virality
 
 UA = {"User-Agent": "Mozilla/5.0 (kev-content-pipeline)"}
 DISPLAYS = ["kev", "cve", "alert", "ampel", "shield", "question"]
-VISUALS = ("mascot", "terminal", "versions", "mitigations", "flow", "compare", "list", "doors")
+VISUALS = ("mascot", "terminal", "versions", "mitigations", "flow", "compare", "list", "doors", "analogy")
 EXPRESSIONS = ["neutral", "alarm", "relief", "skeptic"]
 
 
@@ -437,11 +437,17 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
         fc = {"claims": fc2.get("claims", []), "all_ok": fc2.get("all_ok"),
               "first_pass": fc.get("claims", []), "corrected": True}
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
+    from . import art_director
+    art = art_director.direct(script, topic, topic.get("_day", ""), log=log)
     brand_fixes = brand.enforce(script, "explain", "de")
     en = translate(script, explain=True)
+    en["bg_motif"] = script.get("bg_motif")
+    for sd, se in zip(script.get("scenes", []), en.get("scenes", [])):  # Bildwahl gilt für beide Sprachen
+        if sd.get("visual") == "analogy" and not (se.get("visual") == "analogy" and se.get("analogy")):
+            se["visual"], se["analogy"] = "analogy", sd["analogy"]
     brand_fixes += ["EN: " + x for x in brand.enforce(en, "explain", "en")]
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "research": brief,
-            "viral": viral, "brand": brand_fixes,
+            "viral": viral, "brand": brand_fixes, "art": art,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
                         for s in sources]}
 
@@ -542,7 +548,7 @@ def translate(script: dict, explain: bool = False) -> dict:
 für ein internationales IT-Publikum, gleiche Szenenanzahl, gleiche Fakten, gleiche display/expression/src/visual-Werte.
 Versionsnummern und Zahlen als Ziffern ("7.6.8", "CVSS 9.6"), nie als Wörter.
 ALLE Textfelder auf Englisch: keyword, affected, fixed, mitigations, steps, columns (title/subtitle/points), list_title,
-items, doors (main/check/back/inside; mode bleibt). "lines" (Konsole) bleiben englisch/technisch. Fachbegriffe wie CVSS, EPSS, KEV bleiben.
+items, doors (main/check/back/inside; mode bleibt), analogy (alle Beschriftungen inkl. rings; type/mode bleiben), bg_motif bleibt. "lines" (Konsole) bleiben englisch/technisch. Fachbegriffe wie CVSS, EPSS, KEV bleiben.
 Schluss: {ending}. Titel, Beschreibung und Hashtags auf Englisch.
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 Antworte als JSON im selben Schema."""
@@ -587,8 +593,11 @@ def _clean(s: dict) -> dict:
             "list_title": str(sc.get("list_title") or "")[:24],
             "items": [_strip_num(x)[:32] for x in (sc.get("items") or [])][:4],
             "doors": _clean_doors(sc.get("doors")),
+            "analogy": sc.get("analogy") if isinstance(sc.get("analogy"), dict) else None,
         })
         if scenes[-1]["visual"] == "doors" and not scenes[-1]["doors"]:
+            scenes[-1]["visual"] = "mascot"
+        if scenes[-1]["visual"] == "analogy" and not scenes[-1]["analogy"]:
             scenes[-1]["visual"] = "mascot"
     s["scenes"] = scenes
     s["affected"] = [str(x)[:34] for x in (s.get("affected") or [])][:4]

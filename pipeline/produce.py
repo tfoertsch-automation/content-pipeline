@@ -79,6 +79,9 @@ def _agents_html(res: dict, rev: dict, fc_ok) -> str:
                     f"{rev.get('score', '–')}/10, Hook {rev.get('hook_score', '–')}/10"))
     rows.append(row(bool(fc_ok), "Faktenprüfer", "alles belegt" if fc_ok else "Hinweise – siehe Faktencheck unten"))
     bf = res.get("brand") or []
+    if res.get("art") is not None:
+        rows.append(row(bool(res.get("art")), "Szenenbild-Agent",
+                        html.escape("; ".join(res["art"])) if res.get("art") else "keine passende Analogie gefunden"))
     rows.append(row(True, "Marken-Wächter", ("Korrigiert: " + html.escape("; ".join(bf))[:500]) if bf else "alles markenkonform"))
     for lang, q in (res.get("qa") or {}).items():
         a, v = q.get("audio", {}), q.get("vision", {})
@@ -227,6 +230,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         fresh = next((b for b in _ex.BACKLOG if b["id"] == topic.get("id")), None)
         if fresh:  # aktuelle Backlog-Felder (Quellen, Suchbegriffe) gewinnen
             topic = {**topic, **fresh}
+        topic["_day"] = day
     else:
         rank = job["choice"]["ranks"][0]
         topic = next(t for t in topics["topics"] if t["rank"] == rank)
@@ -356,9 +360,9 @@ def _send_telegram(kind, day, version, res, previews, body_html, warn, rel_url, 
                f"{html.escape(res['de'].get('title', ''))}\n\n"
                f"Viralität {last_v.get('viral_score', '–')}/100 · Fakten {fc} · Prüfer {qa_txt}"
                + (f"\nDein Feedback: <i>{html.escape(feedback[:200])}</i>" if feedback else "")
-               + "\n\n✅ Freigeben: Knopf unten\n✏️ Ändern: auf dieses Video <b>antworten</b> (nach links wischen) "
-                 "und den Wunsch schreiben\n⏱ Wird zur nächsten vollen :39-Uhrzeit verarbeitet.")
-        buttons = [[("✅ Freigeben", f"ok|{kind}|{day}")]]
+               + "\n\nAuf dieses Video <b>antworten</b> (nach links wischen):\n✅ <b>ok</b> = freigeben\n"
+                 "✏️ sonst einfach den Änderungswunsch schreiben\n⏱ Wird zur nächsten vollen :39-Uhrzeit verarbeitet.")
+        buttons = None  # Knöpfe brauchen einen Server für sofortige Reaktion – Antworten funktionieren zuverlässig
         de = next((p for p in previews if "_de_" in p.name), previews[0])
         en = next((p for p in previews if "_en_" in p.name), None)
         telegram.send_file(de, cap, "video", buttons=buttons, ref=ref)

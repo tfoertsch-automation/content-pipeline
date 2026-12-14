@@ -13,6 +13,7 @@ from cairosvg.parser import Tree
 from cairosvg.surface import PNGSurface
 
 from . import mascot
+from . import scenes as anal
 
 W, H, FPS = 1080, 1920, 30
 FONT = "Inter, DejaVu Sans, sans-serif"
@@ -551,6 +552,8 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
                                          for c in s_.get("columns", [])], True)
         elif s_.get("visual") == "list":
             s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys4(x) for x in s_.get("items", [])], True)
+        elif s_.get("visual") == "analogy":
+            s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys4(x or "x") for x in anal.label_keys(s_.get("analogy") or {})], False)
         elif s_.get("visual") == "doors":
             dd = s_.get("doors") or {}
             s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys4(dd.get(k, "") or "x") for k in ("main", "back", "inside")], False)
@@ -578,11 +581,17 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             age_s, rest = t - sc["start"], sc["end"] - t
             p = max(0.0, min(1.0, age_s / 0.35, (rest + 0.18) / 0.35))
             p = 1 - (1 - p) ** 3
-        tx, ty, ts = ((540, 1260, 0.62) if vis == "doors" else (540, 1215, 0.75) if vis == "compare"
+        tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1215, 0.75) if vis == "compare"
                       else (840, 1585, 0.55))  # unter Untertitel, links der Shorts-Buttons  # Zielposition klein
         mx, my, ms = 540 + (tx - 540) * p, 1000 + (ty - 1000) * p, 1.72 - (1.72 - ts) * p
-        parts = [_background(t, ampel, CY if explain else None), _topbar(label, date, ampel, CY if explain else None)]
-        if vis == "doors" and p > 0:
+        parts = [_background(t, ampel, CY if explain else None), anal.motif_layer(script.get("bg_motif"), t),
+                 _topbar(label, date, ampel, CY if explain else None)]
+        if vis == "analogy" and p > 0:
+            if (sc.get("analogy") or {}).get("type") == "doors":
+                parts.append(_doors_panel({**sc, "doors": sc["analogy"]}, t - sc["start"], sc["end"] - sc["start"], p, accent))
+            else:
+                parts.append(anal.panel(sc, t - sc["start"], sc["end"] - sc["start"], p, accent))
+        elif vis == "doors" and p > 0:
             parts.append(_doors_panel(sc, t - sc["start"], sc["end"] - sc["start"], p, accent))
         elif vis in ("flow", "compare", "list") and p > 0:
             parts.append(_explain_panel(vis, sc, lang, t - sc["start"], p, accent))
