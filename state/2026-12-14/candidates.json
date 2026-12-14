@@ -1,0 +1,396 @@
+[
+  {
+    "id": "microsoft details shadowwraith windows backdoor that compile",
+    "kind": "event",
+    "score": 53.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Memory safe C and C++, checked at compile time",
+      "Hacker News: C and C++ with compile-time memory safety guarantees as strong as Rust",
+      "Hacker News: Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+        "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixe",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "published": "2026-12-12T09:44:28+00:00"
+      }
+    ]
+  },
+  {
+    "id": "nemesiis hackers use artex ai to hunt for asp net keys that ",
+    "kind": "event",
+    "score": 52.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "Hacker News: Tracing PostgreSQL Production Builds with eBPF and Dwarf"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+        "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minute",
+        "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+        "published": "2026-12-12T10:10:06+00:00"
+      }
+    ]
+  },
+  {
+    "id": "china linked hackers use nepal tibet flood lures in sliver p",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "Hacker News: 'The era of NDAs is over': Tech companies retrench under pressure",
+      "Hacker News: AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "Hacker News: Kaiser nurses set to strike over AI"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+        "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps w",
+        "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+        "published": "2026-12-13T06:14:43+00:00"
+      }
+    ]
+  },
+  {
+    "id": "principal financial group s attack related outage has blocke",
+    "kind": "event",
+    "score": 41.7,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: AI is writing the equivalent of the public internet every 15 days",
+      "Hacker News: Global Azure Outage"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Principal Financial Group’s Attack-Related Outage Has Blocked Customer Access for Nine Days",
+        "summary": "Jasmine Li, Gina Heeb, and Miriam Gottfried report: A system outage at one of the nation’s largest 401(k) providers entered its ninth day Friday, leaving customers locked out of accounts and adding to the raft of technology gaffes hitting the financial system. Principal Financial Group said it identified suspicious activity on its systems Dec. 2...",
+        "url": "https://databreaches.net/2026/12/12/principal-financial-groups-attack-related-outage-has-blocked-customer-access-for-nine-days/",
+        "published": "2026-12-12T15:07:27+00:00"
+      }
+    ]
+  },
+  {
+    "id": "hashicorp confirms hcp terraform breach impacted customers a",
+    "kind": "event",
+    "score": 38.3,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Apple's password reset was offline with error 503",
+      "Hacker News: A 1.1T-parameter Frontier model on a $499 laptop offline"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still li",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "published": "2026-12-12T10:53:27+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mobile apps are on the front line of financial cybercrime",
+    "kind": "event",
+    "score": 35.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Apple's password reset was offline with error 503",
+      "Hacker News: S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "Hacker News: A 1.1T-parameter Frontier model on a $499 laptop offline"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+        "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+        "published": "2026-12-12T14:10:19+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ledger urges affected users to move funds as signing flaw ri",
+    "kind": "event",
+    "score": 35.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "Hacker News: CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+        "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk ar",
+        "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "published": "2026-12-12T11:48:35+00:00"
+      }
+    ]
+  },
+  {
+    "id": "cyberangriff auf britische atomenergiebeh rde ukaea",
+    "kind": "event",
+    "score": 34.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Cyberangriff auf britische Atomenergiebehörde UKAEA",
+        "summary": "Die britische Atomenergiebehörde UKAEA hat nach einem Cybervorfall vorsorglich Microsoft-Dienste abgeschaltet. Die Situation sei inzwischen unter Kontrolle.",
+        "url": "https://www.heise.de/news/Cyberangriff-auf-britische-Atomenergiebehoerde-UKAEA-11558733.html",
+        "published": "2026-12-13T13:37:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "eve online data breach exposes players real world identities",
+    "kind": "event",
+    "score": 27.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "published": "2026-12-12T17:50:56+00:00"
+      },
+      {
+        "source": "DataBreaches.net",
+        "title": "EVE Online data breach exposes players’ real-world identities",
+        "summary": "Lawrence Abrams reports: Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [&#8230;] The exposed information includes players&#8217; email addresses, account usernames, character names, full names, a",
+        "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
+        "published": "2026-12-13T02:27:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ungeplantes windows update und update probleme",
+    "kind": "event",
+    "score": 26.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Ungeplantes Windows-Update und Update-Probleme",
+        "summary": "Microsoft verteilt ein weiteres ungeplantes Windows-Update. Die Patchday-Updates können zudem Probleme machen.",
+        "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html",
+        "published": "2026-12-12T09:10:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "court of appeals for the ninth circuit lowers the article ii",
+    "kind": "event",
+    "score": 25.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: A guide through civil court for people who show up alone"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
+        "summary": "Jack Altura, Tyler Bridegan, CIPP , CIPM, and Scott Hyman of Womble Bond Dickinson write: This is the fourth article in a series discussing how repeated compromises of personal information and dark-web evidence affect standing, traceability, damages, and class certification in data-breach litigation. The prior three articles are available here: Usi",
+        "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
+        "published": "2026-12-12T15:49:06+00:00"
+      }
+    ]
+  },
+  {
+    "id": "kundendaten von ryanair und anderen airlines entwendet",
+    "kind": "event",
+    "score": 22.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Kundendaten von Ryanair und anderen Airlines entwendet",
+        "summary": "Über den Dienstleister Apexx konnten Unbekannte Daten von über 500.000 Personen bei zwei Airlines abgreifen.",
+        "url": "https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html",
+        "published": "2026-12-12T14:06:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "zahlungsdienstleister gehackt ryanair datenpanne betrifft 50",
+    "kind": "event",
+    "score": 22.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Zahlungsdienstleister gehackt: Ryanair-Datenpanne betrifft 500.000 Kunden",
+        "summary": "Beim Zahlungsdienstleister von Ryanair wurden Namen, Adressen und Buchungsnummern von rund 500.000 Menschen gestohlen. ( Datenleck , Datenschutz )",
+        "url": "https://www.golem.de/news/zahlungsdienstleister-gehackt-ryanair-datenpanne-betrifft-500-000-kunden-2612-216320.html",
+        "published": "2026-12-13T10:26:01+00:00"
+      }
+    ]
+  },
+  {
+    "id": "hacking spieleklassiker lenken ki modelle von angriffen ab",
+    "kind": "event",
+    "score": 22.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab",
+        "summary": "Auch KI-Agenten können zu einer Runde Tetris oder Nethack schwer Nein sagen - wenn man ihnen dafür einen Admin-Key verspricht. ( Security , KI )",
+        "url": "https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html",
+        "published": "2026-12-13T09:52:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "obi datenleck bei obi diese bestelldaten waren zug nglich",
+    "kind": "event",
+    "score": 22.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "OBI: Datenleck bei Obi: Diese Bestelldaten waren zugänglich",
+        "summary": "Obi meldet einen unbefugten Zugriff auf Bestelldaten. Kunden sollten unerwartete Nachrichten besonders kritisch prüfen. ( Datenleck , Datenschutz )",
+        "url": "https://www.golem.de/news/obi-datenleck-bei-obi-diese-bestelldaten-waren-zugaenglich-2612-216312.html",
+        "published": "2026-12-12T12:35:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ai powered cyberattacks can be disrupted by tetris breakout",
+    "kind": "event",
+    "score": 22.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+        "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "published": "2026-12-12T15:16:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "this autumn ai agents began stealing money from lenders and ",
+    "kind": "event",
+    "score": 21.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
+        "summary": "On 19 October, a program drained a Hyderabad lender with 183 transfers in 87 minutes. One every 28 seconds. A year ago, analysts treated scenarios like this as predictions. This autumn, they made headlines. Behind these attacks are free tools that carry out an intrusion on their own once the operator names a target. They...",
+        "url": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/",
+        "published": "2026-12-13T18:07:23+00:00"
+      }
+    ]
+  },
+  {
+    "id": "sincity hosting llc s request for official company documenta",
+    "kind": "event",
+    "score": 17.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "SinCity Hosting LLC’s “Request for Official Company Documentation”",
+        "summary": "This episode of &#8220;Chilling Effects&#8221; is brought to you by SinCity Hosting LLC&#8217;s &#8220;Executive Management,&#8221; Cornel-Ilarie Munteanu. As background: DataBreaches reported on a data security incident the firm experienced, and we requested documentation to support some of its claims. They responded with a &#8220;Formal Legal Not",
+        "url": "https://databreaches.net/2026/12/13/sincity-hosting-llcs-request-for-offical-company-documentation/",
+        "published": "2026-12-13T21:40:31+00:00"
+      }
+    ]
+  },
+  {
+    "id": "cloudflare to stop its 1 1 1 1 dns service in belgium on jan",
+    "kind": "event",
+    "score": 10.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "published": "2026-12-13T15:26:13+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ai assisted hunting pushes github bug bounty payouts near 1 ",
+    "kind": "event",
+    "score": 10.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+        "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+        "published": "2026-12-12T10:06:50+00:00"
+      }
+    ]
+  }
+]

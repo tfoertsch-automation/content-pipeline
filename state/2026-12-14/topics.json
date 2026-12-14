@@ -1,0 +1,191 @@
+{
+  "token": "[KEV-2026-12-14]",
+  "model": "gemini-flash-lite-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "event",
+      "ot": false,
+      "title_de": "ShadowWraith: Windows-Backdoor führt C#-Code im Speicher aus",
+      "title_en": "ShadowWraith: Windows Backdoor Compiles and Runs C# in Memory",
+      "hook_de": "Spionage-Gruppe Turla setzt auf eine speicherbasierte Windows-Backdoor.",
+      "hook_en": "Espionage group Turla deploys a stealthy in-memory Windows backdoor.",
+      "summary_de": "Microsoft hat Details zur Windows-Backdoor ShadowWraith veröffentlicht, die von der russischen Spionagegruppe Turla eingesetzt wird. Das Tool kompiliert und startet C#-Quellcode direkt im Arbeitsspeicher infizierter Maschinen, um das Verhalten erst nach der Infektion festzulegen.",
+      "action_de": "Überwachen Sie Endpunkte auf verdächtige In-Memory-Kompilierungen und C#-Prozesse.",
+      "why": "Aktive Nutzung durch bekannte APT-Gruppen und hohes Risiko durch dateilose Ausführung.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "NemesIIS: Angreifer nutzen KI zur Suche nach ASP.NET-Schlüsseln",
+      "title_en": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys",
+      "hook_de": "Künstliche Intelligenz jagt nach Schlüsseln nach einem ASP.NET-Exploit.",
+      "hook_en": "Artificial intelligence automates post-exploitation key hunting.",
+      "summary_de": "Nach Ausnutzung der NemesIIS-Schwachstelle in klassischem ASP.NET setzen Angreifer das ARTEX AI-Framework ein. Sie durchsuchen kompromittierte Server sekundenschnell nach Maschinenschlüsseln und Datenbank-Zugangsdaten, um dauerhaften Zugriff zu sichern.",
+      "action_de": "Prüfen Sie ASP.NET-Server umgehend auf Indikatoren für unbefugte Schlüsselabfragen.",
+      "why": "Kombination aus Web-Schwachstelle und automatisierter KI-Nachbereitung.",
+      "ampel": "rot",
+      "display": "cve",
+      "cves": [],
+      "sources": [],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Ledger warnt vor Signierungsfehler in Krypto-Apps",
+      "title_en": "Ledger Urges Fund Transfer Due to Signing Flaw in Apps",
+      "hook_de": "Krypto-Schlüssel in Gefahr: Ledger fordert dringenden Fonds-Transfer.",
+      "hook_en": "Private keys at risk: Ledger urges immediate fund movement.",
+      "summary_de": "Ein Fehler in Ledger-Geräten ermöglicht die Ableitung privater Schlüssel, wenn bestimmte Taproot-Konten über veraltete Bitcoin-Apps (älter als Version 2.6.0) und sieben weitere Apps Transaktionen signierten. Betroffene Nutzer sollten ihre Gelder sofort bewegen.",
+      "action_de": "Aktualisieren Sie die Ledger-Apps und folgen Sie den offiziellen Migrationsanweisungen.",
+      "why": "Direkte Gefährdung von Krypto-Assets bei Hardware-Wallets.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": true,
+      "title_de": "Cyberangriff auf britische Atomenergiebehörde UKAEA",
+      "title_en": "Cyberattack on UK Atomic Energy Authority UKAEA",
+      "hook_de": "Atomenergiebehörde UKAEA schaltet nach Cyberangriff Microsoft-Dienste ab.",
+      "hook_en": "UKAEA shuts down Microsoft services following a cyberattack.",
+      "summary_de": "Die britische Atomenergiebehörde UKAEA hat nach einem Cybervorfall vorsorglich Microsoft-Dienste abgeschaltet. Die Lage ist nach Angaben der Behörde inzwischen wieder unter Kontrolle.",
+      "action_de": "Beobachten Sie OT- und kritische Infrastrukturnetzwerke auf ungewöhnliche Netzwerkaktivitäten.",
+      "why": "Kritische Infrastruktur mit internationaler Relevanz betroffen.",
+      "ampel": "gelb",
+      "display": "kev",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Cyberangriff-auf-britische-Atomenergiebehoerde-UKAEA-11558733.html"
+      ],
+      "confidence": "hoch"
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die Bedrohungslage ist hoch: Kritische Angriffe nutzen speicherbasierte Windows-Backdoors und AI-Frameworks zur Geheimdatensuche aus. Zudem sorgen lang anhaltende Ausfälle wie bei Principal Financial Group und Datenlecks bei Ryanair sowie Obi für massive Probleme.",
+    "incidents": [
+      {
+        "company": "Principal Financial Group",
+        "what_de": "Systemausfall nach Sicherheitsvorfall blockiert Kundenzugriff seit neun Tagen.",
+        "impact_de": "Kunden von 401(k)-Diensten ausgesperrt.",
+        "url": "https://databreaches.net/2026/12/12/principal-financial-groups-attack-related-outage-has-blocked-customer-access-for-nine-days/",
+        "ampel": "rot"
+      },
+      {
+        "company": "UKAEA",
+        "what_de": "Cyberangriff auf britische Atomenergiebehörde führte zur vorsorglichen Abschaltung von Microsoft-Diensten.",
+        "impact_de": "Behörde; Lage unter Kontrolle.",
+        "url": "https://www.heise.de/news/Cyberangriff-auf-britische-Atomenergiebehoerde-UKAEA-11558733.html",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Ryanair",
+        "what_de": "Datenleck bei Zahlungsdienstleister Apexx betrifft über 500.000 Personen.",
+        "impact_de": "Namen, Adressen und Buchungsnummern entwendet.",
+        "url": "https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "OBI",
+        "what_de": "Unbefugter Zugriff auf Bestelldaten gemeldet.",
+        "impact_de": "Kundenbestelldaten waren zugänglich.",
+        "url": "",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Fenris Creations",
+        "what_de": "EVE Online Data Breach verknüpft In-Game-Charaktere mit Realidentitäten.",
+        "impact_de": "E-Mail-Adressen, Klarnamen und Accountdaten exponiert.",
+        "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "ampel": "gelb"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "HashiCorp HCP Terraform Breach",
+        "note_de": "Service nach unautorisiertem Zugriff weiter offline; Kunden direkt informiert.",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Ledger Bitcoin App Flaw",
+        "note_de": "Signing-Schwachstelle gefährdet private Schlüssel in älteren Apps.",
+        "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Ungeplantes Windows-Update",
+        "note_de": "Microsoft verteilt Notfall-Update, während Patchday-Updates Probleme verursachen.",
+        "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "KI-Ablenkung durch Spiele",
+        "note_de": "Experiment zeigt: Tetris und Breakout können KI-gesteuerte Cyberangriffe ausbremsen.",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "ampel": "gruen"
+      }
+    ]
+  },
+  "kev": [],
+  "explainers": [
+    {
+      "id": "cvss-epss-kev",
+      "scholar_query": "vulnerability prioritization EPSS",
+      "title_de": "CVSS, EPSS und KEV: Wie gefährlich ist eine Lücke wirklich?",
+      "title_en": "CVSS, EPSS and KEV: how dangerous is a vulnerability really?",
+      "angle": "Warum eine 9.8 nicht automatisch 'sofort' heißt und eine 7.5 manchmal schon: Schweregrad (CVSS) vs. Ausnutzungs-Wahrscheinlichkeit (EPSS) vs. belegte Ausnutzung (KEV). Praxisregel für die Patch-Reihenfolge.",
+      "sources": [
+        "https://www.first.org/cvss/v4.0/user-guide",
+        "https://www.first.org/cvss/specification-document",
+        "https://www.first.org/epss/",
+        "https://www.first.org/epss/model",
+        "https://www.cisa.gov/known-exploited-vulnerabilities",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "letter": "A"
+    },
+    {
+      "id": "zero-day-lifecycle",
+      "scholar_query": "zero-day exploitation",
+      "title_de": "Vom Zero-Day zum Massenangriff",
+      "title_en": "From zero-day to mass exploitation",
+      "angle": "Lebenszyklus einer Lücke: Entdeckung, Meldung/CVE, Patch, Proof of Concept, Massenscans, KEV-Eintrag. Warum das Zeitfenster zwischen Patch und Angriff immer kürzer wird.",
+      "sources": [
+        "https://www.cve.org/About/Process",
+        "https://www.cisa.gov/known-exploited-vulnerabilities",
+        "https://www.first.org/epss/",
+        "https://cwe.mitre.org/about/index.html"
+      ],
+      "letter": "B"
+    },
+    {
+      "title_de": "Was ist eine In-Memory-Codeausführung?",
+      "title_en": "What is In-Memory Code Execution?",
+      "angle": "Es wird erklärt, wie Angreifer C# oder anderen Code direkt im Arbeitsspeicher ausführen, um Dateisystem-Spuren zu vermeiden. Dabei wird gezeigt, warum klassische Dateiscanner hier oft blind bleiben und wie EDR-Systeme gegen solche speicherbasierten Bedrohungen vorgehen.",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+      ],
+      "id": "tagesbezug",
+      "letter": "C"
+    }
+  ]
+}

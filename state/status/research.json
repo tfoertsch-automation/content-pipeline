@@ -1,18 +1,22 @@
 {
   "stage": "research",
-  "day": "2026-12-13",
-  "started": "2026-12-13T05:58:52.202866+00:00",
+  "day": "2026-12-14",
+  "started": "2026-12-14T05:01:18.299854+00:00",
   "ok": true,
-  "kev": 1,
-  "items": 308,
-  "candidates": 217,
+  "kev": 0,
+  "items": 21,
+  "candidates": 20,
   "topics": [
-    "Vite: Aktive Ausnutzung für Havoc-Malware",
-    "IIS2Bleed: Massive Scans gegen Windows-Server",
-    "Citrix NetScaler: Root-Zugriff durch Lücken",
-    "F5 F5OS: DoS-Gefahr für Netzwerkinfrastruktur"
+    "ShadowWraith: Windows-Backdoor führt C#-Code im Speicher aus",
+    "NemesIIS: Angreifer nutzen KI zur Suche nach ASP.NET-Schlüsseln",
+    "Ledger warnt vor Signierungsfehler in Krypto-Apps",
+    "Cyberangriff auf britische Atomenergiebehörde UKAEA"
   ],
-  "model": "gemini-3-flash-preview",
-  "source_errors": [],
-  "finished": "2026-12-13T06:01:36.072878+00:00"
+  "model": "gemini-flash-lite-latest",
+  "source_errors": [
+    "r/netsec: HTTPError",
+    "r/cybersecurity: HTTPError",
+    "r/sysadmin: HTTPError"
+  ],
+  "finished": "2026-12-14T05:11:38.603652+00:00"
 }
