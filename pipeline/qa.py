@@ -49,7 +49,8 @@ def audio_checks(mp4: Path, meta: dict, kind: str) -> dict:
     env = _env(a)
     dur = len(a) / 16000
     words = meta.get("words") or []
-    last_end = max((w["end"] for w in words[-3:]), default=meta.get("duration", dur))
+    heard = meta.get("heard") or []
+    last_end = max([w["end"] for w in words[-3:]] + [h["end"] for h in heard[-3:]] or [meta.get("duration", dur)])
     res = {"duration": round(dur, 1), "critical": [], "warnings": []}
     if dur > MAX_DUR[kind]:
         res["warnings"].append(f"Video {dur:.0f} s lang (Ziel ≤ {MAX_DUR[kind]:.0f} s)")
@@ -58,8 +59,12 @@ def audio_checks(mp4: Path, meta: dict, kind: str) -> dict:
     loud = np.nonzero(tail > -38)[0]
     res["tail_db"] = round(float(tail.max()), 1) if len(tail) else -120.0
     if len(loud):
-        res["critical"].append(f"Ton nach dem letzten Wort ({(last_end + 0.25 + loud[0] / 100):.2f} s, "
-                               f"{res['tail_db']} dB) – Rauschen/Artefakt")
+        extra = (len(tail) - 0) / 100
+        msg = f"Ton nach dem letzten Wort ({(last_end + 0.25 + loud[0] / 100):.2f} s, {res['tail_db']} dB)"
+        if loud[-1] / 100 > 1.5:  # viel Ton danach -> eher Wortabgleich unvollständig als Artefakt: nicht stummschalten
+            res["warnings"].append(msg + " – Wortabgleich unsicher, bitte Ende anhören")
+        else:
+            res["critical"].append(msg + " – Rauschen/Artefakt")
     # Synchronität: jeder Szenenwechsel nach einer Sprechpause muss auf den Stimmeinsatz fallen
     devs = []
     for sc in (meta.get("scenes") or [])[1:]:

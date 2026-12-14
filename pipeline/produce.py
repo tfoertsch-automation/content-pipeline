@@ -239,6 +239,11 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     if job.get("reuse_script") and prod["versions"]:
         log("Nur neu vertonen/rendern – Skript bleibt unverändert")
         res = json.loads(fl["script"](version - 1).read_text())
+    elif fl["script"](version).exists() and json.loads(fl["script"](version).read_text()).get("en"):
+        # Lauf wurde abgebrochen (z. B. Zeitlimit) -> fertiges Skript weiterverwenden, spart KI-Aufrufe
+        log("Fertiges Skript aus abgebrochenem Lauf wird weiterverwendet")
+        res = json.loads(fl["script"](version).read_text())
+        res.pop("qa", None)
     elif explain:
         res = script_agent.produce_explainer(topic, cands, feedback=job["feedback"], previous=previous, log=log)
     else:
