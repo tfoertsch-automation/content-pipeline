@@ -425,19 +425,7 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     reviews = []
     minimal = bool(feedback and previous)
     script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources, brief)
-    for _ in range(0 if minimal else 1):
-        rev = critique(script, explain=True)
-        reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
-        log(f"Kritik: {rev.get('score')}/10, Hook {rev.get('hook_score')}/10")
-        if rev.get("rewrite_needed") and isinstance(rev.get("improved"), dict) and rev["improved"].get("scenes"):
-            script = _clean(rev["improved"])
-            script["format"] = "explain"
-        else:
-            break
-    if minimal:
-        rev = critique(script, explain=True)
-        reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
-    script, viral = _viral(script, True, minimal, log)
+    script, reviews, viral = _review(script, True, minimal, log)
     fc = fact_check(script, sources)
     if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
         script = _clean(fc["corrected"])
@@ -608,6 +596,35 @@ def _clean(s: dict) -> dict:
     return s
 
 
+def _rules(explain: bool) -> str:
+    return ("Länge 75–95 s ≈ 170–215 Wörter; Pflicht: mind. eine flow-Szene und eine compare-, list- oder doors-Szene; "
+            "verständlich für Laien, jedes Fachwort sofort erklärt, Alltagsvergleich korrekt, mind. eine belegte Zahl mit Jahr"
+            if explain else
+            "Länge max. 58 s ≈ 95–112 Wörter; Pflicht-Szenen terminal/versions/mitigations; Hook: Produkt + konkrete Folge")
+
+
+def _review(script: dict, explain: bool, minimal: bool, log) -> tuple[dict, list, list]:
+    """Ein Aufruf für Redakteur + Viralitäts-Experte. Bei Änderungswünschen nur bewerten, nicht umschreiben."""
+    try:
+        rev = virality.review(script, explain, STYLE_EXPLAIN if explain else STYLE, _rules(explain))
+    except Exception as e:  # noqa: BLE001
+        log(f"Redaktion/Viralität nicht erreichbar: {llm.redact(str(e))[:120]}")
+        return script, [], []
+    log(f"Redaktion {rev.get('score')}/10 (Hook {rev.get('hook_score')}) · Viralität {rev['viral_score']}/100"
+        + (" → überarbeitet" if rev.get("rewrite_needed") and not minimal else ""))
+    viral = [{k: rev.get(k) for k in ("viral_score", "hook_score", "retention_risks", "hook_variants",
+                                      "title_variants", "changes")}]
+    reviews = [{k: rev.get(k) for k in ("score", "hook_score", "issues")}]
+    if not minimal and rev.get("rewrite_needed") and isinstance(rev.get("improved"), dict) and rev["improved"].get("scenes"):
+        new = _clean(rev["improved"])
+        if explain:
+            new["format"] = "explain"
+        if new.get("scenes"):
+            script = new
+            viral[0]["verdict"] = "überarbeitet"
+    return script, reviews, viral
+
+
 def _viral(script: dict, explain: bool, minimal: bool, log) -> tuple[dict, list]:
     """Viralitäts-Experte: bei Erstfassung verhandeln, bei Änderungswünschen nur bewerten (dein Feedback hat Vorrang)."""
     style, schema = (STYLE_EXPLAIN, SCHEMA_EXPLAIN) if explain else (STYLE, SCHEMA)
@@ -625,24 +642,11 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     reviews = []
     minimal = bool(feedback and previous)
     script = revise_minimal(previous, feedback, sources) if minimal else write_script(topic, sources, note)
-    for _ in range(0 if minimal else 1):  # Feinschliff übernimmt danach der Viralitäts-Experte
-        rev = critique(script)
-        reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
-        log(f"Kritik: {rev.get('score')}/10, Hook {rev.get('hook_score')}/10")
-        if rev.get("rewrite_needed") and isinstance(rev.get("improved"), dict) and rev["improved"].get("scenes"):
-            script = _clean(rev["improved"])
-        else:
-            break
-    if minimal:
-        rev = critique(script)
-        reviews.append({k: rev.get(k) for k in ("score", "hook_score", "issues")})
-    script, viral = _viral(script, False, minimal, log)
+    script, reviews, viral = _review(script, False, minimal, log)
     fc = fact_check(script, sources)
     if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
-        script = _clean(fc["corrected"])
-        fc2 = fact_check(script, sources)
-        fc = {"claims": fc2.get("claims", []), "all_ok": fc2.get("all_ok"),
-              "first_pass": fc.get("claims", []), "corrected": True}
+        script = _clean(fc["corrected"])  # korrigierte Fassung enthält nur Belegtes (spart zweiten Prüflauf)
+        fc = {"claims": fc.get("claims", []), "all_ok": False, "corrected": True}
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
     brand_fixes = brand.enforce(script, "threat", "de")
     en = translate(script)

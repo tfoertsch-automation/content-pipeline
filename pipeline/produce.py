@@ -356,8 +356,9 @@ def _send_telegram(kind, day, version, res, previews, body_html, warn, rel_url, 
                f"{html.escape(res['de'].get('title', ''))}\n\n"
                f"Viralität {last_v.get('viral_score', '–')}/100 · Fakten {fc} · Prüfer {qa_txt}"
                + (f"\nDein Feedback: <i>{html.escape(feedback[:200])}</i>" if feedback else "")
-               + "\n\n✅ freigeben · ✏️ ändern · oder einfach auf das Video antworten")
-        buttons = [[("✅ Freigeben", f"ok|{kind}|{day}"), ("✏️ Ändern", f"edit|{kind}|{day}")]]
+               + "\n\n✅ Freigeben: Knopf unten\n✏️ Ändern: auf dieses Video <b>antworten</b> (nach links wischen) "
+                 "und den Wunsch schreiben\n⏱ Wird zur nächsten vollen :39-Uhrzeit verarbeitet.")
+        buttons = [[("✅ Freigeben", f"ok|{kind}|{day}")]]
         de = next((p for p in previews if "_de_" in p.name), previews[0])
         en = next((p for p in previews if "_en_" in p.name), None)
         telegram.send_file(de, cap, "video", buttons=buttons, ref=ref)

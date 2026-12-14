@@ -98,3 +98,26 @@ def negotiate(script: dict, explain: bool, style: str, schema: str, clean, log=p
                 new["format"] = "explain"
             script = new
     return script, history
+
+
+def review(script: dict, explain: bool, style: str, rules: str) -> dict:
+    """Redakteur + Viralitäts-Experte in EINEM Aufruf (spart Kontingent): bewertet und liefert bei Bedarf
+    direkt die überarbeitete Fassung."""
+    fmt = "Erklärvideo 'KEV erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
+    prompt = f"""Ihr seid zu zweit: ein strenger Short-Form-REDAKTEUR (Klarheit, Aufbau, Pflicht-Szenen, Länge: {rules}) und der
+VIRALITÄTS-EXPERTE des Kanals KEV ({fmt}), der die Chance erhöht, dass weitergeschaut und geteilt wird.
+Fakten, Zahlen, CVE-Nummern, Versionen und Jahreszahlen sind gegen aktuelle Quellen geprüft – NIE ändern oder bezweifeln
+(euer Wissen kann veraltet sein), keine neuen Fakten erfinden.
+{PLAYBOOK}
+{_learnings()}
+{style}
+SKRIPT: {json.dumps(script, ensure_ascii=False)}
+Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn hook_score < 8, viral_score < {THRESHOLD},
+eine Pflicht-Szene fehlt oder die Länge nicht passt.
+Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "issues": ["Redakteur: ..."], "viral_score": 0-100,
+"retention_risks": ["Szene N: ..."], "hook_variants": ["3 alternative Hooks, max. 10 Wörter"],
+"title_variants": ["2 Titel"], "changes": ["was ihr geändert habt / ändern würdet"], "rewrite_needed": true|false,
+"improved": <vollständiges Skript im selben Schema, nur wenn rewrite_needed, sonst null>}}"""
+    data, _ = llm.generate_json(prompt)
+    data["viral_score"] = int(data.get("viral_score") or 0)
+    return data

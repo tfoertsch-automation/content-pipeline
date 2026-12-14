@@ -98,7 +98,7 @@ def generate_grounded(prompt: str) -> tuple[str, list[dict], str]:
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0.2}}
     errors = []
-    for model in candidate_models()[:4]:
+    for model in candidate_models()[:2]:
         try:
             r = requests.post(f"{API}/models/{model}:generateContent", headers=_headers(), json=body, timeout=180)
         except requests.RequestException as e:
