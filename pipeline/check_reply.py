@@ -205,6 +205,14 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                             "text": "ok" if parts[0] == "ok" else "__edit__"})
             continue
         txt = u["text"].strip()
+        if os.environ.get("YOUTUBE_CLIENT_JSON"):
+            from . import youtube
+            if youtube.is_redirect(txt):
+                try:
+                    telegram.send(youtube.handle_redirect(txt))
+                except Exception as e:  # noqa: BLE001
+                    telegram.send(f"⚠️ YouTube-Verbindung fehlgeschlagen: {_esc(str(e)[:200])}")
+                continue
         if txt.startswith("/start"):
             telegram.send("👋 Hallo! Hier kommen ab jetzt deine Bitey-Videos zur Freigabe.")
             continue

@@ -35,6 +35,7 @@ jobs:
           GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           GH_TOKEN: ${{ github.token }}
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
           # Abschlussprüfung 12 Uhr: Commit-Nachricht enthält [final] -> Erinnerung, wenn noch etwas offen ist
           FINAL_CHECK: ${{ contains(github.event.head_commit.message, '[final]') && '1' || '0' }}
         run: python3 -m pipeline.check_reply
