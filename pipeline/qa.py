@@ -133,11 +133,12 @@ def vision_check(mp4: Path, meta: dict, script: dict, kind: str, lang: str) -> d
     for i, sc in enumerate(scenes[:9]):
         times.append(max(sc["start"] + 0.3, sc["end"] - 0.35))  # Ende der Szene: Panel/Tipp-Animation fertig
         exp = {"bild": len(times), "einblendung": sc.get("keyword"), "grafik": sc.get("visual")}
-        for k in ("steps", "items", "lines", "columns", "doors"):
-            if sc.get(k):
+        for k in ("steps", "items", "lines", "columns", "doors", "analogy"):
+            if sc.get(k) and (k != "doors" or sc.get("visual") == "doors"):
                 exp[k] = sc[k]
         expect.append(exp)
-    extra = {k: script.get(k) for k in ("cve", "cvss", "affected", "fixed", "mitigations") if script.get(k)}
+    extra = ({k: script.get(k) for k in ("cve", "cvss", "affected", "fixed", "mitigations") if script.get(k)}
+             if kind == "threat" else {})  # Erklärvideos haben kein Maßnahmen-Panel
     imgs = _frames(mp4, times)
     if not imgs:
         return {"ok": False, "issues": [{"severity": "critical", "frame": 0, "issue": "Keine Standbilder lesbar"}]}

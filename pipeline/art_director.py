@@ -40,7 +40,7 @@ def direct(script: dict, topic: dict, day: str, log=print) -> list[str]:
     listing = [{"i": i, "visual": sc.get("visual"), "text": sc.get("text")} for i, sc in enumerate(scenes)]
     prompt = f"""Du bist der Szenenbild-Agent (Art Director) des Erklärvideo-Kanals "Bitey erklärt" (Roboter-Käfer, dunkles
 Tech-Design). Thema heute: {topic.get('title_de')} – {topic.get('angle', '')}
-Wähle für 1–2 Szenen eine animierte BILDLICHE ANALOGIE, die genau dieses Thema für Laien sichtbar macht, und ein dezentes
+Wähle für 1–2 Szenen je eine VERSCHIEDENE eine animierte BILDLICHE ANALOGIE, die genau dieses Thema für Laien sichtbar macht, und ein dezentes
 Hintergrund-Motiv. Verfügbare Analogien: {json.dumps(CATALOG, ensure_ascii=False)}
 Hintergrund-Motive: {list(MOTIFS)}
 In den letzten Tagen schon benutzt (NICHT wiederholen, außer es gibt wirklich keine passende Alternative): {used}
@@ -64,6 +64,8 @@ Antworte als JSON: {{"bg_motif": "...", "picks": [{{"i": 2, "analogy": {{"type":
             continue
         if scenes[i].get("visual") == "flow" and flows <= 1:
             continue
+        if a["type"] in {(sc.get("analogy") or {}).get("type") for sc in scenes if sc.get("visual") == "analogy"}:
+            continue  # pro Video jede Analogie höchstens einmal
         spec = CATALOG[a["type"]]
         clean = {"type": a["type"], "mode": a.get("mode") if a.get("mode") in spec["modes"] else spec["modes"][0]}
         for k in spec["felder"]:
@@ -73,11 +75,13 @@ Antworte als JSON: {{"bg_motif": "...", "picks": [{{"i": 2, "analogy": {{"type":
             flows -= 1
         scenes[i]["visual"] = "analogy"
         scenes[i]["analogy"] = clean
+        scenes[i].pop("doors", None)  # alte Tür-Beschriftungen nicht mitschleppen
         notes.append(f"Szene {i + 1}: {a['type']} ({clean['mode']}) – {pk.get('warum', '')}")
     if "doors" in used:  # Tür-Grafik lief kürzlich: übrig gebliebene Tür-Szenen bekommen eine Liste/Maskottchen
         for j, sc in enumerate(scenes):
             if sc.get("visual") == "doors":
                 sc["visual"] = "mascot"
+                sc.pop("doors", None)
                 notes.append(f"Szene {j + 1}: Tür-Grafik entfernt (lief kürzlich)")
     if data.get("bg_motif") in MOTIFS:
         script["bg_motif"] = data["bg_motif"]
