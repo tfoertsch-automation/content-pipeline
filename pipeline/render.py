@@ -18,8 +18,8 @@ from . import scenes as anal
 W, H, FPS = 1080, 1920, 30
 FONT = "Inter, DejaVu Sans, sans-serif"
 G, R, A = mascot.G, mascot.R, mascot.A
-LABELS = {"de": ("BUG DES TAGES", "Folge KEV für tägliche Security-News", "Quellen"),
-          "en": ("BUG OF THE DAY", "Follow KEV for daily security news", "Sources")}
+LABELS = {"de": ("BUG DES TAGES", "Folge Bitey für tägliche Security-News", "Quellen"),
+          "en": ("BUG OF THE DAY", "Follow Bitey for daily security news", "Sources")}
 FIX_LABEL = {"de": "UPDATE AUF", "en": "UPDATE TO"}
 PANEL_TITLES = {"de": {"terminal": "kev@sandbox:~ (symbolisch)", "versions": "BETROFFEN",
                        "mitigations": "GEGENMASSNAHMEN"},
@@ -28,8 +28,8 @@ PANEL_TITLES = {"de": {"terminal": "kev@sandbox:~ (symbolisch)", "versions": "BE
 MONO = "DejaVu Sans Mono, monospace"
 AMPEL_COL = {"rot": R, "gelb": A, "gruen": G}
 CY = "#4fc3f7"  # Akzentfarbe "KEV erklärt"
-EXPLAIN_LABELS = {"de": ("ERKLÄRT", "Folge KEV – jeden Tag ein Security-Thema", "Quellen", "Wieder was gelernt."),
-                  "en": ("EXPLAINS", "Follow KEV – one security topic a day", "Sources", "Now you know.")}
+EXPLAIN_LABELS = {"de": ("ERKLÄRT", "Folge Bitey – jeden Tag ein Security-Thema", "Quellen", "Wieder was gelernt."),
+                  "en": ("EXPLAINS", "Follow Bitey – one security topic a day", "Sources", "Now you know.")}
 
 
 def _rms_track(wav_path: str, n_frames: int) -> np.ndarray:
@@ -100,8 +100,8 @@ def _topbar(label: str, date: str, ampel: str, accent: str | None = None) -> str
     col = accent or AMPEL_COL.get(ampel, A)
     lab_col = accent or "#9fb3c8"
     return f'''<g font-family="{FONT}">
-<text x="70" y="150" font-size="40" font-weight="800" fill="{G}" letter-spacing="3">KEV</text>
-<text x="170" y="150" font-size="34" font-weight="700" fill="{lab_col}" letter-spacing="2">· {escape(label)}</text>
+<text x="70" y="150" font-size="40" font-weight="800" fill="{G}" letter-spacing="3">BITEY</text>
+<text x="{70 + _text_w("BITEY", 40) + 30:.0f}" y="150" font-size="34" font-weight="700" fill="{lab_col}" letter-spacing="2">· {escape(label)}</text>
 <circle cx="{W-70-_text_w(date, 34)-34:.0f}" cy="138" r="13" fill="{col}"/>
 <text x="{W-70}" y="150" text-anchor="end" font-size="34" font-weight="700" fill="#9fb3c8">{escape(date)}</text>
 </g>'''

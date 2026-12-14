@@ -39,8 +39,8 @@ def _learnings() -> str:
 
 
 def evaluate(script: dict, explain: bool) -> dict:
-    fmt = "Erklärvideo 'KEV erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
-    prompt = f"""Du bist der Viralitäts-Experte des Kanals KEV ({fmt}). Deine einzige Aufgabe: die Chance erhöhen, dass
+    fmt = "Erklärvideo 'Bitey erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
+    prompt = f"""Du bist der Viralitäts-Experte des Kanals Bitey ({fmt}). Deine einzige Aufgabe: die Chance erhöhen, dass
 das Video weitergeschaut und geteilt wird. Fakten, Zahlen, CVE-Nummern und Versionen darfst du NICHT ändern oder
 bezweifeln (sie sind geprüft und dein Wissen kann veraltet sein).
 {PLAYBOOK}
@@ -103,9 +103,9 @@ def negotiate(script: dict, explain: bool, style: str, schema: str, clean, log=p
 def review(script: dict, explain: bool, style: str, rules: str) -> dict:
     """Redakteur + Viralitäts-Experte in EINEM Aufruf (spart Kontingent): bewertet und liefert bei Bedarf
     direkt die überarbeitete Fassung."""
-    fmt = "Erklärvideo 'KEV erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
+    fmt = "Erklärvideo 'Bitey erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
     prompt = f"""Ihr seid zu zweit: ein strenger Short-Form-REDAKTEUR (Klarheit, Aufbau, Pflicht-Szenen, Länge: {rules}) und der
-VIRALITÄTS-EXPERTE des Kanals KEV ({fmt}), der die Chance erhöht, dass weitergeschaut und geteilt wird.
+VIRALITÄTS-EXPERTE des Kanals Bitey ({fmt}), der die Chance erhöht, dass weitergeschaut und geteilt wird.
 Fakten, Zahlen, CVE-Nummern, Versionen und Jahreszahlen sind gegen aktuelle Quellen geprüft – NIE ändern oder bezweifeln
 (euer Wissen kann veraltet sein), keine neuen Fakten erfinden.
 {PLAYBOOK}

@@ -22,7 +22,7 @@ STATE = ROOT / "state"
 AMPEL = {"rot": ("#e53935", "ROT – sofort handeln"), "gelb": ("#f5a623", "GELB – diese Woche"),
          "gruen": ("#2e9e5b", "GRÜN – Entwarnung / Wissen")}
 
-PROMPT = """Du bist die Redaktion des Security-News-Kanals "KEV" (ein Roboter-Käfer als Maskottchen).
+PROMPT = """Du bist die Redaktion des Security-News-Kanals "Bitey" (ein Roboter-Käfer als Maskottchen).
 Jeden Morgen erscheint ein 45–60-Sekunden-Short auf Deutsch und Englisch für IT- und Security-Leute.
 
 Aufgabe: Wähle aus den KANDIDATEN die {n} besten Themen für das heutige Video aus und ordne sie nach Eignung.
@@ -51,7 +51,7 @@ Zusätzlich erstellst du ein kurzes SECURITY-BRIEFING für den Morgen (für den 
 - "headlines": 4–6 WEITERE relevante Meldungen, die NICHT in topics oder incidents stehen
   (je "title_de" max. 10 Wörter, "note_de" max. 15 Wörter, "url" aus den KANDIDATEN, "ampel").
 
-Zusätzlich: "explainer_of_day" – ein Erklärvideo-Thema (75–95 s, Format "KEV erklärt"), das das KONZEPT hinter
+Zusätzlich: "explainer_of_day" – ein Erklärvideo-Thema (75–95 s, Format "Bitey erklärt"), das das KONZEPT hinter
 dem stärksten heutigen Thema erklärt (z. B. "Was ist eine Deserialisierungs-Lücke?"), zeitlos verständlich.
 Je "title_de" (max. 9 Wörter), "title_en", "angle" (2 Sätze: was genau erklärt wird), "cves" (Bezug, optional),
 "sources" (URLs aus den KANDIDATEN, die das Konzept belegen).
@@ -116,7 +116,7 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
     briefing, kev = briefing or {}, kev or []
     lage = briefing.get("lage", "gelb")
     lage_txt = {"rot": "ROT", "gelb": "GELB", "gruen": "GRÜN"}.get(lage, "GELB")
-    text = [f"KEV Security Briefing {day}", f"Lage: {lage_txt}", briefing.get("summary_de", ""), ""]
+    text = [f"Bitey Security Briefing {day}", f"Lage: {lage_txt}", briefing.get("summary_de", ""), ""]
 
     # --- Lage auf einen Blick
     parts = [_h2("LAGE AUF EINEN BLICK"),
@@ -238,7 +238,7 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
     body = f"""<div style="font-family:Arial,Helvetica,sans-serif;max-width:640px;color:#1b2a3a">
 <div style="background:#0d1b2a;color:#e8eef4;padding:14px 16px;border-radius:8px">
   <table style="width:100%"><tr><td>
-    <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">KEV · SECURITY BRIEFING</div>
+    <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">BITEY · SECURITY BRIEFING</div>
     <div style="font-size:20px;font-weight:bold;color:#e8eef4">{day}</div></td>
   <td style="text-align:right;vertical-align:middle">{_badge(lage, "LAGE: " + lage_txt)}</td></tr></table>
 </div>
@@ -266,7 +266,7 @@ def main() -> int:
         return 0
     preview = os.environ.get("PREVIEW") == "1"
     day = local.strftime("%Y-%m-%d") if not preview else "preview"
-    token = f"[KEV-{local:%Y-%m-%d}]" if not preview else f"[KEV-PREVIEW-{local:%H%M}]"
+    token = f"[BITEY-{local:%Y-%m-%d}]" if not preview else f"[KEV-PREVIEW-{local:%H%M}]"
     status = {"stage": "research", "day": day, "started": now.isoformat(), "ok": False}
     try:
         since = now - timedelta(hours=30)

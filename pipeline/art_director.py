@@ -38,7 +38,7 @@ def direct(script: dict, topic: dict, day: str, log=print) -> list[str]:
     used = recent(today=day)
     scenes = script.get("scenes", [])
     listing = [{"i": i, "visual": sc.get("visual"), "text": sc.get("text")} for i, sc in enumerate(scenes)]
-    prompt = f"""Du bist der Szenenbild-Agent (Art Director) des Erklärvideo-Kanals "KEV erklärt" (Roboter-Käfer, dunkles
+    prompt = f"""Du bist der Szenenbild-Agent (Art Director) des Erklärvideo-Kanals "Bitey erklärt" (Roboter-Käfer, dunkles
 Tech-Design). Thema heute: {topic.get('title_de')} – {topic.get('angle', '')}
 Wähle für 1–2 Szenen eine animierte BILDLICHE ANALOGIE, die genau dieses Thema für Laien sichtbar macht, und ein dezentes
 Hintergrund-Motiv. Verfügbare Analogien: {json.dumps(CATALOG, ensure_ascii=False)}

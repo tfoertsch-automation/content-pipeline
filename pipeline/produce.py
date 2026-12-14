@@ -154,7 +154,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
     agents_html = _agents_html(res, rev, fc_ok)
     body = f"""<div style="font-family:Arial,Helvetica,sans-serif;max-width:640px;color:#1b2a3a">
 <div style="background:#0d1b2a;color:#e8eef4;padding:14px 16px;border-radius:8px">
-  <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">KEV · {"ERKLÄRVIDEO" if explain else "VIDEO"} ZUR FREIGABE · VERSION {version}</div>
+  <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">BITEY · {"ERKLÄRVIDEO" if explain else "VIDEO"} ZUR FREIGABE · VERSION {version}</div>
   <div style="font-size:19px;font-weight:bold;color:#e8eef4;margin-top:4px">{html.escape(de.get('title', ''))}</div>
   <div style="font-size:13px;color:#9fb3c8">{day_h} · DE {words} Wörter · EN: {html.escape(en.get('title', ''))}</div>
 </div>
@@ -179,7 +179,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
 <div style="font-size:13px;margin-top:14px">Volle Auflösung (1080×1920): {f'<a href="{rel_url}" style="color:#1565c0">GitHub-Release</a>' if rel_url else "im Ordner out/ des Laufs"}</div>
 <div style="font-size:11px;color:#99a;margin-top:16px">{token} · Stimme: {html.escape(' | '.join(res.get('voices', {}).values()) or 'KI-Sprachausgabe')} · Video KI-generiert (bei Upload kennzeichnen)</div>
 </div>"""
-    text = "\n".join([f"KEV Video v{version}: {de.get('title','')}", "Antworte mit ok oder Änderungswunsch.", ""]
+    text = "\n".join([f"Bitey Video v{version}: {de.get('title','')}", "Antworte mit ok oder Änderungswunsch.", ""]
                      + [f"{i}. [{sc['keyword']}] {sc['text']}" for i, sc in enumerate(de["scenes"], 1)])
     return body, text
 
@@ -287,7 +287,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         metas[lang] = meta
     # beide Sprachen parallel rendern (spart Laufzeit = GitHub-Minuten)
     from concurrent.futures import ProcessPoolExecutor
-    stem = f"KEV{'_erklaert' if explain else ''}_{day}_v{version}"
+    stem = f"Bitey{'_erklaert' if explain else ''}_{day}_v{version}"
     with ProcessPoolExecutor(max_workers=2) as ex:
         futs = {lang: ex.submit(render.render, metas[lang], res[lang], lang, date_h, src_line,
                                 work / f"{stem}_{lang}.mp4") for lang in ("de", "en")}
@@ -317,7 +317,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         if os.environ.get("NO_RELEASE") == "1":
             raise RuntimeError("Testlauf ohne Release")
         rel_url = release(f"{tag_base}-v{version}",
-                          f"KEV {'erklärt ' if explain else ''}{date_h} v{version}: {res['de'].get('title','')}",
+                          f"Bitey {'erklärt ' if explain else ''}{date_h} v{version}: {res['de'].get('title','')}",
                           files + [work / "script.json"] + audio_files, res["de"].get("description", ""))
     except Exception as e:  # noqa: BLE001
         log("Release fehlgeschlagen:", e)

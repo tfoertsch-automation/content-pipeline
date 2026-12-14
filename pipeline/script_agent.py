@@ -122,11 +122,11 @@ def _src_block(sources: list[dict]) -> str:
 
 
 # ---------------------------------------------------------------- Prompts
-STYLE = """KANAL: "KEV" – ein Roboter-Käfer erklärt jeden Morgen den wichtigsten Security-Bug des Tages.
+STYLE = """KANAL: "Bitey" – ein Roboter-Käfer erklärt jeden Morgen den wichtigsten Security-Bug des Tages.
 ZIELGRUPPE: IT-Admins, Security-Leute, technisch interessierte Entscheider.
 TON: knapp, präzise, sachlich mit trockenem Unterton (max. 1 kleiner Gag), nie reißerisch, keine Panikmache,
 keine Umgangssprache wie "brennt die Hütte".
-FORMAT: Hochkant-Short, 40–55 Sekunden. Gesprochen von KEV in der Ich-Form ("Ich hab da was gefunden …").
+FORMAT: Hochkant-Short, 40–55 Sekunden. Gesprochen von Bitey in der Ich-Form ("Ich hab da was gefunden …").
 AUFBAU: 1) Hook 2) Was ist passiert 3) So läuft der Angriff (Terminal-Szene) 4) Betroffene Versionen
 5) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 6) Gegenmaßnahmen 7) Abschluss: der feste Slogan "Know the bite. Sleep tight." (auch im deutschen Kanal englisch; der Satz davor ist die konkrete Handlungsaufforderung).
 HOOK: max. 10 Wörter, nennt Produkt UND konkrete Folge, beginnt NICHT mit Begrüßung oder Floskel
@@ -170,10 +170,10 @@ SCHEMA = """{
 }"""
 
 
-STYLE_EXPLAIN = """FORMAT: "KEV erklärt" – KEV, ein Roboter-Käfer, erklärt ein Security-Thema so, dass es JEDER versteht.
+STYLE_EXPLAIN = """FORMAT: "Bitey erklärt" – Bitey, ein Roboter-Käfer, erklärt ein Security-Thema so, dass es JEDER versteht.
 VORBILD: klassische Kinder-Sachgeschichten im Fernsehen, die komplizierte Technik für alle verständlich machen –
 ruhig, neugierig, Schritt für Schritt, mit Bildern aus dem Alltag. (Keine Sprüche oder Markenzeichen solcher Sendungen
-verwenden – eigener KEV-Stil.)
+verwenden – eigener Bitey-Stil.)
 ZIELGRUPPE: alle – von der Oma bis zum Admin. Kein Vorwissen nötig, Profis lernen trotzdem etwas.
 REGELN FÜR VERSTÄNDLICHKEIT:
 - Ein durchgehender ALLTAGSVERGLEICH (z. B. Haustür, Türsteher, Hotel-Schlüsselkarte, Post), der fachlich STIMMT;
@@ -544,7 +544,7 @@ Antworte als JSON: {{"claims": [{{"claim": "...", "status": "belegt|teilweise|un
 
 def translate(script: dict, explain: bool = False) -> dict:
     ending = '"Now you know."' if explain else '"Know the bite. Sleep tight." (bleibt englisch)'
-    prompt = f"""Übertrage dieses Skript für den englischsprachigen KEV-Kanal. Nicht wörtlich, sondern natürlich und knackig
+    prompt = f"""Übertrage dieses Skript für den englischsprachigen Bitey-Kanal. Nicht wörtlich, sondern natürlich und knackig
 für ein internationales IT-Publikum, gleiche Szenenanzahl, gleiche Fakten, gleiche display/expression/src/visual-Werte.
 Versionsnummern und Zahlen als Ziffern ("7.6.8", "CVSS 9.6"), nie als Wörter.
 ALLE Textfelder auf Englisch: keyword, affected, fixed, mitigations, steps, columns (title/subtitle/points), list_title,

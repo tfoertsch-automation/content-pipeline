@@ -34,7 +34,7 @@ def send_html(subject: str, html: str, text: str, to: str | None = None,
         return "dry-run"
     user, pw = _creds()
     msg = EmailMessage()
-    msg["From"] = f"KEV Pipeline <{user}>"
+    msg["From"] = f"Bitey Pipeline <{user}>"
     msg["To"] = to or os.environ.get("MAIL_TO", user)
     msg["Subject"] = subject
     msg["Date"] = formatdate(localtime=False)

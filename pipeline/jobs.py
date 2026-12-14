@@ -25,7 +25,8 @@ def files(d: Path, kind: str) -> dict:
 
 
 def token(kind: str, day: str) -> str:
-    return f"[KEV-VIDEO-{day}]" if kind == "threat" else f"[KEV-ERKL-{day}]"
+    p = "KEV" if day < "2026-12-15" else "BITEY"  # Kanalname seit 15.12.2026: Bitey
+    return f"[{p}-VIDEO-{day}]" if kind == "threat" else f"[{p}-ERKL-{day}]"
 
 
 def pending_jobs(day: str) -> list[dict]:

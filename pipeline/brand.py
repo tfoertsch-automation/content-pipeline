@@ -1,4 +1,4 @@
-"""Marken-Wächter: sorgt dafür, dass jedes Video sofort als KEV erkennbar ist.
+"""Marken-Wächter: sorgt dafür, dass jedes Video sofort als Bitey erkennbar ist.
 
 Regelbasiert (keine KI nötig, damit es zuverlässig ist): fester Abschluss, Titel-Signatur, Pflicht-Hashtags,
 Länge der Einblendungen, verbotene Floskeln, Maskottchen am Anfang und Ende. Korrigiert automatisch und
@@ -10,11 +10,11 @@ import re
 SLOGAN = "Know the bite. Sleep tight."  # ein Slogan für beide Kanäle (gewählt 14.12.2026)
 SIGNOFF = {("threat", "de"): SLOGAN, ("threat", "en"): SLOGAN,
            ("explain", "de"): "Wieder was gelernt.", ("explain", "en"): "Now you know."}
-TITLE_TAG = {("threat", "de"): "KEV", ("threat", "en"): "KEV",
-             ("explain", "de"): "KEV erklärt", ("explain", "en"): "KEV explains"}
-HASHTAGS = {("threat", "de"): ["#KEV", "#cybersecurity", "#itsicherheit"], ("threat", "en"): ["#KEV", "#cybersecurity", "#infosec"],
-            ("explain", "de"): ["#KEVerklärt", "#cybersecurity", "#itsicherheit"],
-            ("explain", "en"): ["#KEVexplains", "#cybersecurity", "#infosec"]}
+TITLE_TAG = {("threat", "de"): "Bitey", ("threat", "en"): "Bitey",
+             ("explain", "de"): "Bitey erklärt", ("explain", "en"): "Bitey explains"}
+HASHTAGS = {("threat", "de"): ["#Bitey", "#cybersecurity", "#itsicherheit"], ("threat", "en"): ["#Bitey", "#cybersecurity", "#infosec"],
+            ("explain", "de"): ["#BiteyErklärt", "#cybersecurity", "#itsicherheit"],
+            ("explain", "en"): ["#BiteyExplains", "#cybersecurity", "#infosec"]}
 FLOSKELN = {"de": [r"\bin der heutigen zeit\b", r"\bheute geht es um\b", r"\bhallo (und )?willkommen\b",
                    r"\bliebe zuschauer\b", r"\bvergiss nicht zu abonnieren\b", r"\bin diesem video\b"],
             "en": [r"\bin today'?s video\b", r"\bhey guys\b", r"\bwelcome back\b", r"\bdon'?t forget to subscribe\b",
@@ -64,12 +64,12 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
     # 4) erste Szene: Maskottchen groß (Wiedererkennung in der ersten Sekunde)
     if scenes[0].get("visual", "mascot") != "mascot":
         scenes[0]["visual"] = "mascot"
-        fixes.append("Szene 1 zeigt jetzt KEV groß (Wiedererkennung)")
+        fixes.append("Szene 1 zeigt jetzt Bitey groß (Wiedererkennung)")
     # 5) Titel-Signatur
     tag = TITLE_TAG[key]
     title = (script.get("title") or "").strip()
     while True:  # vorhandene Signaturen (auch doppelte) entfernen
-        t2 = re.sub(r"\s*[|–-]\s*KEV( erklärt| explains)?\s*$", "", title, flags=re.I)
+        t2 = re.sub(r"\s*[|–-]\s*(KEV|Bitey)( erklärt| explains)?\s*$", "", title, flags=re.I)
         if t2 == title:
             break
         title = t2

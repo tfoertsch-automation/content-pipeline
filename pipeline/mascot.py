@@ -90,7 +90,7 @@ def bug(x: float, y: float, s: float = 1.0, *, expression="neutral", display="sh
 {disp_svg}
 <path d="M128 250 Q128 168 200 168 Q272 168 272 250 Z" fill="url(#metal)"/>
 <rect x="124" y="244" width="152" height="30" rx="10" fill="#7f8d9b"/>
-<text x="200" y="265" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="bold" fill="#2b3642">KEV</text>
+<text x="200" y="265" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="bold" fill="#2b3642">BITEY</text>
 <rect x="142" y="200" width="116" height="40" rx="20" fill="{visor}"/>
 {glow}
 {_eyes(expression, blink)}

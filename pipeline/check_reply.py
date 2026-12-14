@@ -201,7 +201,7 @@ def telegram_events(day: str, d: Path) -> list[dict]:
             continue
         txt = u["text"].strip()
         if txt.startswith("/start"):
-            telegram.send("👋 Hallo! Hier kommen ab jetzt deine KEV-Videos zur Freigabe.")
+            telegram.send("👋 Hallo! Hier kommen ab jetzt deine Bitey-Videos zur Freigabe.")
             continue
         ref = telegram.ref_of(u.get("reply_to"))
         if ref:

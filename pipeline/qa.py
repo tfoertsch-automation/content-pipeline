@@ -141,8 +141,8 @@ def vision_check(mp4: Path, meta: dict, script: dict, kind: str, lang: str) -> d
     imgs = _frames(mp4, times)
     if not imgs:
         return {"ok": False, "issues": [{"severity": "critical", "frame": 0, "issue": "Keine Standbilder lesbar"}]}
-    prompt = f"""Du bist der unabhängige Endprüfer eines Hochkant-Erklärvideos (Kanal "KEV", Maskottchen: grauer
-Roboter-Käfer mit Display auf der Brust, Kopfzeile "KEV", Sprache {lang.upper()}). Du siehst {len(imgs)} Standbilder in
+    prompt = f"""Du bist der unabhängige Endprüfer eines Hochkant-Erklärvideos (Kanal "Bitey", Maskottchen: grauer
+Roboter-Käfer mit Display auf der Brust, Kopfzeile "BITEY", Sprache {lang.upper()}). Du siehst {len(imgs)} Standbilder in
 Reihenfolge. Erwarteter Inhalt je Bild: {json.dumps(expect, ensure_ascii=False)}
 Fakten laut Skript: {json.dumps(extra, ensure_ascii=False)}
 Prüfe NUR, was du siehst:
@@ -150,7 +150,7 @@ Prüfe NUR, was du siehst:
 - Elemente verdecken sich (Maskottchen über Text, Untertitel über Grafik)?
 - Zahlen/Versionen/CVE im Bild weichen vom Skript ab? Versionen als Ziffern?
 - Tippfehler, falsche Sprache, leere Kästen?
-- Maskottchen und Kopfzeile "KEV" erkennbar?
+- Maskottchen und Kopfzeile "BITEY" erkennbar?
 Kleinigkeiten (Geschmack) sind KEIN Fehler. Antworte als JSON:
 {{"issues": [{{"frame": 1, "severity": "critical|minor", "issue": "konkret was falsch ist"}}], "brand_visible": true|false,
 "overall": "ok|problems"}}"""
