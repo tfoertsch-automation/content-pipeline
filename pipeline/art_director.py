@@ -46,7 +46,8 @@ Hintergrund-Motive: {list(MOTIFS)}
 In den letzten Tagen schon benutzt (NICHT wiederholen, außer es gibt wirklich keine passende Alternative): {used}
 Regeln: Die Analogie muss zur gesprochenen Szene passen (die Beschriftungen sollen Wörter aus dem Szenentext aufgreifen,
 max. 24 Zeichen). Nicht Szene 0 (Hook) und nicht die letzte Szene. Mindestens eine "flow"-Szene muss bleiben.
-Ersetze bevorzugt Szenen mit visual "mascot", "doors" oder "list". Text NICHT ändern.
+Ersetze bevorzugt Szenen mit visual "mascot", "doors" oder "list". Steht "doors" in der Liste der letzten Tage,
+MUSS jede Szene mit visual "doors" ersetzt werden. Text NICHT ändern.
 SZENEN: {json.dumps(listing, ensure_ascii=False)}
 Antworte als JSON: {{"bg_motif": "...", "picks": [{{"i": 2, "analogy": {{"type": "...", "mode": "...", "<feld>": "..."}},
 "warum": "1 Satz"}}]}}"""
@@ -57,7 +58,7 @@ Antworte als JSON: {{"bg_motif": "...", "picks": [{{"i": 2, "analogy": {{"type":
         return []
     notes = []
     flows = sum(1 for sc in scenes if sc.get("visual") == "flow")
-    for pk in (data.get("picks") or [])[:2]:
+    for pk in (data.get("picks") or [])[:3]:
         i, a = pk.get("i"), pk.get("analogy") or {}
         if not isinstance(i, int) or not 0 < i < len(scenes) - 1 or a.get("type") not in CATALOG:
             continue
@@ -73,6 +74,11 @@ Antworte als JSON: {{"bg_motif": "...", "picks": [{{"i": 2, "analogy": {{"type":
         scenes[i]["visual"] = "analogy"
         scenes[i]["analogy"] = clean
         notes.append(f"Szene {i + 1}: {a['type']} ({clean['mode']}) – {pk.get('warum', '')}")
+    if "doors" in used:  # Tür-Grafik lief kürzlich: übrig gebliebene Tür-Szenen bekommen eine Liste/Maskottchen
+        for j, sc in enumerate(scenes):
+            if sc.get("visual") == "doors":
+                sc["visual"] = "mascot"
+                notes.append(f"Szene {j + 1}: Tür-Grafik entfernt (lief kürzlich)")
     if data.get("bg_motif") in MOTIFS:
         script["bg_motif"] = data["bg_motif"]
         notes.append(f"Hintergrund-Motiv: {data['bg_motif']}")
