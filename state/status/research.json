@@ -1,22 +1,22 @@
 {
   "stage": "research",
-  "day": "2026-12-14",
-  "started": "2026-12-14T05:01:18.299854+00:00",
+  "day": "2026-12-17",
+  "started": "2026-12-17T09:52:37.614572+00:00",
   "ok": true,
-  "kev": 0,
-  "items": 21,
-  "candidates": 20,
+  "kev": 22,
+  "items": 347,
+  "candidates": 316,
   "topics": [
-    "ShadowWraith: Windows-Backdoor führt C#-Code im Speicher aus",
-    "NemesIIS: Angreifer nutzen KI zur Suche nach ASP.NET-Schlüsseln",
-    "Ledger warnt vor Signierungsfehler in Krypto-Apps",
-    "Cyberangriff auf britische Atomenergiebehörde UKAEA"
+    "Fortinet-Hack: Backdoors überleben Patches",
+    "SAP NetWeaver: CVSS 10.0 unter Beschuss",
+    "Cisco VPN: RCE-Lücke ohne Login",
+    "BSI nutzt Malware-Backdoor für Warnung"
   ],
-  "model": "gemini-flash-lite-latest",
+  "model": "gemini-3-flash-preview",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-14T05:11:38.603652+00:00"
+  "finished": "2026-12-17T09:55:53.231354+00:00"
 }
