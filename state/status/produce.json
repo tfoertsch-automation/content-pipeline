@@ -1,31 +1,25 @@
 {
   "stage": "produce",
   "day": "2026-12-13",
-  "started": "2026-12-18T13:04:51.198276+00:00",
-  "ok": true,
+  "started": "2026-12-18T15:23:17.072705+00:00",
+  "ok": false,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 1,
+      "version": 2,
       "storyboard": true,
       "title": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
       "factcheck_ok": true,
-      "viral": 65
+      "viral": 88
     },
     {
       "kind": "explain",
-      "ok": true,
-      "version": 1,
-      "storyboard": true,
-      "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
-      "factcheck_ok": true,
-      "viral": 72
+      "ok": false,
+      "error": "RuntimeError: Gemini fehlgeschlagen: gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-3.8-flash: HTTP 429 | gemini-3.8-flash: HTTP 429 | gemini-3.8-flash: HTTP 429",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 455, in main\n    status[\"jobs\"].append(run_job(job, day, local))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 253, in run_job\n    res = script_agent.produce_explainer(topic, cands, feedback=job[\"feedback\"], previous=previous, log=log)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/script_agent.py\", line 442, in produce_explainer\n    script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources, brief)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/script_agent.py\", line 429, in revise_explainer\n    data, _ = llm.generate_json(prompt)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/llm.py\", line 93, in generate_json\n    raise RuntimeError(\"Gemini fehlgeschlagen: \" + \" | \".join(errors[-6:]))\nRuntimeError: Gemini fehlgeschlagen: gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-3.8-flash: HTTP 429 | gemini-3.8-flash: HTTP 429 | gemini-3.8-flash: HTTP 429\n"
     }
   ],
-  "finished": "2026-12-18T13:38:04.812046+00:00",
-  "version": 1,
-  "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
-  "factcheck_ok": true,
-  "viral": 72
+  "finished": "2026-12-18T16:22:06.263496+00:00",
+  "error": "RuntimeError: Gemini fehlgeschlagen: gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-3.8-flash: HTTP 429 | gemini-3.8-flash: HTTP 429 | gemini-3.8-flash: HTTP 429"
 }

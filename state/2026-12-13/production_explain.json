@@ -9,6 +9,16 @@
       "topic_id": "auth-bypass",
       "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
       "title_en": "Authentication Bypass: Breaking In Without a Password | Bitey explains"
+    },
+    {
+      "version": 2,
+      "storyboard": true,
+      "created": "2026-12-18T16:07:45.521873+00:00",
+      "feedback": "Leichter erklären. Hook schärfen",
+      "release": "",
+      "topic_id": "auth-bypass",
+      "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
     }
   ],
   "status": "awaiting_approval",
