@@ -26,7 +26,14 @@ def _client() -> dict:
     raw = os.environ.get("YOUTUBE_CLIENT_JSON", "")
     if not raw:
         raise RuntimeError("Secret YOUTUBE_CLIENT_JSON fehlt")
-    d = json.loads(raw)
+    raw = raw.strip().lstrip("\ufeff")
+    if "{" in raw and "}" in raw:  # z. B. mit Dateiname, Anführungszeichen oder Text drumherum eingefügt
+        raw = raw[raw.index("{"):raw.rindex("}") + 1]
+    try:
+        d = json.loads(raw)
+    except json.JSONDecodeError:
+        kind = "leer" if not raw else ("kein JSON – beginnt nicht mit {" if "{" not in raw else "unvollständiges JSON")
+        raise RuntimeError(f"Secret YOUTUBE_CLIENT_JSON ist {kind} (Länge {len(raw)})") from None
     return d.get("installed") or d.get("web") or d
 
 

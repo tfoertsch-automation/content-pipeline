@@ -32,4 +32,8 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except RuntimeError as e:
+        telegram.send(f"⚠️ YouTube verbinden geht gerade nicht: {str(e)[:200]}")
+        raise
