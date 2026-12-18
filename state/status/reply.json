@@ -1,9 +1,13 @@
 {
-  "time": "2026-12-18T09:16:38.758782+00:00",
+  "time": "2026-12-18T15:21:17.590109+00:00",
   "replies": [
     {
-      "kind": "threat",
-      "first_line": "ok"
+      "kind": "explain",
+      "first_line": "Leichter erklären. Hook schärfen"
+    },
+    {
+      "kind": "explain",
+      "first_line": "Besseres Beispiele   Hook schärfen"
     }
   ],
   "token": "[BITEY-2026-12-18]"
