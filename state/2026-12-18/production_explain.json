@@ -19,6 +19,15 @@
       "topic_id": "cvss-epss-kev",
       "title_de": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
       "title_en": "CVSS, EPSS & KEV: Which Vulnerability Really Matters? | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-18T07:20:14.754024+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v3",
+      "topic_id": "cvss-epss-kev",
+      "title_de": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+      "title_en": "CVSS, EPSS & KEV: Which Vulnerability Really Matters? | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

@@ -1,31 +1,59 @@
 {
   "stage": "produce",
   "day": "2026-12-18",
-  "started": "2026-12-18T06:41:33.309391+00:00",
+  "started": "2026-12-18T07:08:19.552768+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 2,
-      "storyboard": true,
+      "version": 3,
       "title": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-18-v3",
       "factcheck_ok": true,
-      "viral": 88
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
+      },
+      "score": 9,
+      "viral": 88,
+      "qa": {
+        "de": true,
+        "en": true
+      }
     },
     {
       "kind": "explain",
       "ok": true,
-      "version": 2,
-      "storyboard": true,
+      "version": 3,
       "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v3",
       "factcheck_ok": true,
-      "viral": 88
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 81%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
+      },
+      "score": 9,
+      "viral": 88,
+      "qa": {
+        "de": false,
+        "en": true
+      }
     }
   ],
-  "finished": "2026-12-18T07:02:44.810714+00:00",
-  "version": 2,
+  "finished": "2026-12-18T07:20:14.755073+00:00",
+  "version": 3,
   "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v3",
   "factcheck_ok": true,
-  "viral": 88
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 81%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
+  },
+  "score": 9,
+  "viral": 88,
+  "qa": {
+    "de": false,
+    "en": true
+  }
 }
