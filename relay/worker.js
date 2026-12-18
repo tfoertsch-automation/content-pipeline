@@ -30,3 +30,4 @@ export default {
   async scheduled(event, env, ctx) { ctx.waitUntil(tick(env)); },
   async fetch(req, env) { return new Response("Bitey-Relay: " + (await tick(env, true))); },  // Aufruf im Browser = Test
 };
+
