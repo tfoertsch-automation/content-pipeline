@@ -68,14 +68,24 @@ def _text_w(text: str, size: float, bold: bool = True) -> float:
     return _MEASURE.text_extents(text)[4]
 
 
+_SUB_STOP = {"im", "in", "am", "an", "auf", "aus", "bei", "mit", "nach", "von", "vom", "zu", "zum", "zur", "für", "über",
+             "unter", "per", "durch", "gegen", "ohne", "um", "und", "oder", "aber", "der", "die", "das", "den", "dem",
+             "des", "ein", "eine", "einen", "einem", "einer", "kein", "keine", "dein", "deine", "the", "a", "an", "of",
+             "to", "for", "with", "from", "on", "at", "by", "and", "or", "your", "this", "that"}
+
+
 def _chunks(words: list[dict], max_words: int = 3, max_chars: int = 20) -> list[list[dict]]:
+    """Untertitel-Häppchen: an Satzzeichen trennen, nie auf Artikel/Präposition/Bindewort enden."""
     out, cur = [], []
     words = [w for w in words if any(c.isalnum() for c in w["text"])]  # "–" etc. nicht einblenden
     for w in words:
         if cur and (len(cur) >= max_words or sum(len(x["text"]) + 1 for x in cur) + len(w["text"]) > max_chars
                     or w["start"] - cur[-1]["end"] > 0.35):
+            carry = []
+            while len(cur) > 1 and cur[-1]["text"].lower().strip(".,:;!?") in _SUB_STOP:
+                carry.insert(0, cur.pop())  # "Cisco im" -> "Cisco" | "im Visier"
             out.append(cur)
-            cur = []
+            cur = carry
         cur.append(w)
         if w["text"].endswith((".", "!", "?", ":")):
             out.append(cur)

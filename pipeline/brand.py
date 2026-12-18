@@ -22,6 +22,22 @@ FLOSKELN = {"de": [r"\bin der heutigen zeit\b", r"\bheute geht es um\b", r"\bhal
 KEYWORD_MAX = 22
 
 
+STOP = {"de": {"im", "in", "am", "an", "auf", "aus", "bei", "mit", "nach", "von", "vom", "zu", "zum", "zur", "für", "über",
+               "unter", "per", "durch", "gegen", "ohne", "um", "und", "oder", "aber", "der", "die", "das", "den", "dem",
+               "des", "ein", "eine", "einen", "einem", "einer", "ist", "sind", "wird", "werden", "hat", "kann", "so", "wie",
+               "als", "wenn", "dass", "nicht", "noch", "sehr", "ganz", "mehr", "&"},
+        "en": {"in", "on", "at", "by", "of", "to", "for", "with", "from", "via", "and", "or", "but", "the", "a", "an",
+               "is", "are", "can", "will", "has", "as", "if", "that", "not", "more", "very", "&"}}
+
+
+def headline_safe(kw: str, lang: str) -> str:
+    """Letzte Sicherung, falls der Überschriften-Agent ausfällt: kein Halbsatz-Ende (z. B. 'Cisco-Firewalls im')."""
+    words = kw.strip().rstrip(" ,:–-").split()
+    while len(words) > 1 and words[-1].lower().strip(".,:;!?") in STOP[lang]:
+        words.pop()
+    return " ".join(words)
+
+
 def _strip_signoff(text: str) -> str:
     # vorhandene (auch abgewandelte) Abschlüsse entfernen, damit genau einer übrig bleibt
     prev = None
@@ -57,10 +73,10 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
     # 3) Einblendungen kurz halten
     for i, sc in enumerate(scenes, 1):
         kw = sc.get("keyword", "")
-        if len(kw) > KEYWORD_MAX:
-            cut = kw[:KEYWORD_MAX].rsplit(" ", 1)[0].rstrip(" ,:–-")
-            sc["keyword"] = cut
-            fixes.append(f"Einblendung Szene {i} gekürzt: „{cut}“")
+        fixed = headline_safe(kw, lang)
+        if fixed != kw:
+            sc["keyword"] = fixed
+            fixes.append(f"Überschrift Szene {i}: „{kw}“ → „{fixed}“")
     # 4) erste Szene: Maskottchen groß (Wiedererkennung in der ersten Sekunde)
     if scenes[0].get("visual", "mascot") != "mascot":
         scenes[0]["visual"] = "mascot"

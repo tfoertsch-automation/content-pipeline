@@ -160,7 +160,7 @@ SCHEMA = """{
  "title": "YouTube-Titel max. 70 Zeichen",
  "scenes": [
    {"text": "gesprochener Text dieser Szene (1–2 kurze Sätze)",
-    "keyword": "Einblendung oben, max. 22 Zeichen",
+    "keyword": "Überschrift oben: vollständige kurze Überschrift (1–4 Wörter, max. 24 Zeichen), nie ein Halbsatz",
     "visual": "mascot|terminal|versions|mitigations",
     "lines": ["nur bei terminal: 3–5 symbolische Konsolenzeilen"],
     "display": "kev|cve|alert|ampel|shield|question",
@@ -231,7 +231,7 @@ KEV-Katalogs (falls vorhanden) für eine aktuelle Zahl mit Jahr.
 SCHEMA_EXPLAIN = """{
  "title": "YouTube-Titel max. 70 Zeichen",
  "scenes": [
-   {"text": "gesprochener Text (1–2 kurze Sätze)", "keyword": "Einblendung oben, max. 22 Zeichen",
+   {"text": "gesprochener Text (1–2 kurze Sätze)", "keyword": "Überschrift oben: vollständige kurze Überschrift (1–4 Wörter, max. 24 Zeichen), nie ein Halbsatz",
     "visual": "mascot|flow|compare|list|terminal",
     "steps": ["nur bei flow"], "columns": [{"title": "", "subtitle": "", "points": [""]}],
     "list_title": "nur bei list", "items": ["nur bei list"], "lines": ["nur bei terminal"],
@@ -459,6 +459,8 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
         if sd.get("visual") == "analogy" and not (se.get("visual") == "analogy" and se.get("analogy")):
             se["visual"], se["analogy"] = "analogy", sd["analogy"]
     brand_fixes += ["EN: " + x for x in brand.enforce(en, "explain", "en")]
+    from . import headlines
+    brand_fixes += headlines.check(script, en, log=log)
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "research": brief,
             "viral": viral, "brand": brand_fixes, "art": art,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
@@ -593,7 +595,7 @@ def _clean(s: dict) -> dict:
             continue
         scenes.append({
             "text": t,
-            "keyword": (sc.get("keyword") or "").strip()[:26],
+            "keyword": (sc.get("keyword") or "").strip()[:40],  # nie mitten im Satz abschneiden
             "display": sc.get("display") if sc.get("display") in DISPLAYS else "kev",
             "expression": sc.get("expression") if sc.get("expression") in EXPRESSIONS else "neutral",
             "src": sc.get("src") or [],
@@ -691,6 +693,8 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     brand_fixes = brand.enforce(script, "threat", "de")
     en = translate(script)
     brand_fixes += ["EN: " + x for x in brand.enforce(en, "threat", "en")]
+    from . import headlines
+    brand_fixes += headlines.check(script, en, log=log)
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "viral": viral, "brand": brand_fixes,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
                         for s in sources]}
