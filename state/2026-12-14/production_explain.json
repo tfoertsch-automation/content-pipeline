@@ -9,6 +9,16 @@
       "topic_id": "tagesbezug",
       "title_de": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
       "title_en": "Fileless Malware: The Invisible Threat | Bitey explains"
+    },
+    {
+      "version": 2,
+      "storyboard": true,
+      "created": "2026-12-18T19:55:24.791545+00:00",
+      "feedback": "Besseres Beispiele   Hook schärfen",
+      "release": "",
+      "topic_id": "tagesbezug",
+      "title_de": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+      "title_en": "Fileless Hackers: The Invisible Threat | Bitey explains"
     }
   ],
   "status": "awaiting_approval",
