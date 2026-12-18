@@ -440,7 +440,7 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     reviews = []
     minimal = bool(feedback and previous)
     script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources, brief)
-    script, reviews, viral = _review(script, True, minimal, log)
+    script, reviews, viral = _review(script, True, minimal, log, feedback)
     fc = fact_check(script, sources)
     if (not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes")
             and _accept_correction(script, _clean(fc["corrected"]), True)):
@@ -640,26 +640,47 @@ def _rules(explain: bool) -> str:
             "Länge max. 58 s ≈ 95–112 Wörter; Pflicht-Szenen terminal/versions/mitigations; Hook: Produkt + konkrete Folge")
 
 
-def _review(script: dict, explain: bool, minimal: bool, log) -> tuple[dict, list, list]:
-    """Ein Aufruf für Redakteur + Viralitäts-Experte. Bei Änderungswünschen nur bewerten, nicht umschreiben."""
-    try:
-        rev = virality.review(script, explain, STYLE_EXPLAIN if explain else STYLE, _rules(explain))
-    except Exception as e:  # noqa: BLE001
-        log(f"Redaktion/Viralität nicht erreichbar: {llm.redact(str(e))[:120]}")
-        return script, [], []
-    log(f"Redaktion {rev.get('score')}/10 (Hook {rev.get('hook_score')}, Laien {rev.get('laien_score')}) · "
-        f"Viralität {rev['viral_score']}/100"
-        + (" → überarbeitet" if rev.get("rewrite_needed") and not minimal else ""))
-    viral = [{k: rev.get(k) for k in ("viral_score", "hook_score", "retention_risks", "hook_variants",
-                                      "title_variants", "changes")}]
-    reviews = [{k: rev.get(k) for k in ("score", "hook_score", "laien_score", "laien_issues", "issues")}]
-    if not minimal and rev.get("rewrite_needed") and isinstance(rev.get("improved"), dict) and rev["improved"].get("scenes"):
-        new = _clean(rev["improved"])
+def _review(script: dict, explain: bool, minimal: bool, log, feedback: str = "") -> tuple[dict, list, list]:
+    """Redaktion + Laien-Prüferin + Viralitäts-Experte überarbeiten so lange, bis Verständlichkeit >= 9/10 und
+    Viralität >= 85/100 erreicht sind (höchstens MAX_ROUNDS Runden). Änderungswünsche des Nutzers bleiben erhalten."""
+    MAX_ROUNDS = 4
+    reviews, viral, best = [], [], None
+    for r in range(1, MAX_ROUNDS + 1):
+        try:
+            rev = virality.review(script, explain, STYLE_EXPLAIN if explain else STYLE, _rules(explain),
+                                  keep=feedback if minimal else "")
+        except Exception as e:  # noqa: BLE001
+            log(f"Redaktion/Viralität nicht erreichbar: {llm.redact(str(e))[:120]}")
+            break
+        laien, vs = int(rev.get("laien_score") or 0), rev["viral_score"]
+        ok = laien >= virality.LAIEN_MIN and vs >= virality.THRESHOLD
+        log(f"Runde {r}: Redaktion {rev.get('score')}/10 (Hook {rev.get('hook_score')}, Laien {laien}) · "
+            f"Viralität {vs}/100" + (" ✓ Ziel erreicht" if ok else " → überarbeiten"))
+        viral.append({**{k: rev.get(k) for k in ("viral_score", "hook_score", "retention_risks", "hook_variants",
+                                                 "title_variants", "changes")}, "round": r})
+        reviews.append({**{k: rev.get(k) for k in ("score", "hook_score", "laien_score", "laien_issues", "issues")},
+                        "viral_score": vs, "round": r})
+        rank = (min(laien / virality.LAIEN_MIN, vs / virality.THRESHOLD), laien + vs / 10)
+        if best is None or rank > best[0]:
+            best = (rank, script, len(reviews) - 1)  # die bisher beste bewertete Fassung merken – Überarbeitungen können auch schlechter sein
+        if ok:
+            break
+        imp = rev.get("improved")
+        if not (isinstance(imp, dict) and imp.get("scenes")):
+            break
+        new = _clean(imp)
         if explain:
             new["format"] = "explain"
-        if new.get("scenes"):
-            script = new
-            viral[0]["verdict"] = "überarbeitet"
+        if not new.get("scenes"):
+            break
+        script = new
+    else:
+        log(f"Ziel nach {MAX_ROUNDS} Runden nicht ganz erreicht – beste Fassung wird verwendet")
+    if best is not None and reviews and not (int(reviews[-1].get("laien_score") or 0) >= virality.LAIEN_MIN
+                                             and reviews[-1]["viral_score"] >= virality.THRESHOLD):
+        script = best[1]
+        reviews.append({**reviews[best[2]], "chosen": True})  # Anzeige zeigt die Werte der verwendeten Fassung
+        viral.append({**viral[best[2]], "chosen": True})
     return script, reviews, viral
 
 
@@ -680,7 +701,7 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     reviews = []
     minimal = bool(feedback and previous)
     script = revise_minimal(previous, feedback, sources) if minimal else write_script(topic, sources, note)
-    script, reviews, viral = _review(script, False, minimal, log)
+    script, reviews, viral = _review(script, False, minimal, log, feedback)
     fc = fact_check(script, sources)
     if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
         corr = _clean(fc["corrected"])

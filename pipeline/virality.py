@@ -12,7 +12,8 @@ from pathlib import Path
 from . import llm
 
 STATE = Path(__file__).resolve().parent.parent / "state"
-THRESHOLD = 75
+THRESHOLD = 85   # Mindest-Viralität (Vorgabe Nutzer 18.12.)
+LAIEN_MIN = 9    # Mindest-Verständlichkeit für Laien
 
 PLAYBOOK = """SHORT-FORM-PLAYBOOK (YouTube Shorts / Reels, Tech-Nische):
 1. Hook (erste 1,5 s, max. 10 Wörter): konkret, Spannung oder Überraschung, kein Begrüßen, kein "Heute geht es um".
@@ -100,7 +101,7 @@ def negotiate(script: dict, explain: bool, style: str, schema: str, clean, log=p
     return script, history
 
 
-def review(script: dict, explain: bool, style: str, rules: str) -> dict:
+def review(script: dict, explain: bool, style: str, rules: str, keep: str = "") -> dict:
     """Redakteur + Viralitäts-Experte in EINEM Aufruf (spart Kontingent): bewertet und liefert bei Bedarf
     direkt die überarbeitete Fassung."""
     fmt = "Erklärvideo 'Bitey erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
@@ -114,9 +115,11 @@ Fakten, Zahlen, CVE-Nummern, Versionen und Jahreszahlen sind gegen aktuelle Quel
 {_learnings()}
 {style}
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
+{("ÄNDERUNGSWÜNSCHE DES NUTZERS (sind umgesetzt und MÜSSEN beim Überarbeiten erhalten bleiben): " + keep) if keep else ""}
+Bewertet ehrlich und streng – die Werte entscheiden, ob das Video in Produktion geht.
 Mehr als EIN Vergleich/Bild im ganzen Skript (z. B. Rezeption + Schaufenster + Tresor) -> laien_score höchstens 6.
 Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn laien_issues nicht leer ist,
-laien_score < 8, hook_score < 8,
+laien_score < {LAIEN_MIN}, hook_score < 8,
 viral_score < {THRESHOLD},
 eine Pflicht-Szene fehlt oder die Länge nicht passt.
 Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "laien_score": 1-10,
