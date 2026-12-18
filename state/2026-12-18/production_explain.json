@@ -1,0 +1,15 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-18T05:07:14.478119+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "cvss-epss-kev",
+      "title_de": "CVSS, EPSS & KEV: Welche Lücke ist wirklich | Bitey erklärt",
+      "title_en": "CVSS, EPSS & KEV: Which Vulnerability Really Matters? | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

@@ -1,0 +1,15 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-18T04:52:08.507547+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "title_de": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
+      "title_en": "Cisco VPN Alert: CVSS 10.0 Actively Exploited | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}

@@ -1,16 +1,31 @@
 {
   "stage": "produce",
-  "day": "test-sb",
-  "started": "2026-12-18T02:46:47.421165+00:00",
-  "ok": false,
+  "day": "2026-12-18",
+  "started": "2026-12-18T04:41:25.318793+00:00",
+  "ok": true,
   "jobs": [
     {
+      "kind": "threat",
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
+      "factcheck_ok": false,
+      "viral": 82
+    },
+    {
       "kind": "explain",
-      "ok": false,
-      "error": "NameError: name 'jtoken' is not defined",
-      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 452, in main\n    status[\"jobs\"].append(run_job(job, day, local))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 268, in run_job\n    return _storyboard_stage(job, kind, day, version, topic, res, local, fl)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 386, in _storyboard_stage\n    mailer.send_html(f\"{jtoken(kind, day)} Storyboard v{version}: {res['de'].get('title', '')}\",\n                        ^^^^^^\nNameError: name 'jtoken' is not defined\n"
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich | Bitey erklärt",
+      "factcheck_ok": true,
+      "viral": 70
     }
   ],
-  "finished": "2026-12-18T03:12:23.582147+00:00",
-  "error": "NameError: name 'jtoken' is not defined"
+  "finished": "2026-12-18T05:07:14.478463+00:00",
+  "version": 1,
+  "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich | Bitey erklärt",
+  "factcheck_ok": true,
+  "viral": 70
 }

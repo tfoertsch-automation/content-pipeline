@@ -1,4 +1,5 @@
 [
  "auth-bypass",
- "tagesbezug"
+ "tagesbezug",
+ "cvss-epss-kev"
 ]
