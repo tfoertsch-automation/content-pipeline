@@ -48,5 +48,10 @@
       "title_en": "Cisco VPN Alert: CVSS 10.0 Actively Exploited | Bitey"
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 5,
+    "received": "2026-12-18T09:16:40.294120+00:00",
+    "note": "ok"
+  }
 }
