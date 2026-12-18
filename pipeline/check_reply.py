@@ -149,7 +149,14 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
         return
     version = len(prod["versions"])
     name = "Erklärvideo" if kind == "explain" else "Bug des Tages"
-    if APPROVE.match(text) and len(text) < 60:
+    last = prod["versions"][-1] if prod["versions"] else {}
+    if APPROVE.match(text) and len(text) < 60 and last.get("storyboard"):
+        # Storyboard passt -> jetzt erst vertonen und rendern (gleiches Skript)
+        fl["fb"].write_text(json.dumps({"text": "Storyboard freigegeben", "received": received, "reuse_script": True,
+                                        "from_storyboard": True}, ensure_ascii=False))
+        notify.send(f"🎬 {name}: Storyboard freigegeben", "Das Video wird jetzt vertont und gerendert. "
+                    "Es kommt in ca. 10–20 Minuten.", f"{token} Storyboard freigegeben.")
+    elif APPROVE.match(text) and len(text) < 60:
         prod["status"] = "approved"
         prod["approved"] = {"version": version, "received": received, "note": text}
         pfile.write_text(json.dumps(prod, ensure_ascii=False, indent=2))
@@ -167,9 +174,9 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
                     "Antworte auf <b>diese</b> Nachricht (wischen → Antworten) und schreib, was anders werden soll.",
                     "Änderung", ref={"kind": kind, "day": day})
     else:
-        if len(prod["versions"]) >= 5:
-            notify.send(f"{name}: maximal 5 Versionen erreicht",
-                        "Für heute sind 5 Versionen erreicht. Tippe bei der letzten auf ✅ Freigeben.", "Max. 5 Versionen.")
+        if len(prod["versions"]) >= 8:
+            notify.send(f"{name}: maximal 8 Versionen erreicht",
+                        "Für heute sind 8 Versionen erreicht. Tippe bei der letzten auf ✅ Freigeben.", "Max. 5 Versionen.")
             return
         voice_only = (re.search(r"stimme|sprecher|klang|voice|aussprache|robot", text, re.I) is not None
                       and re.search(r"hook|skript|text|szene|titel|quelle|version|cve|terminal|panel|bild|farbe",
@@ -177,7 +184,8 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
         fl["fb"].write_text(json.dumps({"text": text, "received": received,
                                         "reuse_script": voice_only}, ensure_ascii=False))
         notify.send(f"🔄 {name}: Änderung übernommen – v{version + 1} kommt",
-                    f"Dein Feedback: <i>{_esc(text)}</i>\nVersion {version + 1} kommt in ca. 15–25 Minuten.",
+                    f"Dein Feedback: <i>{_esc(text)}</i>\n" + ("Neues Storyboard kommt in ca. 5–10 Minuten."
+                    if last.get("storyboard") else f"Version {version + 1} kommt in ca. 15–25 Minuten."),
                     f"{token} Feedback: {text}")
 
 

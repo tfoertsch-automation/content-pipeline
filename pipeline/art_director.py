@@ -44,7 +44,9 @@ Wähle für 1–2 Szenen je eine VERSCHIEDENE eine animierte BILDLICHE ANALOGIE,
 Hintergrund-Motiv. Verfügbare Analogien: {json.dumps(CATALOG, ensure_ascii=False)}
 Hintergrund-Motive: {list(MOTIFS)}
 In den letzten Tagen schon benutzt (NICHT wiederholen, außer es gibt wirklich keine passende Alternative): {used}
-Regeln: Die Analogie muss zur gesprochenen Szene passen (die Beschriftungen sollen Wörter aus dem Szenentext aufgreifen,
+Regeln: Zielgruppe hat KEIN IT-Wissen. Die Grafik muss ohne Erklärung verständlich sein und das zeigen, was in der
+Szene gesagt wird (gleicher Vergleich wie im Text, keine zweite Metapher). Beschriftungen in Alltagswörtern, nie
+Theater/Film/Bühne/Drehbuch. Passt keine Analogie wirklich, wähle weniger oder keine. Die Analogie muss zur gesprochenen Szene passen (die Beschriftungen sollen Wörter aus dem Szenentext aufgreifen,
 max. 24 Zeichen). Nicht Szene 0 (Hook) und nicht die letzte Szene. Mindestens eine "flow"-Szene muss bleiben.
 Ersetze bevorzugt Szenen mit visual "mascot", "doors" oder "list". Steht "doors" in der Liste der letzten Tage,
 MUSS jede Szene mit visual "doors" ersetzt werden. Text NICHT ändern.

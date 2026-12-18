@@ -148,7 +148,13 @@ CVE-NUMMERN NIE komplett vorlesen (klingt schlecht) – sag "die Lücke" oder ne
 "Ich hab da was gefunden" höchstens als allerersten Satz, nie mitten im Skript.
 REGELN: Nur Fakten aus den QUELLEN. Keine erfundenen Zahlen, Versionen, Opfer, Zitate.
 ZAHLEN: Versionsnummern IMMER als Ziffern mit Punkten schreiben ("7.6.8", "8.0.1 bis 8.0.2"), NIE als Wörter.
-CVSS auf Deutsch als "CVSS 9,6", auf Englisch "CVSS 9.6". Auch sonst Zahlen als Ziffern."""
+CVSS auf Deutsch als "CVSS 9,6", auf Englisch "CVSS 9.6". Auch sonst Zahlen als Ziffern.VERSTÄNDLICH FÜR ALLE (Pflicht): Auch jemand ohne IT-Vorwissen muss verstehen, WAS betroffen ist und WAS passieren
+kann. Produkt beim ersten Nennen in 3–6 Wörtern einordnen ("FortiGate – die Firewall vieler Firmen"). Fachwörter
+vermeiden oder sofort übersetzen ("Remote Code Execution – Angreifer können fremden Code auf dem Gerät starten").
+Du-Form, eine Idee pro Satz, konkrete Folgen statt Fachjargon. Versionen, CVE und CVSS bleiben exakt.
+HOOK: Thema in den ersten 2 Sekunden klar, an "dich" gerichtet, mit einem Widerspruch oder einer konkreten Folge, die
+neugierig macht. Kein "Heute geht es um", kein "Hey Leute".
+"""
 
 SCHEMA = """{
  "title": "YouTube-Titel max. 70 Zeichen",
@@ -171,55 +177,62 @@ SCHEMA = """{
 
 
 STYLE_EXPLAIN = """FORMAT: "Bitey erklärt" – Bitey, ein Roboter-Käfer, erklärt ein Security-Thema so, dass es JEDER versteht.
-VORBILD: klassische Kinder-Sachgeschichten im Fernsehen, die komplizierte Technik für alle verständlich machen –
-ruhig, neugierig, Schritt für Schritt, mit Bildern aus dem Alltag. (Keine Sprüche oder Markenzeichen solcher Sendungen
-verwenden – eigener Bitey-Stil.)
-ZIELGRUPPE: alle – von der Oma bis zum Admin. Kein Vorwissen nötig, Profis lernen trotzdem etwas.
-REGELN FÜR VERSTÄNDLICHKEIT:
-- Ein durchgehender ALLTAGSVERGLEICH (z. B. Haustür, Türsteher, Hotel-Schlüsselkarte, Post), der fachlich STIMMT;
-  sag kurz, wo der Vergleich aufhört zu passen, wenn das wichtig ist.
-- Jedes Fachwort beim ersten Auftauchen sofort in einfachen Worten erklären ("Authentifizierung – also: Wer bist du?").
-- Kurze Sätze (max. ~15 Wörter), aktive Sprache, eine Idee pro Satz.
-- Vereinfachen, aber nichts Wichtiges weglassen und nichts Falsches sagen: lieber "vereinfacht gesagt …" als ungenau.
-- Wissenschaftlich fundiert: wenn die QUELLEN wissenschaftliche Arbeiten enthalten, nutze mindestens eine Erkenntnis
-  daraus ("Forschende der <Uni/Institution> haben <Jahr> gezeigt …") – korrekt und ohne Übertreibung.
-- Mindestens EINE aktuelle, belegte Zahl oder Erkenntnis (Studie, Behördenbericht, Datenbank) mit Jahr und Herkunft
-  im Text, z. B. "Laut <Quelle> <Jahr> …" – nur aus den QUELLEN bzw. der RECHERCHE.
-- Am Ende: Was heißt das für mich? 2–3 konkrete Tipps für Privatleute UND für Firmen. Jeder Tipp muss gegen GENAU
-  dieses Problem wirken (Beispiel: gegen einen Authentication Bypass hilft 2FA NICHT, weil die Anmeldung ganz
-  umgangen wird – dort helfen Updates, Admin-Zugänge nicht ins Internet, Zugriff nur über VPN/Zero Trust, Monitoring).
-TON: freundlich, ruhig, sachlich, mit einem Augenzwinkern (max. 1 Gag). Keine Panikmache.
+ZIELGRUPPE: Menschen OHNE IT-Vorwissen (Oma, Nachbar, 13-Jährige). Profis dürfen trotzdem etwas lernen.
+13-JÄHRIGEN-TEST: Eine aufgeweckte 13-Jährige muss jeden Satz beim ERSTEN Hören verstehen. Wenn nicht: umschreiben.
+SPRACHE (Lesbarkeit ca. Klasse 8, Hook ca. Klasse 6):
+- Du-Form. Alltagswörter statt Fachwörter. Ein Fachwort nur, wenn es wirklich nötig ist – dann sofort in einfachen
+  Worten erklären ("Arbeitsspeicher – das Kurzzeitgedächtnis des Computers").
+- Eine Idee pro Satz, aktive Sprache, konkrete Dinge statt abstrakter Begriffe. Satzlängen variieren (kurz, mittel,
+  ab und zu länger) – aber nie verschachtelt.
+- Lieber ein KONKRETES BEISPIEL, das man sich vorstellen kann ("Du klickst auf einen Link in einer SMS …"), als eine
+  Definition.
+- Keine Floskeln, kein "Es ist nicht X, sondern Y" ohne konkreten Inhalt, keine Übertreibungen, keine Panikmache.
+VERGLEICHE (sehr wichtig):
+- Höchstens EIN Vergleich pro Video, und nur wenn ALLE fünf Punkte stimmen: (1) das Thema ist wirklich abstrakt,
+  (2) der Vergleich macht es leichter (nicht nur hübscher), (3) er ist kürzer als die direkte Erklärung, (4) er ist
+  fachlich so genau, dass er nicht in die Irre führt, (5) er klingt laut gesprochen natürlich.
+- Nur Dinge, die JEDER aus dem eigenen Alltag kennt: Haustür und Schlüssel, Briefkasten und Post, Auto, Supermarkt,
+  Handy, Geldbeutel, Kühlschrank, Zettel am Kühlschrank, Notizbuch, Klingel, Paketbote.
+- VERBOTEN: Theater, Schauspieler, Drehbuch, Bühne, Film, Orchester, Schach, Sport, Krieg/Schlacht, Ökosystem, DNA,
+  Eisberg, Motor/Treibstoff und alles, was man erst selbst übersetzen muss.
+- Fällt kein Vergleich, der alle fünf Punkte erfüllt: KEIN Vergleich, sondern ein konkretes Beispiel aus dem Alltag.
+GESCHICHTE (wie bei erfolgreichen Shorts):
+- Start: eine Situation, in der sich der Zuschauer SOFORT wiedererkennt (etwas, das ihm selbst passiert sein könnte).
+- Dann Wendung auf Wendung: zwischen den Szenen "aber" oder "deshalb" – nie "und dann". Jede Szene öffnet eine Frage,
+  die nächste beantwortet sie und öffnet die nächste.
+- Die eigentliche Lehre kommt erst am ENDE (nicht schon am Anfang verraten). Der letzte Satz vor dem Abschluss ist so
+  klar, dass man ihn weitererzählen will.
+FAKTEN: Wissenschaftlich fundiert: wenn die QUELLEN wissenschaftliche Arbeiten enthalten, nutze eine Erkenntnis daraus
+("Forschende von <Institution> haben <Jahr> gezeigt …") – korrekt, ohne Übertreibung. Mindestens EINE aktuelle,
+belegte Zahl mit Jahr und Herkunft – nur aus QUELLEN/RECHERCHE. Vereinfachen ja, Falsches sagen nie.
+TIPPS am Ende: 2–3 konkrete Dinge, die man SELBST tun kann (Privatleute und Firmen). Jeder Tipp muss gegen GENAU
+dieses Problem wirken (gegen einen Authentication Bypass hilft 2FA NICHT; dort helfen Updates, Admin-Zugänge nicht ins
+Internet, Monitoring).
+TON: freundlich, ruhig, sachlich, mit einem Augenzwinkern (max. 1 Gag).
 LÄNGE: 75–95 Sekunden ≈ 170–215 gesprochene Wörter, 8–11 Szenen.
-AUFBAU: 1) Hook: neugierige Frage aus dem Alltag (max. 12 Wörter) 2) Alltagsvergleich einführen
-3) Wie es technisch funktioniert – Schritt für Schritt (flow) 4) Unterscheidung (compare) 5) Echtes Beispiel/aktuelle Zahl
-6) Was du tun kannst (list) 7) Schluss: "Wieder was gelernt."
+AUFBAU: 1) Hook: Alltagssituation oder Frage, in der man sich wiedererkennt (max. 12 Wörter) 2) Was da eigentlich
+passiert – einfach erklärt 3) Wie der Angriff abläuft – Schritt für Schritt (flow) 4) Unterschied/Vergleich (compare)
+5) Echtes Beispiel mit aktueller Zahl 6) Was du tun kannst (list) 7) Lehre in einem Satz 8) Schluss: "Wieder was gelernt."
 VISUALS (Feld "visual"):
-- "flow": 3–5 Schritte in "steps" (je max. 24 Zeichen, einfache Worte) – im Text mit denselben Schlüsselwörtern nennen.
+- "flow": 3–5 Schritte in "steps" (je max. 24 Zeichen, Alltagswörter) – im Text mit denselben Schlüsselwörtern nennen.
 - "compare": 2–3 Zeilen in "columns" (title max. 12 Zeichen, subtitle max. 20, 1–2 points à max. 18 Zeichen);
   im Text in dieser Reihenfolge nennen.
 - "list": "list_title" + 2–4 "items" (je max. 30 Zeichen); im Text in gleicher Reihenfolge nennen.
 - "terminal": nur falls ein Angriff gezeigt wird – symbolisch, 3–5 "lines", nur Platzhalter-Hosts (*.example.com),
   keine funktionsfähigen Exploits.
-- "mascot": alle anderen Szenen.
-Mindestens eine flow-Szene und eine compare- oder list-Szene.
-ZAHLEN als Ziffern ("7.6.8", "CVSS 9,8"). Fakten nur aus QUELLEN/RECHERCHE oder gesichertem Lehrbuchwissen;
-keine erfundenen Zahlen, Studien oder Zitate; bei Zahlen immer die NEUESTE verfügbare Angabe nutzen.- Ordne Zahlen der richtigen Stelle zu: CVSS-Werte vergibt der Hersteller bzw. die NVD, nicht die CISA; die CISA führt aktiv ausgenutzte Lücken im KEV-Katalog.
-- Nutze die Auswertung des KEV-Katalogs (falls vorhanden) für eine aktuelle Zahl mit Jahr, z. B. wie viele aktiv ausgenutzte Lücken dieser Art es dieses Jahr gab.
-- Bildliche Analogie als Grafik: Für Zugangs-/Umgehungs-Themen nutze visual "doors" (Gebäude mit bewachtem Haupteingang
-  und Hintertür, animiert). Typische Story in 2–3 Szenen: "normal" (Besucher wird am Haupteingang geprüft) ->
-  "bypass" (Angreifer meidet die Kontrolle, schlüpft durch die Hintertür) -> optional am Ende "locked" (Update/Abschottung
-  verriegelt die Hintertür). Beschriftungen kurz (max. 24 Zeichen), die Wörter müssen auch gesprochen werden.
-- Story-Bogen: Hook = überraschende Frage oder konkrete Szene; dann Alltagsbild; dann wie es in der IT aussieht; dann
-  echtes Beispiel mit Zahl; dann was hilft. Jede Szene treibt die Geschichte voran, keine Wiederholungen.
+- "mascot": alle anderen Szenen (passende Bilder wählt danach der Szenenbild-Agent).
+Mindestens eine flow-Szene und eine compare- oder list-Szene. Einblendungen (keyword) in Alltagssprache.
+ZAHLEN als Ziffern ("7.6.8", "CVSS 9,8"). Fakten nur aus QUELLEN/RECHERCHE oder gesichertem Lehrbuchwissen; keine
+erfundenen Zahlen, Studien oder Zitate; immer die NEUESTE verfügbare Angabe. CVSS-Werte vergibt der Hersteller bzw.
+die NVD, nicht die CISA; die CISA führt aktiv ausgenutzte Lücken im KEV-Katalog. Nutze die Auswertung des
+KEV-Katalogs (falls vorhanden) für eine aktuelle Zahl mit Jahr.
 """
 
 SCHEMA_EXPLAIN = """{
  "title": "YouTube-Titel max. 70 Zeichen",
  "scenes": [
    {"text": "gesprochener Text (1–2 kurze Sätze)", "keyword": "Einblendung oben, max. 22 Zeichen",
-    "visual": "mascot|doors|flow|compare|list|terminal",
-    "doors": {"main": "nur bei doors: Beschriftung Haupteingang", "check": "was dort geprüft wird", "back": "Beschriftung Hintertür/Nebeneingang",
-              "inside": "was drinnen geschützt ist", "mode": "normal|bypass|locked"},
+    "visual": "mascot|flow|compare|list|terminal",
     "steps": ["nur bei flow"], "columns": [{"title": "", "subtitle": "", "points": [""]}],
     "list_title": "nur bei list", "items": ["nur bei list"], "lines": ["nur bei terminal"],
     "display": "kev|cve|alert|ampel|shield|question", "expression": "neutral|alarm|relief|skeptic", "src": [1]}
@@ -632,11 +645,12 @@ def _review(script: dict, explain: bool, minimal: bool, log) -> tuple[dict, list
     except Exception as e:  # noqa: BLE001
         log(f"Redaktion/Viralität nicht erreichbar: {llm.redact(str(e))[:120]}")
         return script, [], []
-    log(f"Redaktion {rev.get('score')}/10 (Hook {rev.get('hook_score')}) · Viralität {rev['viral_score']}/100"
+    log(f"Redaktion {rev.get('score')}/10 (Hook {rev.get('hook_score')}, Laien {rev.get('laien_score')}) · "
+        f"Viralität {rev['viral_score']}/100"
         + (" → überarbeitet" if rev.get("rewrite_needed") and not minimal else ""))
     viral = [{k: rev.get(k) for k in ("viral_score", "hook_score", "retention_risks", "hook_variants",
                                       "title_variants", "changes")}]
-    reviews = [{k: rev.get(k) for k in ("score", "hook_score", "issues")}]
+    reviews = [{k: rev.get(k) for k in ("score", "hook_score", "laien_score", "laien_issues", "issues")}]
     if not minimal and rev.get("rewrite_needed") and isinstance(rev.get("improved"), dict) and rev["improved"].get("scenes"):
         new = _clean(rev["improved"])
         if explain:

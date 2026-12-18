@@ -512,7 +512,9 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
     return "".join(out)
 
 
-def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, out_path: Path) -> Path:
+def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, out_path: Path,
+           stills: list[float] | None = None):
+    """Rendert das Video – oder mit stills nur Einzelbilder zu diesen Zeitpunkten (Storyboard, Sekunden statt Minuten)."""
     explain = script.get("format") == "explain"
     if explain:
         label, outro, src_label, end_kw = EXPLAIN_LABELS[lang]
@@ -523,7 +525,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
     tail = 1.6
     total = meta["duration"] + tail
     n = int(total * FPS)
-    talk = _rms_track(meta["audio"], n)
+    talk = _rms_track(meta["audio"], n) if not stills else np.zeros(n)
     chunks = _chunks(meta["words"])
     scenes = meta["scenes"]
     ampel = script.get("ampel", "gelb")
@@ -558,12 +560,19 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             dd = s_.get("doors") or {}
             s_["_reveal"] = reveal_keys(s_, meta["words"], [_keys4(dd.get(k, "") or "x") for k in ("main", "back", "inside")], False)
     silent_video = out_path.with_suffix(".video.mp4")
-    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
+    if stills:
+        frame_ids = [min(n - 1, int(t * FPS)) for t in stills]
+        still_paths = []
+    else:
+        frame_ids = range(n)
+    ff = None if stills else subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
                            "-crf", "20", "-pix_fmt", "yuv420p", str(silent_video)], stdin=subprocess.PIPE)
     ci = 0
-    for f in range(n):
+    for f in frame_ids:
         t = f / FPS
+        if stills:
+            ci = 0
         sc = next((s for s in scenes if s["start"] <= t < s["end"] + 0.18), scenes[-1] if t > scenes[-1]["start"] else scenes[0])
         while ci < len(chunks) - 1 and t >= chunks[ci + 1][0]["start"]:
             ci += 1
@@ -582,7 +591,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             p = max(0.0, min(1.0, age_s / 0.35, (rest + 0.18) / 0.35))
             p = 1 - (1 - p) ** 3
         tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1215, 0.75) if vis == "compare"
-                      else (840, 1585, 0.55))  # unter Untertitel, links der Shorts-Buttons  # Zielposition klein
+                      else (985, 345, 0.36))  # klein oben rechts neben der Einblendung: sicherer Bereich, keine Überdeckung
         mx, my, ms = 540 + (tx - 540) * p, 1000 + (ty - 1000) * p, 1.72 - (1.72 - ts) * p
         parts = [_background(t, ampel, CY if explain else None), anal.motif_layer(script.get("bg_motif"), t),
                  _topbar(label, date, ampel, CY if explain else None)]
@@ -615,7 +624,14 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
                f'{defs}{"".join(parts)}</svg>')
         surf = PNGSurface(Tree(bytestring=svg.encode()), None, 96)
+        if stills:
+            sp = out_path.with_name(f"{out_path.stem}_{len(still_paths):02d}.png")
+            surf.cairo.write_to_png(str(sp))
+            still_paths.append(sp)
+            continue
         ff.stdin.write(bytes(surf.cairo.get_data()))
+    if stills:
+        return still_paths
     ff.stdin.close()
     if ff.wait() != 0:
         raise RuntimeError("Video-Encoding fehlgeschlagen")
@@ -638,3 +654,26 @@ def thumbnail(src: Path, dst: Path, at: float = 1.0) -> Path:
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(at), "-i", str(src), "-frames:v", "1",
                     "-vf", "scale=360:640", str(dst)], check=True)
     return dst
+
+
+def storyboard(script: dict, lang: str, date: str, sources_line: str, out_jpg: Path) -> Path:
+    """Storyboard ohne Stimme: geschätzte Zeiten (0,42 s/Wort), je Szene ein Bild am Szenenende, als Raster."""
+    from . import tts
+    t, scenes, words = 0.35, [], []
+    for sc in script.get("scenes", []):
+        d = max(1.5, len(sc.get("text", "").split()) * 0.42)
+        scenes.append({**sc, "start": t, "end": t + d})
+        words += tts._even_words(sc.get("text", ""), d, t)
+        t += d + 0.15
+    meta = {"audio": "", "duration": t, "scenes": scenes, "words": words}
+    times = [max(s["start"] + 0.3, s["end"] - 0.3) for s in scenes][:12]
+    shots = render(meta, script, lang, date, sources_line, out_jpg.with_suffix(".png"), stills=times)
+    cols = 4 if len(shots) > 6 else 3
+    pattern = str(shots[0]).rsplit("_", 1)[0] + "_%02d.png"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-start_number", "0", "-i", pattern, "-vf",
+                    f"scale=270:480,drawtext=text='%{{eif\\:n+1\\:d}}':x=12:y=h-52:fontsize=38:fontcolor=white:"
+                    f"box=1:boxcolor=black@0.6,tile={cols}x{-(-len(shots) // cols)}:padding=6:color=0x07111c",
+                    "-frames:v", "1", "-q:v", "3", str(out_jpg)], check=True)
+    for sp in shots:
+        sp.unlink(missing_ok=True)
+    return out_jpg

@@ -104,7 +104,9 @@ def review(script: dict, explain: bool, style: str, rules: str) -> dict:
     """Redakteur + Viralitäts-Experte in EINEM Aufruf (spart Kontingent): bewertet und liefert bei Bedarf
     direkt die überarbeitete Fassung."""
     fmt = "Erklärvideo 'Bitey erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
-    prompt = f"""Ihr seid zu zweit: ein strenger Short-Form-REDAKTEUR (Klarheit, Aufbau, Pflicht-Szenen, Länge: {rules}) und der
+    prompt = f"""Ihr seid zu dritt: eine LAIEN-PRÜFERIN (keine IT-Kenntnisse, prüft jeden Satz mit dem
+13-Jährigen-Test und jeden Vergleich mit dem Fünf-Punkte-Test: wirklich nötig, macht es leichter, kürzer als direkt,
+fachlich genau, klingt natürlich – Vergleiche aus Theater/Film/Sport/Krieg o. Ä. fallen immer durch), ein strenger Short-Form-REDAKTEUR (Klarheit, Aufbau, Pflicht-Szenen, Länge: {rules}) und der
 VIRALITÄTS-EXPERTE des Kanals Bitey ({fmt}), der die Chance erhöht, dass weitergeschaut und geteilt wird.
 Fakten, Zahlen, CVE-Nummern, Versionen und Jahreszahlen sind gegen aktuelle Quellen geprüft – NIE ändern oder bezweifeln
 (euer Wissen kann veraltet sein), keine neuen Fakten erfinden.
@@ -112,9 +114,11 @@ Fakten, Zahlen, CVE-Nummern, Versionen und Jahreszahlen sind gegen aktuelle Quel
 {_learnings()}
 {style}
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
-Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn hook_score < 8, viral_score < {THRESHOLD},
+Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn laien_score < 8, hook_score < 8,
+viral_score < {THRESHOLD},
 eine Pflicht-Szene fehlt oder die Länge nicht passt.
-Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "issues": ["Redakteur: ..."], "viral_score": 0-100,
+Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "laien_score": 1-10,
+"laien_issues": ["Szene N: '<Zitat>' -> einfacher: '...'"], "issues": ["Redakteur: ..."], "viral_score": 0-100,
 "retention_risks": ["Szene N: ..."], "hook_variants": ["3 alternative Hooks, max. 10 Wörter"],
 "title_variants": ["2 Titel"], "changes": ["was ihr geändert habt / ändern würdet"], "rewrite_needed": true|false,
 "improved": <vollständiges Skript im selben Schema, nur wenn rewrite_needed, sonst null>}}"""

@@ -83,7 +83,7 @@ def send(text: str, buttons=None, ref: dict | None = None) -> int:
 
 def send_file(path: Path, caption: str = "", kind: str = "video", buttons=None, ref: dict | None = None,
               name: str | None = None) -> int:
-    method, field, mime = {"video": ("sendVideo", "video", "video/mp4"),
+    method, field, mime = {"video": ("sendVideo", "video", "video/mp4"), "photo": ("sendPhoto", "photo", "image/jpeg"),
                            "document": ("sendDocument", "document", "application/octet-stream")}[kind]
     res = _call(method, {"chat_id": chat_id(), "caption": caption[:1000], "parse_mode": "HTML",
                          **({"supports_streaming": "true"} if kind == "video" else {}), **_kb(buttons)},

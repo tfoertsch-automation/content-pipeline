@@ -7,6 +7,8 @@ on:
     - cron: "45 5,6,9 * * *"
     - cron: "30 6 * * *"
   workflow_dispatch:
+  repository_dispatch:  # externer Zeitgeber: {"event_type":"reply"} bzw. {"event_type":"reply","client_payload":{"final":true}}
+    types: [reply]
   push:
     branches: [main]
     paths: [".github/reply-now"]
@@ -37,7 +39,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
           # Abschlussprüfung 12 Uhr: Commit-Nachricht enthält [final] -> Erinnerung, wenn noch etwas offen ist
-          FINAL_CHECK: ${{ contains(github.event.head_commit.message, '[final]') && '1' || '0' }}
+          FINAL_CHECK: ${{ (contains(github.event.head_commit.message, '[final]') || github.event.client_payload.final == true) && '1' || '0' }}
         run: python3 -m pipeline.check_reply
       - name: Status speichern
         if: always()

@@ -7,6 +7,7 @@ Aufruf: python -m pipeline.produce
 from __future__ import annotations
 
 import html
+import re
 import json
 import os
 import subprocess
@@ -261,6 +262,10 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     if explain and version == 1:
         from . import explainers
         explainers.mark_used(topic.get("id", ""))
+    pv = job["prod"]["versions"]
+    if (os.environ.get("STORYBOARD", "1") == "1" and not job.get("reuse_script")
+            and (not pv or pv[-1].get("storyboard"))):  # Storyboard am Anfang und solange daran gefeilt wird
+        return _storyboard_stage(job, kind, day, version, topic, res, local, fl)
 
     tag_base = f"erkl-{day}" if explain else f"video-{day}"
     work = OUT / day / kind / f"v{version}"
@@ -342,6 +347,56 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
             "score": (res["reviews"] or [{}])[-1].get("score"),
             "viral": ((res.get("viral") or [{}])[-1]).get("viral_score"),
             "qa": {l: q.get("ok") for l, q in (res.get("qa") or {}).items()}}
+
+
+def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
+    """Stufe 1: Skript + Storyboard-Bilder zur Freigabe – ohne Stimme und Video (spart Kontingent und Minuten).
+    Erst nach "ok" wird vertont und gerendert."""
+    explain = kind == "explain"
+    work = OUT / day / kind / f"v{version}"
+    work.mkdir(parents=True, exist_ok=True)
+    date_h = local.strftime("%d.%m.%Y")
+    sb = render.storyboard(res["de"], "de", date_h, _domains([s["url"] for s in res["sources"]]),
+                           work / f"Storyboard_{kind}_v{version}.jpg")
+    if os.environ.get("MAIL_DRY_RUN") == "1":  # Testlauf: Storyboard zum Ansehen ablegen
+        import shutil
+        (STATE / "outbox").mkdir(parents=True, exist_ok=True)
+        shutil.copy(sb, STATE / "outbox" / sb.name)
+    name = "Erklärvideo" if explain else "Bug des Tages"
+    lines = []
+    for i, sc in enumerate(res["de"].get("scenes", []), 1):
+        vis = sc.get("visual", "mascot")
+        if vis == "analogy":
+            vis = f"Bild: {(sc.get('analogy') or {}).get('type')}"
+        lines.append(f"<b>{i}</b> [{html.escape(str(vis))}] {html.escape(sc.get('text', ''))}")
+    viral = ((res.get("viral") or [{}])[-1]).get("viral_score", "–")
+    fc = "✅ belegt" if res["factcheck"].get("all_ok") else "⚠️ Hinweise"
+    lay = ((res.get("reviews") or [{}])[-1]).get("laien_score", "–")
+    head = (f"🎬 <b>Storyboard {name} v{version}</b>\n{html.escape(res['de'].get('title', ''))}\n"
+            f"Laien-Verständlichkeit {lay}/10 · Viralität {viral}/100 · Fakten {fc}")
+    ref = {"kind": kind, "day": day}
+    from . import telegram
+    if telegram.enabled():
+        telegram.send_file(sb, head + "\n\nAuf dieses Bild <b>antworten</b>: <b>ok</b> = Video produzieren, "
+                           "sonst Änderungswunsch schreiben.", "photo", ref=ref)
+        msg = "📝 <b>Sprechtext</b>\n" + "\n".join(lines)
+        for i in range(0, len(msg), 3800):
+            telegram.send(msg[i:i + 3800], ref=ref)
+    else:
+        mailer.send_html(f"{jtoken(kind, day)} Storyboard v{version}: {res['de'].get('title', '')}",
+                         head.replace("\n", "<br>") + "<br><br>" + "<br>".join(lines) +
+                         "<br><br>Antworte mit ok (Video produzieren) oder deinem Änderungswunsch.",
+                         re.sub(r"<[^>]+>", "", "\n".join(lines)), attachments=[(str(sb), "image/jpeg")])
+    prod = job["prod"]
+    prod["versions"].append({"version": version, "storyboard": True, "created": datetime.now(timezone.utc).isoformat(),
+                             "feedback": job["feedback"], "release": "", "topic_id": topic.get("id"),
+                             "title_de": res["de"].get("title"), "title_en": res["en"].get("title")})
+    prod["status"] = "awaiting_approval"
+    fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
+    fl["fb"].unlink(missing_ok=True)
+    fl["fail"].unlink(missing_ok=True)
+    return {"kind": kind, "ok": True, "version": version, "storyboard": True, "title": res["de"].get("title"),
+            "factcheck_ok": res["factcheck"].get("all_ok"), "viral": viral}
 
 
 def _send_telegram(kind, day, version, res, previews, body_html, warn, rel_url, feedback) -> bool:
