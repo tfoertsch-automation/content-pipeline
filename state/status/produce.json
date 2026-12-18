@@ -1,41 +1,59 @@
 {
   "stage": "produce",
   "day": "2026-12-18",
-  "started": "2026-12-18T07:41:43.340454+00:00",
+  "started": "2026-12-18T08:03:30.260724+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 4,
+      "version": 5,
       "title": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-18-v4",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-18-v5",
       "factcheck_ok": true,
       "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 80%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 81%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
       },
       "score": 6,
-      "viral": 68,
+      "viral": 71,
       "qa": {
         "de": true,
         "en": true
       }
+    },
+    {
+      "kind": "explain",
+      "ok": true,
+      "version": 4,
+      "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v4",
+      "factcheck_ok": true,
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 87%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 94%)"
+      },
+      "score": 9,
+      "viral": 88,
+      "qa": {
+        "de": false,
+        "en": true
+      }
     }
   ],
-  "finished": "2026-12-18T07:56:36.714258+00:00",
+  "finished": "2026-12-18T08:55:44.337437+00:00",
   "version": 4,
-  "title": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-18-v4",
+  "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v4",
   "factcheck_ok": true,
   "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 80%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 87%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 94%)"
   },
-  "score": 6,
-  "viral": 68,
+  "score": 9,
+  "viral": 88,
   "qa": {
-    "de": true,
+    "de": false,
     "en": true
   }
 }

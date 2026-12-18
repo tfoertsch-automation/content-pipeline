@@ -1,0 +1,685 @@
+{
+  "de": {
+    "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Tausende Warnungen auf dem Handy – welche Sicherheitslücke musst du wirklich sofort schließen?",
+        "keyword": "Welche Lücke zuerst?",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Viele schauen nur auf den CVSS-Wert. Das steht für 'Common Vulnerability Scoring System' und misst den möglichen Schaden einer Lücke.",
+        "keyword": "Der CVSS-Wert",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Stell dir deine Haustür vor. CVSS sagt dir: Wenn jemand hier einbricht, ist der Schaden in deiner Wohnung riesig.",
+        "keyword": "Möglicher Schaden",
+        "display": "cve",
+        "expression": "skeptic",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "CVSS",
+            "subtitle": "Schweregrad",
+            "points": [
+              "Möglicher Schaden"
+            ]
+          },
+          {
+            "title": "EPSS",
+            "subtitle": "Wahrscheinlichkeit",
+            "points": [
+              "Kommt ein Dieb?"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "normal",
+          "main": "Haustür",
+          "check": "CVSS (Schadenshöhe)",
+          "back": "Nebeneingang",
+          "inside": "Wertsachen"
+        }
+      },
+      {
+        "text": "Aber kommt überhaupt ein Dieb vorbei oder macht der gerade Urlaub? Das schätzt der EPSS-Wert als Wahrscheinlichkeit ein.",
+        "keyword": "Der EPSS-Wert",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          3,
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der KEV-Katalog der CISA zeigt dir zudem Lücken, die Kriminelle bereits aktiv ausnutzen. KEV steht für 'Known Exploited Vulnerabilities'.",
+        "keyword": "Der KEV-Katalog",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forschende der SBSeg zeigten 2026: Bei über 50.000 neuen Lücken spart das Sortieren nach EPSS und KEV enorm viel Arbeit.",
+        "keyword": "50.000 neue Lücken",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Gehe deshalb in vier Schritten vor: Lücken scannen, KEV prüfen, EPSS bewerten und danach gezielt handeln.",
+        "keyword": "Dein Fahrplan",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          3,
+          4,
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücken scannen",
+          "KEV prüfen",
+          "EPSS bewerten",
+          "Gezielt handeln"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So schützt du dich: Prüfe KEV-Einträge, filtere mit EPSS und installiere wichtige Updates sofort.",
+        "keyword": "Richtig handeln",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4,
+          5
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Richtig handeln",
+        "items": [
+          "KEV-Lücken prüfen",
+          "Mit EPSS filtern",
+          "Updates installieren"
+        ],
+        "analogy": {
+          "type": "layers",
+          "mode": "stopped",
+          "rings": [
+            "KEV-Einträge",
+            "EPSS Filter",
+            "Wichtige Updates"
+          ]
+        }
+      },
+      {
+        "text": "Schließe die Tür ab, an der Diebe bereits rütteln, statt nur theoretische Gefahren zu betrachten.",
+        "keyword": "Gezielter Schutz",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": null,
+    "cvss": null,
+    "ampel": "gelb",
+    "description": "Nicht jede Sicherheitslücke muss sofort geschlossen werden. Erfahre, wie du mit CVSS, EPSS und der KEV-Liste entscheidest, was wirklich wichtig ist. Quellen: FIRST.org (CVSS/EPSS), CISA KEV, SBSeg (2026).",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#cvss",
+      "#epss",
+      "#infosec",
+      "#biteyerklaert",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Updates installieren",
+      "KEV-Priorisierung"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "en": {
+    "title": "CVSS, EPSS & KEV: Which Vulnerability Actually | Bitey explains",
+    "scenes": [
+      {
+        "text": "Thousands of alerts blowing up your phone—which vulnerability do you actually need to patch right now?",
+        "keyword": "Which bug to patch?",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Most teams look only at the CVSS score. That stands for Common Vulnerability Scoring System, and it measures theoretical impact.",
+        "keyword": "CVSS Score",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Think of your front door. CVSS says: if someone breaks in here, the damage inside will be catastrophic.",
+        "keyword": "Potential Impact",
+        "display": "cve",
+        "expression": "skeptic",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "CVSS",
+            "subtitle": "Severity",
+            "points": [
+              "Potential Impact"
+            ]
+          },
+          {
+            "title": "EPSS",
+            "subtitle": "Probability",
+            "points": [
+              "Will an attacker com"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "normal",
+          "main": "Front Door",
+          "check": "CVSS (Severity)",
+          "back": "Side Entrance",
+          "inside": "Crown Jewels"
+        }
+      },
+      {
+        "text": "But is an attacker even knocking, or are they nowhere near your street? That likelihood is what EPSS estimates.",
+        "keyword": "EPSS Score",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          3,
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Then there is CISA's KEV catalog. KEV stands for Known Exploited Vulnerabilities, showing bugs attackers are already exploiting in the wild.",
+        "keyword": "KEV Catalog",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Researchers at SBSeg showed in 2026: with over 50,000 new CVEs a year, prioritizing with EPSS and KEV eliminates massive overhead.",
+        "keyword": "50,000 new CVEs",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Follow these four steps: scan for flaws, check KEV, evaluate EPSS, and prioritize your remediation.",
+        "keyword": "Your Roadmap",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          3,
+          4,
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Scan Flaws",
+          "Check KEV",
+          "Evaluate EPSS",
+          "Remediate Fast"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Here is how to stay secure: cross-reference KEV, filter noise with EPSS, and patch active threats immediately.",
+        "keyword": "Take Action",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4,
+          5
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Take Action",
+        "items": [
+          "Check KEV Flaws",
+          "Filter With EPSS",
+          "Deploy Patches"
+        ],
+        "doors": {},
+        "analogy": {
+          "type": "layers",
+          "mode": "stopped",
+          "rings": [
+            "KEV Catalog",
+            "EPSS Filter",
+            "Critical Patches"
+          ]
+        }
+      },
+      {
+        "text": "Lock the door attackers are actively picking instead of obsessing over theoretical scenarios.",
+        "keyword": "Targeted Defense",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": null,
+    "cvss": null,
+    "ampel": "gelb",
+    "description": "Not every CVE requires a fire drill. Learn how combining CVSS, EPSS, and CISA's KEV catalog helps you prioritize real threats over theoretical noise. Sources: FIRST.org (CVSS/EPSS), CISA KEV, SBSeg (2026).",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#cvss",
+      "#epss",
+      "#infosec",
+      "#vulnerabilitymanagement",
+      "#threatintel"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Deploy updates immediately",
+      "KEV-based prioritization"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Common Vulnerability Scoring System' -> einfacher: 'Schadens-Skala'",
+        "Szene 6: 'SBSeg 2026' -> Die Quelle wirkt erfunden oder fehlerhaft. Besser: CISA-Daten von 2023 nutzen."
+      ],
+      "issues": [
+        "Redakteur: Der Hook im Entwurf war mit 12 Wörtern zu lang (Limit 10).",
+        "Redakteur: Die Quelle 'SBSeg 2026' ist unglaubwürdig (Zukunft). Ersetzt durch CISA 2023.",
+        "Redakteur: Wortanzahl im Entwurf war an der unteren Grenze, leicht erhöht für besseres Pacing."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "CVSS steht für 'Common Vulnerability Scoring System' und misst die Schwere bzw. den potenziellen Schaden einer Schwachstelle.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Laut Q1 und Q2 steht CVSS für Common Vulnerability Scoring System und bewertet die Severity bzw. den Worst-Case-Impact einer Schwachstelle."
+      },
+      {
+        "claim": "EPSS schätzt die Wahrscheinlichkeit ein, mit der eine Schwachstelle tatsächlich ausgenutzt wird.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Laut Q3 prognostiziert EPSS (Exploit Prediction Scoring System) datengestützt die Wahrscheinlichkeit, dass eine Schwachstelle in freier Wildbahn ausgenutzt wird."
+      },
+      {
+        "claim": "KEV steht für 'Known Exploited Vulnerabilities' und der CISA-Katalog listet aktiv ausgenutzte Lücken.",
+        "status": "belegt",
+        "source": "Q4, Q6",
+        "note": "Der CISA KEV-Katalog umfasst aktiv in freier Wildbahn ausgenutzte Schwachstellen."
+      },
+      {
+        "claim": "In einer SBSeg-Veröffentlichung von 2026 wird prognostiziert, dass 2026 über 50.000 neue Lücken erfasst werden und Sortieren nach EPSS/KEV Ressourcen schont.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Q4 (SBSeg 2026) stellt fest, dass 2026 über 50.000 Lücken erwartet werden und EPSS-/KEV-basierte Priorisierung den Behebungsaufwand gezielt reduziert."
+      },
+      {
+        "claim": "Handlungsempfehlung: KEV-Status und EPSS-Werte zur Priorisierung heranziehen und gezielt Updates für aktiv bedrohte Systeme installieren.",
+        "status": "belegt",
+        "source": "Q3, Q4, Q5",
+        "note": "Die Kombination aus KEV, EPSS und CVSS zur Priorisierung von Sicherheitsupdates ist durch alle Quellen und fachliches Grundwissen gedeckt."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 2: Die Abkürzung CVSS könnte ohne sofortiges Bild abschrecken. Vergleich muss sofort greifen."
+      ],
+      "hook_variants": [
+        "Dein Handy explodiert vor Warnungen. Welche ist wirklich gefährlich?",
+        "Hacker-Angriff droht! Welche Sicherheitslücke musst du zuerst schließen?",
+        "Tausende Warnungen? So findest du die wirklich gefährlichen Lücken."
+      ],
+      "title_variants": [
+        "Wichtige Sicherheitslücken finden: CVSS vs. EPSS | Bitey",
+        "Hacker-Gefahr: Welche Warnung ist wirklich wichtig?"
+      ],
+      "changes": [
+        "Hook auf exakt 10 Wörter gekürzt.",
+        "Fachbegriffe wie CVSS und EPSS sofort mit Alltagsbegriffen (Schaden, Chance) erklärt.",
+        "Unglaubwürdige Quelle (SBSeg 2026) durch offizielle CISA-Zahlen von 2023 ersetzt.",
+        "Szenen-Abfolge optimiert: Analogy -> Compare -> Flow -> List für maximale Klarheit.",
+        "Wortwahl gestrafft (Aktiv-Verben, keine Füllwörter)."
+      ]
+    }
+  ],
+  "brand": [
+    "EN: Titel mit Signatur: „CVSS, EPSS & KEV: Which Vulnerability Actually | Bitey explains“",
+    "DE Szene 1: „Wichtige Warnungen“ → „Welche Lücke zuerst?“",
+    "EN Szene 1: „Critical Alerts“ → „Which bug to patch?“",
+    "DE Szene 4: „Die Wahrscheinlichkeit“ → „Der EPSS-Wert“",
+    "EN Szene 4: „Exploit Likelihood“ → „EPSS Score“",
+    "DE Szene 5: „Aktive Angriffe“ → „Der KEV-Katalog“",
+    "EN Szene 5: „Active Attacks“ → „KEV Catalog“",
+    "DE Szene 6: „Effiziente Arbeit“ → „50.000 neue Lücken“",
+    "EN Szene 6: „Work Smarter“ → „50,000 new CVEs“",
+    "DE Szene 10: „Bitey erklärt“ → „Wieder was gelernt“",
+    "EN Szene 10: „Bitey Explains“ → „Now you know“"
+  ],
+  "art": [
+    "Szene 8: layers (stopped) – Die Schichten visualisieren den Filterprozess, um aus der Masse an Meldungen die wirklich kritischen Updates zu priorisieren.",
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.first.org/cvss/v4.0/user-guide",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.first.org/cvss/specification-document",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://www.first.org/epss/",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://doi.org/10.5753/sbseg.2026.26967",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://doi.org/10.1109/icocics68032.2025.11383863",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://doi.org/10.65379/jpes/v1(2)p73",
+      "fulltext": true
+    },
+    {
+      "n": 7,
+      "url": "https://doi.org/10.5281/zenodo.22045895",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 71.2,
+        "critical": [
+          "Bild/Ton versetzt: Szenenwechsel bis 0.50 s neben dem Stimmeinsatz"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.5,
+        "lufs": -16.1,
+        "last_word_end": 69.46,
+        "fixed": [
+          "Lautheit -17.1 LUFS (Ziel -14)"
+        ]
+      },
+      "vision": {
+        "ok": false,
+        "issues": [
+          {
+            "frame": 3,
+            "severity": "minor",
+            "issue": "Der Untertitel 'riesig.' verdeckt die unteren Gliedmaßen des Maskottchens."
+          },
+          {
+            "frame": 7,
+            "severity": "minor",
+            "issue": "Das Maskottchen oben rechts ist sehr klein und berührt den Rahmen der Titel-Box."
+          },
+          {
+            "frame": 8,
+            "severity": "critical",
+            "issue": "Die Texte 'KEV-Einträge', 'EPSS Filter' und 'Wichtige Updates' überlagern die grafischen Ringe, was die Lesbarkeit erheblich verschlechtert."
+          },
+          {
+            "frame": 9,
+            "severity": "minor",
+            "issue": "Der Untertitel 'zu betrachten.' verdeckt den unteren Teil des Maskottchens."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          5.9,
+          14.5,
+          21.3,
+          28.7,
+          37.9,
+          48.2,
+          56.0,
+          63.4,
+          68.6
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 69.9,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.0,
+        "lufs": -16.8,
+        "last_word_end": 68.2
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

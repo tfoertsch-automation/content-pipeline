@@ -28,6 +28,15 @@
       "topic_id": "cvss-epss-kev",
       "title_de": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
       "title_en": "CVSS, EPSS & KEV: Which Vulnerability Really Matters? | Bitey explains"
+    },
+    {
+      "version": 4,
+      "created": "2026-12-18T08:55:44.336348+00:00",
+      "feedback": "Überschriften oben dürfen keine Halbsätze sein (z. B. „Cisco-Firewalls im“, „Volle Kontrolle via“): nur vollständige kurze Überschriften. Übergänge zwischen den Bildern weich, nicht sprunghaft. Update-Kästchen ganz unten, damit die Liste darüber Platz hat. Gilt für DE und EN.",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v4",
+      "topic_id": "cvss-epss-kev",
+      "title_de": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+      "title_en": "CVSS, EPSS & KEV: Which Vulnerability Actually | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
