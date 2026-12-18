@@ -1,0 +1,669 @@
+{
+  "de": {
+    "title": "Ordner-Ausbruch: Wie zwei Punkte deine Daten klauen | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Zwei Punkte reichen aus, um deine geheimen Dateien zu klauen.",
+        "keyword": "Geheime Dateien",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Webserver ist ein Computer, der Webseiten an Besucher verteilt – wie eine digitale Rezeption im Internet.",
+        "keyword": "Digitale Rezeption",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Normalerweise darfst du als Besucher nur in einen einzigen, öffentlichen Ordner schauen.",
+        "keyword": "Öffentlicher Ordner",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "layers",
+          "mode": "stopped",
+          "rings": [
+            "Besucher",
+            "Öffentlicher Ordner",
+            "Private Dateien"
+          ]
+        }
+      },
+      {
+        "text": "Doch beim Ordner-Ausbruch tippen Hacker einfach Punkt-Punkt-Schrägstrich in die Web-Adresse. So klettern sie aus dem erlaubten Bereich heraus und lesen direkt deine privaten System-Dateien.",
+        "keyword": "Der Pfad-Trick",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Punkt-Punkt tippen",
+          "Ordner verlassen",
+          "Geheime Daten lesen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Stell es dir so vor: Normalerweise stehst du draußen vor dem Schaufenster. Mit diesem Trick kletterst du heimlich ins Hinterzimmer zu den privaten Akten.",
+        "keyword": "Normal vs. Angriff",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Am Schaufenster",
+            "points": [
+              "Erlaubte Daten"
+            ]
+          },
+          {
+            "title": "Angriff",
+            "subtitle": "Im Hinterzimmer",
+            "points": [
+              "Private Akten"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das passierte 2026 bei Sicherheits-Geräten der Firma Fortinet unter der Nummer CVE-2026-142383 mit dem extrem kritischen Wert CVSS 9,8.",
+        "keyword": "CVE-2026-142383",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forscher der Firma Lava zeigten: Schon nach zwei Stunden griffen Hacker aus sieben verschiedenen Quellen an und erstellten heimlich neue Chef-Zugänge.",
+        "keyword": "Angriff nach 2h",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das Problem: Ein Sicherheits-Update schließt zwar die Lücke, löscht aber nicht die Konten, die sich die Hacker bereits angelegt haben.",
+        "keyword": "Versteckte Konten",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Du musst deshalb drei Dinge tun: Das Update einspielen, fremde Konten löschen und alle Passwörter sofort ändern.",
+        "keyword": "Schutz-Schritte",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Sofortmaßnahmen",
+        "items": [
+          "Update einspielen",
+          "Fremde Konten löschen",
+          "Passwörter ändern"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wenn der Computer nicht genau prüft, was jemand eintippt, spazieren Fremde per Tastendruck direkt in den Tresorraum.",
+        "keyword": "Eingaben prüfen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Haupteingang",
+          "check": "Eingabe-Prüfung",
+          "back": "Trick per Tastendruck",
+          "inside": "Tresorraum"
+        }
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Bitey erklärt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-142383",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Was ist eine Path-Traversal-Lücke und wie brechen Hacker damit aus Web-Verzeichnissen aus? Bitey erklärt die Schwachstelle verständlich am Beispiel des Falls CVE-2026-142383 bei Fortinet FortiWeb.\n\nQuellen:\n- SecurityWeek (Lava Research): Recently Patched FortiWeb Vulnerability Comes Under Attack\n- CVE Program: CVE-2026-142383",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#pathtraversal",
+      "#fortinet",
+      "#infosec",
+      "#biteyerklaert",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "en": {
+    "title": "Directory Traversal: How Two Dots Steal Your Data | Bitey explains",
+    "scenes": [
+      {
+        "text": "Just two dots are enough to steal your most sensitive files.",
+        "keyword": "Secret Files",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A web server delivers pages to visitors—functioning like a digital reception desk on the internet.",
+        "keyword": "Digital Reception",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Normally, visitors are strictly confined to a single, public directory.",
+        "keyword": "Public Folder",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "layers",
+          "mode": "stopped",
+          "rings": [
+            "Visitor",
+            "Public Folder",
+            "Private Files"
+          ]
+        }
+      },
+      {
+        "text": "With directory traversal, attackers simply inject dot-dot-slash into the URL. That breaks them out of the web root to read internal system files directly.",
+        "keyword": "Path Traversal Trick",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Inject dot-dot-slash",
+          "Escape web root",
+          "Read sensitive files"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Think of it like this: usually, you can only look through the storefront window. This trick sneaks you straight into the back office archives.",
+        "keyword": "Normal vs Attack",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Storefront",
+            "points": [
+              "Allowed data"
+            ]
+          },
+          {
+            "title": "Attack",
+            "subtitle": "Back Office",
+            "points": [
+              "Private records"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This exact flaw hit Fortinet security appliances in 2026 as CVE-2026-142383, carrying a critical CVSS 9.8.",
+        "keyword": "CVE-2026-142383",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Researchers at Lava revealed that within just 2 hours, hackers attacked from 7 distinct sources to secretly spin up rogue admin accounts.",
+        "keyword": "Attacked in 2h",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The catch: installing the security update closes the hole, but it will not remove the backdoor accounts attackers already created.",
+        "keyword": "Hidden Accounts",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "You need to take 3 steps immediately: apply the patch, audit and delete unauthorized accounts, and rotate all credentials.",
+        "keyword": "Action Steps",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Immediate Actions",
+        "items": [
+          "Apply security patch",
+          "Delete rogue accounts",
+          "Rotate all credentials"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "When an application doesn't sanitize user input, attackers can walk straight into the vault with a couple of keystrokes.",
+        "keyword": "Input Sanitization",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Front Entrance",
+          "check": "Input Sanitization",
+          "back": "Keystroke Exploit",
+          "inside": "Vault Room"
+        }
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Bitey Explains",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-142383",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "What is a path traversal vulnerability and how do attackers break out of web directories? Bitey explains the concept using real-world exploit CVE-2026-142383 on Fortinet appliances.\n\nSources:\n- SecurityWeek (Lava Research): Recently Patched FortiWeb Vulnerability Comes Under Attack\n- CVE Program: CVE-2026-142383",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#pathtraversal",
+      "#fortinet",
+      "#infosec",
+      "#appsec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Webserver' -> einfacher: 'Computer, der Webseiten verteilt'",
+        "Szene 3: 'Pfad-Ausbruch' -> einfacher: 'Ordner-Ausbruch'",
+        "Szene 5: 'Administrator-Konten' -> einfacher: 'Chef-Zugänge'"
+      ],
+      "issues": [
+        "Redakteur: Fachbegriffe wie Webserver und Administrator-Konten wurden im Original nicht sofort für Laien übersetzt.",
+        "Viralität: Der Hook war etwas zu allgemein formuliert, um sofortige Betroffenheit auszulösen."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Zwei Punkte (Punkt-Punkt-Schrägstrich) reichen aus, um bei einer Path-Traversal-Lücke aus dem erlaubten Verzeichnis auszubrechen.",
+        "status": "grundwissen",
+        "source": "Q3, Q4",
+        "note": "Die Nutzung von '../' zur Navigation in übergeordnete Verzeichnisse ist die Standard-Definition von Path Traversal."
+      },
+      {
+        "claim": "Ein Webserver verteilt Webseiten und beschränkt den Zugriff normalerweise auf einen öffentlichen Ordner.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Allgemeines Verständnis der Funktionsweise von Web-Wurzelverzeichnissen (Webroot)."
+      },
+      {
+        "claim": "Im Jahr 2026 gab es bei Fortinet-Geräten die Sicherheitslücke CVE-2026-142383 mit einem CVSS-Wert von 9,8.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Die Quellen bestätigen das Jahr 2026, den Hersteller Fortinet, die CVE-Nummer und den Score von 9.8."
+      },
+      {
+        "claim": "Die Forscher der Firma Lava beobachteten erste Angriffe bereits zwei Stunden nach Bereitstellung eines Honeypots.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt: 'Lava deployed a FortiWeb honeypot on December 15 and saw the first exploitation attempt within two hours.'"
+      },
+      {
+        "claim": "Die Angriffe stammten von sieben verschiedenen Quellen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt: 'recorded attacks originating from seven sources'."
+      },
+      {
+        "claim": "Hacker erstellten heimlich neue Administrator-Zugänge ('Chef-Zugänge').",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt: 'enable attackers to establish persistent administrator access'."
+      },
+      {
+        "claim": "Ein Sicherheits-Update schließt die Lücke, löscht aber keine bereits angelegten Angreifer-Konten.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt: 'Upgrading closes the vulnerability but does not remove accounts that were already planted'."
+      },
+      {
+        "claim": "Empfohlene Maßnahmen: Update einspielen, fremde Konten löschen und Passwörter/Zertifikate ändern.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 empfiehlt explizit das Prüfen auf 'rogue administrator accounts', das Rotieren von Credentials und das Erneuern von Zertifikaten."
+      },
+      {
+        "claim": "Mangelnde Eingabeprüfung ist die Ursache für den Zugriff auf den 'Tresorraum' (Systemdateien).",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Path Traversal resultiert fachlich logisch aus fehlender Validierung von Benutzereingaben in Dateipfaden."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Zwei Punkte reichen aus, um deine geheimen Dateien zu klauen.",
+        "status": "grundwissen",
+        "source": "Q1, Q2",
+        "note": "Allgemeine Beschreibung einer Path-Traversal-Schwachstelle (Punkt-Punkt-Slash), die in Q1/Q2 für diesen Fall bestätigt wird."
+      },
+      {
+        "claim": "Ein Webserver ist ein Computer, der Webseiten an Besucher verteilt.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Standard-Definition eines Webservers."
+      },
+      {
+        "claim": "Normalerweise darfst du als Besucher nur in einen einzigen, öffentlichen Ordner schauen.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Konzept des Web-Root-Verzeichnisses."
+      },
+      {
+        "claim": "Beim Ordner-Ausbruch tippen Hacker Punkt-Punkt-Schrägstrich in die Web-Adresse, um System-Dateien zu lesen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt eine 'path traversal issue', die genau so funktioniert."
+      },
+      {
+        "claim": "Das passierte 2024 bei Sicherheits-Geräten der Firma Fortinet unter der Nummer CVE-2026-142383 mit dem CVSS 9,8.",
+        "status": "teilweise",
+        "source": "Q1, Q2",
+        "note": "Die CVE-Nummer und der CVSS-Wert 9,8 sind korrekt laut Q1/Q2. Das Jahr ist jedoch falsch: Die CVE-Nummer (2026) und die Quellen (Q1 erwähnt Dezember 2026) belegen, dass der Vorfall im Jahr 2026 spielt, nicht 2024."
+      },
+      {
+        "claim": "Forscher der Firma Lava zeigten: Schon nach zwei Stunden griffen Hacker aus sieben verschiedenen Quellen an.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt: 'first exploitation attempt within two hours' und 'attacks originating from seven sources'."
+      },
+      {
+        "claim": "Hacker erstellten heimlich neue Chef-Zugänge (Administrator-Konten).",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt das Ziel, 'persistent administrator access' zu erlangen."
+      },
+      {
+        "claim": "Ein Sicherheits-Update schließt die Lücke, löscht aber nicht die bereits angelegten Konten.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 zitiert Lava: 'Upgrading closes the vulnerability but does not remove accounts that were already planted'."
+      },
+      {
+        "claim": "Maßnahmen: Update einspielen, fremde Konten löschen und Passwörter ändern.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 empfiehlt Upgrades, Prüfung auf 'rogue administrator accounts' und 'rotate credentials'. Die fachliche Logik ist korrekt, da das Update nur die Lücke schließt, aber die Persistenz (Konten) manuell entfernt werden muss."
+      },
+      {
+        "claim": "Das Problem ist mangelnde Prüfung der Eingaben.",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Path Traversal resultiert aus fehlender Validierung/Sanitierung von Benutzereingaben."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Die Einleitung zum Webserver könnte für ungeduldige Zuschauer zu trocken sein.",
+        "Szene 7: Der technische Name der Sicherheitslücke unterbricht kurz den Erzählfluss."
+      ],
+      "hook_variants": [
+        "Zwei Punkte reichen aus, um deine geheimen Dateien zu klauen.",
+        "Nutzt du Fortinet? Hacker sind vielleicht schon bei dir drin.",
+        "So brechen Hacker mit nur zwei Zeichen aus Ordnern aus."
+      ],
+      "title_variants": [
+        "Ordner-Ausbruch: Wie zwei Punkte deine Daten klauen",
+        "Hacker-Trick: Der gefährliche Punkt-Punkt-Schrägstrich"
+      ],
+      "changes": [
+        "Fachbegriffe durch Alltagswörter ersetzt (Chef-Zugang, Ordner-Ausbruch).",
+        "Webserver sofort als 'Computer, der Webseiten verteilt' erklärt.",
+        "Hook auf 10 Wörter gekürzt für mehr Spannung.",
+        "Szenen-Struktur optimiert, um den roten Faden (Open Loops) zu stärken.",
+        "Wortwahl auf Lesbarkeitsklasse 8 angepasst."
+      ],
+      "verdict": "überarbeitet"
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Ordner-Ausbruch: Wie zwei Punkte deine Daten klauen | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Titel mit Signatur: „Directory Traversal: How Two Dots Steal Your Data | Bitey explains“"
+  ],
+  "art": [
+    "Szene 3: layers (stopped) – Die Schichten-Grafik veranschaulicht, dass Besucher regulär vor dem öffentlichen Ordner gestoppt werden und nicht an tiefere Systemdateien gelangen.",
+    "Szene 10: doors (bypass) – Die Türen-Analogie visualisiert den Bypass, bei dem Angreifer mangels Prüfung der Eingaben direkt an der Kontrolle vorbei in den Tresorraum spazieren.",
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-142383",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1145/3634737.3661137",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://doi.org/10.48550/arxiv.2610.25774",
+      "fulltext": true
+    }
+  ]
+}
