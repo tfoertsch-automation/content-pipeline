@@ -1,0 +1,7 @@
+# Cloudflare-Worker "bitey-relay" (Code in relay/). Wird von Cloudflare bei jedem Push gebaut.
+name = "bitey-relay"
+main = "relay/worker.js"
+compatibility_date = "2025-06-01"
+
+[triggers]
+crons = ["* * * * *"]
