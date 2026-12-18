@@ -4,7 +4,7 @@ from . import telegram, youtube
 
 def main() -> int:
     have = youtube.connected()
-    msg = ["🔐 <b>YouTube verbinden</b> (einmalig je Kanal, mit bitesecurity@gmail.com)\n",
+    msg = ["🔐 <b>YouTube verbinden</b> (einmalig je Kanal, mit biteysecurity@gmail.com)\n",
            "1. Link öffnen → Konto wählen → <b>den passenden Kanal</b> auswählen",
            "2. Warnung „Google hat diese App nicht überprüft“ → <i>Erweitert</i> → <i>Zu Bitey Upload wechseln</i> → alles erlauben",
            "3. Danach zeigt der Browser einen Fehler (127.0.0.1) – das ist richtig. Die <b>komplette Adresse</b> aus der "
