@@ -1,18 +1,13 @@
 {
-  "time": "2026-12-18T04:40:30.403461+00:00",
+  "time": "2026-12-18T06:40:36.461420+00:00",
   "replies": [
     {
-      "kind": "topic",
-      "first_line": "1 A",
-      "parsed": {
-        "skip": false,
-        "ranks": [
-          1
-        ],
-        "note": "",
-        "explainer": "A",
-        "received": "Fri, 18 Dec 2026 05:11:38 +0100"
-      }
+      "kind": "threat",
+      "first_line": "Bitte einen anderen Text bei 7. schlage eine bessere Lösung vor als schottet ab"
+    },
+    {
+      "kind": "explain",
+      "first_line": "Hook schärfen. Abkürzungen erklären mit einbauen"
     }
   ],
   "token": "[BITEY-2026-12-18]"
