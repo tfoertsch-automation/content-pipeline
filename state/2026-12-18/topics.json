@@ -1,0 +1,492 @@
+{
+  "token": "[BITEY-2026-12-18]",
+  "model": "gemini-3-flash-preview",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "cve",
+      "ot": true,
+      "title_de": "Cisco VPN-GAU: CVSS 10.0 aktiv ausgenutzt",
+      "title_en": "Cisco VPN Disaster: CVSS 10.0 Actively Exploited",
+      "hook_de": "Cisco-Alarm: Kritische VPN-Lücke mit CVSS 10 wird bereits aktiv ausgenutzt.",
+      "hook_en": "Cisco Alert: Critical CVSS 10 VPN flaw under active attack now.",
+      "summary_de": "Eine kritische RCE-Lücke im VPN-Webserver von Cisco ASA und FTD wird aktiv ausgenutzt. Unauthentifizierte Angreifer können Root-Rechte erlangen oder die Firewall zum Absturz bringen.",
+      "action_de": "Installieren Sie umgehend die bereitgestellten Sicherheitsupdates für ASA und FTD.",
+      "why": "CVSS 10.0 und aktive Ausnutzung in kritischer Infrastruktur für Fernzugriff.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 2,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Fortinet-Backdoors überleben Patches",
+      "title_en": "Fortinet Backdoors Survive Patching",
+      "hook_de": "Fortinet-Gefahr: Hacker nutzen GUI-Lücke für dauerhafte Admin-Backdoors in Firewalls.",
+      "hook_en": "Fortinet Danger: Hackers plant persistent admin backdoors via GUI flaw.",
+      "summary_de": "Angreifer nutzen eine Path-Traversal-Lücke (CVSS 9.8) in FortiWeb, um Admin-Accounts zu erstellen und TLS-Keys zu stehlen. Diese Backdoors bleiben oft auch nach dem Einspielen des Patches aktiv.",
+      "action_de": "Prüfen Sie FortiWeb-Instanzen auf unbekannte Admin-Konten und rotieren Sie TLS-Zertifikate.",
+      "why": "Aktive Ausnutzung mit Fokus auf Persistenz und Datendiebstahl.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 3,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "SAP NetWeaver: CVSS 10.0 Exploit",
+      "title_en": "SAP NetWeaver: CVSS 10.0 Exploit",
+      "hook_de": "SAP-Exploit: Angreifer kapern privilegierte Accounts durch fehlerhafte Krypto-Signaturen.",
+      "hook_en": "SAP Exploit: Attackers hijack privileged accounts via crypto signature flaw.",
+      "summary_de": "Eine Schwachstelle in der Signaturprüfung ermöglicht es unauthentifizierten Angreifern, Identitäten vorzutäuschen. Hacker nutzen dies bereits aktiv aus, um volle Systemkontrolle über SAP-Umgebungen zu erlangen.",
+      "action_de": "Wenden Sie die SAP Security Notes für CVE-2026-120017 sofort an.",
+      "why": "Maximale Kritikalität bei Kern-Geschäftsprozessen.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-120017"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 4,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "IIS2Bleed: Windows HTTP-Stack unter Beschuss",
+      "title_en": "IIS2Bleed: Windows HTTP Stack Under Attack",
+      "hook_de": "IIS2Bleed: Windows-Lücke im HTTP-Stack erlaubt unbefugtes Auslesen von Systemspeicher.",
+      "hook_en": "IIS2Bleed: Windows HTTP stack flaw allows unauthorized memory disclosure.",
+      "summary_de": "Microsoft warnt vor der aktiven Ausnutzung von CVE-2026-145705 im HTTP.sys-Treiber. Angreifer können durch präparierte Anfragen sensiblen Speicher aus privilegierten Prozessen auslesen.",
+      "action_de": "Installieren Sie die neuesten Windows-Sicherheitsupdates für betroffene Webserver.",
+      "why": "In-the-wild Ausnutzung einer Kernkomponente des Windows-Web-Stacks.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "sources": [
+        "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+      ],
+      "confidence": "hoch"
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Heute brennt die Hütte: Drei verschiedene CVSS 10.0 Lücken in Cisco, SAP und Fortinet werden aktiv ausgenutzt. Administratoren müssen VPNs, Web-Gateways und ERP-Systeme sofort absichern.",
+    "incidents": [
+      {
+        "company": "Cisco",
+        "what_de": "Aktive Ausnutzung einer CVSS 10.0 RCE-Lücke in ASA und FTD VPN-Webservern.",
+        "impact_de": "Remote-Angreifer erlangen Root-Rechte oder legen Firewalls komplett lahm.",
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Fortinet",
+        "what_de": "Hacker nutzen GUI-Lücke für Admin-Backdoors und Diebstahl von TLS-Keys.",
+        "impact_de": "Angreifer behalten Zugriff auch nach dem Patch durch versteckte Admin-Konten.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "SAP",
+        "what_de": "Aktive Ausnutzung einer kritischen Lücke in NetWeaver zur Übernahme privilegierter Konten.",
+        "impact_de": "Vollständige Systemübernahme und Zugriff auf verbundene Geschäftssysteme möglich.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "ampel": "rot"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Linux Kernel: Mehrere kritische Schwachstellen",
+        "note_de": "BSI warnt vor Denial-of-Service und lokaler Rechteausweitung auf Root-Ebene.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Chrome & Edge: Sandbox-Escape möglich",
+        "note_de": "Mehrere Lücken erlauben Code-Ausführung außerhalb der Browser-Sandbox.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5144",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Barracuda ESG: Command Injection aktiv",
+        "note_de": "CISA fügt OS-Command-Injection Lücke dem KEV-Katalog hinzu.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Next.js: Auth-Bypass in Middleware",
+        "note_de": "Vercel-Framework ermöglicht unbefugten Zugriff auf geschützte Ressourcen.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
+    {
+      "cve": "CVE-2022-32793",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+    },
+    {
+      "cve": "CVE-2022-26771",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+    },
+    {
+      "cve": "CVE-2024-3157",
+      "vendor": "Google",
+      "product": "Chromium",
+      "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+      "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+    },
+    {
+      "cve": "CVE-2026-120017",
+      "vendor": "SAP",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
+    },
+    {
+      "cve": "CVE-2025-29927",
+      "vendor": "Vercel",
+      "product": "Next.js",
+      "name": "Vercel Next.js Improper Authorization Vulnerability",
+      "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+    },
+    {
+      "cve": "CVE-2026-86934",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+    },
+    {
+      "cve": "CVE-2026-58072",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+      "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
+    },
+    {
+      "cve": "CVE-2026-58073",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
+    },
+    {
+      "cve": "CVE-2026-41225",
+      "vendor": "F5",
+      "product": "BIG-IP",
+      "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+    },
+    {
+      "cve": "CVE-2025-54249",
+      "vendor": "Adobe",
+      "product": "Experience Manager",
+      "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
+    },
+    {
+      "cve": "CVE-2025-4576",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+    },
+    {
+      "cve": "CVE-2025-4123",
+      "vendor": "Grafana",
+      "product": "Grafana",
+      "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
+    },
+    {
+      "cve": "CVE-2025-4388",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
+    },
+    {
+      "cve": "CVE-2025-46337",
+      "vendor": "ADOdb",
+      "product": "ADOdb",
+      "name": "ADOdb SQL Injection Vulnerability",
+      "description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
+    },
+    {
+      "cve": "CVE-2024-38474",
+      "vendor": "Apache",
+      "product": "HTTP Server",
+      "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
+    },
+    {
+      "cve": "CVE-2024-25608",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "name": "Liferay Portal and DXP Open Redirect Vulnerability",
+      "description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-30",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
+    },
+    {
+      "cve": "CVE-2024-37152",
+      "vendor": "Argo Project",
+      "product": "Argo CD",
+      "name": "Argo Project Argo CD Improper Authentication Vulnerability",
+      "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
+    },
+    {
+      "cve": "CVE-2023-45648",
+      "vendor": "Apache",
+      "product": "Tomcat",
+      "name": "Apache Tomcat Improper Input Validation Vulnerability",
+      "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
+    },
+    {
+      "cve": "CVE-2022-0342",
+      "vendor": "Zyxel",
+      "product": "Multiple Firewalls",
+      "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+      "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+    },
+    {
+      "cve": "CVE-2026-142383",
+      "vendor": "Fortinet",
+      "product": "FortiWeb",
+      "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+    },
+    {
+      "cve": "CVE-2026-131524",
+      "vendor": "Cisco",
+      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+    }
+  ],
+  "explainers": [
+    {
+      "id": "cvss-epss-kev",
+      "scholar_query": "vulnerability prioritization EPSS",
+      "title_de": "CVSS, EPSS und KEV: Wie gefährlich ist eine Lücke wirklich?",
+      "title_en": "CVSS, EPSS and KEV: how dangerous is a vulnerability really?",
+      "angle": "Warum eine 9.8 nicht automatisch 'sofort' heißt und eine 7.5 manchmal schon: Schweregrad (CVSS) vs. Ausnutzungs-Wahrscheinlichkeit (EPSS) vs. belegte Ausnutzung (KEV). Praxisregel für die Patch-Reihenfolge.",
+      "sources": [
+        "https://www.first.org/cvss/v4.0/user-guide",
+        "https://www.first.org/cvss/specification-document",
+        "https://www.first.org/epss/",
+        "https://www.first.org/epss/model",
+        "https://www.cisa.gov/known-exploited-vulnerabilities",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "letter": "A"
+    },
+    {
+      "id": "zero-day-lifecycle",
+      "scholar_query": "zero-day exploitation",
+      "title_de": "Vom Zero-Day zum Massenangriff",
+      "title_en": "From zero-day to mass exploitation",
+      "angle": "Lebenszyklus einer Lücke: Entdeckung, Meldung/CVE, Patch, Proof of Concept, Massenscans, KEV-Eintrag. Warum das Zeitfenster zwischen Patch und Angriff immer kürzer wird.",
+      "sources": [
+        "https://www.cve.org/About/Process",
+        "https://www.cisa.gov/known-exploited-vulnerabilities",
+        "https://www.first.org/epss/",
+        "https://cwe.mitre.org/about/index.html"
+      ],
+      "letter": "B"
+    },
+    {
+      "title_de": "Was ist ein Heap-based Buffer Overflow?",
+      "title_en": "What is a Heap-based Buffer Overflow?",
+      "angle": "Erklärung, wie Angreifer durch gezielte Datenfluten den dynamischen Speicher (Heap) überschreiben, um Schadcode einzuschleusen. Dies ist besonders kritisch bei Netzwerkgeräten wie Firewalls.",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+      ],
+      "id": "tagesbezug",
+      "letter": "C"
+    }
+  ]
+}

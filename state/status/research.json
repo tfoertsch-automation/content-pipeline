@@ -1,16 +1,16 @@
 {
   "stage": "research",
-  "day": "2026-12-17",
-  "started": "2026-12-17T09:52:37.614572+00:00",
+  "day": "2026-12-18",
+  "started": "2026-12-18T02:41:52.156491+00:00",
   "ok": true,
-  "kev": 22,
-  "items": 347,
-  "candidates": 316,
+  "kev": 25,
+  "items": 378,
+  "candidates": 343,
   "topics": [
-    "Fortinet-Hack: Backdoors überleben Patches",
-    "SAP NetWeaver: CVSS 10.0 unter Beschuss",
-    "Cisco VPN: RCE-Lücke ohne Login",
-    "BSI nutzt Malware-Backdoor für Warnung"
+    "Cisco VPN-GAU: CVSS 10.0 aktiv ausgenutzt",
+    "Fortinet-Backdoors überleben Patches",
+    "SAP NetWeaver: CVSS 10.0 Exploit",
+    "IIS2Bleed: Windows HTTP-Stack unter Beschuss"
   ],
   "model": "gemini-3-flash-preview",
   "source_errors": [
@@ -18,5 +18,5 @@
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-17T09:55:53.231354+00:00"
+  "finished": "2026-12-18T02:48:26.516485+00:00"
 }
