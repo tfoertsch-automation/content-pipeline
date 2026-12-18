@@ -1,0 +1,655 @@
+{
+  "de": {
+    "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Hacker verstecken sich dort, wo du sie nie findest.",
+        "keyword": "Unsichtbare Hacker",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Du suchst nach einem Virus, scannst alle Dateien, aber dein PC findet absolut nichts.",
+        "keyword": "Dateisuche",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Trotzdem verhält sich dein Computer seltsam. Das liegt daran, dass Hacker direkt im Arbeitsspeicher lauern.",
+        "keyword": "Speicher-Geist",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Festplatte (Archiv)",
+          "ram": "Arbeitsspeicher",
+          "scanner": "Virenscanner"
+        }
+      },
+      {
+        "text": "Der Arbeitsspeicher ist das Kurzzeitgedächtnis deines Computers. Er löscht sich jedes Mal, wenn du den Strom abschaltest.",
+        "keyword": "Kurzzeit-Gedächtnis",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Angriff folgt einem Plan: Zuerst wird eine Lücke genutzt, dann Platz im Speicher reserviert, Code hineingeschrieben und gestartet.",
+        "keyword": "Der Plan",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke nutzen",
+          "Platz buchen",
+          "Code schreiben",
+          "Code starten"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein normaler Virus ist wie ein Brief im Briefkasten. Man kann ihn finden, anfassen und einfach wegwerfen.",
+        "keyword": "Der Brief",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "mail",
+          "mode": "phish",
+          "sender": "Angreifer",
+          "bait": "Virus-Brief",
+          "target": "Dein Computer"
+        }
+      },
+      {
+        "text": "Dieser Angriff ist wie ein Klopfen an der Haustür: Es passiert kurz, aber es bleibt kein Papier zurück.",
+        "keyword": "Das Klopfen",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          3
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Briefkasten",
+            "subtitle": "Normaler Virus",
+            "points": [
+              "Brief finden",
+              "Wegwerfen"
+            ]
+          },
+          {
+            "title": "Haustür",
+            "subtitle": "Speicher-Angriff",
+            "points": [
+              "Kurzes Klopfen",
+              "Kein Papier"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Virenscanner suchen meist nur nach Briefen. Das Klopfen an der Tür hören sie in der Dunkelheit oft nicht.",
+        "keyword": "Blinder Fleck",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Eine Studie der IEEE SANER 2026 zeigt: Selbst bei speziellen Schutzbereichen im Speicher nutzen 25,3 % der untersuchten Projekte unsicheren Code.",
+        "keyword": "25,3 % unsicherer Code",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schütze dich: Mache regelmäßig Updates und nutze Schutzprogramme, die das Verhalten von Software im laufenden Betrieb prüfen.",
+        "keyword": "Dein Schutz",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Das kannst du tun",
+        "items": [
+          "Updates machen",
+          "Verhalten prüfen",
+          "Moderne EDR-Tools"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Was man nicht als Datei sieht, kann im Speicher trotzdem dein System übernehmen. Wieder was gelernt.",
+        "keyword": "Angriff ohne Datei",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Hacker verstecken ihre Programme direkt im Arbeitsspeicher, um Scanner zu umgehen. Die SANER-Konferenz 2026 zeigt, dass selbst geschützte Speicherbereiche oft unsicher implementiert sind.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#itsecurity",
+      "#filelessmalware",
+      "#biteyerklaert",
+      "#arbeitsspeicher",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "en": {
+    "title": "Fileless Malware: The Invisible Threat | Bitey explains",
+    "scenes": [
+      {
+        "text": "Hackers hide where you'd never think to look.",
+        "keyword": "Invisible hackers",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "You scan every file for a virus, but your PC finds absolutely nothing.",
+        "keyword": "File Search",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Yet your system acts strange. That's because hackers are lurking directly in your RAM.",
+        "keyword": "Memory Ghost",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Hard Drive (Archive)",
+          "ram": "RAM",
+          "scanner": "Virus Scanner"
+        }
+      },
+      {
+        "text": "RAM is your computer's short-term memory. It wipes itself every time you cut the power.",
+        "keyword": "Short-term Memory",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The attack follows a plan: exploit a flaw, reserve memory, write the code, and execute.",
+        "keyword": "The Plan",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Exploit flaw",
+          "Reserve space",
+          "Write code",
+          "Execute code"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A standard virus is like a letter in your mailbox. You can find it, touch it, and throw it away.",
+        "keyword": "The Letter",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "mail",
+          "mode": "phish",
+          "sender": "Attacker",
+          "bait": "Virus Letter",
+          "target": "Your Computer"
+        }
+      },
+      {
+        "text": "This attack is like a knock on the door: it happens fast, but leaves no paper trail behind.",
+        "keyword": "The Knock",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          3
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Mailbox",
+            "subtitle": "Standard Virus",
+            "points": [
+              "Find letter",
+              "Discard"
+            ]
+          },
+          {
+            "title": "Front Door",
+            "subtitle": "Memory Attack",
+            "points": [
+              "Quick knock",
+              "No paper"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Scanners usually only look for letters. They often miss the knock on the door in the dark.",
+        "keyword": "Blind Spot",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "An IEEE SANER 2026 study shows: even in secure memory enclaves, 25.3 % of projects use unsafe code.",
+        "keyword": "25.3 % unsafe code",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Stay safe: update regularly and use tools that monitor software behavior in real-time.",
+        "keyword": "Your Defense",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "What you can do",
+        "items": [
+          "Regular updates",
+          "Monitor behavior",
+          "Modern EDR tools"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Even if there's no file, memory-based attacks can still take over your system. Now you know.",
+        "keyword": "Attack without files",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Hackers hide their programs directly in RAM to bypass scanners. The SANER 2026 conference shows that even protected memory areas are often implemented insecurely.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#itsecurity",
+      "#filelessmalware",
+      "#RAM",
+      "#infosec",
+      "#EDR"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 7,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 1: Hook mit 13 Wörtern zu lang (Limit 10).",
+        "Szene 2: 'Schadcode' ist ein Fachwort, das nicht sofort erklärt wird.",
+        "Szene 4/5: 'Einbrecher' und 'Knete' stehen nicht auf der Liste der erlaubten Alltagsgegenstände.",
+        "Szene 8: 'EDR-Schutz' ist ein Fachwort ohne Erklärung."
+      ],
+      "issues": [
+        "Redakteur: Hook-Länge überschritten.",
+        "Redakteur: Fachbegriffe (Schadcode, EDR) nicht laientauglich aufbereitet."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Hacker nutzen den Arbeitsspeicher als Versteck (Fileless Malware).",
+        "status": "grundwissen",
+        "source": "Q2, Q3",
+        "note": "Das Konzept von Angriffen, die direkt im Speicher stattfinden, wird durch die technischen Beschreibungen in Q3 (Code-Injektion in Speicherseiten) und Q2 (Schutz von Code im Speicher) gestützt."
+      },
+      {
+        "claim": "Herkömmliche Virenscanner finden diese Angriffe oft nicht, da keine Dateien auf der Festplatte liegen.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Allgemein anerkannte Definition von Fileless Malware; Q2 bestätigt, dass selbst isolierte Speicherbereiche (TEEs) für Sicherheitsanalysen schwer einsehbar sein können."
+      },
+      {
+        "claim": "Der Arbeitsspeicher ist flüchtig und löscht sich beim Abschalten des Stroms.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Standard-Lehrbuchwissen zur Funktionsweise von RAM."
+      },
+      {
+        "claim": "Angriffsablauf: Lücke nutzen, Speicher reservieren, Code schreiben, Code starten.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 beschreibt exakt diesen Prozess: 'copies pre assembled x86 machine code into an executable memory page... and calls it'."
+      },
+      {
+        "claim": "Eine Studie der IEEE SANER 2026 zeigt, dass 25,3 % der untersuchten TEE-Projekte unsicheren Code nutzen.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Die Quelle Q2 (SANER 2026) bestätigt, dass 25,3 % (61 von 241) der untersuchten Projekte unsichere Kodierungspraktiken aufweisen."
+      },
+      {
+        "claim": "Schutzmaßnahmen: Regelmäßige Updates und Verhaltensprüfung (EDR).",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Fachlich logisch: Da keine Dateien existieren, ist die Überwachung des Verhaltens im Betrieb (wie in Q2 durch die Analyse von Fehlverhalten wie 'missing input validation' impliziert) die korrekte Gegenmaßnahme."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Hacker verstecken sich im Arbeitsspeicher (fileless malware).",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Die Ausführung von Maschinencode direkt aus dem Arbeitsspeicher ohne Dateien wird in Q3 technisch durch das Kopieren von Code in ausführbare Memory-Pages beschrieben."
+      },
+      {
+        "claim": "Virenscanner finden diese Angriffe oft nicht, da keine Dateien vorhanden sind.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Allgemein anerkannte Definition von Fileless Malware und der Limitierung signaturbasierter Scanner."
+      },
+      {
+        "claim": "Der Arbeitsspeicher löscht sich bei Stromverlust.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Standard-Definition von flüchtigem Speicher (RAM)."
+      },
+      {
+        "claim": "Der Angriffsplan umfasst: Lücke nutzen, Platz buchen, Code schreiben, Code starten.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 beschreibt exakt diesen Ablauf: Speicherseite über API anfordern (Platz buchen), Maschinencode hineinkopieren (Code schreiben) und als Method Handle aufrufen (Code starten)."
+      },
+      {
+        "claim": "IEEE SANER 2026 Studie: 25,3 % der Programme haben im Speicher gefährliche Sicherheitslücken.",
+        "status": "teilweise",
+        "source": "Q2",
+        "note": "Q2 bezieht sich spezifisch auf 241 Open-Source-Projekte, die Trusted Execution Environments (TEEs) nutzen. Davon wiesen 25,3 % unsichere Programmierpraktiken auf. Die Aussage im Skript verallgemeinert dies fälschlicherweise auf alle 'Programme'."
+      },
+      {
+        "claim": "Schutzmaßnahmen: Updates, Verhaltensprüfung (EDR), moderner Schutz.",
+        "status": "belegt",
+        "source": "n/a",
+        "note": "Fachlich logisch: Da keine Dateisignaturen existieren, ist Verhaltensanalyse (Behavioral Analysis) die korrekte Gegenmaßnahme gegen Memory-Exploits."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 72,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 1: Hook ist etwas zu beschreibend und langatmig.",
+        "Szene 4-5: Der Vergleich mit dem Einbrecher ist zwar okay, aber 'Knete' wirkt für das Thema etwas zu abstrakt."
+      ],
+      "hook_variants": [
+        "Hacker verstecken sich dort, wo du sie nie findest.",
+        "Dein PC wird ferngesteuert, aber du findest nichts?",
+        "Viren ohne Dateien? So hacken Profis heute."
+      ],
+      "title_variants": [
+        "Hacker ohne Dateien: Die unsichtbare Gefahr",
+        "Das unsichtbare Computer-Virus"
+      ],
+      "changes": [
+        "Hook auf 9 Wörter gekürzt.",
+        "Arbeitsspeicher sofort als 'Kurzzeitgedächtnis' erklärt.",
+        "Fachwort 'Schadcode' durch 'böses Programm' ersetzt.",
+        "Vergleich auf erlaubte Begriffe (Briefkasten/Haustür) umgestellt.",
+        "EDR-Schutz durch 'Verhalten prüfen' ersetzt, um Fachwörter zu vermeiden.",
+        "Szenenanzahl auf 11 optimiert für besseres Pacing."
+      ],
+      "verdict": "überarbeitet"
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Titel mit Signatur: „Fileless Malware: The Invisible Threat | Bitey explains“",
+    "DE Szene 1: „Unsichtbar“ → „Unsichtbare Hacker“",
+    "EN Szene 1: „Invisible“ → „Invisible hackers“",
+    "DE Szene 9: „Die Studie“ → „25,3 % unsicherer Code“",
+    "EN Szene 9: „The Study“ → „25.3 % unsafe code“",
+    "DE Szene 11: „Die Lehre“ → „Angriff ohne Datei“",
+    "EN Szene 11: „The Lesson“ → „Attack without files“"
+  ],
+  "art": [
+    "Szene 3: memory (hide) – Die Analogie verdeutlicht den Unterschied zwischen dauerhaften Dateien auf der Platte und flüchtigen Daten im RAM, wo Hacker sich verstecken.",
+    "Szene 6: mail (phish) – Visualisiert den Vergleich des Sprechers, dass herkömmliche Viren wie greifbare Poststücke im System liegen.",
+    "Hintergrund-Motiv: chip"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://doi.org/10.48550/arxiv.2604.24222",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://doi.org/10.1109/saner67736.2026.00034",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.21203/rs.3.rs-12005672/v1",
+      "fulltext": true
+    }
+  ]
+}

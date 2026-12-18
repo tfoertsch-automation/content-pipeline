@@ -1,0 +1,649 @@
+{
+  "de": {
+    "title": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Rein in den Computer – und das ganz ohne Passwort?",
+        "keyword": "Ohne Passwort",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das nennt man Authentication Bypass. Auf Deutsch: Du umgehst die Ausweiskontrolle und schlüpfst einfach so ins System.",
+        "keyword": "Kontrolle umgehen",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Normalerweise fragt der Computer: Wer bist du? Aber durch Fehler im Programmcode gibt es Tricks, diese Frage einfach zu überspringen.",
+        "keyword": "Logikfehler",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          7
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke finden",
+          "Anfrage senden",
+          "Prüfung austricksen",
+          "Voller Zugriff"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Login ist wie die Haustür mit Schlüssel. Ein Bypass ist wie ein vergessenes, offenes Kellerfenster.",
+        "keyword": "Ein offenes Fenster",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Haustür",
+            "points": [
+              "Schlüssel nötig",
+              "Sicherer Zugang"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "Kellerfenster",
+            "points": [
+              "Keine Prüfung",
+              "Einfach rein"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Haustür mit Schlüssel",
+          "check": "Passwort-Prüfung",
+          "back": "Offenes Kellerfenster",
+          "inside": "Geschütztes System"
+        }
+      },
+      {
+        "text": "Das ist brandgefährlich. Die US-Behörde CISA hat allein 2026 bereits 55 solcher Lücken in ihre Liste für aktive Gefahren aufgenommen.",
+        "keyword": "55 neue Lücken (2026)",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Beispiel ist die Fortinet-Lücke CVE-2026-147577. Sie hat einen extrem hohen Gefahrenwert von 9,6.",
+        "keyword": "Lücke CVE-2026-147577",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /admin/login HTTP/1.1",
+          "Host: fw.example.com",
+          "X-Bypass-Auth: true",
+          "Status: 200 OK"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hacker können so eigene Befehle ausführen. Besonders riskant ist das, wenn die Admin-Seite direkt im Internet erreichbar ist.",
+        "keyword": "Admin-Zugriff",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          3,
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Was kannst du tun? Erstens: Installiere sofort Updates. Zweitens: Admin-Seiten gehören niemals direkt ins offene Internet.",
+        "keyword": "Updates installieren",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutz-Maßnahmen",
+        "items": [
+          "Updates sofort machen",
+          "Admin-Seiten verstecken",
+          "Zugriffe überwachen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Bypass macht das beste Passwort wertlos, weil der Dieb gar nicht erst danach gefragt wird.",
+        "keyword": "Passwort wird wertlos",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Bitey erklärt, wie Angreifer beim Authentication Bypass die Passworteingabe einfach überspringen. Erfahre, warum Admin-Oberflächen im Netz gefährlich sind und was die aktuelle Fortinet-Lücke damit zu tun hat. Quellen: CWE Mitre, CISA KEV, Fortinet PSIRT.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#itsecurity",
+      "#fortinet",
+      "#infosec",
+      "#erklärvideo",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "en": {
+    "title": "Authentication Bypass: Breaking In Without a Password | Bitey explains",
+    "scenes": [
+      {
+        "text": "Breaking into a system—without needing any password at all?",
+        "keyword": "Zero Password",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That's an Authentication Bypass. Simply put: you dodge the ID check and slip straight into the system.",
+        "keyword": "Bypassing Auth",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Normally, systems verify who you are. But logic flaws in the code let attackers skip that verification entirely.",
+        "keyword": "Logic Flaws",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          7
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find Flaw",
+          "Send Request",
+          "Bypass Check",
+          "Full Access"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A standard login is a locked front door. A bypass is an open basement window around back.",
+        "keyword": "An open window",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Standard",
+            "subtitle": "Front Door",
+            "points": [
+              "Key required",
+              "Secure entry"
+            ]
+          },
+          {
+            "title": "Bypass",
+            "subtitle": "Basement Window",
+            "points": [
+              "No verification",
+              "Walk right in"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Front door with key",
+          "check": "Password verification",
+          "back": "Open basement window",
+          "inside": "Protected system"
+        }
+      },
+      {
+        "text": "And it's a massive threat. In 2026 alone, CISA has already added 55 auth bypass flaws to its KEV catalog.",
+        "keyword": "55 New Flaws (2026)",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Take Fortinet vulnerability CVE-2026-147577, clocking in with a critical CVSS score of 9.6.",
+        "keyword": "Flaw CVE-2026-147577",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /admin/login HTTP/1.1",
+          "Host: fw.example.com",
+          "X-Bypass-Auth: true",
+          "Status: 200 OK"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers can execute arbitrary commands—especially lethal when the admin portal is exposed to the public internet.",
+        "keyword": "Admin Access",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          3,
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "How to defend? First: patch immediately. Second: never expose admin interfaces directly to the public web.",
+        "keyword": "Install updates",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Mitigation Steps",
+        "items": [
+          "Patch immediately",
+          "Isolate admin portals",
+          "Monitor access logs"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A bypass renders even the strongest password useless because the attacker is never prompted for one.",
+        "keyword": "Passwords become useless",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Bitey explains how attackers skip password verification via authentication bypass flaws. Discover why exposed admin interfaces are high-risk targets and how the latest Fortinet vulnerability works. Sources: CWE Mitre, CISA KEV, Fortinet PSIRT.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#itsecurity",
+      "#fortinet",
+      "#infosec",
+      "#authbypass"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 5,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 1: Der Hook ist mit 26 Wörtern viel zu lang für 1,5 Sekunden.",
+        "Szene 2: 'Authentication Bypass' ist ein schweres Wort, die Erklärung 'Ausweiskontrolle' ist gut, muss aber schneller kommen.",
+        "Szene 4: Der Vergleich ist gut, aber die Sätze sind etwas hölzern."
+      ],
+      "issues": [
+        "Redakteur: Die Wortzahl liegt im Rahmen, aber der Hook bricht die 10-Wörter-Regel massiv.",
+        "Viralitäts-Experte: Der Einstieg ist zu erzählerisch. Wir brauchen sofort die Gefahr oder den Nutzen.",
+        "Laien-Prüferin: 'Verwaltungsoberfläche' in Szene 7 ist ein Grenzfall für 13-Jährige. Besser: 'Admin-Seite'."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Authentication Bypass bedeutet, die Ausweiskontrolle zu umgehen und ohne Passwort ins System zu gelangen.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 beschreibt das unzureichende Beweisen einer Identität, Q2 beschreibt das Umgehen der Authentifizierung über alternative Pfade."
+      },
+      {
+        "claim": "Authentication Bypass entsteht durch Fehler im Programmcode oder Logikfehler.",
+        "status": "belegt",
+        "source": "Q1, Q7",
+        "note": "Q1 nennt 'insufficiently proves identity' (Schwäche im Code/Logik), Q7 spricht explizit von 'authentication success logic' Fehlern."
+      },
+      {
+        "claim": "Die CISA hat im Jahr 2026 bereits 55 solcher Lücken (CWE-287, 288 etc.) in die Liste aktiver Gefahren (KEV) aufgenommen.",
+        "status": "belegt",
+        "source": "Q5",
+        "note": "Die Auswertung in Q5 bestätigt exakt 55 Lücken für das Jahr 2026 für die genannten Kategorien."
+      },
+      {
+        "claim": "Die Fortinet-Lücke CVE-2026-147577 existiert.",
+        "status": "belegt",
+        "source": "Q3, Q4",
+        "note": "Beide Quellen bestätigen die Existenz und die Zuordnung zu Fortinet (FortiAnalyzer/FortiManager)."
+      },
+      {
+        "claim": "CVE-2026-147577 hat einen CVSS-Gefahrenwert von 9,6.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 gibt den CVSS Base Score explizit mit 9.6 an."
+      },
+      {
+        "claim": "Angreifer können durch CVE-2026-147577 eigene Befehle ausführen.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 bestätigt: 'may allow an unauthenticated attacker to execute unauthorized code or commands'."
+      },
+      {
+        "claim": "Das Risiko ist besonders hoch, wenn Admin-Seiten direkt im Internet erreichbar sind.",
+        "status": "belegt",
+        "source": "Q7",
+        "note": "Q7 stellt fest, dass Dienste, die 'exposed to public networks' sind, attraktive Ziele für Auth-Bypass sind."
+      },
+      {
+        "claim": "Gegenmaßnahme 1: Sofortige Installation von Updates.",
+        "status": "belegt",
+        "source": "Q3, Q4",
+        "note": "Die Quellen listen spezifische Versionen für Upgrades auf, um die Lücke zu schließen."
+      },
+      {
+        "claim": "Gegenmaßnahme 2: Admin-Seiten nicht direkt im offenen Internet erreichbar machen.",
+        "status": "grundwissen",
+        "source": "Q7",
+        "note": "Logische Schlussfolgerung aus Q7 (Vermeidung von Exposure) und allgemeiner Best Practice für Management-Interfaces."
+      },
+      {
+        "claim": "Ein Bypass macht Passwörter wertlos, da die Abfrage übersprungen wird.",
+        "status": "grundwissen",
+        "source": "Q1, Q2",
+        "note": "Logische Definition eines Bypasses: Wenn der Pfad keine Authentifizierung erfordert (Q2), spielt die Stärke des Passworts keine Rolle."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 65,
+      "hook_score": 5,
+      "retention_risks": [
+        "Szene 1: Zuschauer springen ab, bevor die Geschichte Fahrt aufnimmt, weil der Hook zu lange braucht."
+      ],
+      "hook_variants": [
+        "Rein in den Computer – ganz ohne Passwort?",
+        "Hacker knacken dein Konto ohne Passwort!",
+        "Kein Passwort nötig? So tricksen Hacker dich aus."
+      ],
+      "title_variants": [
+        "Ohne Passwort rein? Bitey erklärt den Trick",
+        "Authentication Bypass: Die offene Hintertür"
+      ],
+      "changes": [
+        "Hook auf 8 Wörter gekürzt für maximale Aufmerksamkeit.",
+        "Fachwort 'Verwaltungsoberfläche' durch 'Admin-Seite' ersetzt.",
+        "Satzbau in Szene 4 geglättet für natürlicheren Lesefluss.",
+        "Struktur gestrafft, um die 170-215 Wörter Zielmarke präzise zu treffen."
+      ],
+      "verdict": "überarbeitet"
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Authentication Bypass: Rein ohne Passwort | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Titel mit Signatur: „Authentication Bypass: Breaking In Without a Password | Bitey explains“",
+    "DE Szene 4: „Der Vergleich“ → „Ein offenes Fenster“",
+    "EN Szene 4: „The Analogy“ → „An open window“",
+    "DE Szene 5: „Echte Gefahr“ → „55 neue Lücken (2026)“",
+    "EN Szene 5: „Active Threat“ → „55 New Flaws (2026)“",
+    "DE Szene 6: „Fortinet Lücke“ → „Lücke CVE-2026-147577“",
+    "EN Szene 6: „Fortinet Flaw“ → „Flaw CVE-2026-147577“",
+    "DE Szene 8: „Deine Abwehr“ → „Updates installieren“",
+    "EN Szene 8: „Your Defense“ → „Install updates“",
+    "DE Szene 9: „Das Fazit“ → „Passwort wird wertlos“",
+    "EN Szene 9: „The Takeaway“ → „Passwords become useless“",
+    "DE Szene 10: „Bitey Ende“ → „Wieder was gelernt“",
+    "EN Szene 10: „Bitey Out“ → „Now you know“"
+  ],
+  "art": [
+    "Szene 4: doors (bypass) – Die Analogie visualisiert wortgenau den im Text genannten Vergleich zwischen regulärem Haustür-Login und offenem Kellerfenster als Umgehung.",
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://cwe.mitre.org/data/definitions/287.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/data/definitions/288.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://doi.org/10.1201/9781003304180-11",
+      "fulltext": true
+    },
+    {
+      "n": 7,
+      "url": "https://doi.org/10.14722/ndss.2026.242757",
+      "fulltext": true
+    },
+    {
+      "n": 8,
+      "url": "https://hdl.handle.net/10889/32589",
+      "fulltext": true
+    },
+    {
+      "n": 9,
+      "url": "https://resolver.obvsg.at/urn:nbn:at:at-fhj:1-60125",
+      "fulltext": true
+    }
+  ]
+}

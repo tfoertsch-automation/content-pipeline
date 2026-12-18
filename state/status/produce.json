@@ -1,59 +1,31 @@
 {
   "stage": "produce",
-  "day": "2026-12-18",
-  "started": "2026-12-18T08:03:30.260724+00:00",
+  "day": "2026-12-13",
+  "started": "2026-12-18T13:04:51.198276+00:00",
   "ok": true,
   "jobs": [
     {
-      "kind": "threat",
+      "kind": "explain",
       "ok": true,
-      "version": 5,
-      "title": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-18-v5",
+      "version": 1,
+      "storyboard": true,
+      "title": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
       "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 81%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
-      },
-      "score": 6,
-      "viral": 71,
-      "qa": {
-        "de": true,
-        "en": true
-      }
+      "viral": 65
     },
     {
       "kind": "explain",
       "ok": true,
-      "version": 4,
-      "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v4",
+      "version": 1,
+      "storyboard": true,
+      "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
       "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 87%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 94%)"
-      },
-      "score": 9,
-      "viral": 88,
-      "qa": {
-        "de": false,
-        "en": true
-      }
+      "viral": 72
     }
   ],
-  "finished": "2026-12-18T08:55:44.337437+00:00",
-  "version": 4,
-  "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v4",
+  "finished": "2026-12-18T13:38:04.812046+00:00",
+  "version": 1,
+  "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
   "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 87%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 94%)"
-  },
-  "score": 9,
-  "viral": 88,
-  "qa": {
-    "de": false,
-    "en": true
-  }
+  "viral": 72
 }

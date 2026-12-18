@@ -1,5 +1,16 @@
 {
-  "versions": [],
-  "status": "producing",
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-18T13:18:31.514192+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "auth-bypass",
+      "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "title_en": "Authentication Bypass: Breaking In Without a Password | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval",
   "tag_base": "bitey-erkl-2026-12-13"
 }
