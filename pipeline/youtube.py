@@ -92,13 +92,21 @@ def auth_url(lang: str) -> str:
         "access_type": "offline", "prompt": "consent select_account", "state": f"bitey-{lang}"})
 
 
+_REDIR_RE = re.compile(r"(?:https?://)?(?:127\.0\.0\.1|localhost):8765\S*code=\S+")
+
+WRONG_LINK_HINT = ("⚠️ Das ist noch der Google-Link, nicht die Rücksprung-Adresse. Bitte so: Link in <b>Safari</b> öffnen "
+                   "(in Telegram lange drücken → „In Safari öffnen“), zustimmen, bis „Safari kann die Seite nicht öffnen“ "
+                   "erscheint. Dann <b>oben bzw. unten auf die Adresszeile tippen</b> – dort steht jetzt "
+                   "127.0.0.1:8765/?state=…&code=… – alles markieren, kopieren und hier schicken.")
+
+
 def is_redirect(text: str) -> bool:
-    return text.strip().startswith(("http://127.0.0.1:8765", "127.0.0.1:8765")) and "code=" in text
+    return bool(_REDIR_RE.search(text))
 
 
 def handle_redirect(text: str) -> str:
     """URL aus der Adresszeile (nach der Freigabe) -> Tokens speichern, Kanal prüfen. Gibt Meldung zurück."""
-    t = text.strip()
+    t = _REDIR_RE.search(text).group(0) if _REDIR_RE.search(text) else text.strip()
     if not t.startswith("http"):
         t = "http://" + t
     q = urllib.parse.parse_qs(urllib.parse.urlparse(t).query)

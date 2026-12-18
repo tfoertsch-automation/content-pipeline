@@ -18,6 +18,9 @@ def main() -> int:
     end = time.time() + 12 * 60
     while time.time() < end and len(youtube.connected()) < 2:
         for u in telegram.updates():
+            if u["type"] == "text" and "accounts.google" in u["text"] and not youtube.is_redirect(u["text"]):
+                telegram.send(youtube.WRONG_LINK_HINT)
+                continue
             if u["type"] == "text" and youtube.is_redirect(u["text"]):
                 try:
                     telegram.send(youtube.handle_redirect(u["text"]))

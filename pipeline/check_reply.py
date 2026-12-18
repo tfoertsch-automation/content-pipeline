@@ -221,6 +221,9 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                 except Exception as e:  # noqa: BLE001
                     telegram.send(f"⚠️ YouTube-Verbindung fehlgeschlagen: {_esc(str(e)[:200])}")
                 continue
+        if "accounts.google" in txt and "oauth" in txt.lower():
+            telegram.send(youtube.WRONG_LINK_HINT + " Danach /youtube für neue Links.")
+            continue
         if youtube.CLIENT_ID_RE.search(txt):
             youtube.CLIENT_ID_FILE.write_text(youtube.CLIENT_ID_RE.search(txt).group(0))
             telegram.send("✅ Client-ID gespeichert. Jetzt /youtube senden.")
