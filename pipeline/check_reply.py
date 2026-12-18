@@ -219,7 +219,8 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                 try:
                     telegram.send(youtube.handle_redirect(txt))
                 except Exception as e:  # noqa: BLE001
-                    telegram.send(f"⚠️ YouTube-Verbindung fehlgeschlagen: {_esc(str(e)[:200])}")
+                    if "invalid_grant" not in str(e):  # Code schon vom Verbindungs-Lauf eingelöst -> kein Fehler
+                        telegram.send(f"⚠️ YouTube-Verbindung fehlgeschlagen: {_esc(str(e)[:200])}")
                 continue
         if "accounts.google" in txt and "oauth" in txt.lower():
             telegram.send(youtube.WRONG_LINK_HINT + " Danach /youtube für neue Links.")
