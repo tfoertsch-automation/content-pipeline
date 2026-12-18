@@ -114,7 +114,9 @@ Fakten, Zahlen, CVE-Nummern, Versionen und Jahreszahlen sind gegen aktuelle Quel
 {_learnings()}
 {style}
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
-Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn laien_score < 8, hook_score < 8,
+Mehr als EIN Vergleich/Bild im ganzen Skript (z. B. Rezeption + Schaufenster + Tresor) -> laien_score höchstens 6.
+Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn laien_issues nicht leer ist,
+laien_score < 8, hook_score < 8,
 viral_score < {THRESHOLD},
 eine Pflicht-Szene fehlt oder die Länge nicht passt.
 Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "laien_score": 1-10,

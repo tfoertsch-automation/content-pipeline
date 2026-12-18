@@ -352,6 +352,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
 def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
     """Stufe 1: Skript + Storyboard-Bilder zur Freigabe – ohne Stimme und Video (spart Kontingent und Minuten).
     Erst nach "ok" wird vertont und gerendert."""
+    from .jobs import token as jtoken
     explain = kind == "explain"
     work = OUT / day / kind / f"v{version}"
     work.mkdir(parents=True, exist_ok=True)
