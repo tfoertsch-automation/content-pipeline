@@ -221,6 +221,9 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                 except Exception as e:  # noqa: BLE001
                     telegram.send(f"⚠️ YouTube-Verbindung fehlgeschlagen: {_esc(str(e)[:200])}")
                 continue
+        if txt.startswith("/status"):
+            telegram.send(status_text(day))
+            continue
         if txt.startswith("/start"):
             telegram.send("👋 Hallo! Hier kommen ab jetzt deine Bitey-Videos zur Freigabe.")
             continue
@@ -240,6 +243,32 @@ def telegram_events(day: str, d: Path) -> list[dict]:
             telegram.send("Bitte <b>antworte direkt auf das Video</b>, das du meinst (wischen → Antworten), "
                           "oder nutze die Knöpfe darunter.")
     return out
+
+
+def status_text(day: str) -> str:
+    """Kurzer Überblick für /status in Telegram."""
+    from .jobs import backfill_days, files
+    names = {"awaiting_approval": "wartet auf deine Antwort", "approved": "freigegeben ✅", "producing": "in Arbeit ⏳"}
+    lines = ["<b>Stand</b>"]
+    for x in [day, *[b for b in backfill_days() if b != day]]:
+        dx = STATE / x
+        if not (dx / "topics.json").exists():
+            lines.append(f"{x}: noch kein Briefing")
+            continue
+        if not (dx / "choice.json").exists():
+            lines.append(f"{x}: Themenwahl offen (Antwort auf die Briefing-Mail)")
+            continue
+        ch = json.loads((dx / "choice.json").read_text())
+        for kind, label in (("threat", "Bug des Tages"), ("explain", "Erklärvideo")):
+            p = files(dx, kind)["prod"]
+            if not p.exists() or (kind == "threat" and ch.get("skip")) or (kind == "explain" and not ch.get("explainer")):
+                continue
+            pr = json.loads(p.read_text())
+            v = pr["versions"][-1] if pr["versions"] else {}
+            what = "Storyboard" if v.get("storyboard") else (f"Video v{v.get('version')}" if v else "")
+            fb = " · Änderung wird umgesetzt ⏳" if files(dx, kind)["fb"].exists() else ""
+            lines.append(f"{x} {label}: {what} – {names.get(pr.get('status'), pr.get('status'))}{fb}")
+    return "\n".join(lines)
 
 
 def day_done(d: Path) -> bool:

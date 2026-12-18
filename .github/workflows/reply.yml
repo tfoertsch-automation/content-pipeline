@@ -16,14 +16,13 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: state-writer
-  cancel-in-progress: false
-
 jobs:
   reply:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    concurrency:  # Antworten werden sofort verarbeitet, auch während eine Produktion läuft (die hat ihre eigene Gruppe)
+      group: state-writer
+      cancel-in-progress: false
     outputs:
       produce: ${{ steps.check.outputs.produce }}
     steps:
