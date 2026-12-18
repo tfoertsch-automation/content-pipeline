@@ -14,6 +14,9 @@ jobs:
   produce:
     runs-on: ubuntu-latest
     timeout-minutes: 75
+    concurrency:  # nie zwei Produktionen gleichzeitig: die zweite wartet und sieht dann den neuen Stand
+      group: produce
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
