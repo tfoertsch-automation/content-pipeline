@@ -28,6 +28,15 @@
       "topic_id": null,
       "title_de": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
       "title_en": "Cisco VPN Alert: CVSS 10.0 Actively Exploited | Bitey"
+    },
+    {
+      "version": 4,
+      "created": "2026-12-18T07:56:36.713127+00:00",
+      "feedback": "Achte darauf dass die Überschriften keinen Halbsatz „Volle Kontrolle via“ beinhalten. Schau dass die Übergänge bei den Bildern nicht so sprunghaft sind. Schau bei den patches dass das Update to Kästchen ganz unten steht so dass die 2. Zeile der betroffenen Maßnahmen direkt Platz hat und nicht das Kästchen nach unten schiebt. \n\nGleiches gilt auch fürs englische Video",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-18-v4",
+      "topic_id": null,
+      "title_de": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
+      "title_en": "Cisco VPN Alert: CVSS 10.0 Under Active Attack | Bitey"
     }
   ],
   "status": "awaiting_approval"
