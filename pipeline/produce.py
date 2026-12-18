@@ -460,7 +460,8 @@ def main() -> int:
             print(trace, file=sys.stderr)
             status["jobs"].append({"kind": job["kind"], "ok": False, "error": err, "trace": trace})
             fail_f = jfiles(d, job["kind"])["fail"]
-            cnt = (json.loads(fail_f.read_text()).get("count", 0) if fail_f.exists() else 0) + 1
+            quota = "HTTP 429" in err or "HTTP 503" in err  # Gemini-Kontingent erschöpft: kein echter Fehler, später neu
+            cnt = (json.loads(fail_f.read_text()).get("count", 0) if fail_f.exists() else 0) + (0 if quota else 1)
             fail_f.write_text(json.dumps({"count": cnt, "error": err}, ensure_ascii=False))
             try:
                 from . import notify
