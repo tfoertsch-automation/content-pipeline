@@ -221,6 +221,20 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                 except Exception as e:  # noqa: BLE001
                     telegram.send(f"⚠️ YouTube-Verbindung fehlgeschlagen: {_esc(str(e)[:200])}")
                 continue
+        if txt.startswith("/youtube"):
+            import subprocess
+            repo = os.environ.get("GITHUB_REPOSITORY", "tfoertsch-automation/content-pipeline")
+            r = subprocess.run(["gh", "api", "-X", "POST", f"repos/{repo}/dispatches", "-f", "event_type=youtube"],
+                               capture_output=True, text=True)
+            telegram.send("🔗 YouTube verbinden: Die Links für beide Kanäle kommen in 1–2 Minuten hier an. "
+                          "Jeweils mit biteysecurity@gmail.com anmelden, den richtigen Kanal wählen und zustimmen."
+                          if r.returncode == 0 else "⚠️ YouTube-Verbindung konnte nicht gestartet werden.")
+            continue
+        if txt.startswith("/hilfe") or txt.startswith("/help"):
+            telegram.send("<b>Befehle</b>\n/status – was wartet, was läuft, was ist freigegeben\n"
+                          "/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
+                          "„ok“ = weiter, jeder andere Text = Änderungswunsch.")
+            continue
         if txt.startswith("/status"):
             telegram.send(status_text(day))
             continue

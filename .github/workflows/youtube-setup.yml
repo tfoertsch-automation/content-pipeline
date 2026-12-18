@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
     paths: [".github/youtube-now"]
+  repository_dispatch:
+    types: [youtube]   # aus Telegram: /youtube
 permissions:
   contents: write
 concurrency:
