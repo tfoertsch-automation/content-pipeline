@@ -39,5 +39,10 @@
       "title_en": "CVSS, EPSS & KEV: Which Vulnerability Actually | Bitey explains"
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 4,
+    "received": "2026-12-18T08:57:34+00:00",
+    "note": "Ok"
+  }
 }
