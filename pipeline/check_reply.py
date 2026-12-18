@@ -213,15 +213,19 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                             "text": "ok" if parts[0] == "ok" else "__edit__"})
             continue
         txt = u["text"].strip()
+        from . import youtube
         if os.environ.get("YOUTUBE_CLIENT_JSON"):
-            from . import youtube
             if youtube.is_redirect(txt):
                 try:
                     telegram.send(youtube.handle_redirect(txt))
                 except Exception as e:  # noqa: BLE001
                     telegram.send(f"⚠️ YouTube-Verbindung fehlgeschlagen: {_esc(str(e)[:200])}")
                 continue
-        if txt.startswith("/youtube"):
+        if youtube.CLIENT_ID_RE.search(txt):
+            youtube.CLIENT_ID_FILE.write_text(youtube.CLIENT_ID_RE.search(txt).group(0))
+            telegram.send("✅ Client-ID gespeichert. Jetzt /youtube senden.")
+            continue
+        if txt.lower().startswith("/youtube"):
             import subprocess
             repo = os.environ.get("GITHUB_REPOSITORY", "tfoertsch-automation/content-pipeline")
             r = subprocess.run(["gh", "api", "-X", "POST", f"repos/{repo}/dispatches", "-f", "event_type=youtube"],
@@ -230,12 +234,12 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                           "Jeweils mit biteysecurity@gmail.com anmelden, den richtigen Kanal wählen und zustimmen."
                           if r.returncode == 0 else "⚠️ YouTube-Verbindung konnte nicht gestartet werden.")
             continue
-        if txt.startswith("/hilfe") or txt.startswith("/help"):
+        if txt.lower().startswith(("/hilfe", "/help")):
             telegram.send("<b>Befehle</b>\n/status – was wartet, was läuft, was ist freigegeben\n"
                           "/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
                           "„ok“ = weiter, jeder andere Text = Änderungswunsch.")
             continue
-        if txt.startswith("/status"):
+        if txt.lower().startswith("/status"):
             telegram.send(status_text(day))
             continue
         if txt.startswith("/start"):

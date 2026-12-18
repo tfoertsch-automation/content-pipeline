@@ -10,6 +10,7 @@ import base64
 import hashlib
 import hmac
 import json
+import re
 import os
 import urllib.parse
 import urllib.request
@@ -18,6 +19,8 @@ from pathlib import Path
 STATE = Path(__file__).resolve().parent.parent / "state"
 ENC = STATE / "youtube.enc"
 REDIRECT = "http://127.0.0.1:8765"
+CLIENT_ID_FILE = Path(__file__).resolve().parent.parent / "state" / "youtube_client_id.txt"  # öffentlich, kein Geheimnis
+CLIENT_ID_RE = re.compile(r"\b\d{6,}-[a-z0-9]+\.apps\.googleusercontent\.com\b")
 SCOPES = ("https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly "
           "https://www.googleapis.com/auth/yt-analytics.readonly")
 
@@ -29,6 +32,13 @@ def _client() -> dict:
     raw = raw.strip().lstrip("\ufeff")
     if "{" in raw and "}" in raw:  # z. B. mit Dateiname, Anführungszeichen oder Text drumherum eingefügt
         raw = raw[raw.index("{"):raw.rindex("}") + 1]
+    if raw.startswith("GOCSPX-") or ("{" not in raw and len(raw) < 80):  # nur das Client-Secret hinterlegt
+        cid = os.environ.get("YOUTUBE_CLIENT_ID", "").strip() or (
+            CLIENT_ID_FILE.read_text().strip() if CLIENT_ID_FILE.exists() else "")
+        if not cid:
+            raise RuntimeError("Im Secret steht nur das Client-Secret. Bitte die Client-ID "
+                               "(…apps.googleusercontent.com) aus Google Cloud hier im Bot schicken, dann /youtube")
+        return {"client_id": cid, "client_secret": raw}
     try:
         d = json.loads(raw)
     except json.JSONDecodeError:
