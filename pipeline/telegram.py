@@ -6,6 +6,7 @@ wird beim ersten Kontakt aus der ersten Nachricht an den Bot gelernt (state/tele
 from __future__ import annotations
 
 import json
+import time
 import os
 import uuid
 import urllib.parse
@@ -117,7 +118,8 @@ def updates() -> list[dict]:
     known = [int(k) for k in c.get("messages", {})]
     for u in res:
         rt = ((u.get("message") or {}).get("reply_to_message") or {}).get("message_id")
-        if rt and str(rt) not in c.get("messages", {}) and (not known or rt > max(known)):
+        young = time.time() - ((u.get("message") or {}).get("date") or 0) < 90 * 60
+        if rt and young and str(rt) not in c.get("messages", {}) and (not known or rt > max(known)):
             # Antwort auf ein Video, dessen Produktion ihren Stand noch nicht gespeichert hat:
             # NICHT verbrauchen, beim nächsten Abruf erneut zuordnen
             break
