@@ -1,9 +1,10 @@
 {
-  "skip": false,
+  "skip": true,
   "ranks": [
     2
   ],
   "note": "Threat Video Thema 2 Erklärvideo Thema 2",
   "explainer": "B",
-  "received": "Sun, 13 Dec 2026 10:53:21 +0100"
+  "received": "Sun, 13 Dec 2026 10:53:21 +0100",
+  "skip_reason": "Bug des Tages veraltet – nur Erklärvideo im Bitey-Stil neu"
 }

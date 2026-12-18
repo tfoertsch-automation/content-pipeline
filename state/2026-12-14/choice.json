@@ -1,9 +1,10 @@
 {
-  "skip": false,
+  "skip": true,
   "ranks": [
     1
   ],
   "note": "Thema",
   "explainer": "C",
-  "received": "Mon, 14 Dec 2026 07:18:31 +0100"
+  "received": "Mon, 14 Dec 2026 07:18:31 +0100",
+  "skip_reason": "Bug des Tages veraltet – nur Erklärvideo im Bitey-Stil neu"
 }

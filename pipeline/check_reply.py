@@ -302,10 +302,12 @@ def main() -> int:
     d = STATE / day
     tfile = d / "topics.json"
     log = {"time": datetime.now(timezone.utc).isoformat(), "replies": []}
-    if tfile.exists() and day_done(d):
+    from .jobs import backfill_days
+    extra = [x for x in backfill_days() if x != day and (STATE / x / "topics.json").exists() and not day_done(STATE / x)]
+    if tfile.exists() and day_done(d) and not extra:
         print("Heute alles erledigt – Postfach wird nicht geprüft.")
-    elif tfile.exists():
-        data = json.loads(tfile.read_text())
+    elif tfile.exists() or extra:
+        data = json.loads(tfile.read_text()) if tfile.exists() else {"token": ""}
         log["token"] = data["token"]
         tg = telegram_events(day, d)
         manual = STATE.parent / ".github" / "approve-now"  # Freigabe, die per Chat an Claude ging
@@ -315,9 +317,13 @@ def main() -> int:
                 if len(parts) == 2 and parts[0] == day and parts[1] in ("threat", "explain"):
                     tg.append({"kind": parts[1], "day": day, "id": 0,
                                "when": datetime.now(timezone.utc).isoformat(), "text": "ok"})
-        handle_topics(d, {**data, "_tg": tg}, log)
-        handle_video(d, day, log, "threat", tg)
-        handle_video(d, day, log, "explain", tg)
+        if tfile.exists():
+            handle_topics(d, {**data, "_tg": tg}, log)
+            handle_video(d, day, log, "threat", tg)
+            handle_video(d, day, log, "explain", tg)
+        for x in extra:  # Nachhol-Videos älterer Tage
+            handle_video(STATE / x, x, log, "threat", tg)
+            handle_video(STATE / x, x, log, "explain", tg)
     else:
         print("Heute noch kein Briefing.")
     if log["replies"]:  # nur bei neuen Antworten schreiben -> keine leeren Commits
@@ -328,7 +334,7 @@ def main() -> int:
         final_reminder(day, d)
 
     from .jobs import pending_jobs
-    need = bool(pending_jobs(day))
+    need = any(pending_jobs(x) for x in [day, *backfill_days()])
     print("Produktion nötig:", need)
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:

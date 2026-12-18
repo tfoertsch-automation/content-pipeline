@@ -25,8 +25,14 @@ def files(d: Path, kind: str) -> dict:
 
 
 def token(kind: str, day: str) -> str:
-    p = "KEV" if day < "2026-12-15" else "BITEY"  # Kanalname seit 15.12.2026: Bitey
+    p = "BITEY"
     return f"[{p}-VIDEO-{day}]" if kind == "threat" else f"[{p}-ERKL-{day}]"
+
+
+def backfill_days() -> list[str]:
+    """Ältere Tage, deren Videos nachträglich (neu) produziert werden – state/backfill.json."""
+    f = STATE / "backfill.json"
+    return json.loads(f.read_text()) if f.exists() else []
 
 
 def pending_jobs(day: str) -> list[dict]:

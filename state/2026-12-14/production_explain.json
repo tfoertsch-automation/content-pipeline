@@ -1,32 +1,5 @@
 {
-  "versions": [
-    {
-      "version": 1,
-      "created": "2026-12-14T08:09:22.481673+00:00",
-      "feedback": "",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v1",
-      "topic_id": "tagesbezug",
-      "title_de": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
-      "title_en": "Code in Mind: The Danger in RAM | KEV Explained | KEV explains"
-    },
-    {
-      "version": 2,
-      "created": "2026-12-14T11:51:10.830778+00:00",
-      "feedback": "Hook schärfen",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v2",
-      "topic_id": "tagesbezug",
-      "title_de": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
-      "title_en": "Code in Mind: The Danger in RAM | KEV explains"
-    },
-    {
-      "version": 3,
-      "created": "2026-12-14T14:56:29.143077+00:00",
-      "feedback": "Hook schärfen und die Hintergrund-Animation/Grafiken passend zum Thema wählen (nicht wieder Haus mit Hintereingang; Szenenbild-Agent soll passende Analogie wählen).",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-14-v3",
-      "topic_id": "tagesbezug",
-      "title_de": "Code im Kopf: Die Gefahr im Arbeitsspeicher | KEV erklärt",
-      "title_en": "Code in Mind: The Danger in RAM | KEV explains"
-    }
-  ],
-  "status": "awaiting_approval"
+  "versions": [],
+  "status": "producing",
+  "tag_base": "bitey-erkl-2026-12-14"
 }

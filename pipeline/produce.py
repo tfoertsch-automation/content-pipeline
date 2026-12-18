@@ -267,7 +267,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
             and (not pv or pv[-1].get("storyboard"))):  # Storyboard am Anfang und solange daran gefeilt wird
         return _storyboard_stage(job, kind, day, version, topic, res, local, fl)
 
-    tag_base = f"erkl-{day}" if explain else f"video-{day}"
+    tag_base = job["prod"].get("tag_base") or (f"erkl-{day}" if explain else f"video-{day}")
     work = OUT / day / kind / f"v{version}"
     work.mkdir(parents=True, exist_ok=True)
     date_h = local.strftime("%d.%m.%Y")
@@ -438,17 +438,19 @@ def _send_telegram(kind, day, version, res, previews, body_html, warn, rel_url, 
 def main() -> int:
     from .jobs import files as jfiles, pending_jobs
     local = datetime.now(timezone.utc).astimezone(BERLIN)
-    day = os.environ.get("DAY") or local.strftime("%Y-%m-%d")
-    d = STATE / day
+    from .jobs import backfill_days
+    days = [os.environ["DAY"]] if os.environ.get("DAY") else [local.strftime("%Y-%m-%d"), *backfill_days()]
     only = os.environ.get("ONLY_KIND")
-    jobs = [j for j in pending_jobs(day) if not only or j["kind"] == only]
+    jobs = [(dy, j) for dy in days for j in pending_jobs(dy) if not only or j["kind"] == only]
+    day = jobs[0][0] if jobs else days[0]
     status = {"stage": "produce", "day": day, "started": datetime.now(timezone.utc).isoformat(), "ok": False,
               "jobs": []}
     if not jobs:
         print("Nichts zu produzieren.")
         return 0
     rc = 0
-    for job in jobs:  # Bug des Tages zuerst, dann Erklärvideo
+    for day, job in jobs:  # heute zuerst (Bug des Tages, dann Erklärvideo), danach Nachhol-Tage
+        d = STATE / day
         try:
             status["jobs"].append(run_job(job, day, local))
         except Exception as e:  # noqa: BLE001
@@ -462,7 +464,7 @@ def main() -> int:
             fail_f.write_text(json.dumps({"count": cnt, "error": err}, ensure_ascii=False))
             try:
                 from . import notify
-                notify.send(f"❌ [KEV-FEHLER-{day}] Produktion ({job['kind']}) fehlgeschlagen",
+                notify.send(f"❌ [BITEY-FEHLER-{day}] Produktion ({job['kind']}) fehlgeschlagen",
                             f"<code>{html.escape(err[:1500])}</code>", err)
             except Exception:  # noqa: BLE001
                 pass
