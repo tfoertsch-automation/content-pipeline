@@ -308,6 +308,13 @@ def main() -> int:
         data = json.loads(tfile.read_text())
         log["token"] = data["token"]
         tg = telegram_events(day, d)
+        manual = STATE.parent / ".github" / "approve-now"  # Freigabe, die per Chat an Claude ging
+        if manual.exists():
+            for line in manual.read_text().splitlines():
+                parts = line.split()
+                if len(parts) == 2 and parts[0] == day and parts[1] in ("threat", "explain"):
+                    tg.append({"kind": parts[1], "day": day, "id": 0,
+                               "when": datetime.now(timezone.utc).isoformat(), "text": "ok"})
         handle_topics(d, {**data, "_tg": tg}, log)
         handle_video(d, day, log, "threat", tg)
         handle_video(d, day, log, "explain", tg)

@@ -114,7 +114,13 @@ def updates() -> list[dict]:
     res = _call("getUpdates", {"offset": c.get("offset", 0), "timeout": 0,
                                "allowed_updates": json.dumps(["message", "callback_query"])})
     out = []
+    known = [int(k) for k in c.get("messages", {})]
     for u in res:
+        rt = ((u.get("message") or {}).get("reply_to_message") or {}).get("message_id")
+        if rt and str(rt) not in c.get("messages", {}) and (not known or rt > max(known)):
+            # Antwort auf ein Video, dessen Produktion ihren Stand noch nicht gespeichert hat:
+            # NICHT verbrauchen, beim nächsten Abruf erneut zuordnen
+            break
         c["offset"] = u["update_id"] + 1
         msg = u.get("message") or (u.get("callback_query") or {}).get("message") or {}
         cid = str((msg.get("chat") or {}).get("id", ""))
