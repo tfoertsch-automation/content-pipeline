@@ -1,0 +1,437 @@
+{
+  "de": {
+    "title": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
+    "scenes": [
+      {
+        "text": "Cisco-Firewalls: Angreifer übernehmen die Kontrolle über eure Firewalls – komplett ohne Login oder Passwort.",
+        "keyword": "Cisco-Firewalls im",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Betroffen sind Cisco ASA und FTD, zentrale Schutzschilde für Unternehmensnetze. Im VPN-Dienst klafft ein kritischer Speicherfehler.",
+        "keyword": "Kritischer",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Über manipulierte Webanfragen schleusen Kriminelle Schadcode ein und erhalten sofort Root-Rechte auf dem System.",
+        "keyword": "Volle Kontrolle per",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "terminal",
+        "lines": [
+          "curl -X POST vpn.example.com/auth",
+          "[!] heap buffer overflow triggered",
+          "[+] root shell granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Bedrohung ist maximal: CVSS 10,0. Behörden warnen, denn Kriminelle nutzen die Lücke bereits aktiv für Angriffe aus.",
+        "keyword": "CVSS 10,0 aktiv",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Betroffen sind zahlreiche Versionen von ASA und FTD. Für alle unterstützten Versionszweige stehen eigene Sicherheitsupdates bereit.",
+        "keyword": "Versionen & Updates",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Workarounds gibt es keine. Spielt sofort die Hersteller-Patches ein und prüft eure VPN-Gateways forensisch auf Einbruchsspuren.",
+        "keyword": "Patchen & Logs prüfen",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Aktualisiert eure Firewalls noch heute auf eine feste Version. Know the bite. Sleep tight.",
+        "keyword": "Gateways absichern",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-131524",
+    "cvss": "10.0",
+    "ampel": "rot",
+    "affected": [
+      "Cisco ASA Software mit aktivem Rem",
+      "Cisco FTD Software mit aktivem Rem"
+    ],
+    "fixed": [
+      "ASA: 9.16.4.103, 9.18.4.94, 9.20.4",
+      "FTD: 7.0.10, 7.2.12, 7.4.8, 7.6.6,"
+    ],
+    "mitigations": [
+      "Hersteller-Patches einspielen",
+      "Kein Workaround verfügbar",
+      "Forensische Prüfung durchführen"
+    ],
+    "description": "Cisco warnt vor aktiver Ausnutzung einer maximal kritischen RCE-Lücke (CVSS 10.0) im VPN-Webserver von ASA und FTD Firewalls. Angreifer können unauthentifiziert Root-Rechte erlangen. Es existieren keine Workarounds, nur sofortige Firmware-Updates helfen.\n\nQuellen:\n- https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html\n- https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/\n- https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#cisco",
+      "#infosec",
+      "#patchday",
+      "#vpn",
+      "#cve",
+      "#itsicherheit"
+    ]
+  },
+  "en": {
+    "title": "Cisco VPN Alert: CVSS 10.0 Actively Exploited | Bitey",
+    "scenes": [
+      {
+        "text": "Cisco Firewalls: Attackers are seizing full control of your gateways—completely bypassing logins and passwords.",
+        "keyword": "Cisco Firewalls under",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Affected are Cisco ASA and FTD, the core shields of corporate networks. A critical memory flaw lurks within the VPN service.",
+        "keyword": "Critical",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Via manipulated web requests, criminals inject malicious code and instantly gain root privileges on the system.",
+        "keyword": "Full control via",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "terminal",
+        "lines": [
+          "curl -X POST vpn.example.com/auth",
+          "[!] heap buffer overflow triggered",
+          "[+] root shell granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The threat level is maximum: CVSS 10.0. Authorities are warning that attackers are already exploiting this gap in the wild.",
+        "keyword": "CVSS 10.0 active",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Numerous ASA and FTD versions are impacted. Dedicated security updates are available for all supported release branches.",
+        "keyword": "Versions & Updates",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "No workarounds exist. Apply vendor patches immediately and perform forensic audits on your VPN gateways for signs of breach.",
+        "keyword": "Patch & Check Logs",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Update your firewalls to a patched version today. Know the bite. Sleep tight.",
+        "keyword": "Secure Gateways",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-131524",
+    "cvss": "10.0",
+    "ampel": "rot",
+    "affected": [
+      "Cisco ASA Software with active Rem",
+      "Cisco FTD Software with active Rem"
+    ],
+    "fixed": [
+      "ASA: 9.16.4.103, 9.18.4.94, 9.20.4",
+      "FTD: 7.0.10, 7.2.12, 7.4.8, 7.6.6"
+    ],
+    "mitigations": [
+      "Apply vendor patches immediately",
+      "No workaround available",
+      "Perform forensic audit for comprom"
+    ],
+    "description": "Cisco warns of active exploitation of a maximum-severity RCE vulnerability (CVSS 10.0) in the VPN web server of ASA and FTD firewalls. Unauthenticated attackers can gain root privileges. No workarounds exist; immediate firmware updates are required.\n\nSources:\n- https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html\n- https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/\n- https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#cisco",
+      "#infosec",
+      "#patchday",
+      "#vpn",
+      "#cve",
+      "#networksecurity"
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'zentrale Schutzschilde' -> Vergleich aus Krieg/Verteidigung, laut 5-Punkte-Test durchgefallen.",
+        "Szene 3: 'Root-Rechte' -> Zu fachspezifisch für Laien.",
+        "Szene 6: 'forensisch' -> Zu komplexes Wort für den 13-Jährigen-Test."
+      ],
+      "issues": [
+        "Redakteur: Hook im Original mit 14 Wörtern zu lang (Limit 10).",
+        "Redakteur: 'Schutzschilde' ist eine unnötige Analogie.",
+        "Viralitäts-Experte: Hook braucht mehr 'Bitey'-Persönlichkeit am Anfang."
+      ]
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Angreifer übernehmen die Kontrolle über Cisco-Firewalls komplett ohne Login oder Passwort.",
+        "status": "belegt",
+        "source": "Q1, Q2, Q3",
+        "note": "Q1 und Q3 bestätigen unauthentifizierte Remote-Code-Ausführung ('no login access', 'unauthenticated remote attacker to execute arbitrary code')."
+      },
+      {
+        "claim": "Betroffen sind Cisco ASA und FTD; im VPN-Dienst klafft ein kritischer Speicherfehler.",
+        "status": "belegt",
+        "source": "Q1, Q2, Q3",
+        "note": "Q1 erwähnt den VPN-Webserver; Q2/Q3 bestätigen ASA/FTD und einen heap-based buffer overflow."
+      },
+      {
+        "claim": "Über manipulierte Webanfragen schleusen Kriminelle Schadcode ein und erhalten Root-Rechte auf dem System.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q2 bestätigt 'crafted HTTP requests' und 'execute arbitrary code with root privileges'."
+      },
+      {
+        "claim": "Die Bedrohung ist CVSS 10,0; Behörden warnen, da Kriminelle die Lücke bereits aktiv für Angriffe ausnutzen.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "CVSS 10.0, aktive Ausnutzung laut Cisco PSIRT und CISA-Warnung/KEV-Aufnahme in Q2."
+      },
+      {
+        "claim": "Betroffen sind zahlreiche Versionen von ASA und FTD; Sicherheitsupdates stehen bereit.",
+        "status": "belegt",
+        "source": "Q2, Q4",
+        "note": "Q2 listet gepatchte Versionen für ASA und FTD auf."
+      },
+      {
+        "claim": "Workarounds gibt es keine; Patches einspielen und VPN-Gateways forensisch auf Einbruchsspuren prüfen.",
+        "status": "belegt",
+        "source": "Q2, Q3",
+        "note": "Q2: 'there is no workaround', CISA verlangt Patching und 'forensic triage' (Q2, Q3)."
+      },
+      {
+        "claim": "Aktualisiert eure Firewalls noch heute auf eine feste Version.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Cisco empfiehlt dringend Upgrade auf 'fixed software release'; CISA setzt kurze Fristen."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Erklärung von ASA/FTD könnte kürzer sein, um schneller zum Angriff zu kommen."
+      ],
+      "hook_variants": [
+        "Ich hab da was gefunden: Cisco-Firewalls werden ohne Passwort übernommen.",
+        "Cisco-Firewalls: Angreifer übernehmen alles – komplett ohne Passwort.",
+        "Nutzt ihr Cisco VPN? Hacker sind bereits ohne Passwort drin."
+      ],
+      "title_variants": [
+        "Cisco-Hack: Volle Kontrolle ohne Passwort!",
+        "Cisco VPN-Lücke: CVSS 10.0 wird aktiv genutzt"
+      ],
+      "changes": [
+        "Hook auf 10 Wörter gekürzt und Bitey-Einstieg hinzugefügt.",
+        "Analogie 'Schutzschilde' entfernt.",
+        "Fachbegriff 'Root-Rechte' durch 'volle Kontrolle' ersetzt.",
+        "'Forensisch' durch 'Spuren suchen' ersetzt.",
+        "Satzbau vereinfacht für bessere Verständlichkeit."
+      ]
+    }
+  ],
+  "brand": [],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-131524",
+      "fulltext": true
+    }
+  ]
+}

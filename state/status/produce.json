@@ -1,31 +1,31 @@
 {
   "stage": "produce",
   "day": "2026-12-18",
-  "started": "2026-12-18T04:41:25.318793+00:00",
+  "started": "2026-12-18T06:41:33.309391+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 1,
+      "version": 2,
       "storyboard": true,
       "title": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
-      "factcheck_ok": false,
-      "viral": 82
+      "factcheck_ok": true,
+      "viral": 88
     },
     {
       "kind": "explain",
       "ok": true,
-      "version": 1,
+      "version": 2,
       "storyboard": true,
-      "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich | Bitey erklärt",
+      "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
       "factcheck_ok": true,
-      "viral": 70
+      "viral": 88
     }
   ],
-  "finished": "2026-12-18T05:07:14.478463+00:00",
-  "version": 1,
-  "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich | Bitey erklärt",
+  "finished": "2026-12-18T07:02:44.810714+00:00",
+  "version": 2,
+  "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
   "factcheck_ok": true,
-  "viral": 70
+  "viral": 88
 }

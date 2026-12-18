@@ -9,6 +9,16 @@
       "topic_id": "cvss-epss-kev",
       "title_de": "CVSS, EPSS & KEV: Welche Lücke ist wirklich | Bitey erklärt",
       "title_en": "CVSS, EPSS & KEV: Which Vulnerability Really Matters? | Bitey explains"
+    },
+    {
+      "version": 2,
+      "storyboard": true,
+      "created": "2026-12-18T07:02:44.810057+00:00",
+      "feedback": "Hook schärfen. Abkürzungen erklären mit einbauen",
+      "release": "",
+      "topic_id": "cvss-epss-kev",
+      "title_de": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+      "title_en": "CVSS, EPSS & KEV: Which Vulnerability Really Matters? | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
