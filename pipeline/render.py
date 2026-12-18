@@ -504,8 +504,8 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
             y += 82 if not fixed else 62
         if fixed:
             k = min(1.0, max(0.0, (age - sc.get("_fix_reveal", dur * 0.6)) / 0.25))
-            fy = y + 48  # direkt unter der letzten Zeile
-            bw = w - 290  # rechts Platz für KEV
+            fy = y0 + 170 + 62 * len(items[:4]) + 48  # fester Platz unter ALLEN Zeilen – schiebt nichts mehr
+            bw = w - 60
             out.append(f'<g opacity="{k:.2f}"><rect x="{x0+30}" y="{fy-62}" width="{bw}" height="{52*len(fixed)+50}" '
                        f'rx="16" fill="#06140c" stroke="{G}" stroke-width="3"/>'
                        f'<text x="{x0+56}" y="{fy-22}" font-family="{FONT}" font-weight="800" font-size="30" fill="{G}" '
@@ -594,15 +594,22 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         expr = "relief" if in_tail else sc["expression"]
         disp = "shield" if in_tail else sc["display"]
         vis = "mascot" if in_tail else sc.get("visual", "mascot")
+        si = scenes.index(sc) if sc in scenes else 0
+        prev_vis = scenes[si - 1].get("visual", "mascot") if si > 0 else "mascot"
+        next_vis = scenes[si + 1].get("visual", "mascot") if si + 1 < len(scenes) and not in_tail else "mascot"
+        age_s, rest = t - sc["start"], sc["end"] - t
         if vis == "mascot":
             p = 0.0
         else:
-            age_s, rest = t - sc["start"], sc["end"] - t
-            p = max(0.0, min(1.0, age_s / 0.35, (rest + 0.18) / 0.35))
-            p = 1 - (1 - p) ** 3
+            p = max(0.0, min(1.0, age_s / 0.45, (rest + 0.18) / 0.45))
+            p = p * p * (3 - 2 * p)  # weiche S-Kurve statt Sprung
+        # Maskottchen: zwischen zwei Grafik-Szenen bleibt es klein an seinem Platz (kein Hin- und Herspringen)
+        pm = p
+        if vis != "mascot" and ((prev_vis != "mascot" and age_s < 0.45) or (next_vis != "mascot" and rest < 0.45)):
+            pm = 1.0
         tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1215, 0.75) if vis == "compare"
                       else (985, 345, 0.36))  # klein oben rechts neben der Einblendung: sicherer Bereich, keine Überdeckung
-        mx, my, ms = 540 + (tx - 540) * p, 1000 + (ty - 1000) * p, 1.72 - (1.72 - ts) * p
+        mx, my, ms = 540 + (tx - 540) * pm, 1000 + (ty - 1000) * pm, 1.72 - (1.72 - ts) * pm
         parts = [_background(t, ampel, CY if explain else None), anal.motif_layer(script.get("bg_motif"), t),
                  _topbar(label, date, ampel, CY if explain else None)]
         if vis == "analogy" and p > 0:
