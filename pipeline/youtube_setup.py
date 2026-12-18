@@ -4,16 +4,19 @@ from . import telegram, youtube
 
 def main() -> int:
     have = youtube.connected()
-    msg = ["🔐 <b>YouTube verbinden</b> (einmalig je Kanal, mit biteysecurity@gmail.com)\n",
-           "1. Link öffnen → Konto wählen → <b>den passenden Kanal</b> auswählen",
-           "2. Warnung „Google hat diese App nicht überprüft“ → <i>Erweitert</i> → <i>Zu Bitey Upload wechseln</i> → alles erlauben",
-           "3. Danach zeigt der Browser einen Fehler (127.0.0.1) – das ist richtig. Die <b>komplette Adresse</b> aus der "
-           "Adresszeile kopieren und hier als Nachricht schicken.\n"]
+    import html
+    telegram.send("🔐 <b>YouTube verbinden</b> (einmalig je Kanal, mit biteysecurity@gmail.com)\n\n"
+                  "1. Den grauen Link in der nächsten Nachricht <b>antippen</b> – damit ist er kopiert.\n"
+                  "2. <b>Safari</b> öffnen, Link in die Adresszeile einfügen, Öffnen.\n"
+                  "3. Anmelden → passenden Kanal wählen → „Erweitert“ → „Zu Bitey Upload wechseln“ → alles erlauben → Weiter.\n"
+                  "4. Safari meldet „Seite kann nicht geöffnet werden“ – richtig so. <b>Auf die Adresszeile tippen</b>, "
+                  "die Adresse (127.0.0.1:8765/…code=…) komplett kopieren und hier schicken.\n\n"
+                  "⏱ Ich warte 12 Minuten.")
     for lang, name in (("de", "🇩🇪 Bitey – Security erklärt"), ("en", "🇬🇧 Bitey – Bug Security of the Day")):
-        state = f"verbunden: {have[lang]}" if lang in have else f'<a href="{youtube.auth_url(lang)}">Link für {name}</a>'
-        msg.append(f"{name}: {state}")
-    msg.append("\n⏱ Ich warte 12 Minuten auf deine Adressen (der Code darin gilt nur kurz).")
-    telegram.send("\n".join(msg))
+        if lang in have:
+            telegram.send(f"{name}: verbunden ✅ ({html.escape(str(have[lang]))})")
+        else:
+            telegram.send(f"<b>{name}</b>\n<code>{html.escape(youtube.auth_url(lang))}</code>")
     import time
     end = time.time() + 12 * 60
     while time.time() < end and len(youtube.connected()) < 2:
