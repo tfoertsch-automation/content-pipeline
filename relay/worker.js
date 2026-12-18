@@ -1,4 +1,4 @@
-// Bitey Telegram-Relay (Cloudflare Worker, Gratis-Tarif).
+// Bitey Telegram-Relay (Cloudflare Worker, Gratis-Tarif). Deploy: Cloudflare holt den Code aus relay/ bei jedem Push.
 // Schaut jede Minute, ob du dem Bot geantwortet hast, und startet dann sofort die Antwortprüfung
 // in GitHub Actions. Liest nur, bestätigt nichts – die Pipeline holt und bestätigt die Nachrichten selbst.
 // Secrets im Worker: TELEGRAM_BOT_TOKEN, GITHUB_TOKEN (fine-grained, nur dieses Repo, Contents: Read and write).
