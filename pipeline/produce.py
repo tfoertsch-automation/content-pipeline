@@ -18,7 +18,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
-from . import scorecard, llm, mailer, render, script_agent, tts
+from . import progress, scorecard, llm, mailer, render, script_agent, tts
 
 BERLIN = ZoneInfo("Europe/Berlin")
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,6 +29,7 @@ STATUS_COL = {"grundwissen": "#4a90c2", "belegt": "#2e9e5b", "teilweise": "#f5a6
 
 def log(*a):
     print(datetime.now().strftime("%H:%M:%S"), *a, flush=True)
+    progress.from_log(" ".join(map(str, a)))
 
 
 def _domains(urls: list[str]) -> str:
@@ -253,6 +254,12 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         job["feedback"] = re.sub(r"(?i)\bpunkt\s*(\d)\b", _expand, job["feedback"])
         previous = json.loads(fl["script"](version - 1).read_text())["de"]
     log(f"Produziere {kind} {day} v{version}: {topic['title_de']}")
+    pv0 = prod["versions"]
+    sb_stage = (os.environ.get("STORYBOARD", "1") == "1" and not job.get("reuse_script")
+                and (not pv0 or pv0[-1].get("storyboard")))
+    progress.start(day, kind, version, "storyboard" if sb_stage else "video")
+    if not sb_stage:
+        progress.step("Skript übernehmen/überarbeiten", force=True)
     if job.get("reuse_script") and prod["versions"]:
         log("Nur neu vertonen/rendern – Skript bleibt unverändert")
         res = json.loads(fl["script"](version - 1).read_text())
@@ -293,6 +300,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         except Exception as e:  # noqa: BLE001
             log("Keine Stimme der Vorversion verfügbar:", getattr(e, "stderr", e))
     max_speech = 92.0 if explain else 56.0
+    progress.step("Stimme DE & EN", force=True)
     metas, voices = {}, {}
     for lang in ("de", "en"):
         meta = _prepare_audio(res, lang, work, prev_audio, max_speech)
@@ -305,11 +313,13 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     # beide Sprachen parallel rendern (spart Laufzeit = GitHub-Minuten)
     from concurrent.futures import ProcessPoolExecutor
     stem = f"Bitey{'_erklaert' if explain else ''}_{day}_v{version}"
+    progress.step("Rendern DE & EN", "beide Sprachen parallel, dauert ca. 5–10 Min.", force=True)
     with ProcessPoolExecutor(max_workers=2) as ex:
         futs = {lang: ex.submit(render.render, metas[lang], res[lang], lang, date_h, src_line,
                                 work / f"{stem}_{lang}.mp4") for lang in ("de", "en")}
         full = {lang: f.result() for lang, f in futs.items()}
     from . import qa
+    progress.step("Video-Prüfung", force=True)
     res["qa"] = {}
     for lang in ("de", "en"):
         try:
@@ -333,6 +343,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     try:
         if os.environ.get("NO_RELEASE") == "1":
             raise RuntimeError("Testlauf ohne Release")
+        progress.step("Hochladen", force=True)
         rel_url = release(f"{tag_base}-v{version}",
                           f"Bitey {'erklärt ' if explain else ''}{date_h} v{version}: {res['de'].get('title','')}",
                           files + [work / "script.json"] + audio_files, res["de"].get("description", ""))
@@ -345,6 +356,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     what = "Erklärvideo" if explain else ""
     warn = "⚠ Prüfer-Hinweis · " if any(q.get("ok") is False for q in res["qa"].values()) else ""
     subject = f"{token} {warn}{what + ' ' if what else ''}v{version} zur Freigabe: {res['de'].get('title','')}"
+    progress.step("An Telegram senden", force=True)
     if not _send_telegram(kind, day, version, res, previews, body, warn, rel_url, job["feedback"]):
         mailer.send_html(subject, body, text, attachments=[(str(p), "video/mp4") for p in previews])
     prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(),
@@ -370,6 +382,7 @@ def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
     work = OUT / day / kind / f"v{version}"
     work.mkdir(parents=True, exist_ok=True)
     date_h = local.strftime("%d.%m.%Y")
+    progress.step("Storyboard zeichnen & senden", force=True)
     sb = render.storyboard(res["de"], "de", date_h, _domains([s["url"] for s in res["sources"]]),
                            work / f"Storyboard_{kind}_v{version}.jpg")
     if os.environ.get("MAIL_DRY_RUN") == "1":  # Testlauf: Storyboard zum Ansehen ablegen
@@ -465,11 +478,16 @@ def main() -> int:
         print("Nichts zu produzieren.")
         return 0
     rc = 0
-    for day, job in jobs:  # heute zuerst (Bug des Tages, dann Erklärvideo), danach Nachhol-Tage
+    names = {"threat": "Bug des Tages", "explain": "Erklärvideo"}
+    for i, (day, job) in enumerate(jobs):  # heute zuerst (Bug des Tages, dann Erklärvideo), danach Nachhol-Tage
         d = STATE / day
+        progress._write({"_queue": {"items": [f"{dy} {names[j['kind']]}" for dy, j in jobs[i + 1:]],
+                                    "updated": datetime.now(timezone.utc).isoformat()}}) if len(jobs) > 1 else None
         try:
             status["jobs"].append(run_job(job, day, local))
+            progress.done(True)
         except Exception as e:  # noqa: BLE001
+            progress.done(False, str(e))
             rc = 1
             err = llm.redact(f"{type(e).__name__}: {e}")
             trace = llm.redact(traceback.format_exc()[-2500:])
@@ -494,6 +512,8 @@ def main() -> int:
             status[k] = last[k]
     (STATE / "status").mkdir(parents=True, exist_ok=True)
     (STATE / "status" / "produce.json").write_text(json.dumps(status, ensure_ascii=False, indent=2))
+    if len(jobs) > 1:
+        progress.clear_queue()
     return rc
 
 

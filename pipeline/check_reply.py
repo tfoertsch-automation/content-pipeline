@@ -270,7 +270,10 @@ def telegram_events(day: str, d: Path) -> list[dict]:
 def status_text(day: str) -> str:
     """Kurzer Überblick für /status in Telegram."""
     from .jobs import backfill_days, files
-    names = {"awaiting_approval": "wartet auf deine Antwort", "approved": "freigegeben ✅", "producing": "in Arbeit ⏳"}
+    names = {"awaiting_approval": "wartet auf deine Antwort", "approved": "freigegeben", "producing": "in Arbeit ⏳"}
+    from . import progress
+    live = progress.read()
+    queue = (live.get("_queue") or {}).get("items") or []
     lines = ["<b>Stand</b>"]
     for x in [day, *[b for b in backfill_days() if b != day]]:
         dx = STATE / x
@@ -288,8 +291,32 @@ def status_text(day: str) -> str:
             pr = json.loads(p.read_text())
             v = pr["versions"][-1] if pr["versions"] else {}
             what = "Storyboard" if v.get("storyboard") else (f"Video v{v.get('version')}" if v else "")
-            fb = " · Änderung wird umgesetzt ⏳" if files(dx, kind)["fb"].exists() else ""
-            lines.append(f"{x} {label}: {what} – {names.get(pr.get('status'), pr.get('status'))}{fb}")
+            key = f"{x}:{kind}"
+            dd = f"{x[8:10]}.{x[5:7]}."
+            lp = live.get(key)
+            if lp and lp.get("step") != "Fehler":
+                started = datetime.fromisoformat(lp["started"])
+                mins = int((datetime.now(timezone.utc) - started).total_seconds() // 60)
+                n, of = lp.get("n"), lp.get("of")
+                bar = ("▰" * n + "▱" * (of - n)) if n and of else ""
+                what_now = "Storyboard" if lp.get("stage") == "storyboard" else "Video"
+                lines.append(f"⏳ <b>{dd} {label}</b> – {what_now} v{lp.get('version')} in Arbeit (seit {mins} Min.)\n"
+                             f"   {bar} Schritt {n}/{of}: {lp.get('step')}"
+                             + (f"\n   <i>{_esc(lp['detail'])}</i>" if lp.get("detail") else ""))
+                continue
+            if lp and lp.get("step") == "Fehler":
+                lines.append(f"❌ <b>{dd} {label}</b>: letzter Versuch fehlgeschlagen – {_esc(lp.get('detail', ''))[:100]}")
+                continue
+            fb_ = files(dx, kind)["fb"].exists()
+            if fb_:
+                pos = next((i + 1 for i, q in enumerate(queue) if q.startswith(x) and label in q), None)
+                lines.append(f"⏸ <b>{dd} {label}</b>: Änderung angenommen, wartet auf Produktion"
+                             + (f" (Platz {pos} in der Warteschlange)" if pos else ""))
+                continue
+            icon = {"awaiting_approval": "👉", "approved": "✅"}.get(pr.get("status"), "•")
+            lines.append(f"{icon} <b>{dd} {label}</b>: {what} – {names.get(pr.get('status'), pr.get('status'))}")
+    if queue:
+        lines.append("\n<b>Danach in der Warteschlange:</b>\n" + "\n".join(f"{i}. {q}" for i, q in enumerate(queue, 1)))
     return "\n".join(lines)
 
 
