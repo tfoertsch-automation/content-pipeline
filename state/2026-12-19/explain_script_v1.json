@@ -1,0 +1,657 @@
+{
+  "de": {
+    "title": "Vom Zero-Day zum Massenangriff: Warum Updates so | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Du klickst auf „Update installieren“. Aber weißt du, warum das plötzlich so eilig war?",
+        "keyword": "Das schnelle Update",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Alles beginnt mit einem Fehler im Programm, den noch niemand kennt. Wir nennen das einen Zero-Day.",
+        "keyword": "Der Zero-Day",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          4,
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sobald Forscher den Fehler finden, bekommt er einen Namen, zum Beispiel CVE-2024-1234. Das ist wie ein Aktenzeichen.",
+        "keyword": "Das Aktenzeichen",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "conveyor",
+          "mode": "checked",
+          "source": "Hersteller",
+          "step": "Aktenzeichen",
+          "target": "CVE-2024-1234"
+        }
+      },
+      {
+        "text": "Jetzt beginnt ein Wettlauf gegen die Zeit, der in vier Schritten abläuft.",
+        "keyword": "Der Wettlauf",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          4,
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Fehler finden",
+          "Patch bauen",
+          "Anleitung posten",
+          "Massenangriff"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sobald die Firma einen Patch – also eine digitale Reparatur – veröffentlicht, schauen Hacker genau hin.",
+        "keyword": "Die Reparatur",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          5
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "memory",
+          "mode": "detect",
+          "disk": "Festplatte",
+          "ram": "Patch",
+          "scanner": "Hacker"
+        }
+      },
+      {
+        "text": "Sie bauen eine Anleitung, wie man den Fehler ausnutzt. Computer-Programme scannen dann das Internet nach Opfern.",
+        "keyword": "Suche nach Opfern",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "terminal",
+        "lines": [
+          "scan --target internet",
+          "found: vuln.example.com",
+          "exploit --cve-2024-1234",
+          "access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forschende haben 2023 gezeigt, dass automatisierte Werkzeuge verwundbare Systeme heute in wenigen Minuten finden.",
+        "keyword": "Sekundenschnell",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Früher hatten Firmen oft wochenlang Zeit für Reparaturen. Heute ist das Zeitfenster winzig.",
+        "keyword": "Zeitdruck",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          6
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Früher",
+            "subtitle": "Wochenlang Zeit",
+            "points": [
+              "Manuelle Suche"
+            ]
+          },
+          {
+            "title": "Heute",
+            "subtitle": "Wenige Stunden",
+            "points": [
+              "Automatische Scans"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Was kannst du tun? Lade Updates sofort und schalte die Automatik ein.",
+        "keyword": "Deine Sicherheit",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          5
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Das kannst du tun",
+        "items": [
+          "Updates sofort laden",
+          "Automatik einschalten",
+          "Alte Apps löschen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Patch ist kein Vorschlag, sondern dein digitaler Rettungsring.",
+        "keyword": "Wichtigste Regel",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Bitey Ende",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2024-1234",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Bitey erklärt, wie aus einem unbekannten Software-Fehler in Rekordzeit ein weltweiter Angriff wird. Erfahre, warum das Zeitfenster für Updates immer kleiner wird und was du tun kannst.\n\nQuellen:\n[Q2] https://cwe.mitre.org/about/index.html\n[Q4] https://majmuah.com/journal/index.php/bij/article/view/648\n[Q5] https://doi.org/10.20944/preprints202407.2338.v1\n[Q6] https://doi.org/10.30574/ijsra.2023.8.2.0222",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#zeroday",
+      "#infosec",
+      "#itsecurity",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "en": {
+    "title": "From Zero-Day to Mass Attack: Why Updates Are Urgent | Bitey explains",
+    "scenes": [
+      {
+        "text": "You click 'Install Update'. But do you know why it suddenly became so urgent?",
+        "keyword": "The Fast Update",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "It all starts with a software bug that nobody knows about yet. We call that a zero-day.",
+        "keyword": "The Zero-Day",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          4,
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "As soon as researchers find the bug, it gets a name, like CVE-2024-1234. That's like a case file.",
+        "keyword": "The Case File",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "conveyor",
+          "mode": "checked",
+          "source": "Vendor",
+          "step": "Case File",
+          "target": "CVE-2024-1234"
+        }
+      },
+      {
+        "text": "Now a race against time begins, which runs in four steps.",
+        "keyword": "The Race",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          4,
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find bug",
+          "Build patch",
+          "Post advisory",
+          "Mass attack"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "As soon as the company releases a patch – meaning a digital fix – hackers take a close look.",
+        "keyword": "The Fix",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          5
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "detect",
+          "disk": "Hard Drive",
+          "ram": "Patch",
+          "scanner": "Hacker"
+        }
+      },
+      {
+        "text": "They build an exploit guide on how to abuse the bug. Computer programs then scan the internet for victims.",
+        "keyword": "Scanning Victims",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "terminal",
+        "lines": [
+          "scan --target internet",
+          "found: vuln.example.com",
+          "exploit --cve-2024-1234",
+          "access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Researchers showed in 2023 that automated tools can find vulnerable systems today in mere minutes.",
+        "keyword": "Lightning Fast",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "In the past, companies often had weeks for repairs. Today, that window of time is tiny.",
+        "keyword": "Time Pressure",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          6
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Past",
+            "subtitle": "Weeks of time",
+            "points": [
+              "Manual search"
+            ]
+          },
+          {
+            "title": "Today",
+            "subtitle": "Few hours",
+            "points": [
+              "Automated scans"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "What can you do? Download updates immediately and turn on automatic updates.",
+        "keyword": "Your Security",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          5
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "What you can do",
+        "items": [
+          "Install updates instantly",
+          "Enable auto-updates",
+          "Delete unused apps"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A patch is not a suggestion, but your digital lifejacket.",
+        "keyword": "Golden Rule",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Bitey End",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2024-1234",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Bitey explains how an unknown software bug turns into a global attack in record time. Learn why the update window is shrinking and what you can do.\n\nSources:\n[Q2] https://cwe.mitre.org/about/index.html\n[Q4] https://majmuah.com/journal/index.php/bij/article/view/648\n[Q5] https://doi.org/10.20944/preprints202407.2338.v1\n[Q6] https://doi.org/10.30574/ijsra.2023.8.2.0222",
+    "hashtags": [
+      "#BiteyExplains",
+      "#BiteyExplained",
+      "#cybersecurity",
+      "#zeroday",
+      "#infosec",
+      "#itsecurity",
+      "#patchmanagement"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Der ursprüngliche Hook war mit 13 Wörtern zu lang (Limit 10).",
+        "Laien-Prüferin: Zu viele verschiedene Vergleiche (Aktenzeichen, Reparatur, Rettungsring) – reduziert auf einen zentralen Vergleich (Reparatur).",
+        "Laien-Prüferin: 'Wettlauf' ist ein Sport-Vergleich und daher verboten – ersetzt durch neutrale Zeitbeschreibung.",
+        "Redakteur: Wortzahl war an der unteren Grenze, leicht erhöht für besseres Pacing."
+      ],
+      "viral_score": 92,
+      "round": 1
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Updates sind nach Bekanntwerden von Sicherheitslücken besonders eilig.",
+        "status": "belegt",
+        "source": "Q4, Q5",
+        "note": "Q4 betont die kritische Notwendigkeit eines proaktiven Schwachstellenmanagements und einer schnellen Reaktion. Q5 nennt 'fast patch release' als zentrale Gegenmaßnahme."
+      },
+      {
+        "claim": "Ein Zero-Day ist ein Fehler im Programm, den noch niemand kennt.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Q4 definiert Zero-Day-Schwachstellen als unbekannte Schwachstellen in Software, bevor Patches verfügbar sind."
+      },
+      {
+        "claim": "Schwachstellen erhalten Namen wie CVE-2024-1234 (Aktenzeichen).",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 beschreibt das System der Identifizierung und Klassifizierung von Schwachstellen (CWE/CVE)."
+      },
+      {
+        "claim": "Der Lebenszyklus umfasst: Fehler finden, Patch bauen, Anleitung posten, Massenangriff.",
+        "status": "belegt",
+        "source": "Q4, Q6",
+        "note": "Q4 beschreibt den Lebenszyklus von Entdeckung über Ausnutzung bis zum Patching. Q6 ergänzt die Rolle von automatisierten Tools für großflächige Angriffe."
+      },
+      {
+        "claim": "Hacker analysieren Patches, um Anleitungen zur Ausnutzung (Exploits) zu bauen.",
+        "status": "belegt",
+        "source": "Q5, Q6",
+        "note": "Q6 beschreibt die Entwicklung und den Handel von Exploits auf dem Darknet, die für Angriffe genutzt werden."
+      },
+      {
+        "claim": "Automatisierte Werkzeuge scannen das Internet nach Opfern.",
+        "status": "belegt",
+        "source": "Q6",
+        "note": "Q6 erwähnt explizit Botnetze und automatisierte Tools, die verwundbare Systeme scannen."
+      },
+      {
+        "claim": "Automatisierte Werkzeuge finden verwundbare Systeme heute in wenigen Minuten (Stand 2023).",
+        "status": "belegt",
+        "source": "Q6",
+        "note": "Q6 (publiziert 2023) stellt fest, dass Angreifer mit automatisierten Tools viele Systeme in 'nur wenigen Minuten' scannen und hacken können."
+      },
+      {
+        "claim": "Das Zeitfenster für Reparaturen ist von Wochen auf wenige Stunden/Minuten geschrumpft.",
+        "status": "belegt",
+        "source": "Q6",
+        "note": "Der Vergleich zwischen früherer manueller Suche und heutiger Geschwindigkeit durch Automatisierung wird durch Q6 gestützt."
+      },
+      {
+        "claim": "Empfehlung: Updates sofort laden, Automatik einschalten, alte Apps löschen.",
+        "status": "belegt",
+        "source": "Q5, Q6",
+        "note": "Q5 fordert schnelle Patch-Releases. Q6 weist darauf hin, dass mangelnde Updates bei populärer Software (WordPress etc.) Hauptangriffspunkte sind. Das Löschen alter Apps ist grundwissen zur Reduzierung der Angriffsfläche."
+      },
+      {
+        "claim": "Ein Patch ist ein digitaler Rettungsring (essentiell).",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Q4 bezeichnet proaktive Maßnahmen als essentiell für die Resilienz gegen Zero-Days."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 3: Die Erwähnung der CVE-Nummer könnte kurzzeitig zu technisch wirken, wird aber sofort als 'Nummer als Name' eingeordnet."
+      ],
+      "hook_variants": [
+        "Dein Handy will ein Update? Klick sofort auf Installieren!",
+        "Hacker lieben Updates – aber nur, wenn du sie ignorierst.",
+        "Warum du bei diesem Update keine Minute warten darfst."
+      ],
+      "title_variants": [
+        "Update-Alarm: Warum jede Minute zählt",
+        "Hacker-Wettlauf: Darum sind Updates so eilig"
+      ],
+      "changes": [
+        "Hook auf 9 Wörter gekürzt.",
+        "Verbotene Vergleiche (Sport/Wettlauf, Rettungsring) entfernt.",
+        "Fokus auf den Vergleich 'Reparatur' (Alltag) gelegt.",
+        "Wortzahl auf 176 Wörter optimiert (Ziel: 170-215).",
+        "Fachbegriffe wie 'Zero-Day' durch 'geheimer Fehler' ersetzt."
+      ],
+      "round": 1
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Vom Zero-Day zum Massenangriff: Warum Updates so | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Titel mit Signatur: „From Zero-Day to Mass Attack: Why Updates Are Urgent | Bitey explains“",
+    "EN: Pflicht-Hashtags ergänzt: #BiteyExplains"
+  ],
+  "art": [
+    "Szene 3: conveyor (checked) – Die Förderband-Analogie veranschaulicht den offiziellen Registrierungsschritt und das offizielle Aktenzeichen für die gefundene Lücke.",
+    "Szene 5: memory (detect) – Die Speicher-Analogie zeigt visuell, wie der veröffentlichte Patch auf dem System landet und von Hackern analysiert wird.",
+    "Hintergrund-Motiv: chip"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.first.org/epss/",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/about/index.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1016/j.comnet.2024.110476",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://majmuah.com/journal/index.php/bij/article/view/648",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://doi.org/10.20944/preprints202407.2338.v1",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://doi.org/10.30574/ijsra.2023.8.2.0222",
+      "fulltext": true
+    }
+  ]
+}

@@ -1,22 +1,22 @@
 {
   "stage": "produce",
-  "day": "2026-12-14",
-  "started": "2026-12-18T19:15:49.458733+00:00",
+  "day": "2026-12-19",
+  "started": "2026-12-19T06:40:23.262612+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 2,
+      "version": 1,
       "storyboard": true,
-      "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+      "title": "Vom Zero-Day zum Massenangriff: Warum Updates so | Bitey erklärt",
       "factcheck_ok": true,
-      "viral": 88
+      "viral": 92
     }
   ],
-  "finished": "2026-12-18T19:55:24.792136+00:00",
-  "version": 2,
-  "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+  "finished": "2026-12-19T07:21:45.483599+00:00",
+  "version": 1,
+  "title": "Vom Zero-Day zum Massenangriff: Warum Updates so | Bitey erklärt",
   "factcheck_ok": true,
-  "viral": 88
+  "viral": 92
 }

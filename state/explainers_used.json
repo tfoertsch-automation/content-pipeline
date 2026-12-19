@@ -1,5 +1,6 @@
 [
  "auth-bypass",
  "tagesbezug",
- "cvss-epss-kev"
+ "cvss-epss-kev",
+ "zero-day-lifecycle"
 ]
