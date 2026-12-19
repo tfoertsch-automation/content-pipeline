@@ -60,6 +60,19 @@
       ],
       "title_de": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
       "title_en": "Fileless Malware: The Invisible Threat | Bitey explains"
+    },
+    {
+      "version": 6,
+      "created": "2026-12-19T22:13:08.092513+00:00",
+      "feedback": "Hier rauscht auch noch vor Ende etwas bei wieder was gelernt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-14-v6",
+      "topic_id": "tagesbezug",
+      "improve": [
+        "Länge: 61 s · Ziel 75–95 s",
+        "Längster Satz: 18 Wörter · Ziel ≤ 16"
+      ],
+      "title_de": "Unsichtbare Hacker: Warum dein Virenscanner versagt | Bitey erklärt",
+      "title_en": "Invisible Hackers: Why Your Antivirus Fails | Bitey explains"
     }
   ],
   "status": "awaiting_approval",

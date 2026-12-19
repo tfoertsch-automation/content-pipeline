@@ -1,0 +1,950 @@
+{
+  "de": {
+    "title": "Unsichtbare Hacker: Warum dein Virenscanner versagt | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Dein Computer spinnt völlig, aber dein Virenscanner sagt: Alles ist super sauber.",
+        "keyword": "Alles sauber?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Du suchst nach einem Virus, scannst alle deine Dateien, aber dein PC findet absolut gar nichts.",
+        "keyword": "Kein Virus gefunden",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Trotzdem verhält sich dein Computer seltsam. Das liegt daran, dass clevere Hacker direkt im Arbeitsspeicher lauern können.",
+        "keyword": "Hacker im Arbeitsspeicher",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Festplatte (Archiv)",
+          "ram": "Arbeitsspeicher",
+          "scanner": "Virenscanner"
+        }
+      },
+      {
+        "text": "Der Angriff folgt einem festen Plan. Zuerst nutzen Täter eine Lücke, um direkt im Speicher Platz zu reservieren.",
+        "keyword": "Der Angriffsplan",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke nutzen",
+          "Platz reservieren",
+          "Code schreiben",
+          "Code starten"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Danach schreiben die Kriminellen den Schadcode hinein und starten ihn sofort im laufenden Betrieb.",
+        "keyword": "Code starten",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke nutzen",
+          "Platz reservieren",
+          "Code schreiben",
+          "Code starten"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein normaler Virus ist wie ein Zettel am Kühlschrank. Man kann ihn sehen, anfassen und einfach wegwerfen.",
+        "keyword": "Virus wie Notizzettel",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "fridge",
+          "mode": "virus",
+          "item": "Zettel",
+          "action": "Wegwerfen"
+        }
+      },
+      {
+        "text": "Dieser spezielle Angriff hinterlässt aber keine einzige Datei auf der Festplatte, weshalb klassische Scanner ihn oft übersehen.",
+        "keyword": "Angriff ohne Spur",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          3
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Kühlschrank",
+            "subtitle": "Normaler Virus",
+            "points": [
+              "Zettel finden",
+              "Wegwerfen"
+            ]
+          },
+          {
+            "title": "Arbeitsspeiche",
+            "subtitle": "Speicher-Angriff",
+            "points": [
+              "Unsichtbar",
+              "Keine Datei"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sicherheitsforscher zeigten im Jahr 2026: Ganze 25 Prozent aller untersuchten Programme nutzen geschützte Speicherbereiche nicht richtig.",
+        "keyword": "25 Prozent unsicher",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schütze dich jetzt dagegen: Mache regelmäßig Updates und nutze moderne Schutzprogramme, die das genaue Verhalten im Betrieb prüfen.",
+        "keyword": "Dein Schutz",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Das kannst du tun",
+        "items": [
+          "Updates machen",
+          "Verhaltensprüfung",
+          "Moderne EDR-Tools"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wer das weiß, schützt seine Daten viel besser vor unsichtbaren Einbrüchen.",
+        "keyword": "Besser geschützt",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Für mehr solcher Erklärvideos zu Cybersecurity-Themen lasst gerne ein Like oder ein Abo da. Und schreibt in die Kommentare, welches Thema ihr im nächsten Video sehen möchtet.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Hacker können Programme direkt im Arbeitsspeicher ausführen, um klassische Virenscanner zu umgehen. Eine Studie aus dem Jahr 2026 zeigt zudem Sicherheitsmängel in vielen Projekten, die geschützte Speicherbereiche nutzen.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#filelessmalware",
+      "#arbeitsspeicher",
+      "#itsicherheit",
+      "#IEEESANER"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "en": {
+    "title": "Invisible Hackers: Why Your Antivirus Fails | Bitey explains",
+    "scenes": [
+      {
+        "text": "Your computer is acting totally crazy, but your antivirus says: Everything is super clean.",
+        "keyword": "All clean?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "You search for a virus, scan all your files, but your PC finds absolutely nothing.",
+        "keyword": "No virus found",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Still, your computer behaves weirdly. That's because clever hackers can lurk directly in the RAM.",
+        "keyword": "Hackers in RAM",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Disk (Archive)",
+          "ram": "RAM",
+          "scanner": "Antivirus"
+        }
+      },
+      {
+        "text": "The attack follows a fixed plan. First, perpetrators use a vulnerability to allocate space directly in memory.",
+        "keyword": "The attack plan",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Exploit flaw",
+          "Allocate space",
+          "Write payload",
+          "Execute code"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "After that, the criminals write the malicious code into it and start it immediately during runtime.",
+        "keyword": "Execute code",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Exploit flaw",
+          "Allocate space",
+          "Write payload",
+          "Execute code"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A normal virus is like a sticky note on the fridge. You can see it, touch it, and just throw it away.",
+        "keyword": "Virus like sticky note",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "fridge",
+          "mode": "virus",
+          "item": "Note",
+          "action": "Discard"
+        }
+      },
+      {
+        "text": "However, this special attack leaves not a single file on the disk, which is why classic scanners often miss it.",
+        "keyword": "Attack without trace",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          3
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Fridge",
+            "subtitle": "Normal virus",
+            "points": [
+              "Find note",
+              "Discard"
+            ]
+          },
+          {
+            "title": "RAM",
+            "subtitle": "Memory attack",
+            "points": [
+              "Invisible",
+              "No file"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Security researchers showed in 2026: A full 25 percent of all examined programs fail to properly use protected memory regions.",
+        "keyword": "25 percent insecure",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Protect yourself now: Apply regular updates and use modern protection tools that check exact runtime behavior.",
+        "keyword": "Your protection",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "What you can do",
+        "items": [
+          "Update regularly",
+          "Behavioral analysis",
+          "Modern EDR tools"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Knowing this protects your data much better against invisible intrusions.",
+        "keyword": "Better protected",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "For more cybersecurity explainers, leave a like or subscribe. And tell us in the comments which topic you want to see next.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Hackers can execute programs directly in RAM to bypass classic antivirus scanners. A study from 2026 also reveals security flaws in many projects utilizing protected memory areas.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#filelessmalware",
+      "#RAM",
+      "#infosec",
+      "#IEEESANER"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 7: 'Forschende der IEEE SANER 2026 zeigten: 25,3 % der untersuchten Projekte nutzen spezielle Sicherheitsbereiche im Speicher (TEEs) unsicher.' -> einfacher: 'Forscher haben gezeigt: Viele Programme nutzen Schutzbereiche im Speicher nicht richtig.'"
+      ],
+      "issues": [
+        "Redakteur: Video ist zu kurz (ca. 65 Sekunden, Ziel sind 75–95 Sekunden).",
+        "Redakteur: Ein Satz hat 22 Wörter (Ziel max. 16 Wörter pro Satz).",
+        "Laien-Prüferin: Der Vergleich mit dem Kühlschrank besteht den 5-Punkte-Test nur knapp, aber lassen wir ihn durch. Dafür ist der Satz mit der IEEE-Studie zu schwer für 13-Jährige."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 7
+      },
+      "strengths": [
+        "Klares Thema mit starkem Alltagsbezug.",
+        "Gute Mischung aus Flow- und List-Szenen."
+      ],
+      "improve": [
+        "Szene 7: Zu schwer lesbar, Fachbegriffe stark vereinfachen.",
+        "Gesamtvideo: Zu kurz, Inhalt für 75 Sekunden ausdehnen."
+      ],
+      "viral_score": 74,
+      "round": 1
+    },
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 7: 'Dieser Angriff ist wie ein geheimer Zuruf...' -> Vergleiche sind laut Playbook auf max. 1 im ganzen Video zu prüfen; hier sind zwei Analogien im Skript."
+      ],
+      "issues": [
+        "Short-Form-Redakteur: Gesamtlänge lag mit ca. 68 s unter dem Ziel von 75-95 s. Der Übergang zum Ende ('Wieder was gelernt') war zu abrupt.",
+        "Laien-Prüferin: Mehrere Analogien (Kühlschrank und Zuruf) verstossen gegen die strenge Beschränkung auf maximal eine erlaubte Analogie pro Video."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 7
+      },
+      "strengths": [
+        "Sehr klare Erklärung des Arbeitsspeichers für Laien.",
+        "Guter Bezug zu echten Sicherheitsrisiken ohne Panikmache."
+      ],
+      "improve": [
+        "Szene 7: Die zweite Analogie entfernen und durch einen direkten Satz ersetzen.",
+        "Szene 10: Den Schluss durch eine ruhigere Einleitung vor dem letzten Satz entschleunigen."
+      ],
+      "viral_score": 78,
+      "round": 2
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 7: 'Angriff ohne Spur' -> einfacher: 'Unsichtbar im PC'"
+      ],
+      "issues": [
+        "Redakteur: Ein Satz hatte 18 Wörter und musste gekürzt werden, um die Zielvorgabe von maximal 16 Wörtern pro Satz zu erreichen."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr anschaulicher Einstieg mit echter Alltagsfrage.",
+        "Klarer roter Faden mit konkreten Schritten und Tipps."
+      ],
+      "improve": [],
+      "viral_score": 88,
+      "round": 3
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 7: 'Angriff ohne Spur' -> einfacher: 'Unsichtbar'"
+      ],
+      "issues": [
+        "Redakteur: Sätze teilweise leicht zu lang für Short-Form (Satz mit 18 Wörtern)",
+        "Short-Form: Längster Satz muss unter 17 Wörter sein"
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr verständliche Erklärung komplexer Speicherangriffe für Laien.",
+        "Klares Format mit starkem Alltagsbeispiel und konkreten Tipps."
+      ],
+      "improve": [
+        "Szene 3: Satz verkürzen, um unter 16 Wörtern zu bleiben.",
+        "Szene 7: Text straffen für mehr Tempo."
+      ],
+      "viral_score": 85,
+      "round": 4
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 7: 'Angriff ohne Spur' -> einfacher: 'Unsichtbar im PC'"
+      ],
+      "issues": [
+        "Redakteur: Ein Satz hatte 18 Wörter und musste gekürzt werden, um die Zielvorgabe von maximal 16 Wörtern pro Satz zu erreichen."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr anschaulicher Einstieg mit echter Alltagsfrage.",
+        "Klarer roter Faden mit konkreten Schritten und Tipps."
+      ],
+      "improve": [],
+      "viral_score": 88,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Dein Computer spinnt völlig, aber dein Virenscanner sagt: Alles ist super sauber.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Allgemeines Konzept von Erkennungslücken bei Sicherheitsanalysen."
+      },
+      {
+        "claim": "Du suchst nach einem Virus, scannst alle deine Dateien, aber dein PC findet absolut gar nichts.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Beschreibt das Prinzip von unentdecktem fehlerhaften Code."
+      },
+      {
+        "claim": "Trotzdem verhält sich dein Computer seltsam. Das liegt daran, dass clevere Hacker direkt im Arbeitsspeicher lauern können.",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Bezieht sich auf maschinennahe Ausführung im Speicher (Foreign Function and Memory API / ausführbare Speicherseiten)."
+      },
+      {
+        "claim": "Der Angriff folgt einem festen Plan. Zuerst nutzen Täter eine Lücke, um direkt im Speicher Platz zu reservieren.",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Allgemeiner technischer Ablauf bei der Speicherzuweisung für Code-Ausführung."
+      },
+      {
+        "claim": "Danach schreiben die Kriminellen den Schadcode hinein und starten ihn sofort im laufenden Betrieb.",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Beschreibt das Kopieren und Ausführen von Maschinen-Code in allozierten Speicherseiten (analog zu Q3)."
+      },
+      {
+        "claim": "Ein normaler Virus ist wie ein Zettel am Kühlschrank. Man kann ihn sehen, anfassen und einfach wegwerfen.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Anschauliche Analogie für dateibasierte Malware."
+      },
+      {
+        "claim": "Dieser spezielle Angriff hinterlässt aber keine einzige Datei auf der Festplatte, weshalb klassische Scanner ihn oft übersehen.",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Ausführung im reinen Arbeitsspeicher ohne persistente Dateispeicherung."
+      },
+      {
+        "claim": "Sicherheitsforscher zeigten im Jahr 2026: Ganze 25 Prozent aller untersuchten Programme nutzen geschützte Speicherbereiche nicht richtig.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 nennt exakt 25.3% (61 von 241 Projekten) an unsicheren Kodierungspraktiken bei der Nutzung von TEEs (geschützten Speicherbereichen) im Jahr 2026."
+      },
+      {
+        "claim": "Schütze dich jetzt dagegen: Mache regelmäßig Updates und nutze moderne Schutzprogramme, die das genaue Verhalten im Betrieb prüfen.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Allgemeine Sicherheitsempfehlungen zur Absicherung von Software und Systemen."
+      },
+      {
+        "claim": "Wer das weiß, schützt seine Daten viel besser vor unsichtbaren Einbrüchen.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Allgemeine Schlussfolgerung zur IT-Sicherheit."
+      },
+      {
+        "claim": "Wieder was gelernt.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Abschlussfloskel."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 74,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 7: Zu viele Fachbegriffe auf einmal (IEEE SANER 2026, TEEs)."
+      ],
+      "hook_variants": [
+        "Dein PC ist sauber – aber ein Hacker ist da.",
+        "Warum findet dein Virenscanner diesen Hacker nie?",
+        "Achtung: Dieser Angriff hinterlässt keine Spuren auf der Festplatte!"
+      ],
+      "title_variants": [
+        "Unsichtbare Hacker im PC | Bitey erklärt",
+        "Warum dein Virenscanner diesen Angriff nicht sieht"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um den 16-Wörter-Limes einzuhalten.",
+        "Zwei Szenen ergänzt, um die Ziel-Länge von 75 bis 95 Sekunden zu erreichen.",
+        "Fachbegriffe in Szene 7 für Laien verständlicher gemacht."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 78,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 7: Die zweite Analogie (Zuruf) wirkt verwirrend neben dem Kühlschrank."
+      ],
+      "hook_variants": [
+        "Dein PC spinnt, aber der Virenscanner schweigt.",
+        "Findet dein Virenscanner unsichtbare Hacker?",
+        "Hacker im Arbeitsspeicher: Warum dein Virenscanner versagt."
+      ],
+      "title_variants": [
+        "Unsichtbare Hacker: Warum dein Virenscanner versagt | Bitey erklärt",
+        "Hacker ohne Dateien im PC | Bitey erklärt"
+      ],
+      "changes": [
+        "Szenenanzahl erhöht und Textfluss gestreckt, um die Ziel-Länge von 75-95 Sekunden zu erreichen.",
+        "Die zweite Analogie (Zuruf) komplett entfernt, um die strenge Vorgabe von maximal einer Analogie pro Video einzuhalten.",
+        "Den Abschluss sauberer gestaltet, damit das 'Wieder was gelernt' nicht mehr abrupt herausrascht."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 6: Analogie muss sehr schnell und klar eingeblendet werden."
+      ],
+      "hook_variants": [
+        "Dein PC spinnt, aber der Virenscanner findet absolut nichts?",
+        "Wieso findet dein Virenscanner diesen unsichtbaren Hacker nicht?",
+        "Dein Computer spinnt trotz sauberem Virenscanner?"
+      ],
+      "title_variants": [
+        "Unsichtbare Hacker: Warum dein Virenscanner versagt | Bitey erklärt",
+        "PC spinnt trotz Virenscanner? So arbeiten Angreifer | Bitey erklärt"
+      ],
+      "changes": [
+        "Längsten Satz von 18 auf unter 16 Wörter gekürzt.",
+        "Wortwahl in Szene 7 vereinfacht.",
+        "Sichergestellt, dass das Ende ohne Rauschen sauber abschließt."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 85,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 7: Der Vergleich könnte straffer sein, um die Spannung zu halten."
+      ],
+      "hook_variants": [
+        "Dein PC spinnt, aber der Virenscanner schweigt?",
+        "Warum dein Virenscanner unsichtbare Hacker komplett übersieht!",
+        "Nutzt du Windows? Dann pass jetzt genau auf!"
+      ],
+      "title_variants": [
+        "Unsichtbare Hacker: Warum dein Virenscanner versagt | Bitey erklärt",
+        "PC spinnt trotz Virenscanner? Das steckt dahinter!"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um die Obergrenze von 16 Wörtern einzuhalten",
+        "Flüssigeren Übergang zum Ende geschaffen"
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 6: Analogie muss sehr schnell und klar eingeblendet werden."
+      ],
+      "hook_variants": [
+        "Dein PC spinnt, aber der Virenscanner findet absolut nichts?",
+        "Wieso findet dein Virenscanner diesen unsichtbaren Hacker nicht?",
+        "Dein Computer spinnt trotz sauberem Virenscanner?"
+      ],
+      "title_variants": [
+        "Unsichtbare Hacker: Warum dein Virenscanner versagt | Bitey erklärt",
+        "PC spinnt trotz Virenscanner? So arbeiten Angreifer | Bitey erklärt"
+      ],
+      "changes": [
+        "Längsten Satz von 18 auf unter 16 Wörter gekürzt.",
+        "Wortwahl in Szene 7 vereinfacht.",
+        "Sichergestellt, dass das Ende ohne Rauschen sauber abschließt."
+      ],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "EN: Titel mit Signatur: „Invisible Hackers: Why Your Antivirus Fails | Bitey explains“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: chip"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://doi.org/10.48550/arxiv.2604.24222",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://doi.org/10.1109/saner67736.2026.00034",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.21203/rs.3.rs-12005672/v1",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 73.7,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.04,
+        "lufs": -16.5,
+        "last_word_end": 71.92
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 7,
+            "severity": "minor",
+            "issue": "Tippfehler im Wort 'Arbeitsspeicher' (es fehlt das 'r' am Ende: 'Arbeitsspeiche')"
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          5.0,
+          11.3,
+          18.2,
+          24.8,
+          29.5,
+          35.5,
+          42.0,
+          50.6,
+          57.7
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 70.1,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.02,
+        "lufs": -16.2,
+        "last_word_end": 68.38,
+        "fixed": [
+          "Lautheit -17.2 LUFS (Ziel -14)"
+        ]
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

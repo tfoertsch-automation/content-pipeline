@@ -93,6 +93,21 @@
       ],
       "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
       "title_en": "Authentication Bypass: In Without a Password | Bitey | Bitey explains"
+    },
+    {
+      "version": 8,
+      "created": "2026-12-19T22:04:59.236540+00:00",
+      "feedback": "Es rauscht im abspann bei 2sek vor Ende",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-13-v8",
+      "topic_id": "auth-bypass",
+      "improve": [
+        "Szene 3: Satz verkürzen, da er aktuell 17 Wörter hat.",
+        "Szene 7: NDSS-Konferenz durch 'große Sicherheitskonferenz' ersetzen für Laien.",
+        "Länge: 59 s · Ziel 75–95 s",
+        "Längster Satz: 17 Wörter · Ziel ≤ 16"
+      ],
+      "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
     }
   ],
   "status": "awaiting_approval",
