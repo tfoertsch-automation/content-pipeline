@@ -8,12 +8,12 @@
  "2026-12-13:explain": {
   "version": 5,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: ok (10 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke & Überschriften",
+  "detail": "Szenenbild: Hintergrund-Motiv: lock",
+  "n": 5,
   "of": 6,
   "started": "2026-12-19T15:34:29.702346+00:00",
-  "updated": "2026-12-19T16:07:39.959393+00:00",
+  "updated": "2026-12-19T16:17:44.947032+00:00",
   "run": "50505185544"
  }
 }
