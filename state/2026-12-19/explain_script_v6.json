@@ -920,5 +920,64 @@
       "url": "https://doi.org/10.30574/ijsra.2023.8.2.0222",
       "fulltext": true
     }
-  ]
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 85.6,
+        "critical": [],
+        "warnings": [
+          "Leichter Versatz Bild/Ton bis 0.30 s"
+        ],
+        "tail_db": -180.0,
+        "sync_max_s": 0.3,
+        "lufs": -15.6,
+        "last_word_end": 83.66,
+        "fixed": [
+          "Ton nach dem letzten Wort (83.92 s, -12.7 dB) – Rauschen/Artefakt"
+        ]
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 1,
+            "severity": "minor",
+            "issue": "Untertitel 'es?' ist unvollständig und unklar im Kontext"
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          3.4,
+          8.7,
+          13.3,
+          18.4,
+          22.7,
+          27.5,
+          33.2,
+          42.0,
+          47.8
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 75.6,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -65.0,
+        "sync_max_s": 0.0,
+        "lufs": -16.7,
+        "last_word_end": 73.72
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
 }

@@ -59,6 +59,19 @@
       ],
       "title_de": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
       "title_en": "Why You Must Patch Instantly | Bitey explains"
+    },
+    {
+      "version": 6,
+      "created": "2026-12-19T14:35:00.952913+00:00",
+      "feedback": "Alle offenen Punkte nachbessern",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-19-v6",
+      "topic_id": "zero-day-lifecycle",
+      "improve": [
+        "Untertitel-Sync: max. 0.3 s Versatz",
+        "Bildprüfung: 1 Hinweis(e)"
+      ],
+      "title_de": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+      "title_en": "Why You Must Install Updates IMMEDIATELY | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
