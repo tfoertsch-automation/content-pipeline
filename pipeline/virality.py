@@ -101,7 +101,7 @@ def negotiate(script: dict, explain: bool, style: str, schema: str, clean, log=p
     return script, history
 
 
-def review(script: dict, explain: bool, style: str, rules: str, keep: str = "") -> dict:
+def review(script: dict, explain: bool, style: str, rules: str, keep: str = "", fix: list | None = None) -> dict:
     """Redakteur + Viralitäts-Experte in EINEM Aufruf (spart Kontingent): bewertet und liefert bei Bedarf
     direkt die überarbeitete Fassung."""
     fmt = "Erklärvideo 'Bitey erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
@@ -116,13 +116,16 @@ Fakten, Zahlen, CVE-Nummern, Versionen und Jahreszahlen sind gegen aktuelle Quel
 {style}
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 {("ÄNDERUNGSWÜNSCHE DES NUTZERS (sind umgesetzt und MÜSSEN beim Überarbeiten erhalten bleiben): " + keep) if keep else ""}
+{("GEMESSENE MÄNGEL (müssen in der Überarbeitung behoben werden): " + "; ".join(fix)) if fix else ""}
 Bewertet ehrlich und streng – die Werte entscheiden, ob das Video in Produktion geht.
+"improve" enthält nur ECHTE Mängel der eingereichten Fassung, die Zuschauer merken würden – keine Geschmacksfragen.
+Ist nichts mehr nachzubessern, bleibt "improve" leer ([]). Ein Storyboard geht erst raus, wenn "improve" leer ist.
 SCORECARD (bewertet die EINGEREICHTE Fassung, nicht eure Überarbeitung): hook = stoppt das Wischen in 2 s;
 verstaendlich = Laien verstehen alles; spannung = Spannungsbogen, kein Durchhänger bis zum Ende; nutzen = konkreter,
 machbarer Tipp für Zuschauer; emotion = Neugier/Betroffenheit ("betrifft mich das?"); bildsprache = Szenen lassen
 sich klar bebildern und Bild passt zum Text; ende = starker Schluss, idealerweise Rückbezug auf den Anfang.
 Mehr als EIN Vergleich/Bild im ganzen Skript (z. B. Rezeption + Schaufenster + Tresor) -> laien_score höchstens 6.
-Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn laien_issues nicht leer ist,
+Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn laien_issues oder improve nicht leer sind,
 laien_score < {LAIEN_MIN}, hook_score < 8,
 viral_score < {THRESHOLD},
 eine Pflicht-Szene fehlt oder die Länge nicht passt.

@@ -643,28 +643,32 @@ def _rules(explain: bool) -> str:
 def _review(script: dict, explain: bool, minimal: bool, log, feedback: str = "") -> tuple[dict, list, list]:
     """Redaktion + Laien-Prüferin + Viralitäts-Experte überarbeiten so lange, bis Verständlichkeit >= 9/10 und
     Viralität >= 85/100 erreicht sind (höchstens MAX_ROUNDS Runden). Änderungswünsche des Nutzers bleiben erhalten."""
-    MAX_ROUNDS = 4
-    reviews, viral, best = [], [], None
+    from . import scorecard
+    MAX_ROUNDS = 6
+    reviews, viral, best, passed = [], [], None, False
     for r in range(1, MAX_ROUNDS + 1):
+        bad = [f"{n}: {v}" for n, v, okm in scorecard.metrics(script, explain) if not okm]
         try:
             rev = virality.review(script, explain, STYLE_EXPLAIN if explain else STYLE, _rules(explain),
-                                  keep=feedback if minimal else "")
+                                  keep=feedback if minimal else "", fix=bad)
         except Exception as e:  # noqa: BLE001
             log(f"Redaktion/Viralität nicht erreichbar: {llm.redact(str(e))[:120]}")
             break
         laien, vs = int(rev.get("laien_score") or 0), rev["viral_score"]
-        ok = laien >= virality.LAIEN_MIN and vs >= virality.THRESHOLD
+        open_pts = len(rev.get("improve") or []) + len(bad)
+        ok = laien >= virality.LAIEN_MIN and vs >= virality.THRESHOLD and open_pts == 0
         log(f"Runde {r}: Redaktion {rev.get('score')}/10 (Hook {rev.get('hook_score')}, Laien {laien}) · "
-            f"Viralität {vs}/100" + (" ✓ Ziel erreicht" if ok else " → überarbeiten"))
+            f"Viralität {vs}/100 · offene Punkte {open_pts}" + (" ✓ Ziel erreicht" if ok else " → überarbeiten"))
         viral.append({**{k: rev.get(k) for k in ("viral_score", "hook_score", "retention_risks", "hook_variants",
                                                  "title_variants", "changes")}, "round": r})
         reviews.append({**{k: rev.get(k) for k in ("score", "hook_score", "laien_score", "laien_issues", "issues",
                                                    "scorecard", "strengths", "improve")},
                         "viral_score": vs, "round": r})
-        rank = (min(laien / virality.LAIEN_MIN, vs / virality.THRESHOLD), laien + vs / 10)
+        rank = (min(laien / virality.LAIEN_MIN, vs / virality.THRESHOLD, 1.0) - 0.05 * open_pts, laien + vs / 10)
         if best is None or rank > best[0]:
             best = (rank, script, len(reviews) - 1)  # die bisher beste bewertete Fassung merken – Überarbeitungen können auch schlechter sein
         if ok:
+            passed = True
             break
         imp = rev.get("improved")
         if not (isinstance(imp, dict) and imp.get("scenes")):
@@ -677,8 +681,7 @@ def _review(script: dict, explain: bool, minimal: bool, log, feedback: str = "")
         script = new
     else:
         log(f"Ziel nach {MAX_ROUNDS} Runden nicht ganz erreicht – beste Fassung wird verwendet")
-    if best is not None and reviews and not (int(reviews[-1].get("laien_score") or 0) >= virality.LAIEN_MIN
-                                             and reviews[-1]["viral_score"] >= virality.THRESHOLD):
+    if not passed and best is not None:
         script = best[1]
         reviews.append({**reviews[best[2]], "chosen": True})  # Anzeige zeigt die Werte der verwendeten Fassung
         viral.append({**viral[best[2]], "chosen": True})
