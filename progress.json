@@ -4,5 +4,16 @@
    "2026-12-14 Erklärvideo"
   ],
   "updated": "2026-12-19T14:35:02.497844+00:00"
+ },
+ "2026-12-13:explain": {
+  "version": 5,
+  "stage": "storyboard",
+  "step": "Recherche & Quellen",
+  "detail": "",
+  "n": 1,
+  "of": 6,
+  "started": "2026-12-19T14:35:04.043466+00:00",
+  "updated": "2026-12-19T14:35:04.043489+00:00",
+  "run": "50496149918"
  }
 }
