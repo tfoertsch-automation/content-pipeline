@@ -4,5 +4,16 @@
    "2026-12-14 Erklärvideo"
   ],
   "updated": "2026-12-19T13:03:39.463234+00:00"
+ },
+ "2026-12-19:explain": {
+  "version": 6,
+  "stage": "video",
+  "step": "Skript übernehmen/überarbeiten",
+  "detail": "",
+  "n": 1,
+  "of": 6,
+  "started": "2026-12-19T13:03:44.580498+00:00",
+  "updated": "2026-12-19T13:03:44.580525+00:00",
+  "run": "50488330780"
  }
 }
