@@ -63,6 +63,21 @@
       ],
       "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
       "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
+    },
+    {
+      "version": 6,
+      "created": "2026-12-19T19:17:38.205016+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-13-v6",
+      "topic_id": "auth-bypass",
+      "improve": [
+        "Länge: 69 s · Ziel 75–95 s",
+        "Längster Satz: 17 Wörter · Ziel ≤ 14",
+        "Untertitel-Sync: max. 0.65 s Versatz",
+        "Bildprüfung: 4 Hinweis(e)"
+      ],
+      "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
     }
   ],
   "status": "awaiting_approval",

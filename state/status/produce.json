@@ -1,22 +1,41 @@
 {
   "stage": "produce",
-  "day": "2026-12-14",
-  "started": "2026-12-19T16:49:55.234409+00:00",
+  "day": "2026-12-13",
+  "started": "2026-12-19T19:10:11.510734+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 3,
-      "storyboard": true,
-      "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
-      "factcheck_ok": false,
-      "viral": 88
+      "version": 6,
+      "title": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-13-v6",
+      "factcheck_ok": true,
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 89%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
+      },
+      "score": 9,
+      "viral": 92,
+      "qa": {
+        "de": false,
+        "en": true
+      }
     }
   ],
-  "finished": "2026-12-19T17:50:42.340097+00:00",
-  "version": 3,
-  "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
-  "factcheck_ok": false,
-  "viral": 88
+  "finished": "2026-12-19T19:17:39.995918+00:00",
+  "version": 6,
+  "title": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-13-v6",
+  "factcheck_ok": true,
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 89%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
+  },
+  "score": 9,
+  "viral": 92,
+  "qa": {
+    "de": false,
+    "en": true
+  }
 }
