@@ -1,22 +1,22 @@
 {
   "stage": "research",
-  "day": "2026-12-18",
-  "started": "2026-12-18T02:41:52.156491+00:00",
+  "day": "2026-12-19",
+  "started": "2026-12-19T03:40:55.287522+00:00",
   "ok": true,
-  "kev": 25,
+  "kev": 13,
   "items": 378,
-  "candidates": 343,
+  "candidates": 359,
   "topics": [
-    "Cisco VPN-GAU: CVSS 10.0 aktiv ausgenutzt",
-    "Fortinet-Backdoors überleben Patches",
-    "SAP NetWeaver: CVSS 10.0 Exploit",
-    "IIS2Bleed: Windows HTTP-Stack unter Beschuss"
+    "Mitel MiCollab: Acht kritische Lücken unter Beschuss",
+    "Barracuda ESG: Dritte Zero-Day-Welle im Gange",
+    "Ping Identity PingAM: Kritische Umgehung im Visier",
+    "Acronis Backup: cPanel-Schwachstellen für Angriffe genutzt"
   ],
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-18T02:48:26.516485+00:00"
+  "finished": "2026-12-19T03:54:17.947125+00:00"
 }

@@ -1,0 +1,362 @@
+{
+  "token": "[BITEY-2026-12-19]",
+  "model": "gemini-flash-lite-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Mitel MiCollab: Acht kritische Lücken unter Beschuss",
+      "title_en": "Mitel MiCollab: Eight critical flaws under active attack",
+      "hook_de": "Acht!",
+      "hook_en": "Eight!",
+      "summary_de": "Mitel warnt vor Angriffen auf gleich acht Schwachstellen in MiCollab und MiVoice, darunter kritische RCE- und Command-Injection-Bugs. CISA hat die Schwachstellen umgehend in den KEV-Katalog aufgenommen.",
+      "action_de": "Setzen Sie sofort die vom Hersteller bereitgestellten Hardening-Skripte und Patches um.",
+      "why": "Aktiv ausgenutzte kritische Schwachstellen in weit verbreiteter Enterprise-Kommunikation.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-146888",
+        "CVE-2026-146857",
+        "CVE-2026-146859",
+        "CVE-2026-146868"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+        "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 2,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Barracuda ESG: Dritte Zero-Day-Welle im Gange",
+      "title_en": "Barracuda ESG: Third zero-day wave underway",
+      "hook_de": "Wieder",
+      "hook_en": "Again",
+      "summary_de": "Angreifer haben eine neue Command-Injection-Schwachstelle in der Barracuda Email Security Gateway ausgenutzt. Ziel war es, Root-Zugriff zu erlangen, Logs zu löschen und persistente Dateien zu hinterlassen.",
+      "action_de": "Prüfen Sie Ihre ESG-Appliances sofort auf unautorisierte Zugriffe und wenden Sie die Patches an.",
+      "why": "Bereits die dritte aktiv ausgenutzte ESG-Lücke seit November mit Root-Auswirkungen.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+        "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 3,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Ping Identity PingAM: Kritische Umgehung im Visier",
+      "title_en": "Ping Identity PingAM: Critical bypass targeted",
+      "hook_de": "Konto",
+      "hook_en": "Account",
+      "summary_de": "Eine Schwachstelle in Ping Identity PingAM erlaubt es Angreifern, durch unvollständige Eingabeprüfungen Benutzernamen reservierter Identitäten zu registrieren. Dies führt zu temporären, unerwünschten erweiterten Rechten.",
+      "action_de": "Implementieren Sie die Hersteller-Mitigations für selbstgehostete Deployments umgehend.",
+      "why": "Frisch im KEV-Katalog gelistete und aktiv ausgenutzte Authentifizierungs-Schwachstelle.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+        "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Acronis Backup: cPanel-Schwachstellen für Angriffe genutzt",
+      "title_en": "Acronis Backup: cPanel flaws exploited in attacks",
+      "hook_de": "Hosting",
+      "hook_en": "Hosting",
+      "summary_de": "Angreifer nutzen zwei neue Privilegienerweiterungs-Lücken im Acronis Backup Plugin für cPanel und WHM aus. Lokale Angreifer mit niedrigen Rechten können so die Kontrolle über betroffene Linux-Server übernehmen.",
+      "action_de": "Aktualisieren Sie das Acronis Backup Plugin für cPanel und WHM sofort.",
+      "why": "Gezielte Angriffe auf Hosting-Infrastrukturen durch bekannte Backup-Komponenten.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [
+        "CVE-2026-152079",
+        "CVE-2026-152070"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+        "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+      ],
+      "confidence": "hoch"
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die heutige Sicherheitslage ist hochgradig kritisch. CISA und Hersteller warnen vor massiven Angriffswellen auf bekannte Enterprise-Produkte wie Mitel MiCollab, Barracuda ESG und Ping Identity PingAM. Mehrere kritische Schwachstellen werden aktiv ausgenutzt und erfordern sofortiges Handeln.",
+    "incidents": [
+      {
+        "company": "Mitel",
+        "what_de": "Angreifer nutzen aktiv mehrere kritische Schwachstellen in MiCollab und MiVoice aus.",
+        "impact_de": "Mitel MiCollab und MiVoice Business Solution Virtual Instance",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Barracuda Networks",
+        "what_de": "Dritte aktiv ausgenutzte ESG-Schwachstelle seit November führt zu Root-Zugriff.",
+        "impact_de": "Email Security Gateway (ESG) Appliances",
+        "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+        "ampel": "rot"
+      },
+      {
+        "company": "Ping Identity",
+        "what_de": "Schwachstelle in PingAM ermöglicht unerlaubte Privilegienerweiterung.",
+        "impact_de": "Ping Identity PingAM Deployments",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Acronis",
+        "what_de": "Zwei neue Privilegienerweiterungs-Lücken im cPanel-Plugin werden gezielt attackiert.",
+        "impact_de": "Linux Hosting Server mit cPanel & WHM",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+        "ampel": "rot"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Drupal Core unter Beschuss",
+        "note_de": "Zweite von Anthropic gefundene Lücke im JSON:API wird aktiv ausgenutzt.",
+        "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Iranische Kampagne mit Fake-Seiten",
+        "note_de": "Angreifer nutzen gefälschte Nachrichten- und Think-Tank-Seiten für Backdoors.",
+        "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Google präsentiert Gemini Titanium",
+        "note_de": "Neue Security-KI soll in Tests über 100 Zero-Day-Exploits gefunden haben.",
+        "url": "https://www.golem.de/news/gemini-titanium-googles-neue-security-ki-soll-astra-und-fable-schlagen-2612-216492.html",
+        "ampel": "gruen"
+      },
+      {
+        "title_de": "Linux Kernel Updates",
+        "note_de": "BSI meldet zahlreiche Sicherheitsupdates für den Linux Kernel.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab SQL Injection Vulnerability",
+      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+    },
+    {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    }
+  ],
+  "explainers": [
+    {
+      "id": "zero-day-lifecycle",
+      "scholar_query": "zero-day exploitation",
+      "title_de": "Vom Zero-Day zum Massenangriff",
+      "title_en": "From zero-day to mass exploitation",
+      "angle": "Lebenszyklus einer Lücke: Entdeckung, Meldung/CVE, Patch, Proof of Concept, Massenscans, KEV-Eintrag. Warum das Zeitfenster zwischen Patch und Angriff immer kürzer wird.",
+      "sources": [
+        "https://www.cve.org/About/Process",
+        "https://www.cisa.gov/known-exploited-vulnerabilities",
+        "https://www.first.org/epss/",
+        "https://cwe.mitre.org/about/index.html"
+      ],
+      "letter": "A"
+    },
+    {
+      "id": "edge-devices",
+      "scholar_query": "VPN vulnerability exploitation",
+      "title_de": "Warum Firewalls und VPNs ständig das Einfallstor sind",
+      "title_en": "Why firewalls and VPNs keep being the way in",
+      "angle": "Edge-Geräte (VPN, Firewall, Gateways) sind aus dem Internet erreichbar, laufen ohne EDR, haben hohe Rechte und werden selten gepatcht. Was Admins konkret tun sollten.",
+      "sources": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://www.ncsc.gov.uk/collection/device-security-guidance",
+        "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Netzwerk/netzwerk_node.html"
+      ],
+      "letter": "B"
+    },
+    {
+      "title_de": "Was ist eine OS Command Injection?",
+      "title_en": "What is an OS Command Injection?",
+      "angle": "Eine OS Command Injection tritt auf, wenn ungeprüfte Benutzereingaben direkt an die Betriebssystem-Shell übergeben werden. Angreifer können so beliebige Befehle ausführen und im schlimmsten Fall die vollständige Kontrolle über das betroffene System erlangen.",
+      "cves": [
+        "CVE-2026-146888",
+        "CVE-2026-151754"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+      ],
+      "id": "tagesbezug",
+      "letter": "C"
+    }
+  ]
+}
