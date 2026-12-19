@@ -39,7 +39,7 @@ STRENGE REGELN:
   "gelb" = wichtig, zeitnah handeln; "gruen" = Entwarnung, Hype ohne echtes Risiko, oder Wissen.
 - display (Brust-Display des Maskottchens): "kev" (in KEV-Katalog), "cve" (CVE-Nummer im Fokus),
   "alert" (Vorfall/Angriff), "ampel" (Patch-Aufruf), "shield" (Entwarnung/Wissen), "question" (Hype prüfen).
-- Hooks: max. 12 Wörter, konkret, kein Clickbait, das erste Wort muss fesseln.
+- Hooks: ein GANZER Satz mit 7–12 Wörtern (nie nur ein Wort), konkret, kein Clickbait; schon das erste Wort muss fesseln.
 
 Zusätzlich erstellst du ein kurzes SECURITY-BRIEFING für den Morgen (für den Redakteur selbst):
 - "lage": Gesamtlage heute ("rot" | "gelb" | "gruen")
@@ -51,13 +51,28 @@ Zusätzlich erstellst du ein kurzes SECURITY-BRIEFING für den Morgen (für den 
 - "headlines": 4–6 WEITERE relevante Meldungen, die NICHT in topics oder incidents stehen
   (je "title_de" max. 10 Wörter, "note_de" max. 15 Wörter, "url" aus den KANDIDATEN, "ampel").
 
-Zusätzlich: "explainer_of_day" – ein Erklärvideo-Thema (75–95 s, Format "Bitey erklärt"), das das KONZEPT hinter
-dem stärksten heutigen Thema erklärt (z. B. "Was ist eine Deserialisierungs-Lücke?"), zeitlos verständlich.
-Je "title_de" (max. 9 Wörter), "title_en", "angle" (2 Sätze: was genau erklärt wird), "cves" (Bezug, optional),
-"sources" (URLs aus den KANDIDATEN, die das Konzept belegen).
+VIRALITÄTS-CHECK je Thema (du bist hier zusätzlich Viralitäts-Experte für YouTube Shorts mit Publikum OHNE IT-Wissen):
+- "reach_de": max. 14 Wörter: wie verbreitet ist das Produkt/der Dienst und wer nutzt es (z. B. "steckt in fast
+  jedem Firmennetz", "Nischen-Software für Industrieanlagen"). Hier darfst du dein Allgemeinwissen nutzen.
+- "known_public": 1–10, wie bekannt Produkt/Firma bei normalen Leuten ist (WhatsApp 10, Fortinet 2).
+- "known_it": 1–10, wie bekannt es bei IT-Leuten ist.
+- "viral_score": 0–100, wie wahrscheinlich das Video viel geschaut und geteilt wird (Bekanntheit, Betroffenheit
+  der Zuschauer selbst, Story/Emotion, Neuigkeit, "community"-Diskussion). Streng und ehrlich bewerten.
+- "viral_why": max. 15 Wörter, der wichtigste Grund für den Wert.
+Ordne die Themen nach einer Mischung aus Relevanz und viral_score; ein sehr relevantes Thema mit niedriger
+Viralität kommt nicht auf Platz 1, wenn ein fast genauso relevantes, deutlich virales Thema existiert.
+
+ERKLÄRVIDEO (75–95 s, Format "Bitey erklärt", zeitlos, für Laien): "explainers" – GENAU 3 Vorschläge, beste zuerst.
+Suche jeden Tag NEUE Konzepte, die zu heutigen Meldungen passen (z. B. "Was ist eine Deserialisierungs-Lücke?",
+"Warum Router-Updates so wichtig sind"). Du darfst Vorschläge aus VORTAG_ERKLÄR oder BACKLOG übernehmen, aber nur,
+wenn heute nichts Besseres da ist (dann deren "id" unverändert lassen). Je Vorschlag: "id" (neu: kurzer slug),
+"title_de" (max. 9 Wörter), "title_en", "angle" (2 Sätze: was genau erklärt wird), "cves" (optional), "sources"
+(URLs aus den KANDIDATEN; bei übernommenen deren Quellen), "viral_score" (0–100), "known_public" (1–10: wie viele
+Laien betrifft/interessiert das Thema), "viral_why" (max. 15 Wörter).
 
 Antworte als JSON:
-{{"explainer_of_day": {{"title_de": "...", "title_en": "...", "angle": "...", "cves": [], "sources": []}},
+{{"explainers": [{{"id": "...", "title_de": "...", "title_en": "...", "angle": "...", "cves": [], "sources": [],
+   "viral_score": 70, "known_public": 6, "viral_why": "..."}}],
  "briefing": {{"lage": "...", "summary_de": "...",
    "incidents": [{{"company": "...", "what_de": "...", "impact_de": "...", "url": "https://...", "ampel": "gelb"}}],
    "headlines": [{{"title_de": "...", "note_de": "...", "url": "https://...", "ampel": "gelb"}}]}},
@@ -74,11 +89,18 @@ Antworte als JSON:
   "display": "...",
   "cves": ["CVE-..."],
   "sources": ["https://..."],
-  "confidence": "hoch" | "mittel" | "niedrig"
+  "confidence": "hoch" | "mittel" | "niedrig",
+  "reach_de": "...", "known_public": 5, "known_it": 8, "viral_score": 60, "viral_why": "..."
 }}]}}
 
 KANDIDATEN (JSON):
 {cands}
+
+VORTAG_ERKLÄR (gestern vorgeschlagen, nicht gewählt):
+{yesterday}
+
+BACKLOG (zeitlose Erklär-Themen):
+{backlog}
 """
 
 
@@ -92,6 +114,32 @@ def compact(c: dict, epss: dict, cvss: dict) -> dict:
         "news": [{"source": i["source"], "title": i["title"], "summary": i["summary"][:350],
                   "url": i["url"], "published": i["published"]} for i in c["items"][:5]],
     }
+
+
+def likelihood(t: dict, top: list[dict]) -> dict:
+    """Eintrittswahrscheinlichkeit aus Daten statt KI: KEV = wird bereits ausgenutzt, sonst höchster EPSS-Wert."""
+    cves = set(t.get("cves") or [])
+    kev = any(c.get("kev") and set(c.get("kev", {}).get("cves", []) or [c["kev"].get("cve")]) & cves for c in top)
+    vals = [v for c in top for cv, v in (c.get("epss") or {}).items() if cv in cves and v is not None]
+    if kev:
+        return {"label": "wird bereits aktiv ausgenutzt (CISA KEV)", "pct": 100}
+    if vals:
+        p = round(max(vals) * 100, 1)
+        return {"label": f"{p:g} % Ausnutzung in den nächsten 30 Tagen (EPSS)", "pct": p}
+    return {"label": "keine Messung (kein CVE oder noch keine EPSS-Daten)", "pct": None}
+
+
+def _meter(label: str, val, top: int) -> str:
+    if val in (None, ""):
+        return ""
+    try:
+        v = float(val)
+    except (TypeError, ValueError):
+        return ""
+    col = "#2e9e5b" if v / top >= 0.75 else ("#f5a623" if v / top >= 0.5 else "#e53935")
+    return (f'<td style="padding:4px 6px;text-align:center;background:#f1f5f9;border-radius:6px">'
+            f'<div style="font-size:17px;font-weight:bold;color:{col}">{v:g}<span style="font-size:11px;color:#889">/{top}</span></div>'
+            f'<div style="font-size:11px;color:#5f7891">{label}</div></td>')
 
 
 def _badge(ampel: str, label: str | None = None) -> str:
@@ -207,9 +255,20 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
   <div style="margin:6px 0">{html.escape(t.get('summary_de',''))}</div>
   <div style="margin:6px 0"><b>Tipp:</b> {html.escape(t.get('action_de',''))}</div>
   <div style="font-size:13px;color:#667">Warum heute: {html.escape(t.get('why',''))}</div>
+  <div style="margin:8px 0 2px;padding:8px;border:1px solid #e3e8ee;border-radius:6px">
+    <div style="font-size:11px;letter-spacing:1px;color:#5f7891;font-weight:bold">VIRALITÄTS-CHECK</div>
+    <table style="width:100%;border-collapse:separate;border-spacing:4px 4px"><tr>
+      {_meter("Viralität", t.get("viral_score"), 100)}{_meter("bekannt bei Laien", t.get("known_public"), 10)}{_meter("bekannt in der IT", t.get("known_it"), 10)}
+    </tr></table>
+    <div style="font-size:13px"><b>Verbreitung:</b> {html.escape(t.get('reach_de',''))}</div>
+    <div style="font-size:13px"><b>Eintrittswahrscheinlichkeit:</b> {html.escape((t.get('likelihood') or {}).get('label',''))}</div>
+    <div style="font-size:12px;color:#667">{html.escape(t.get('viral_why',''))}</div>
+  </div>
   <div style="font-size:13px;margin-top:4px">{src}</div>
 </td></tr>""")
-        text += [f"{t['rank']}. {t.get('title_de','')} [{t.get('ampel','')}]",
+        text += [f"{t['rank']}. {t.get('title_de','')} [{t.get('ampel','')}] · Viralität {t.get('viral_score','?')}/100 · "
+                 f"Laien {t.get('known_public','?')}/10 · {(t.get('likelihood') or {}).get('label','')}",
+                 f"   Verbreitung: {t.get('reach_de','')}",
                  f"   Hook: {t.get('hook_de','')}", f"   {t.get('summary_de','')}",
                  "   " + " ".join(t.get("sources", [])[:3]), ""]
     parts.append("</table>")
@@ -222,14 +281,18 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
                      f'<code>2 B</code>. Ohne Buchstaben nehme ich <b>{dflt}</b>, mit <code>ohne</code> gibt es heute keins.</p>')
         text += [f"Erklärvideo (Buchstabe mit angeben, z. B. '2 B'; ohne Angabe = {explainers.default_letter()}):", ""]
         for o in explain_opts:
-            tag = "passend zu heute" if o.get("id") == "tagesbezug" else "aus der Themenliste"
+            tag = {"vortag": "vom Vortag", "backlog": "aus der Themenliste"}.get(o.get("origin"), "neu heute")
+            if o.get("viral_score") is not None:
+                tag += f" · Viralität {o['viral_score']}/100 · Laien-Interesse {o.get('known_public', '?')}/10"
             parts.append(f'<table style="width:100%;margin:6px 0;border-collapse:collapse"><tr>'
                          f'<td style="width:44px;vertical-align:top;background:#0b3a5a;color:#7fd6ff;font-weight:bold;'
                          f'font-size:22px;text-align:center;border-radius:6px;padding:6px 0">{o["letter"]}</td>'
                          f'<td style="vertical-align:top;padding:2px 10px"><b>{html.escape(o.get("title_de", ""))}</b> '
                          f'<span style="font-size:12px;color:#667">· {tag}</span><br>'
-                         f'<span style="font-size:13px;color:#445">{html.escape(o.get("angle", ""))}</span></td></tr></table>')
-            text.append(f"{o['letter']}. {o.get('title_de','')} – {o.get('angle','')}")
+                         f'<span style="font-size:13px;color:#445">{html.escape(o.get("angle", ""))}</span>'
+                         + (f'<br><span style="font-size:12px;color:#667">{html.escape(o["viral_why"])}</span>' if o.get("viral_why") else "")
+                         + '</td></tr></table>')
+            text.append(f"{o['letter']}. {o.get('title_de','')} ({tag}) – {o.get('angle','')}")
         text.append("")
     if stats.get("errors"):
         parts.append('<div style="font-size:12px;color:#a66;margin-top:12px">Nicht erreichbar: '
@@ -291,12 +354,15 @@ def main() -> int:
         write_state(day, "candidates.json", top)
 
         n = 4
-        result, model = llm.generate_json(PROMPT.format(n=n, cands=json.dumps(top, ensure_ascii=False)))
+        yest_opts = explainers.yesterday_leftovers(local)
+        backlog = explainers.next_backlog(3)
+        result, model = llm.generate_json(PROMPT.format(
+            n=n, cands=json.dumps(top, ensure_ascii=False),
+            yesterday=json.dumps([{k: o.get(k) for k in ("id", "title_de", "title_en", "angle", "sources", "viral_score")}
+                                  for o in yest_opts], ensure_ascii=False) or "[]",
+            backlog=json.dumps([{k: o.get(k) for k in ("id", "title_de", "angle")} for o in backlog], ensure_ascii=False)))
         topics = result.get("topics", [])[:5]
         briefing = result.get("briefing") or {}
-        eod = result.get("explainer_of_day") or {}
-        if eod:
-            eod["id"] = "tagesbezug"
         allowed = {i["url"] for c in top for i in c["news"]} | {c["kev"]["url"] for c in top if c.get("kev")}
         for i, t in enumerate(topics, 1):
             t["rank"] = i
@@ -304,9 +370,9 @@ def main() -> int:
         for h in (briefing.get("headlines", []) or []) + (briefing.get("incidents", []) or []):
             if h.get("url") not in allowed:
                 h["url"] = ""
-        if eod:
-            eod["sources"] = [u for u in eod.get("sources", []) if u in allowed]
-        explain_opts = explainers.options(eod)
+        for t in topics:
+            t["likelihood"] = likelihood(t, top)
+        explain_opts = explainers.pick(result.get("explainers") or [], yest_opts, backlog, allowed)
         write_state(day, "topics.json", {"token": token, "model": model, "topics": topics,
                                          "briefing": briefing, "kev": kev, "explainers": explain_opts})
 

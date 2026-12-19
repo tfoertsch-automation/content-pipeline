@@ -145,3 +145,44 @@ def default_letter() -> str:
         if d.get("date") == datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d"):
             return d.get("letter", "A")
     return "A"
+
+
+def yesterday_leftovers(local) -> list[dict]:
+    """Erklär-Vorschläge vom Vortag, die nicht gewählt wurden (dürfen heute wieder auftauchen)."""
+    from datetime import timedelta
+    y = (local - timedelta(days=1)).strftime("%Y-%m-%d")
+    tf, cf = STATE / y / "topics.json", STATE / y / "choice.json"
+    if not tf.exists():
+        return []
+    chosen = json.loads(cf.read_text()).get("explainer") if cf.exists() else None
+    used = set(used_ids())
+    return [dict(o) for o in json.loads(tf.read_text()).get("explainers", [])
+            if o.get("letter") != chosen and o.get("id") not in used]
+
+
+def pick(proposed: list[dict], yest: list[dict], backlog: list[dict], allowed_urls: set) -> list[dict]:
+    """3 Erklär-Optionen A–C aus den KI-Vorschlägen; übernommene Vortags-/Backlog-Themen behalten ihre Quellen."""
+    known = {o["id"]: ("backlog", o) for o in backlog} | {o["id"]: ("vortag", o) for o in yest}
+    out, seen = [], set()
+    for p in proposed:
+        pid = (p.get("id") or "").strip()
+        if not p.get("title_de") or pid in seen:
+            continue
+        if pid in known:
+            origin, base = known[pid]
+            o = {**base, **{k: v for k, v in p.items() if k in ("viral_score", "known_public", "viral_why") and v is not None},
+                 "origin": origin}
+        else:
+            o = {**p, "id": pid or "tag-" + p["title_de"][:30].lower().replace(" ", "-"), "origin": "neu",
+                 "sources": [u for u in p.get("sources", []) if u in allowed_urls]}
+        seen.add(o["id"])
+        out.append(o)
+    for o in backlog:  # Fallback, falls die KI weniger als 3 liefert
+        if len(out) >= 3:
+            break
+        if o["id"] not in seen:
+            out.append({**o, "origin": "backlog"})
+    out = sorted(out[:3], key=lambda o: -(o.get("viral_score") or 0))
+    for letter, o in zip("ABC", out):
+        o["letter"] = letter
+    return out
