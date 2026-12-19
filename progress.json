@@ -6,12 +6,12 @@
  "2026-12-14:explain": {
   "version": 4,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: ok (8 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke & Überschriften",
+  "detail": "Szenenbild: Hintergrund-Motiv: chip",
+  "n": 5,
   "of": 6,
   "started": "2026-12-19T19:18:31.641160+00:00",
-  "updated": "2026-12-19T19:53:47.202769+00:00",
+  "updated": "2026-12-19T20:03:51.936707+00:00",
   "run": "50528553014"
  }
 }
