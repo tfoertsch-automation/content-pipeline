@@ -9,6 +9,16 @@
       "topic_id": "zero-day-lifecycle",
       "title_de": "Vom Zero-Day zum Massenangriff: Warum Updates so | Bitey erklärt",
       "title_en": "From Zero-Day to Mass Attack: Why Updates Are Urgent | Bitey explains"
+    },
+    {
+      "version": 2,
+      "storyboard": true,
+      "created": "2026-12-19T08:48:30.597418+00:00",
+      "feedback": "Hook schärfen",
+      "release": "",
+      "topic_id": "zero-day-lifecycle",
+      "title_de": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+      "title_en": "Why You Must Install Updates IMMEDIATELY | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

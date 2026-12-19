@@ -9,6 +9,15 @@
       "topic_id": null,
       "title_de": "Acronis Backup: Server-Übernahme durch Plugin-Lücke | Bitey",
       "title_en": "Acronis Backup: Server Takeover via Plugin Flaw | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-19T08:25:58.754201+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-19-v2",
+      "topic_id": null,
+      "title_de": "Acronis Backup: Server-Übernahme durch Plugin-Lücke | Bitey",
+      "title_en": "Acronis Backup: Server Takeover via Plugin Flaw | Bitey"
     }
   ],
   "status": "awaiting_approval"

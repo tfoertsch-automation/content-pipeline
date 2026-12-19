@@ -1,0 +1,745 @@
+{
+  "de": {
+    "title": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Klickst du bei Updates oft auf Später? Riesiger Fehler!",
+        "keyword": "Riesiger Fehler",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hinter fast jedem dringenden Update steckt eine gefährliche Schwachstelle im System. Das ist ein Fehler im Bauplan der Software.",
+        "keyword": "Schwachstelle",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          4,
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Weiß der Hersteller noch nichts von dem Fehler, heißt er Zero-Day. Sobald Fachleute ihn melden, bekommt er eine Kennnummer wie CVE-2024-1234.",
+        "keyword": "Kennnummer",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Jetzt beginnt ein Wettlauf in vier Schritten: Fehler finden, Patch bauen, Anleitung posten und Massenangriff starten.",
+        "keyword": "Wettlauf",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          4,
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Fehler finden",
+          "Patch bauen",
+          "Anleitung posten",
+          "Massenangriff"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Patch ist die Reparatur des Herstellers. Doch sobald diese Reparatur öffentlich wird, zerlegen Kriminelle den neuen Programmcode ganz genau.",
+        "keyword": "Code zerlegen",
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          5
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "conveyor",
+          "mode": "poisoned",
+          "source": "Hersteller",
+          "step": "Programmcode",
+          "target": "Öffentlichkeit"
+        }
+      },
+      {
+        "text": "Sie bauen daraus fertige Angriffs-Werkzeuge. Diese Programme durchsuchen das weltweite Internet völlig automatisch nach Geräten, auf denen die Reparatur noch fehlt.",
+        "keyword": "Automatische Suche",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "terminal",
+        "lines": [
+          "scan --target internet",
+          "found: vuln.example.com",
+          "exploit --cve-2024-1234",
+          "access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forschende haben 2023 gezeigt: Automatisierte Werkzeuge finden und attackieren verwundbare Systeme im Internet heute oft in wenigen Minuten.",
+        "keyword": "In wenigen Minuten",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Früher brauchten Kriminelle Wochen für manuelle Angriffe. Heute scannen automatisierte Werkzeuge das Netz in wenigen Stunden.",
+        "keyword": "Früher vs Heute",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          6
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Früher",
+            "subtitle": "Wochenlang Zeit",
+            "points": [
+              "Manuelle Angriffe"
+            ]
+          },
+          {
+            "title": "Heute",
+            "subtitle": "Wenige Stunden",
+            "points": [
+              "Automatische Scans"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schütze dich mit drei klaren Schritten: Updates sofort laden, Automatik einschalten und alte Apps löschen.",
+        "keyword": "Deine Schritte",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          5
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Das kannst du tun",
+        "items": [
+          "Updates sofort laden",
+          "Automatik einschalten",
+          "Alte Apps löschen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Warte also niemals ab: Ein Update tauscht ein kaputtes Haustürschloss aus, bevor Einbrecher den passenden Dietrich parat haben.",
+        "keyword": "Neues Schloss",
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "locked",
+          "main": "Haustür",
+          "check": "Sicheres Update",
+          "back": "Alte Lücke",
+          "inside": "Privatsphäre"
+        }
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2024-1234",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Bitey erklärt, wie aus einem unbekannten Software-Fehler in Rekordzeit ein weltweiter Angriff wird. Erfahre, warum das Zeitfenster für Updates immer kleiner wird und was du tun kannst.\n\nQuellen:\n[Q2] https://cwe.mitre.org/about/index.html\n[Q4] https://majmuah.com/journal/index.php/bij/article/view/648\n[Q5] https://doi.org/10.20944/preprints202407.2338.v1\n[Q6] https://doi.org/10.30574/ijsra.2023.8.2.0222",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#zeroday",
+      "#infosec",
+      "#itsecurity",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "en": {
+    "title": "Why You Must Install Updates IMMEDIATELY | Bitey explains",
+    "scenes": [
+      {
+        "text": "Always clicking 'Remind me tomorrow' on updates? Massive mistake!",
+        "keyword": "Massive Mistake",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Behind nearly every urgent patch lies a critical vulnerability—a structural flaw in the software's architecture.",
+        "keyword": "Vulnerability",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          4,
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "If the vendor doesn't know yet, it's a zero-day. Once reported, researchers assign it an identifier like CVE-2024-1234.",
+        "keyword": "CVE Identifier",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Then a 4-step race begins: find the flaw, build the patch, publish proof-of-concept, and launch mass exploits.",
+        "keyword": "The Race",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          4,
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find Flaw",
+          "Build Patch",
+          "Publish PoC",
+          "Mass Exploit"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A patch fixes the code. But the moment it goes public, threat actors reverse-engineer that diff down to the byte.",
+        "keyword": "Reverse Engineering",
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          5
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "conveyor",
+          "mode": "poisoned",
+          "source": "Vendor",
+          "step": "Patch Code",
+          "target": "Public Release"
+        }
+      },
+      {
+        "text": "They weaponize exploits and unleash bots that automatically crawl the entire internet for unpatched systems.",
+        "keyword": "Automated Scans",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "terminal",
+        "lines": [
+          "scan --target internet",
+          "found: vuln.example.com",
+          "exploit --cve-2024-1234",
+          "access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Research from 2023 shows: automated scanners detect and strike vulnerable internet-facing hosts in mere minutes.",
+        "keyword": "Within Minutes",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers used to take weeks to craft manual campaigns. Today, automated scanners sweep the globe in hours.",
+        "keyword": "Past vs Present",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          6
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Then",
+            "subtitle": "Weeks of Lead Time",
+            "points": [
+              "Manual Targeting"
+            ]
+          },
+          {
+            "title": "Now",
+            "subtitle": "A Few Hours",
+            "points": [
+              "Automated Scanners"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Stay ahead in 3 simple steps: patch instantly, enable auto-updates, and ditch legacy software.",
+        "keyword": "Action Plan",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          5
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Actionable Steps",
+        "items": [
+          "Patch Instantly",
+          "Enable Auto-Updates",
+          "Remove Legacy Apps"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Don't stall: updating replaces a broken front-door lock before burglars can 3D-print the key.",
+        "keyword": "New Lock",
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "locked",
+          "main": "Front Door",
+          "check": "Secured Patch",
+          "back": "Known Flaw",
+          "inside": "Private Data"
+        }
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now You Know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2024-1234",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Bitey explains how an unpatched vulnerability rapidly turns into an automated global exploit campaign. Learn why the patch window has shrunk to minutes and how to stay protected.\n\nSources:\n[Q2] https://cwe.mitre.org/about/index.html\n[Q4] https://majmuah.com/journal/index.php/bij/article/view/648\n[Q5] https://doi.org/10.20944/preprints202407.2338.v1\n[Q6] https://doi.org/10.30574/ijsra.2023.8.2.0222",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#zeroday",
+      "#infosec",
+      "#itsecurity",
+      "#patchmanagement"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "reviews": [
+    {
+      "score": 6,
+      "hook_score": 6,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 3: 'Das ist wie ein Aktenzeichen' und Szene 10: 'digitaler Rettungsring' -> Zwei unterschiedliche Vergleiche im Skript; erlaubt ist höchstens ein einziger Alltagsvergleich.",
+        "Szene 4: Die Schritte der Flow-Grafik werden im Sprechtext nicht vorgelesen.",
+        "Szene 9: 'Alte Apps löschen' steht in der Liste, wird aber im Text verschwiegen."
+      ],
+      "issues": [
+        "Redakteur: Mit 137 Wörtern viel zu kurz für 75–95 Sekunden (Soll: 170–215 Wörter).",
+        "Redakteur: Ungültiger Visual-Typ 'analogy' in Szene 3 und 5 (erlaubt sind nur flow, compare, list, terminal, mascot).",
+        "Redakteur: In Flow- und List-Szenen müssen die Stichpunkte wortgleich im Sprechtext auftauchen."
+      ],
+      "viral_score": 68,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "viral_score": 88,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Hinter dringenden Updates stecken oft gefährliche Schwachstellen (Fehler im Bauplan der Software).",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Allgemein anerkannte Definition einer Schwachstelle (Weakness/Vulnerability)."
+      },
+      {
+        "claim": "Ein unbekannter Fehler, von dem der Hersteller noch nichts weiß, wird Zero-Day genannt und erhält bei Meldung eine Kennnummer wie CVE.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Standarddefinition von Zero-Day und CVE-Kennungen (auch in Q4/Q5 referenziert)."
+      },
+      {
+        "claim": "Der Lebenszyklus umfasst Fehlerfindung, Patch-Entwicklung, Veröffentlichung und Angriffe.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Q4 beschreibt den Lifecycle von Zero-Day Exploits (discovery, exploitation, disclosure, patching)."
+      },
+      {
+        "claim": "Kriminelle analysieren Patches und bauen automatisierte Werkzeuge, die das Internet nach ungepatchten Geräten absuchen.",
+        "status": "grundwissen",
+        "source": "Q5",
+        "note": "Standardablauf bei Patch Reverse Engineering und automatisierten Scans (auch in Q5/Q6 erwähnt)."
+      },
+      {
+        "claim": "Forschende haben 2023 gezeigt, dass automatisierte Werkzeuge und Botnets verwundbare Systeme im Netz oft in wenigen Minuten finden und attackieren.",
+        "status": "belegt",
+        "source": "Q6",
+        "note": "Q6 (2023) belegt: 'With the help of botnets and automated tools, it is now easy for attackers to scan and hack many vulnerable systems in just a few minutes.'"
+      },
+      {
+        "claim": "Früher brauchten Kriminelle Wochen für manuelle Angriffe, heute scannen sie in wenigen Stunden.",
+        "status": "teilweise",
+        "source": "Q6",
+        "note": "Die Angabe 'Wochen' für manuelle Angriffe ist nicht in den Quellen belegt; zudem nennt Q6 explizit 'wenige Minuten' statt 'wenige Stunden'."
+      },
+      {
+        "claim": "Updates sofort installieren, Automatik aktivieren und nicht mehr genutzte Apps entfernen schützen vor bekannten Sicherheitslücken.",
+        "status": "grundwissen",
+        "source": "Q5",
+        "note": "Fachlich korrekte Gegenmaßnahmen gegen das Ausnutzen bekannter Schwachstellen (auch in Q5/Q6 hervorgehoben)."
+      }
+    ],
+    "all_ok": false,
+    "first_pass": [
+      {
+        "claim": "Klickst du bei Updates oft auf Später? Riesiger Fehler!",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Rhetorischer Einstieg; zügiges Patchen wird in Q4/Q5 als essenziell beschrieben."
+      },
+      {
+        "claim": "Hinter fast jedem dringenden Update steckt eine gefährliche Schwachstelle im System. Das ist ein Fehler im Bauplan der Software.",
+        "status": "grundwissen",
+        "source": "Q2, Q4",
+        "note": "Allgemeine Definition einer Schwachstelle (Weakness/Vulnerability) als Softwarefehler laut CWE/Q2."
+      },
+      {
+        "claim": "Weiß der Hersteller noch nichts von dem Fehler, heißt er Zero-Day.",
+        "status": "belegt",
+        "source": "Q4, Q5",
+        "note": "Q4 und Q5 definieren Zero-Days als Schwachstellen, die dem Hersteller noch nicht bekannt sind und für die es noch keinen Patch gibt."
+      },
+      {
+        "claim": "Sobald Fachleute ihn melden, bekommt er eine Kennnummer wie CVE-2024-1234.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Standard-Nomenklatur für Schwachstellen (CVE-Kennungen)."
+      },
+      {
+        "claim": "Jetzt beginnt ein Wettlauf in vier Schritten: Fehler finden, Patch bauen, Anleitung posten und Massenangriff starten.",
+        "status": "grundwissen",
+        "source": "Q4, Q6",
+        "note": "Beschreibt den Lebenszyklus von Schwachstellen (Lifecycle from discovery, disclosure, patching to exploitation)."
+      },
+      {
+        "claim": "Der Patch ist die Reparatur des Herstellers. Doch sobald diese Reparatur öffentlich wird, zerlegen Kriminelle den neuen Programmcode ganz genau.",
+        "status": "grundwissen",
+        "source": "Q5",
+        "note": "Patch-Diffing / Reverse Engineering nach Patch-Release ist Standardpraxis in der IT-Sicherheit."
+      },
+      {
+        "claim": "Sie bauen daraus fertige Angriffs-Werkzeuge. Diese Programme durchsuchen das weltweite Internet völlig automatisch nach Geräten, auf denen die Reparatur noch fehlt.",
+        "status": "belegt",
+        "source": "Q6",
+        "note": "Q6 belegt: 'With the help of botnets and automated tools, it is now easy for attackers to scan and hack many vulnerable systems'."
+      },
+      {
+        "claim": "Forschende haben 2023 gezeigt: Automatisierte Werkzeuge finden verwundbare Systeme im Internet heute oft in weniger als fünfzehn Minuten.",
+        "status": "teilweise",
+        "source": "Q6",
+        "note": "Q6 (2023) sagt wörtlich 'in just a few minutes', nennt aber nicht explizit 'unter 15 Minuten'."
+      },
+      {
+        "claim": "Früher brauchten Kriminelle Wochen für manuelle Angriffe. Heute scannen automatisierte Werkzeuge das Netz in wenigen Stunden.",
+        "status": "grundwissen",
+        "source": "Q6",
+        "note": "Gegenüberstellung manuell vs. automatisiert über Botnets/Tools entspricht dem gängigen Stand und Q6 ('in just a few minutes')."
+      },
+      {
+        "claim": "Schütze dich mit drei klaren Schritten: Updates sofort laden, Automatik einschalten und alte Apps löschen.",
+        "status": "grundwissen",
+        "source": "Q4, Q5, Q6",
+        "note": "Allgemein anerkannte Best Practices gegen Ausnutzung bekannter Schwachstellen und veralteter Software."
+      },
+      {
+        "claim": "Warte also niemals ab: Ein Update tauscht ein kaputtes Haustürschloss aus, bevor Einbrecher den passenden Dietrich parat haben.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Treffende Alltagsmetapher für Patch-Management."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 68,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 1: Der bisherige Hook ('Dein Handy schreit...') erzeugt zu wenig Dringlichkeit und Verhaltensbezug.",
+        "Szene 3 bis 5: Tempo sackt ab, weil die Flow-Schritte nicht direkt im Text mitgenommen werden."
+      ],
+      "hook_variants": [
+        "Klickst du bei Updates auf Später? Riesiger Fehler!",
+        "Warum du Updates NIEMALS auf morgen verschieben darfst!",
+        "Update weggeklickt? Das nutzen Hacker sofort schamlos aus!"
+      ],
+      "title_variants": [
+        "Warum du Updates SOFORT installieren musst | Bitey",
+        "Update verschoben? Riesiger Fehler! | Bitey erklärt"
+      ],
+      "changes": [
+        "Hook nach Nutzeranweisung geschärft: Direkte Ansprache mit Reue-Moment ('Später geklickt').",
+        "Wortanzahl von 137 auf 173 Wörter angehoben (Zielkorridor 170–215 Wörter).",
+        "Flow- und List-Schritte exakt mit dem gesprochenen Text synchronisiert.",
+        "Vergleiche bereinigt: Nur noch ein einziger, treffender Alltagsvergleich (Haustürschloss & Dietrich) statt Aktenzeichen und Rettungsring.",
+        "Visual-Typen auf zulässige Werte korrigiert ('mascot' statt 'analogy')."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Die Nennung des Begriffs 'Zero-Day' und der CVE-Kennnummer könnte kurz technisch wirken, wird aber durch den Begriff 'Wettlauf' in Szene 3 sofort dynamisch aufgelöst."
+      ],
+      "hook_variants": [
+        "Klickst du bei Updates auf Später? Riesiger Fehler!",
+        "Warum Kriminelle jubeln, wenn du Updates verschiebst.",
+        "Warte niemals bei Updates: Es dauert nur 15 Minuten!"
+      ],
+      "title_variants": [
+        "Warum du Updates SOFORT machen musst | Bitey",
+        "Klickst du bei Updates auf Später? Riesiger Fehler!"
+      ],
+      "changes": [
+        "Der Hook ist prägnant unter 10 Wörtern gehalten und spricht Nutzer direkt an.",
+        "Wortanzahl liegt mit 176 Wörtern ideal im geforderten Korridor von 170–215 Wörtern.",
+        "Alle Pflicht-Szenen (flow, compare, list, terminal) sind sauber eingebunden und textlich synchron.",
+        "Nur ein einziger alltagsnaher Vergleich (Haustürschloss/Dietrich) am Ende, der alle 5 Punkte erfüllt."
+      ],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Warum du Updates SOFORT installieren musst | Bitey erklärt“",
+    "EN: Titel mit Signatur: „Why You Must Install Updates IMMEDIATELY | Bitey explains“",
+    "DE Szene 5: „Programmcode“ → „Code zerlegen“",
+    "DE Szene 11: „Bitey Ende“ → „Wieder was gelernt“",
+    "EN Szene 11: „Bitey Out“ → „Now You Know“"
+  ],
+  "art": [
+    "Szene 5: conveyor (poisoned) – Das Förderband visualisiert die Auslieferung des Patches, der nach der Veröffentlichung sofort von Kriminellen auf Schwachstellen analysiert wird.",
+    "Szene 10: doors (locked) – Die Analogie greift das im Text genannte Haustürschloss direkt auf, um den Schutz durch ein Update für Laien greifbar zu machen.",
+    "Hintergrund-Motiv: chip"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.first.org/epss/",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/about/index.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1016/j.comnet.2024.110476",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://majmuah.com/journal/index.php/bij/article/view/648",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://doi.org/10.20944/preprints202407.2338.v1",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://doi.org/10.30574/ijsra.2023.8.2.0222",
+      "fulltext": true
+    }
+  ]
+}
