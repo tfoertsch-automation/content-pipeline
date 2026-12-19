@@ -72,9 +72,15 @@
         "Längster Satz: 18 Wörter · Ziel ≤ 16"
       ],
       "title_de": "Unsichtbare Hacker: Warum dein Virenscanner versagt | Bitey erklärt",
-      "title_en": "Invisible Hackers: Why Your Antivirus Fails | Bitey explains"
+      "title_en": "Invisible Hackers: Why Your Antivirus Fails | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval",
-  "tag_base": "bitey-erkl-2026-12-14"
+  "status": "approved",
+  "tag_base": "bitey-erkl-2026-12-14",
+  "approved": {
+    "version": 6,
+    "received": "2026-12-19T22:52:46+00:00",
+    "note": "Ok"
+  }
 }
