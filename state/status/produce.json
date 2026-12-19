@@ -1,41 +1,22 @@
 {
   "stage": "produce",
-  "day": "2026-12-19",
-  "started": "2026-12-19T09:30:48.314904+00:00",
+  "day": "2026-12-14",
+  "started": "2026-12-19T16:49:55.234409+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 4,
-      "title": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-19-v4",
-      "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 95%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
-      },
-      "score": 9,
-      "viral": 88,
-      "qa": {
-        "de": true,
-        "en": true
-      }
+      "version": 3,
+      "storyboard": true,
+      "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+      "factcheck_ok": false,
+      "viral": 88
     }
   ],
-  "finished": "2026-12-19T09:40:57.122232+00:00",
-  "version": 4,
-  "title": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-19-v4",
-  "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 95%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
-  },
-  "score": 9,
-  "viral": 88,
-  "qa": {
-    "de": true,
-    "en": true
-  }
+  "finished": "2026-12-19T17:50:42.340097+00:00",
+  "version": 3,
+  "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+  "factcheck_ok": false,
+  "viral": 88
 }
