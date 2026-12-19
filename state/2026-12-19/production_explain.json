@@ -43,6 +43,22 @@
       ],
       "title_de": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
       "title_en": "Why you MUST install updates IMMEDIATELY | Bitey explains"
+    },
+    {
+      "version": 5,
+      "created": "2026-12-19T11:38:05.284623+00:00",
+      "feedback": "Bessere „Längster Satz: 21 Wörter · Ziel ≤ 14“-3 nach",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-19-v5",
+      "topic_id": "zero-day-lifecycle",
+      "improve": [
+        "Szene 3: Vergleich präziser einleiten.",
+        "Szene 5: Schritte alltagstauglicher benennen.",
+        "Länge: 68 s · Ziel 75–95 s",
+        "Längster Satz: 15 Wörter · Ziel ≤ 14",
+        "Untertitel-Sync: max. 0.31 s Versatz"
+      ],
+      "title_de": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+      "title_en": "Why You Must Patch Instantly | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
