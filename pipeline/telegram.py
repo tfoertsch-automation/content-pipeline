@@ -106,6 +106,9 @@ def send(text: str, buttons=None, ref: dict | None = None) -> int:
 
 def _probe(path: Path) -> dict:
     import subprocess
+    import shutil
+    if not shutil.which("ffprobe"):  # Läufer ohne ffmpeg: unsere Videos sind immer 1080x1920 (Hochkant)
+        return {"width": 1080, "height": 1920}
     r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                         "stream=width,height:format=duration", "-of", "json", str(path)], capture_output=True, text=True)
     try:
@@ -118,9 +121,10 @@ def _probe(path: Path) -> dict:
 
 def _thumb(path: Path, meta: dict) -> bytes | None:
     """Vorschaubild im richtigen Seitenverhältnis (max. 320 px), damit Telegram nichts verzerrt."""
+    import shutil
     import subprocess
     import tempfile
-    if not meta:
+    if not meta or not shutil.which("ffmpeg"):
         return None
     w, h = (180, 320) if meta["height"] >= meta["width"] else (320, 180)
     with tempfile.TemporaryDirectory() as td:

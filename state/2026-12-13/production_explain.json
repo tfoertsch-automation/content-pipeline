@@ -107,7 +107,9 @@
         "Längster Satz: 17 Wörter · Ziel ≤ 16"
       ],
       "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
-      "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
+      "title_en": "Authentication Bypass: In Without a Password | Bitey explains",
+      "handover_error": "ffprobe fehlte",
+      "handover_tries": 0
     }
   ],
   "status": "approved",

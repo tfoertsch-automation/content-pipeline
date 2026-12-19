@@ -163,13 +163,7 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
         rel = prod["versions"][-1].get("release", "")
         notify.send(f"✅ {name} v{version} freigegeben", "Gleich kommen Videos und Texte zum Hochladen.",
                     f"{token} Version {version} freigegeben. {rel}")
-        try:
-            from . import handover
-            handover.send(kind, day, prod, json.loads(fl["script"](version).read_text()))
-        except Exception as e:  # noqa: BLE001
-            print("Übergabe fehlgeschlagen:", e)
-            notify.send(f"⚠️ Übergabe {name} fehlgeschlagen", f'Videos liegen hier: <a href="{rel}">Release</a>', rel,
-                        important=True)
+        do_handover(d, day, kind, prod, fl, version, name, rel)
     elif text == "__edit__":
         notify.send(f"✏️ Änderung für {name} v{version}",
                     "Antworte auf <b>diese</b> Nachricht (wischen → Antworten) und schreib, was anders werden soll.",
@@ -266,6 +260,49 @@ def telegram_events(day: str, d: Path) -> list[dict]:
             telegram.send("Bitte <b>antworte direkt auf das Video</b>, das du meinst (wischen → Antworten), "
                           "oder nutze die Knöpfe darunter.")
     return out
+
+
+def do_handover(d: Path, day: str, kind: str, prod: dict, fl: dict, version: int, name: str, rel: str) -> bool:
+    """Übergabe (Videos + Titel/Beschreibung). Merkt sich Erfolg; Fehlschläge werden bei der nächsten Prüfung
+    automatisch wiederholt (höchstens 3-mal)."""
+    v = prod["versions"][-1]
+    try:
+        from . import handover
+        handover.send(kind, day, prod, json.loads(fl["script"](version).read_text()))
+        v["handed_over"] = True
+        v.pop("handover_error", None)
+        ok = True
+    except Exception as e:  # noqa: BLE001
+        print("Übergabe fehlgeschlagen:", e)
+        v["handover_tries"] = v.get("handover_tries", 0) + 1
+        v["handover_error"] = str(e)[:200]
+        ok = False
+        if v["handover_tries"] >= 3:
+            notify.send(f"⚠️ Übergabe {name} fehlgeschlagen", f'Videos liegen hier: <a href="{rel}">Release</a>', rel,
+                        important=True)
+        else:
+            notify.send(f"⏳ Übergabe {name} hat nicht geklappt", "Ich versuche es in wenigen Minuten automatisch erneut.",
+                        "Übergabe wird wiederholt")
+    fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
+    return ok
+
+
+def retry_handovers(days: list[str]) -> None:
+    """Freigegebene Videos, deren Übergabe noch fehlt, erneut übergeben."""
+    from .jobs import files
+    names = {"threat": "Bug des Tages", "explain": "Erklärvideo"}
+    for x in days:
+        dx = STATE / x
+        for kind in ("threat", "explain"):
+            fl = files(dx, kind)
+            if not fl["prod"].exists():
+                continue
+            prod = json.loads(fl["prod"].read_text())
+            v = prod["versions"][-1] if prod["versions"] else {}
+            if (prod.get("status") == "approved" and v.get("handover_error") and not v.get("handed_over")
+                    and v.get("handover_tries", 0) < 3):
+                print(f"Übergabe wird wiederholt: {x} {kind} v{v.get('version')}")
+                do_handover(dx, x, kind, prod, fl, v["version"], names[kind], v.get("release", ""))
 
 
 def status_text(day: str) -> str:
@@ -385,6 +422,7 @@ def main() -> int:
     extra = [x for x in backfill_days() if x != day and (STATE / x / "topics.json").exists() and not day_done(STATE / x)]
     if tfile.exists() and day_done(d) and not extra:
         print("Heute alles erledigt – Postfach wird nicht geprüft.")
+        retry_handovers([day, *backfill_days()])
     elif tfile.exists() or extra:
         data = json.loads(tfile.read_text()) if tfile.exists() else {"token": ""}
         log["token"] = data["token"]
@@ -400,6 +438,7 @@ def main() -> int:
             handle_topics(d, {**data, "_tg": tg}, log)
             handle_video(d, day, log, "threat", tg)
             handle_video(d, day, log, "explain", tg)
+        retry_handovers([day, *backfill_days()])
         for x in extra:  # Nachhol-Videos älterer Tage
             handle_video(STATE / x, x, log, "threat", tg)
             handle_video(STATE / x, x, log, "explain", tg)
