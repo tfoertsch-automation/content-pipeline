@@ -1,22 +1,59 @@
 {
   "stage": "produce",
-  "day": "2026-12-14",
-  "started": "2026-12-19T19:18:31.635732+00:00",
+  "day": "2026-12-13",
+  "started": "2026-12-19T21:33:04.380499+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 4,
-      "storyboard": true,
-      "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+      "version": 7,
+      "title": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-13-v7",
       "factcheck_ok": true,
-      "viral": 92
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 87%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
+      },
+      "score": 8,
+      "viral": 88,
+      "qa": {
+        "de": false,
+        "en": false
+      }
+    },
+    {
+      "kind": "explain",
+      "ok": true,
+      "version": 5,
+      "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-14-v5",
+      "factcheck_ok": true,
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 90%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
+      },
+      "score": 9,
+      "viral": 92,
+      "qa": {
+        "de": true,
+        "en": false
+      }
     }
   ],
-  "finished": "2026-12-19T20:16:41.141067+00:00",
-  "version": 4,
+  "finished": "2026-12-19T21:45:23.862394+00:00",
+  "version": 5,
   "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-14-v5",
   "factcheck_ok": true,
-  "viral": 92
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 90%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
+  },
+  "score": 9,
+  "viral": 92,
+  "qa": {
+    "de": true,
+    "en": false
+  }
 }

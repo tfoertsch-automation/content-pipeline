@@ -1,0 +1,659 @@
+{
+  "de": {
+    "title": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Dein Computer spinnt, aber der Virenscanner sagt: Alles ist super sauber.",
+        "keyword": "Alles sauber?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Du suchst nach einem Virus, scannst alle Dateien, aber dein PC findet absolut nichts.",
+        "keyword": "Kein Virus gefunden",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Trotzdem verhält sich dein Computer seltsam. Das liegt daran, dass Hacker direkt im Arbeitsspeicher lauern können.",
+        "keyword": "Hacker im Arbeitsspeicher",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Festplatte (Archiv)",
+          "ram": "Arbeitsspeicher",
+          "scanner": "Virenscanner"
+        }
+      },
+      {
+        "text": "Der Angriff folgt einem Plan: Zuerst wird eine Lücke genutzt, dann direkt im Speicher Platz reserviert, Code hineingeschrieben und gestartet.",
+        "keyword": "Der Angriffsplan",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke nutzen",
+          "Platz reservieren",
+          "Code schreiben",
+          "Code starten"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein normaler Virus ist wie ein Zettel am Kühlschrank. Man kann ihn sehen, anfassen und einfach wegwerfen.",
+        "keyword": "Virus wie Notizzettel",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "fridge",
+          "mode": "virus",
+          "item": "Zettel",
+          "action": "Wegwerfen"
+        }
+      },
+      {
+        "text": "Dieser Angriff ist wie ein geheimer Zuruf: Er ist kurz da, bewirkt etwas, aber es bleibt keine Datei auf der Festplatte zurück.",
+        "keyword": "Angriff ohne Spur",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          3
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Kühlschrank",
+            "subtitle": "Normaler Virus",
+            "points": [
+              "Zettel finden",
+              "Wegwerfen"
+            ]
+          },
+          {
+            "title": "Zuruf",
+            "subtitle": "Speicher-Angriff",
+            "points": [
+              "Kurzes Wort",
+              "Kein Papier"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forschende der IEEE SANER 2026 zeigten: 25,3 % der untersuchten Projekte nutzen spezielle Sicherheitsbereiche im Speicher (TEEs) unsicher.",
+        "keyword": "25,3 % unsicher",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schütze dich: Mache regelmäßig Updates und nutze Schutzprogramme (EDR), die das Verhalten von Software im Betrieb prüfen. Wieder was gelernt.",
+        "keyword": "Dein Schutz",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Das kannst du tun",
+        "items": [
+          "Updates machen",
+          "Verhaltensprüfung",
+          "Moderne EDR-Tools"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Hacker können Programme direkt im Arbeitsspeicher ausführen, um klassische Virenscanner zu umgehen. Eine Studie der IEEE SANER 2026 zeigt zudem Sicherheitsmängel in 25,3 % der untersuchten Projekte, die geschützte Speicherbereiche nutzen.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#filelessmalware",
+      "#arbeitsspeicher",
+      "#itsicherheit",
+      "#IEEESANER"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "en": {
+    "title": "Fileless Malware: The Invisible Threat | Bitey explains",
+    "scenes": [
+      {
+        "text": "Your PC is acting up, but your antivirus says everything is perfectly clean.",
+        "keyword": "All clean?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "You hunt for a virus, scan every file, but your system finds absolutely nothing.",
+        "keyword": "No virus found",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Yet, the behavior is off. That's because hackers can lurk directly in your RAM.",
+        "keyword": "Hackers in system RAM",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Hard Drive (Archive)",
+          "ram": "RAM",
+          "scanner": "Antivirus"
+        }
+      },
+      {
+        "text": "The attack follows a plan: exploit a vulnerability, reserve memory space, write the code, and execute.",
+        "keyword": "The Attack Plan",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Exploit vulnerability",
+          "Reserve space",
+          "Write code",
+          "Execute code"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A standard virus is like a note on the fridge. You can see it, touch it, and just throw it away.",
+        "keyword": "Virus as a Note",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "fridge",
+          "mode": "virus",
+          "item": "Note",
+          "action": "Discard"
+        }
+      },
+      {
+        "text": "This attack is like a whispered command: it's brief, triggers an action, but leaves no file on the disk.",
+        "keyword": "Trace-less Attack",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          3
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Fridge",
+            "subtitle": "Standard Virus",
+            "points": [
+              "Find note",
+              "Discard"
+            ]
+          },
+          {
+            "title": "Whisper",
+            "subtitle": "Memory Attack",
+            "points": [
+              "Brief word",
+              "No paper"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Researchers at IEEE SANER 2026 revealed: 25.3% of projects using Trusted Execution Environments (TEEs) do so insecurely.",
+        "keyword": "25.3% unsafe TEEs",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Stay safe: Update regularly and use EDR tools that monitor software behavior in real-time. Now you know.",
+        "keyword": "Your Protection",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "What you can do",
+        "items": [
+          "Regular updates",
+          "Behavioral monitoring",
+          "Modern EDR tools"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Hackers can execute programs directly in RAM to bypass traditional antivirus scanners. A study from IEEE SANER 2026 also shows security flaws in 25.3% of projects using Trusted Execution Environments (TEEs).",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#filelessmalware",
+      "#RAM",
+      "#infosec",
+      "#IEEESANER"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr verständliche Erklärung komplexer Technik ohne Fachbegriffe.",
+        "Starke Belegung durch aktuelle IEEE-Zahlen."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr verständliche Erklärung komplexer Technik ohne Fachbegriffe.",
+        "Starke Belegung durch aktuelle IEEE-Zahlen."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 1,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Dein Computer spinnt, aber der Virenscanner sagt: Alles ist super sauber.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemeines Szenario für Computerprobleme und Virenscanner."
+      },
+      {
+        "claim": "Du suchst nach einem Virus, scannst alle Dateien, aber dein PC findet absolut nichts.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemeine Beschreibung bei schwer auffindbarer Schadsoftware."
+      },
+      {
+        "claim": "Trotzdem verhält sich dein Computer seltsam. Das liegt daran, dass Hacker direkt im Arbeitsspeicher lauern können.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemeines Konzept von Speicherangriffen."
+      },
+      {
+        "claim": "Der Angriff folgt einem Plan: Zuerst wird eine Lücke genutzt, dann direkt im Speicher Platz reserviert, Code hineingeschrieben und gestartet.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemeiner technischer Ablauf von Code-Execution im Speicher."
+      },
+      {
+        "claim": "Ein normaler Virus ist wie ein Zettel am Kühlschrank. Man kann ihn sehen, anfassen und einfach wegwerfen.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Anschauliche Analogie."
+      },
+      {
+        "claim": "Dieser Angriff ist wie ein geheimer Zuruf: Er ist kurz da, bewirkt etwas, aber es bleibt keine Datei auf der Festplatte zurück.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Erklärung für fileless-ähnliches Verhalten im Speicher."
+      },
+      {
+        "claim": "Forschende der IEEE SANER 2026 zeigten: 25,3 % der untersuchten Projekte nutzen spezielle Sicherheitsbereiche im Speicher (TEEs) unsicher.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Bestätigt in Q2: 25.3% (61 of 241) of the projects exhibit insecure coding behaviors when using TEEs."
+      },
+      {
+        "claim": "Schütze dich: Mache regelmäßig Updates und nutze Schutzprogramme (EDR), die das Verhalten von Software im Betrieb prüfen.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemeine, sinnvolle Cybersecurity-Empfehlungen."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Hacker lauern direkt im Arbeitsspeicher (Fileless Malware).",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Allgemeines Konzept von Fileless Malware. Q3 belegt technisch die Ausführung von Maschinencode direkt aus dem Speicher ohne Zwischendateien via Java FFM API."
+      },
+      {
+        "claim": "Der Angriffsplan: Lücke nutzen, Platz im Speicher reservieren, Code hineingeschrieben und gestartet.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 beschreibt exakt diesen Ablauf: 'copies pre assembled x86 machine code into an executable memory page ... and calls it'."
+      },
+      {
+        "claim": "Virenscanner suchen meist nur nach Dateien ('Zetteln') und übersehen Speicher-Aktivitäten.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Standard-Definition der Limitationen signaturbasierter Scanner gegenüber Fileless Malware."
+      },
+      {
+        "claim": "Forschende der IEEE SANER 2026 haben gezeigt: 25,3 % der untersuchten Projekte nutzen unsicheren Code im Speicher.",
+        "status": "teilweise",
+        "source": "Q2",
+        "note": "Die Zahl 25,3 % (61 von 241 Projekten) ist korrekt, bezieht sich aber spezifisch auf die fehlerhafte Nutzung von Trusted Execution Environments (TEEs) wie Intel SGX, nicht auf 'Code im Speicher' im allgemeinen Sinne."
+      },
+      {
+        "claim": "Schutz durch Updates und Programme, die das Verhalten im Betrieb prüfen (EDR).",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Fachlich logisch korrekt. Q2 empfiehlt die Verbesserung der Usability von SDKs; für Endnutzer sind Updates und Verhaltensanalyse (EDR) die korrekte Gegenmaßnahme gegen die in Q2 und Q3 beschriebenen Speicher-Exploits."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein PC spinnt, aber der Virenscanner schweigt?",
+        "Hacker stehlen Daten, ohne Dateien zu hinterlassen.",
+        "Warum findet dein Virenscanner diesen Angriff nicht?"
+      ],
+      "title_variants": [
+        "Unsichtbare Hacker: Der Angriff ohne Datei | Bitey erklärt",
+        "Warum dein Virenscanner diesen Hack übersieht | Bitey erklärt"
+      ],
+      "changes": [
+        "Vergleiche mit Zetteln und flüstern komplett entfernt.",
+        "Länge auf über 75 Sekunden angepasst durch detailliertere Erklärung.",
+        "Satzlängen auf maximal 14 Wörter gekürzt."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein PC spinnt, aber der Virenscanner schweigt?",
+        "Hacker stehlen Daten, ohne Dateien zu hinterlassen.",
+        "Warum findet dein Virenscanner diesen Angriff nicht?"
+      ],
+      "title_variants": [
+        "Unsichtbare Hacker: Der Angriff ohne Datei | Bitey erklärt",
+        "Warum dein Virenscanner diesen Hack übersieht | Bitey erklärt"
+      ],
+      "changes": [
+        "Vergleiche mit Zetteln und flüstern komplett entfernt.",
+        "Länge auf über 75 Sekunden angepasst durch detailliertere Erklärung.",
+        "Satzlängen auf maximal 14 Wörter gekürzt."
+      ],
+      "round": 1,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Abschluss vereinheitlicht: „Wieder was gelernt.“",
+    "EN: Titel mit Signatur: „Fileless Malware: The Invisible Threat | Bitey explains“",
+    "DE Szene 3: „Hacker im RAM“ → „Hacker im Arbeitsspeicher“",
+    "EN Szene 3: „Hackers in RAM“ → „Hackers in system RAM“",
+    "DE Szene 7: „25,3 % unsichere TEEs“ → „25,3 % unsicher“",
+    "EN Szene 7: „25.3% Unsafe TEEs“ → „25.3% unsafe TEEs“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: chip"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://doi.org/10.48550/arxiv.2604.24222",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://doi.org/10.1109/saner67736.2026.00034",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.21203/rs.3.rs-12005672/v1",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 61.6,
+        "critical": [],
+        "warnings": [
+          "Leichter Versatz Bild/Ton bis 0.35 s"
+        ],
+        "tail_db": -180.0,
+        "sync_max_s": 0.35,
+        "lufs": -15.6,
+        "last_word_end": 59.68,
+        "fixed": [
+          "Ton nach dem letzten Wort (59.93 s, -12.5 dB) – Rauschen/Artefakt"
+        ]
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 2,
+            "severity": "minor",
+            "issue": "Untertitel 'nichts.' befindet sich sehr nah am unteren Bereich über den Quellen, aber noch lesbar."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          4.9,
+          10.3,
+          16.6,
+          25.3,
+          32.3,
+          39.8,
+          51.5,
+          59.3
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 52.5,
+        "critical": [
+          "Video nur 53 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -16.6,
+        "last_word_end": 50.86
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

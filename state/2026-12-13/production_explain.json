@@ -78,6 +78,21 @@
       ],
       "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
       "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
+    },
+    {
+      "version": 7,
+      "created": "2026-12-19T21:40:29.938764+00:00",
+      "feedback": "Ab Sekunde 13 bei Prüfung überspringen passt der Text nicht zum Bild im Hintergrund. Der Rest vom Video schaut gut aus. Am Ende ist noch vor wieder was gelernt ein komisches Geräusch",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-13-v7",
+      "topic_id": "auth-bypass",
+      "improve": [
+        "Szene 3: Text und Hintergrundbild exakter aufeinander abstimmen.",
+        "Szene 7: Satzlänge auf maximal 14 Wörter reduzieren.",
+        "Länge: 69 s · Ziel 75–95 s",
+        "Längster Satz: 17 Wörter · Ziel ≤ 16"
+      ],
+      "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "title_en": "Authentication Bypass: In Without a Password | Bitey | Bitey explains"
     }
   ],
   "status": "awaiting_approval",

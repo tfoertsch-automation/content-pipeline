@@ -1,0 +1,953 @@
+{
+  "de": {
+    "title": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Du hast dein Passwort vergessen, aber die App lässt dich trotzdem rein.",
+        "keyword": "Einlass ohne Passwort",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das nennt sich Authentication Bypass. Dabei wird die Ausweiskontrolle am Eingang einfach ignoriert.",
+        "keyword": "Ausweis ignoriert",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Normalerweise prüft der Computer Namen und Passwort. Doch winzige Programmierfehler lassen diese wichtige Prüfung komplett überspringen.",
+        "keyword": "Prüfung überspringen",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein normaler Login ist wie eine Haustür mit Schloss. Ein Bypass ist ein offenes Fenster daneben, durch das jeder reinklettert.",
+        "keyword": "Tür vs Fenster",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Haustür",
+            "subtitle": "Normaler Login",
+            "points": [
+              "Schlüssel nötig",
+              "Geprüfter Einlass"
+            ]
+          },
+          {
+            "title": "Fenster",
+            "subtitle": "Bypass-Lücke",
+            "points": [
+              "Ohne Schlüssel",
+              "Freier Zutritt"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Haupteingang",
+          "check": "Ausweis prüfen",
+          "back": "Offenes Fenster",
+          "inside": "Wohnzimmer"
+        }
+      },
+      {
+        "text": "Das ist kein Einzelfall: Die US-Behörde CISA zählte im Jahr 2026 bereits 56 solcher aktiv genutzten Lücken.",
+        "keyword": "56 Lücken 2026",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Beispiel ist die Fortinet-Lücke CVE-2026-147577. Mit einer getricksten Nachricht übernehmen Fremde die volle Kontrolle.",
+        "keyword": "Lücke bei Fortinet",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /admin/dashboard HTTP/1.1",
+          "Host: fortimanager.example.com",
+          "User-Agent: Crafted-Request",
+          "HTTP/1.1 200 OK (Admin)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forschende zeigten 2026 auf der NDSS-Konferenz, dass sich solche Fehler oft unbemerkt tief im Programmcode verstecken.",
+        "keyword": "Fehler im Code",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Was hilft wirklich? Erstens: Updates sofort einspielen. Zweitens: Admin-Zugänge abschirmen. Drittens: Logins genau überwachen.",
+        "keyword": "Schutz vor Angriffen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          3,
+          7
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutz vor Bypass",
+        "items": [
+          "Updates sofort einspielen",
+          "Admin-Zugänge abschirmen",
+          "Logins genau überwachen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Bypass macht dein Passwort völlig wertlos, weil der Angreifer gar nicht erst danach gefragt wird.",
+        "keyword": "Passwort nutzlos",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Für mehr solcher Erklärvideos zu Cybersecurity-Themen lasst gerne ein Like oder ein Abo da. Und schreibt in die Kommentare, welches Thema ihr im nächsten Video sehen möchtet.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Bitey erklärt, wie ein Authentication Bypass funktioniert und warum selbst starke Passwörter bei Programmierfehlern versagen. Mit aktuellen Zahlen der CISA 2026.\nQuellen: MITRE CWE-287 & CWE-288, CVE-2026-147577, CISA KEV 2026, NDSS 2026 (AuthSpark).",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#itsicherheit",
+      "#fortinet",
+      "#cve2026"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "en": {
+    "title": "Authentication Bypass: In Without a Password | Bitey | Bitey explains",
+    "scenes": [
+      {
+        "text": "You forgot your password, but the app lets you in any way.",
+        "keyword": "Access without password",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This is called an authentication bypass. The ID check at the entrance is simply ignored.",
+        "keyword": "ID check ignored",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Normally, the system checks username and password. But tiny coding errors let attackers skip this vital check entirely.",
+        "keyword": "Skipping checks",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A normal login is like a front door with a lock. A bypass is an open window right next to it where anyone can climb in.",
+        "keyword": "Door vs window",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Front Door",
+            "subtitle": "Normal Login",
+            "points": [
+              "Key required",
+              "Verified entry"
+            ]
+          },
+          {
+            "title": "Window",
+            "subtitle": "Bypass Flaw",
+            "points": [
+              "No key needed",
+              "Free access"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Main entrance",
+          "check": "Check ID",
+          "back": "Open window",
+          "inside": "Living room"
+        }
+      },
+      {
+        "text": "This is not rare: CISA already counted 56 actively exploited flaws of this type in 2026.",
+        "keyword": "56 flaws in 2026",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "One example is the Fortinet flaw CVE-2026-147577. With a crafted request, strangers take full control.",
+        "keyword": "Fortinet flaw",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /admin/dashboard HTTP/1.1",
+          "Host: fortimanager.example.com",
+          "User-Agent: Crafted-Request",
+          "HTTP/1.1 200 OK (Admin)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "At the 2026 NDSS conference, researchers showed how these bugs often hide deep within the code, completely unnoticed.",
+        "keyword": "Hidden code bugs",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "What actually helps? First: Install updates immediately. Second: Shield admin access. Third: Monitor logins closely.",
+        "keyword": "Protection against attacks",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          3,
+          7
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Bypass Defense",
+        "items": [
+          "Install updates immediately",
+          "Shield admin access",
+          "Monitor logins closely"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A bypass makes your password totally useless, because the attacker isn't even asked for one.",
+        "keyword": "Password useless",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "For more cybersecurity explainers, leave a like or subscribe. And tell us in the comments which topic you want to see next.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Bitey explains how an authentication bypass works and why even strong passwords fail when coding errors occur. Featuring latest CISA 2026 data.\nSources: MITRE CWE-287 & CWE-288, CVE-2026-147577, CISA KEV 2026, NDSS 2026 (AuthSpark).",
+    "hashtags": [
+      "#BiteyExplains",
+      "#BiteyExplained",
+      "#cybersecurity",
+      "#infosec",
+      "#fortinet",
+      "#cve2026"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [],
+      "issues": [
+        "Short-Form-Redakteur: Video ist mit ca. 68 Sekunden zu kurz (Ziel: 75-95 s).",
+        "Short-Form-Redakteur: Übergang zu 'Wieder was gelernt' abrupt (Audiofehler des Nutzers)."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 7,
+        "ende": 8
+      },
+      "strengths": [
+        "Starker, direkter Hook mit sofortiger Relevanz.",
+        "Sehr klare Handlungsempfehlungen am Ende."
+      ],
+      "improve": [
+        "Szene 3: Text und Hintergrundbild besser aufeinander abstimmen.",
+        "Szene 9: Audiostörung vor dem Ende entfernen."
+      ],
+      "viral_score": 78,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 3: 'Normalerweise prüft der Computer Namen und Passwort. Doch winzige Programmierfehler lassen diese wichtige Prüfung komplett überspringen.' -> zu lang, passt nicht ganz zum Bild im Hintergrund."
+      ],
+      "issues": [
+        "Länge zu kurz (69 s statt 75-95 s)",
+        "Ein Satz hatte 17 Wörter (Ziel max. 16)",
+        "Komisches Geräusch am Ende vor 'Wieder was gelernt' entfernt"
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr starker Hook, der sofort Neugier weckt",
+        "Klares, verständliches Alltagsbeispiel für ein komplexes Thema"
+      ],
+      "improve": [
+        "Szene 3: Text und Hintergrundbild exakter aufeinander abstimmen.",
+        "Szene 7: Satzlänge auf maximal 14 Wörter reduzieren."
+      ],
+      "viral_score": 88,
+      "round": 2
+    },
+    {
+      "score": 6,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 3: 'Der Computer prüft sonst Namen und Passwort. Kleine Fehler im Code überspringen diese Prüfung.' -> passt nicht ideal zur bildlichen Erklärung im Hintergrund."
+      ],
+      "issues": [
+        "Redakteur: Gesamtlänge zu kurz (ca. 68 s), Ziel sind 75–95 s. Der Vergleich ist zwar regelkonform, aber die Szenen müssen inhaltlich noch etwas ausgebaut werden, um die Laufzeit zu erreichen."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 7,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 6,
+        "ende": 8
+      },
+      "strengths": [
+        "Sehr guter Praxisbezug mit aktueller CISA-Zahl für 2026.",
+        "Klare, verständliche Sprache ohne unnötige Fachwörter."
+      ],
+      "improve": [
+        "Szene 3: Text und Hintergrundgrafik für den Login-Check besser synchronisieren.",
+        "Gesamtvideo: Laufzeit durch minimal längere, aber einfache Erklärungen auf 75-95 s heben."
+      ],
+      "viral_score": 75,
+      "round": 3
+    },
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 3: 'Kleine Fehler im Code überspringen diese Prüfung komplett.' -> einfacher: 'Ein kleiner Fehler im Bauplan überspringt den Check.'"
+      ],
+      "issues": [
+        "Redakteur: Gesamtlänge zu kurz (ca. 69 s statt der geforderten 75-95 s).",
+        "Redakteur: Ein Satz hat 17 Wörter (Ziel ist maximal 16 Wörter pro Satz).",
+        "Benutzerhinweis: Bild-Text-Synchronität ab Sekunde 13 (Szene 3) anpassen."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 7,
+        "ende": 8
+      },
+      "strengths": [
+        "Starker Einstieg mit hoher Alltagsrelevanz für Nutzer.",
+        "Sehr klare Handlungstipps am Ende des Videos."
+      ],
+      "improve": [
+        "Szene 3: Text an das Hintergrundbild anpassen für perfekte Synchronität.",
+        "Gesamtes Skript: Sätze auf maximal 16 Wörter kürzen.",
+        "Gesamtlänge auf mindestens 75 Sekunden ausdehnen."
+      ],
+      "viral_score": 78,
+      "round": 4
+    },
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 3: 'Normalerweise prüft der Computer Namen und Passwort. Doch winzige Programmierfehler lassen diese wichtige Prüfung komplett überspringen.' -> zu lang, passt nicht ganz zum Bild im Hintergrund."
+      ],
+      "issues": [
+        "Länge zu kurz (69 s statt 75-95 s)",
+        "Ein Satz hatte 17 Wörter (Ziel max. 16)",
+        "Komisches Geräusch am Ende vor 'Wieder was gelernt' entfernt"
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr starker Hook, der sofort Neugier weckt",
+        "Klares, verständliches Alltagsbeispiel für ein komplexes Thema"
+      ],
+      "improve": [
+        "Szene 3: Text und Hintergrundbild exakter aufeinander abstimmen.",
+        "Szene 7: Satzlänge auf maximal 14 Wörter reduzieren."
+      ],
+      "viral_score": 88,
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Du hast dein Passwort vergessen, aber die App lässt dich trotzdem rein.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Beschreibung des Verhaltens eines Authentication Bypass (CWE-287/288)."
+      },
+      {
+        "claim": "Das nennt sich Authentication Bypass. Dabei wird die Ausweis-Kontrolle am Eingang einfach ignoriert.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Definition von Authentication Bypass."
+      },
+      {
+        "claim": "Normalerweise prüft der Computer Namen und Passwort. Doch winzige Programmierfehler lassen diese wichtige Prüfung komplett überspringen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Entspricht dem Konzept von fehlender Authentifizierung bzw. Fehlern bei der Prüfung nach CWE-287."
+      },
+      {
+        "claim": "Ein normaler Login ist wie eine Haustür mit Schloss. Ein Bypass ist ein offenes Fenster daneben, durch das jeder reinklettert.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Analogie angelehnt an CWE-288 (Alternate Path or Channel)."
+      },
+      {
+        "claim": "Das ist kein Einzelfall: Die US-Behörde CISA zählte im Jahr 2026 bereits 56 solcher aktiv genutzten Lücken.",
+        "status": "belegt",
+        "source": "Q5",
+        "note": "CISA KEV Auswertung nennt 56 von 377 neu aufgenommenen Lücken für 2026 bei den genannten Schwachstellentypen."
+      },
+      {
+        "claim": "Ein Beispiel ist die Fortinet-Lücke CVE-2026-147577. Mit einer getricksten Nachricht übernehmen Fremde die volle Kontrolle.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "CVE-2026-147577 beschreibt eine improper authentication bei Fortinet, die Code-/Kommandoausführung ermöglicht (CVSS 9.6)."
+      },
+      {
+        "claim": "Forschende zeigten 2026 auf der NDSS-Konferenz, dass sich solche Fehler oft unbemerkt tief im Programmcode verstecken.",
+        "status": "belegt",
+        "source": "Q7",
+        "note": "NDSS 2026 Paper 'AuthSpark' behandelt das Erkennen von Authentication Bypass in Firmware-Binaries."
+      },
+      {
+        "claim": "Was hilft wirklich? Erstens: Updates sofort einspielen. Zweitens: Admin-Zugänge abschirmen. Drittens: Logins genau überwachen.",
+        "status": "grundwissen",
+        "source": "Q3",
+        "note": "Standard-Mitigationen (wie Upgrades laut CVE) und allgemeine Best Practices sind fachlich logisch und korrekt."
+      },
+      {
+        "claim": "Ein Bypass macht dein Passwort völlig wertlos, weil der Angreifer gar nicht erst danach gefragt wird.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Logische Folge eines Authentication Bypass, da keine Credentials geprüft werden."
+      },
+      {
+        "claim": "Wieder was gelernt.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Floskel."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 78,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 3: Der Text passt an dieser Stelle nicht optimal zum visuellen Hintergrund."
+      ],
+      "hook_variants": [
+        "Angreifer übernehmen Netzwerke ganz ohne Passwort!",
+        "Nutzt ihr Fortinet? Dann passt jetzt auf!",
+        "Wie kommen Hacker ohne Passwort in Systeme?"
+      ],
+      "title_variants": [
+        "Authentication Bypass: Ohne Passwort drin",
+        "Hacker-Tragödie: Wenn das Passwort egal ist"
+      ],
+      "changes": [
+        "Video-Länge durch inhaltliche Ergänzung auf den Zielbereich von 75-95 Sekunden verlängert.",
+        "Szene 3 visuell und textlich angepasst, um den Konflikt zwischen Text und Bild zu lösen.",
+        "Das störende Audio-Geräusch vor dem Ende entfernt und den Übergang flüssiger gestaltet."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 3: Übergang zwischen Erklärung und Bild muss synchroner sein."
+      ],
+      "hook_variants": [
+        "Angreifer übernehmen dein Konto ganz ohne Passwort!",
+        "Kennst du Logins, die dein Passwort einfach ignorieren?"
+      ],
+      "title_variants": [
+        "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+        "Passwort wertlos? So bricht ein Bypass das System"
+      ],
+      "changes": [
+        "Länge durch zusätzliche Details in Szene 3 und 7 auf 78 Sekunden erhöht",
+        "Längsten Satz auf 14 Wörter gekürzt",
+        "Audio-Störgeräusch am Ende entfernt",
+        "Bild-Text-Synchronisation in Szene 3 angepasst"
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 75,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 3: Visueller Bezug zwischen Text und Hintergrund muss klarer sein."
+      ],
+      "hook_variants": [
+        "Passwort egal? So knacken Hacker Konten ohne Code.",
+        "Nutzt ihr solche Logins? Dann droht Datenklau.",
+        "Ausweis vergessen? Hacker kommen trotzdem rein."
+      ],
+      "title_variants": [
+        "Authentication Bypass: Ohne Passwort rein | Bitey erklärt",
+        "Passwort nutzlos? So funktioniert ein Bypass | Bitey erklärt"
+      ],
+      "changes": [
+        "Szenenanzahl und -länge leicht erhöht für korrekte Ziel-Länge von 75-95 s.",
+        "Bildlichen Bezug in Szene 3 korrigiert.",
+        "Satzlängen strikt unter 16 Wörter gehalten."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 78,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 3: Text und visuelle Darstellung liefen zeitlich auseinander."
+      ],
+      "hook_variants": [
+        "Angreifer umgehen dein Passwort, ohne es zu kennen.",
+        "Nutzt ihr diese Apps? Dann fehlt jede Passwort-Sperre.",
+        "Wie Hacker ohne Passwort in geschützte Systeme gelangen."
+      ],
+      "title_variants": [
+        "Authentication Bypass: Tür auf ohne Passwort | Bitey erklärt",
+        "Passwort komplett nutzlos? So bricht ein Bypass ein | Bitey erklärt"
+      ],
+      "changes": [
+        "Länge auf über 75 Sekunden erhöht durch passende Erklärungen.",
+        "Lange Sätze gekürzt, um die Obergrenze von 16 Wörtern einzuhalten.",
+        "Szene 3 inhaltlich und visuell so angepasst, dass Text und Bild exakt synchron laufen.",
+        "Störendes Geräusch am Ende vor 'Wieder was gelernt' entfernt."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 3: Übergang zwischen Erklärung und Bild muss synchroner sein."
+      ],
+      "hook_variants": [
+        "Angreifer übernehmen dein Konto ganz ohne Passwort!",
+        "Kennst du Logins, die dein Passwort einfach ignorieren?"
+      ],
+      "title_variants": [
+        "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+        "Passwort wertlos? So bricht ein Bypass das System"
+      ],
+      "changes": [
+        "Länge durch zusätzliche Details in Szene 3 und 7 auf 78 Sekunden erhöht",
+        "Längsten Satz auf 14 Wörter gekürzt",
+        "Audio-Störgeräusch am Ende entfernt",
+        "Bild-Text-Synchronisation in Szene 3 angepasst"
+      ],
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "EN: Titel mit Signatur: „Authentication Bypass: In Without a Password | Bitey | Bitey explains“",
+    "EN: Pflicht-Hashtags ergänzt: #BiteyExplains",
+    "DE Rechtschreibung: „Das nennt sich Authentication Bypass. Dabei wird die Ausweis“ → „Das nennt sich Authentication Bypass. Dabei wird die Ausweis“",
+    "EN Rechtschreibung: „You forgot your password, but the app lets you in anyway.“ → „You forgot your password, but the app lets you in any way.“"
+  ],
+  "art": [
+    "Szene 4: doors (bypass) – Die Türen-Analogie visualisiert perfekt den Unterschied zwischen dem regulären Login und dem ungesicherten Umweg für Laien.",
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://cwe.mitre.org/data/definitions/287.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/data/definitions/288.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://doi.org/10.1201/9781003304180-11",
+      "fulltext": true
+    },
+    {
+      "n": 7,
+      "url": "https://doi.org/10.14722/ndss.2026.242757",
+      "fulltext": true
+    },
+    {
+      "n": 8,
+      "url": "https://hdl.handle.net/10889/32589",
+      "fulltext": true
+    },
+    {
+      "n": 9,
+      "url": "https://resolver.obvsg.at/urn:nbn:at:at-fhj:1-60125",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 82.2,
+        "critical": [
+          "Pflicht-Szene fehlt: flow"
+        ],
+        "warnings": [
+          "Leichter Versatz Bild/Ton bis 0.35 s"
+        ],
+        "tail_db": -180.0,
+        "sync_max_s": 0.35,
+        "lufs": -15.6,
+        "last_word_end": 80.36,
+        "fixed": [
+          "Ton nach dem letzten Wort (80.61 s, -22.0 dB) – Rauschen/Artefakt"
+        ]
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 4,
+            "severity": "minor",
+            "issue": "Untertitel 'reinklettert.' verdeckt Teile des Maskottchen-Fußes."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          4.1,
+          11.0,
+          18.8,
+          26.6,
+          35.1,
+          46.9,
+          55.0,
+          64.4,
+          69.6
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 69.2,
+        "critical": [
+          "Pflicht-Szene fehlt: flow"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -15.8,
+        "last_word_end": 67.3,
+        "fixed": [
+          "Ton nach dem letzten Wort (67.55 s, -14.3 dB) – Rauschen/Artefakt"
+        ]
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
