@@ -35,6 +35,20 @@
       ],
       "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
       "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
+    },
+    {
+      "version": 4,
+      "storyboard": true,
+      "created": "2026-12-19T12:50:56.726582+00:00",
+      "feedback": "Verbessere alle Punkte die noch zum nachbessern sind",
+      "release": "",
+      "topic_id": "auth-bypass",
+      "improve": [
+        "Länge: 53 s (geschätzt) · Ziel 75–95 s",
+        "Längster Satz: 17 Wörter · Ziel ≤ 14"
+      ],
+      "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
     }
   ],
   "status": "awaiting_approval",

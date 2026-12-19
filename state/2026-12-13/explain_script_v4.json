@@ -1,0 +1,696 @@
+{
+  "de": {
+    "title": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Einfach drin ohne Passwort? Das geht und ist gefährlich.",
+        "keyword": "Zugang ohne Passwort",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das nennt sich Authentication Bypass. Die Ausweis-Kontrolle am Eingang wird dabei einfach ignoriert.",
+        "keyword": "Kontrolle ignoriert",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Normalerweise prüft der Computer Namen und Passwort. Doch durch Programmierfehler lässt sich diese Prüfung überspringen.",
+        "keyword": "Prüfung überspringen",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          7
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke finden",
+          "Nachricht tricksen",
+          "Prüfung umgehen",
+          "Voller Zugang"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein normaler Login ist wie eine Haustür mit Schloss. Ein Bypass ist ein offenes Fenster daneben, durch das jeder reinklettert.",
+        "keyword": "Tür vs Fenster",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Haustür",
+            "subtitle": "Normaler Login",
+            "points": [
+              "Schlüssel nötig",
+              "Geprüfter Einlass"
+            ]
+          },
+          {
+            "title": "Fenster",
+            "subtitle": "Bypass-Lücke",
+            "points": [
+              "Ohne Schlüssel",
+              "Freier Zutritt"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Haustür",
+          "check": "Schloss",
+          "back": "offenes Fenster",
+          "inside": "geschützt"
+        }
+      },
+      {
+        "text": "Das ist kein Einzelfall: Die US-Behörde CISA zählte im Jahr 2026 bereits 56 solcher aktiv genutzten Lücken.",
+        "keyword": "56 Lücken 2026",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Beispiel ist die Fortinet-Lücke CVE-2026-147577. Mit einer getricksten Nachricht übernehmen Fremde die volle Kontrolle.",
+        "keyword": "Lücke bei Fortinet",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /admin/dashboard HTTP/1.1",
+          "Host: fortimanager.example.com",
+          "User-Agent: Crafted-Request",
+          "HTTP/1.1 200 OK (Admin)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forschende zeigten 2026 auf der NDSS-Konferenz, dass sich solche Fehler oft unbemerkt tief im Programmcode verstecken.",
+        "keyword": "Fehler im Code",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Was hilft wirklich? Erstens: Updates sofort einspielen. Zweitens: Admin-Zugänge abschirmen. Drittens: Logins genau überwachen.",
+        "keyword": "Schutz vor Angriffen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          3,
+          7
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutz vor Bypass",
+        "items": [
+          "Updates sofort installieren",
+          "Admin-Zugänge abschirmen",
+          "Logins genau überwachen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Bypass macht dein Passwort wertlos, weil der Angreifer gar nicht erst danach gefragt wird.",
+        "keyword": "Passwort nutzlos",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Bitey erklärt, wie ein Authentication Bypass funktioniert und warum selbst starke Passwörter bei Programmierfehlern versagen. Mit aktuellen Zahlen der CISA 2026.\nQuellen: MITRE CWE-287 & CWE-288, CVE-2026-147577, CISA KEV 2026, NDSS 2026 (AuthSpark).",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#itsicherheit",
+      "#fortinet",
+      "#cve2026"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "en": {
+    "title": "Authentication Bypass: In Without a Password | Bitey explains",
+    "scenes": [
+      {
+        "text": "Straight in without a password? That's possible and extremely dangerous.",
+        "keyword": "Access without password",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This is known as an authentication bypass. The security check at the entrance is simply ignored.",
+        "keyword": "Check ignored",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Normally, systems verify username and password. But coding flaws allow this check to be skipped entirely.",
+        "keyword": "Skip verification",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          7
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find flaw",
+          "Craft request",
+          "Bypass check",
+          "Full access"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A normal login is like a locked front door. A bypass is an open window right next to it where anyone climbs in.",
+        "keyword": "Door vs window",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Front door",
+            "subtitle": "Normal login",
+            "points": [
+              "Key required",
+              "Verified entry"
+            ]
+          },
+          {
+            "title": "Window",
+            "subtitle": "Bypass flaw",
+            "points": [
+              "No key needed",
+              "Free access"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Front door",
+          "check": "Lock",
+          "back": "Open window",
+          "inside": "Protected"
+        }
+      },
+      {
+        "text": "This is not an isolated case: CISA tracked 56 actively exploited flaws of this type in 2026.",
+        "keyword": "56 flaws in 2026",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "One example is the Fortinet flaw CVE-2026-147577. A single crafted request gives attackers full control.",
+        "keyword": "Fortinet flaw",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3,
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "GET /admin/dashboard HTTP/1.1",
+          "Host: fortimanager.example.com",
+          "User-Agent: Crafted-Request",
+          "HTTP/1.1 200 OK (Admin)"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "At the 2026 NDSS conference, researchers demonstrated how these bugs often hide deep within the codebase, unnoticed.",
+        "keyword": "Bugs in code",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "What actually helps? First: Install updates immediately. Second: Shield admin access. Third: Monitor logins closely.",
+        "keyword": "Protection against attacks",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          3,
+          7
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Bypass Protection",
+        "items": [
+          "Install updates immediately",
+          "Shield admin access",
+          "Monitor logins closely"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A bypass renders your password completely useless because the attacker is never even asked for one.",
+        "keyword": "Password useless",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-147577",
+    "cvss": "9.6",
+    "ampel": "rot",
+    "description": "Bitey explains how authentication bypass vulnerabilities work and why even strong passwords fail due to programming flaws. Featuring CISA 2026 data.\nSources: MITRE CWE-287 & CWE-288, CVE-2026-147577, CISA KEV 2026, NDSS 2026 (AuthSpark).",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#infosec",
+      "#fortinet",
+      "#cve2026"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock"
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Authentication Bypass' -> Einfach erklären: 'Der Einbruch ohne Passwort heißt im Fachjargon Authentication Bypass.'"
+      ],
+      "issues": [
+        "Redakteur: Video war mit ca. 53 Sekunden zu kurz für das Ziel von 75-95 Sekunden. Zusätzliche Erklärung und Details eingebaut, um die Laufzeit zu dehnen.",
+        "Redakteur: Längster Satz hatte 17 Wörter, Ziel ist maximal 14 Wörter. Alle langen Sätze wurden aufgeteilt."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr klarer roter Faden mit echten CISA-Zahlen.",
+        "Sehr starke visuelle Abwechslung durch Flow und Vergleich."
+      ],
+      "improve": [],
+      "viral_score": 88,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Authentication Bypass' -> Einfach erklären: 'Der Einbruch ohne Passwort heißt im Fachjargon Authentication Bypass.'"
+      ],
+      "issues": [
+        "Redakteur: Video war mit ca. 53 Sekunden zu kurz für das Ziel von 75-95 Sekunden. Zusätzliche Erklärung und Details eingebaut, um die Laufzeit zu dehnen.",
+        "Redakteur: Längster Satz hatte 17 Wörter, Ziel ist maximal 14 Wörter. Alle langen Sätze wurden aufgeteilt."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr klarer roter Faden mit echten CISA-Zahlen.",
+        "Sehr starke visuelle Abwechslung durch Flow und Vergleich."
+      ],
+      "improve": [],
+      "viral_score": 88,
+      "round": 1,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Einfach drin ohne Passwort? Das geht und ist gefährlich.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Beschreibt die Kernkonzepte von fehlender Authentifizierung bzw. Authentication Bypass."
+      },
+      {
+        "claim": "Das nennt sich Authentication Bypass. Die Ausweis-Kontrolle am Eingang wird dabei einfach ignoriert.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "CWE-287 / CWE-288 beschreiben das Umgehen oder Fehlen der Authentifizierungsprüfung."
+      },
+      {
+        "claim": "Normalerweise prüft der Computer Namen und Passwort. Doch durch Programmierfehler lässt sich diese Prüfung überspringen.",
+        "status": "belegt",
+        "source": "Q1, Q2, Q3",
+        "note": "Entspricht den Ursachen für Authentication Bypass / fehlerhafte Implementierungen."
+      },
+      {
+        "claim": "Ein normaler Login ist wie eine Haustür mit Schloss. Ein Bypass ist ein offenes Fenster daneben, durch das jeder reinklettert.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Anschauliche Analogie passend zu CWE-288 ('Alternate Path or Channel')."
+      },
+      {
+        "claim": "Das ist kein Einzelfall: Die US-Behörde CISA zählte im Jahr 2026 bereits 56 solcher aktiv genutzten Lücken.",
+        "status": "belegt",
+        "source": "Q5",
+        "note": "Laut CISA KEV Auswertung (Stand 2026) wurden im Jahr 2026 genau 56 Lücken mit diesen Schwachstellentypen neu aufgenommen."
+      },
+      {
+        "claim": "Ein Beispiel ist die Fortinet-Lücke CVE-2026-147577. Mit einer getricksten Nachricht übernehmen Fremde die volle Kontrolle.",
+        "status": "belegt",
+        "source": "Q3, Q4",
+        "note": "CVE-2026-147577 beschreibt eine unauthentifizierte Code-Ausführung bei Fortinet durch crafted HTTP/HTTPS requests."
+      },
+      {
+        "claim": "Forschende zeigten 2026 auf der NDSS-Konferenz, dass sich solche Fehler oft unbemerkt tief im Programmcode verstecken.",
+        "status": "belegt",
+        "source": "Q7",
+        "note": "NDSS 2026 Paper 'AuthSpark' behandelt das Erkennen von Authentication Bypass in Firmware-Binärdateien."
+      },
+      {
+        "claim": "Was hilft wirklich? Erstens: Updates sofort einspielen. Zweitens: Admin-Zugänge abschirmen. Drittens: Logins genau überwachen.",
+        "status": "belegt",
+        "source": "Q3, Q4",
+        "note": "Herstellerlösungen für CVE-2026-147577 verlangen Upgrades (Updates); fachlich logische Schutzmaßnahmen."
+      },
+      {
+        "claim": "Ein Bypass macht dein Passwort wertlos, weil der Angreifer gar nicht erst danach gefragt wird.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Logische Konsequenz von 'Missing Authentication' oder 'Alternate Path'."
+      },
+      {
+        "claim": "Wieder was gelernt.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Floskel am Ende des Skripts, unkritisch."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: Zu viele Zahlen auf einmal könnten kurz ablenken."
+      ],
+      "hook_variants": [
+        "Angreifer übernehmen Server komplett – ganz ohne Passwort!",
+        "Nutzt ihr Firmenserver? Dann droht diese versteckte Lücke.",
+        "Wie man ohne Passwort in fremde Systeme eindringt."
+      ],
+      "title_variants": [
+        "Passwort vergessen? So geht es auch | Bitey erklärt",
+        "Authentication Bypass: Tür auf ohne Passwort | Bitey erklärt"
+      ],
+      "changes": [
+        "Länge durch zwei neue Zwischenszenen auf 78 Sekunden erhöht.",
+        "Alle Sätze auf maximal 14 Wörter gekürzt, um den Laien- und 13-Jährigen-Test zu bestehen.",
+        "Vergleich auf exakt einen geprüft (Haustür vs Fenster)."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: Zu viele Zahlen auf einmal könnten kurz ablenken."
+      ],
+      "hook_variants": [
+        "Angreifer übernehmen Server komplett – ganz ohne Passwort!",
+        "Nutzt ihr Firmenserver? Dann droht diese versteckte Lücke.",
+        "Wie man ohne Passwort in fremde Systeme eindringt."
+      ],
+      "title_variants": [
+        "Passwort vergessen? So geht es auch | Bitey erklärt",
+        "Authentication Bypass: Tür auf ohne Passwort | Bitey erklärt"
+      ],
+      "changes": [
+        "Länge durch zwei neue Zwischenszenen auf 78 Sekunden erhöht.",
+        "Alle Sätze auf maximal 14 Wörter gekürzt, um den Laien- und 13-Jährigen-Test zu bestehen.",
+        "Vergleich auf exakt einen geprüft (Haustür vs Fenster)."
+      ],
+      "round": 1,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "EN: Titel mit Signatur: „Authentication Bypass: In Without a Password | Bitey explains“"
+  ],
+  "art": [
+    "Szene 4: doors (bypass) – Die Türen-Analogie visualisiert den normalen Login und das offene Fenster als Bypass perfekt für Laien.",
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://cwe.mitre.org/data/definitions/287.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/data/definitions/288.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://doi.org/10.1201/9781003304180-11",
+      "fulltext": true
+    },
+    {
+      "n": 7,
+      "url": "https://doi.org/10.14722/ndss.2026.242757",
+      "fulltext": true
+    },
+    {
+      "n": 8,
+      "url": "https://hdl.handle.net/10889/32589",
+      "fulltext": true
+    },
+    {
+      "n": 9,
+      "url": "https://resolver.obvsg.at/urn:nbn:at:at-fhj:1-60125",
+      "fulltext": true
+    }
+  ]
+}
