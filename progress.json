@@ -8,12 +8,12 @@
  "2026-12-13:explain": {
   "version": 5,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: ok (10 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke & Überschriften",
+  "detail": "Szenenbild: Szene 4: doors (bypass) – Die Türen-Analogie macht den Unterschied z",
+  "n": 5,
   "of": 6,
   "started": "2026-12-19T14:35:04.043466+00:00",
-  "updated": "2026-12-19T15:05:46.282226+00:00",
+  "updated": "2026-12-19T15:15:50.143912+00:00",
   "run": "50496149918"
  }
 }
