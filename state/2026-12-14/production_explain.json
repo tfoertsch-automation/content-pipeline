@@ -33,6 +33,20 @@
       ],
       "title_de": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
       "title_en": "Fileless Hackers: The Invisible Threat | Bitey explains"
+    },
+    {
+      "version": 4,
+      "storyboard": true,
+      "created": "2026-12-19T20:16:39.112704+00:00",
+      "feedback": "Erklärung mit Zetteln und flüstern ist schlecht",
+      "release": "",
+      "topic_id": "tagesbezug",
+      "improve": [
+        "Länge: 53 s (geschätzt) · Ziel 75–95 s",
+        "Längster Satz: 22 Wörter · Ziel ≤ 14"
+      ],
+      "title_de": "Hacker ohne Dateien: Die unsichtbare Gefahr | Bitey erklärt",
+      "title_en": "Fileless Malware: The Invisible Threat | Bitey explains"
     }
   ],
   "status": "awaiting_approval",
