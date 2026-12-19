@@ -1,0 +1,15 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-19T06:10:19.544323+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "title_de": "Acronis Backup: Server-Übernahme durch Plugin-Lücke | Bitey",
+      "title_en": "Acronis Backup: Server Takeover via Plugin Flaw | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}
