@@ -209,7 +209,7 @@ TIPPS am Ende: 2–3 konkrete Dinge, die man SELBST tun kann (Privatleute und Fi
 dieses Problem wirken (gegen einen Authentication Bypass hilft 2FA NICHT; dort helfen Updates, Admin-Zugänge nicht ins
 Internet, Monitoring).
 TON: freundlich, ruhig, sachlich, mit einem Augenzwinkern (max. 1 Gag).
-LÄNGE: 75–95 Sekunden ≈ 170–215 gesprochene Wörter, 8–11 Szenen.
+LÄNGE: 75–95 Sekunden ≈ 155–190 gesprochene Wörter, 8–11 Szenen.
 AUFBAU: 1) Hook: Alltagssituation oder Frage, in der man sich wiedererkennt (max. 12 Wörter) 2) Was da eigentlich
 passiert – einfach erklärt 3) Wie der Angriff abläuft – Schritt für Schritt (flow) 4) Unterschied/Vergleich (compare)
 5) Echtes Beispiel mit aktueller Zahl 6) Was du tun kannst (list) 7) Lehre in einem Satz 8) Schluss: "Wieder was gelernt."
@@ -516,7 +516,7 @@ Antworte mit dem vollständigen Skript als JSON im selben Schema:
 
 
 def critique(script: dict, explain: bool = False) -> dict:
-    rules = ("Länge 75–95 s ≈ 170–215 Wörter; Pflicht: mind. eine flow-Szene und eine compare- oder list-Szene; "
+    rules = ("Länge 75–95 s ≈ 155–190 Wörter; Pflicht: mind. eine flow-Szene und eine compare- oder list-Szene; "
              "VERSTÄNDLICH FÜR LAIEN ohne IT-Wissen (würde ein 12-Jähriger es verstehen?), jedes Fachwort sofort erklärt, "
              "Alltagsvergleich fachlich korrekt, nichts Wichtiges weggelassen, mind. eine aktuelle belegte Zahl mit Jahr; "
              "ein roter Faden; Hook als neugierige Alltagsfrage"
@@ -634,7 +634,7 @@ def _accept_correction(orig: dict, corr: dict, explain: bool) -> bool:
 
 
 def _rules(explain: bool) -> str:
-    return ("Länge 75–95 s ≈ 170–215 Wörter; Pflicht: mind. eine flow-Szene und eine compare-, list- oder doors-Szene; "
+    return ("Länge 75–95 s ≈ 155–190 Wörter; Pflicht: mind. eine flow-Szene und eine compare-, list- oder doors-Szene; "
             "verständlich für Laien, jedes Fachwort sofort erklärt, Alltagsvergleich korrekt, mind. eine belegte Zahl mit Jahr"
             if explain else
             "Länge max. 58 s ≈ 95–112 Wörter; Pflicht-Szenen terminal/versions/mitigations; Hook: Produkt + konkrete Folge")
@@ -672,6 +672,8 @@ def _review(script: dict, explain: bool, minimal: bool, log, feedback: str = "")
             break
         imp = rev.get("improved")
         if not (isinstance(imp, dict) and imp.get("scenes")):
+            if bad or rev.get("improve"):
+                continue  # offene Punkte, aber keine Überarbeitung geliefert -> nächste Runde fordert sie erneut an
             break
         new = _clean(imp)
         if explain:

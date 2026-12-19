@@ -608,7 +608,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         if vis != "mascot" and ((prev_vis != "mascot" and age_s < 0.45) or (next_vis != "mascot" and rest < 0.45)):
             pm = 1.0
         tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1215, 0.75) if vis == "compare"
-                      else (985, 345, 0.36))  # klein oben rechts neben der Einblendung: sicherer Bereich, keine Überdeckung
+                      else (985, 252, 0.34))  # klein oben rechts zwischen Kopfzeile und Einblendung: sicherer Bereich, keine Überdeckung
         mx, my, ms = 540 + (tx - 540) * pm, 1000 + (ty - 1000) * pm, 1.72 - (1.72 - ts) * pm
         parts = [_background(t, ampel, CY if explain else None), anal.motif_layer(script.get("bg_motif"), t),
                  _topbar(label, date, ampel, CY if explain else None)]

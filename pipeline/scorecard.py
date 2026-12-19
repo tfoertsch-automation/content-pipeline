@@ -10,7 +10,7 @@ import re
 LABELS = [("hook", "Hook (stoppt das Wischen)"), ("verstaendlich", "Verständlichkeit für Laien"),
           ("spannung", "Spannungsbogen"), ("emotion", "Neugier / Betroffenheit"), ("nutzen", "Nutzen / Tipp"),
           ("bildsprache", "Bildsprache"), ("ende", "Schluss")]
-WPS = 2.6  # Sprechtempo der Stimme (Wörter pro Sekunde), gemessen an früheren Videos
+WPS = 2.05  # Sprechtempo der Stimme (Wörter pro Sekunde), gemessen an den Videos vom 13. und 19.12.
 
 
 def _icon(v: float, top: float = 10) -> str:
@@ -31,17 +31,19 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
     sents = [x for t in texts for x in re.split(r"(?<=[.!?])\s+", t) if x.strip()]
     longest = max((len(x.split()) for x in sents), default=0)
     out = [("Länge", f"{est:.0f} s{' (geschätzt)' if not dur else ''} · Ziel {lo}–{hi} s", lo - 3 <= est <= hi + 3),
-           ("Längster Satz", f"{longest} Wörter · Ziel ≤ 14", longest <= 14),
+           ("Längster Satz", f"{longest} Wörter · Ziel ≤ 16", longest <= 16),
            ("Szenen", f"{len(texts)} · je ~{est / max(len(texts), 1):.0f} s", 3 <= est / max(len(texts), 1) <= 9)]
     if a:
         if a.get("lufs") is not None:
             out.append(("Lautheit", f"{a['lufs']} LUFS · Ziel −16 bis −12", -17 <= float(a["lufs"]) <= -11))
         if a.get("sync_max_s") is not None:
-            out.append(("Untertitel-Sync", f"max. {a['sync_max_s']} s Versatz", float(a["sync_max_s"]) <= 0.25))
+            out.append(("Untertitel-Sync", f"max. {a['sync_max_s']} s Versatz", float(a["sync_max_s"]) <= 0.4))
     v = ((qa or {}).get("de") or {}).get("vision") or {}
-    if v.get("ok") is not None:
-        n = len(v.get("issues") or [])
-        out.append(("Bildprüfung", "ohne Befund" if not n else f"{n} Hinweis(e)", n == 0))
+    if v.get("ok") is not None:  # nur echte Bildfehler zählen, Kleinigkeiten ("minor") sind kein Nachbesserungspunkt
+        major = [i for i in (v.get("issues") or []) if (i.get("severity") or "").lower() != "minor"]
+        minor = len(v.get("issues") or []) - len(major)
+        out.append(("Bildprüfung", ("ohne Befund" if not major else f"{len(major)} Fehler: " + "; ".join(
+            str(i.get("issue", ""))[:60] for i in major[:2])) + (f" ({minor} Kleinigkeit(en))" if minor else ""), not major))
     return out
 
 

@@ -120,6 +120,9 @@ SKRIPT: {json.dumps(script, ensure_ascii=False)}
 Bewertet ehrlich und streng – die Werte entscheiden, ob das Video in Produktion geht.
 "improve" enthält nur ECHTE Mängel der eingereichten Fassung, die Zuschauer merken würden – keine Geschmacksfragen.
 Ist nichts mehr nachzubessern, bleibt "improve" leer ([]). Ein Storyboard geht erst raus, wenn "improve" leer ist.
+Gibt es GEMESSENE MÄNGEL oder Punkte in "improve", MUSST du rewrite_needed=true setzen und in "improved" die komplett
+überarbeitete Fassung liefern, in der alle Punkte behoben sind (z. B. zu kurz -> Szenen inhaltlich ergänzen, nicht
+strecken; zu lange Sätze -> teilen). Die Überarbeitung soll alle Punkte auf einmal lösen, nicht nur einen.
 SCORECARD (bewertet die EINGEREICHTE Fassung, nicht eure Überarbeitung): hook = stoppt das Wischen in 2 s;
 verstaendlich = Laien verstehen alles; spannung = Spannungsbogen, kein Durchhänger bis zum Ende; nutzen = konkreter,
 machbarer Tipp für Zuschauer; emotion = Neugier/Betroffenheit ("betrifft mich das?"); bildsprache = Szenen lassen
