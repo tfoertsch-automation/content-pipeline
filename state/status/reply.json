@@ -1,13 +1,9 @@
 {
-  "time": "2026-12-19T08:19:36.268626+00:00",
+  "time": "2026-12-19T08:57:37.729238+00:00",
   "replies": [
     {
       "kind": "threat",
       "first_line": "Ok"
-    },
-    {
-      "kind": "explain",
-      "first_line": "Hook schärfen"
     }
   ],
   "token": "[BITEY-2026-12-19]"
