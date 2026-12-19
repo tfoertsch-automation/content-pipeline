@@ -168,7 +168,8 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
             handover.send(kind, day, prod, json.loads(fl["script"](version).read_text()))
         except Exception as e:  # noqa: BLE001
             print("Übergabe fehlgeschlagen:", e)
-            notify.send(f"⚠️ Übergabe {name} fehlgeschlagen", f'Videos liegen hier: <a href="{rel}">Release</a>', rel)
+            notify.send(f"⚠️ Übergabe {name} fehlgeschlagen", f'Videos liegen hier: <a href="{rel}">Release</a>', rel,
+                        important=True)
     elif text == "__edit__":
         notify.send(f"✏️ Änderung für {name} v{version}",
                     "Antworte auf <b>diese</b> Nachricht (wischen → Antworten) und schreib, was anders werden soll.",
@@ -371,7 +372,7 @@ def final_reminder(day: str, d: Path) -> None:
     li = "".join(f"<li>{x}</li>" for x in items)
     html = (f"<b>Heute ist noch offen:</b><ul>{li}</ul>Themenwahl: Antwort auf die Briefing-Mail (z. B. „1 B“). "
             f"Videos: ✅ unter dem Video oder Antwort mit deiner Änderung. Ohne Antwort wird heute nichts veröffentlicht.")
-    notify.send(f"⏰ {tok} Erinnerung: noch offen", html, "Heute noch offen: " + ", ".join(items))
+    notify.send(f"⏰ {tok} Erinnerung: noch offen", html, "Heute noch offen: " + ", ".join(items), important=True)
     print("Erinnerung verschickt:", items)
 
 

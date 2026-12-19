@@ -500,7 +500,7 @@ def main() -> int:
             try:
                 from . import notify
                 notify.send(f"❌ [BITEY-FEHLER-{day}] Produktion ({job['kind']}) fehlgeschlagen",
-                            f"<code>{html.escape(err[:1500])}</code>", err)
+                            f"<code>{html.escape(err[:1500])}</code>", err, important=True)
             except Exception:  # noqa: BLE001
                 pass
     status["ok"] = rc == 0
