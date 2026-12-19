@@ -63,6 +63,27 @@ def channel_stats(lang: str) -> dict:
             "views": int(s.get("viewCount", 0)), "videos": videos, "analytics_note": an.get("_error") if isinstance(an, dict) else None}
 
 
+def summary(out: dict) -> str:
+    import html
+    lines = ["📈 <b>Kanal-Statistik</b>"]
+    for lang, flag in (("de", "🇩🇪"), ("en", "🇬🇧")):
+        c = out.get(lang) or {}
+        vids = c.get("videos") or []
+        if not vids:
+            lines.append(f"{flag} {c.get('error', 'keine Videos')[:80]}")
+            continue
+        tot = sum(v["views"] for v in vids)
+        ret = [v["avg_view_pct"] for v in vids if v.get("avg_view_pct") is not None]
+        lines.append(f"\n{flag} <b>{html.escape(c['channel'])}</b>: {c['subscribers']} Abos · {tot} Aufrufe · "
+                     f"Ø {tot / len(vids):.0f}/Video" + (f" · Ø {sum(ret) / len(ret):.0f} % gesehen" if ret else ""))
+        for v in sorted(vids, key=lambda v: -v["views"])[:3]:
+            extra = f" · {v['avg_view_pct']:.0f} % gesehen" if v.get("avg_view_pct") is not None else ""
+            lines.append(f"• {v['views']} – {html.escape(v['title'].split(' | ')[0][:50])}{extra}")
+    if not any(v.get("avg_view_pct") is not None for l in ("de", "en") for v in (out.get(l) or {}).get("videos", [])):
+        lines.append("\n<i>Wiedergabedauer liefert YouTube erst nach 1–3 Tagen.</i>")
+    return "\n".join(lines)
+
+
 def main() -> int:
     out = {"time": datetime.now(timezone.utc).isoformat()}
     for lang in ("de", "en"):
@@ -74,6 +95,12 @@ def main() -> int:
     d.mkdir(parents=True, exist_ok=True)
     (d / f"stats_{datetime.now(timezone.utc).strftime('%Y-%m-%d_%H%M')}.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=2))
+    try:
+        from . import telegram
+        if telegram.enabled():
+            telegram.send(summary(out))
+    except Exception as e:  # noqa: BLE001
+        print("Telegram:", e)
     print(json.dumps({k: (v.get("channel"), v.get("subscribers"), len(v.get("videos", []))) if isinstance(v, dict) else v
                       for k, v in out.items()}, ensure_ascii=False))
     return 0

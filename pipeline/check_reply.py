@@ -233,9 +233,16 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                           "Jeweils mit biteysecurity@gmail.com anmelden, den richtigen Kanal wählen und zustimmen."
                           if r.returncode == 0 else "⚠️ YouTube-Verbindung konnte nicht gestartet werden.")
             continue
+        if txt.lower().startswith(("/statistik", "/stats")):
+            import subprocess
+            repo = os.environ.get("GITHUB_REPOSITORY", "tfoertsch-automation/content-pipeline")
+            subprocess.run(["gh", "api", "-X", "POST", f"repos/{repo}/dispatches", "-f", "event_type=stats"],
+                           capture_output=True, text=True)
+            telegram.send("📈 Statistik wird abgerufen – kommt in 1–2 Minuten.")
+            continue
         if txt.lower().startswith(("/hilfe", "/help")):
             telegram.send("<b>Befehle</b>\n/status – was wartet, was läuft, was ist freigegeben\n"
-                          "/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
+                          "/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
                           "„ok“ = weiter, jeder andere Text = Änderungswunsch.")
             continue
         if txt.lower().startswith("/status"):
