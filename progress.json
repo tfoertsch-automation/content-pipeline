@@ -8,12 +8,12 @@
  "2026-12-13:explain": {
   "version": 5,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke & Überschriften",
-  "detail": "Überschriften: DE Szene 2: „Kontrolle ignoriert“ → „Ausweis ignoriert“; EN Szene",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-19T15:34:29.702346+00:00",
-  "updated": "2026-12-19T16:37:58.130104+00:00",
+  "updated": "2026-12-19T16:38:00.411175+00:00",
   "run": "50505185544"
  }
 }
