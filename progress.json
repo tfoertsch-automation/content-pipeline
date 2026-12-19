@@ -9,12 +9,12 @@
  "2026-12-19:explain": {
   "version": 6,
   "stage": "video",
-  "step": "Video-Prüfung",
+  "step": "Skript übernehmen/überarbeiten",
   "detail": "",
-  "n": 4,
+  "n": 1,
   "of": 6,
-  "started": "2026-12-19T13:03:44.580498+00:00",
-  "updated": "2026-12-19T14:11:30.837291+00:00",
-  "run": "50488330780"
+  "started": "2026-12-19T14:19:15.868826+00:00",
+  "updated": "2026-12-19T14:19:15.868849+00:00",
+  "run": "50496149918"
  }
 }
