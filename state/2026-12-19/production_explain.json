@@ -19,6 +19,16 @@
       "topic_id": "zero-day-lifecycle",
       "title_de": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
       "title_en": "Why You Must Install Updates IMMEDIATELY | Bitey explains"
+    },
+    {
+      "version": 3,
+      "storyboard": true,
+      "created": "2026-12-19T09:27:17.344822+00:00",
+      "feedback": "Andere Veranschaulichung und Erklärung wählen",
+      "release": "",
+      "topic_id": "zero-day-lifecycle",
+      "title_de": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+      "title_en": "Why you MUST install updates IMMEDIATELY | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
