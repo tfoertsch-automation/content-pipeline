@@ -74,5 +74,10 @@
       "title_en": "Why You Must Install Updates IMMEDIATELY | Bitey explains"
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 6,
+    "received": "2026-12-19T15:08:13+00:00",
+    "note": "Ok freigegeben"
+  }
 }
