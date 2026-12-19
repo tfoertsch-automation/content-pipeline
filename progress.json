@@ -6,12 +6,12 @@
  "2026-12-14:explain": {
   "version": 4,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke & Überschriften",
-  "detail": "Überschriften: DE Szene 3: „Hacker im RAM“ → „Hacker im Arbeitsspeicher“; EN Sze",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-19T19:18:31.641160+00:00",
-  "updated": "2026-12-19T20:16:27.610519+00:00",
+  "updated": "2026-12-19T20:16:29.980054+00:00",
   "run": "50528553014"
  }
 }
