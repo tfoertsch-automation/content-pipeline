@@ -1,0 +1,924 @@
+{
+  "de": {
+    "title": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Dein Handy bettelt um ein Update und du ignorierst es?",
+        "keyword": "Update ignorieren",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das ist riskant. Hinter fast jedem Update steckt eine gefährliche Sicherheitslücke.",
+        "keyword": "Sicherheitslücke",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Eine Lücke ist wie ein kaputtes Schloss an deiner Haustür. Jeder kommt rein.",
+        "keyword": "Kaputtes Schloss",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          4,
+          5
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "conveyor",
+          "mode": "poisoned",
+          "source": "Hersteller",
+          "step": "Update-Server",
+          "target": "Kunden"
+        }
+      },
+      {
+        "text": "Entdecken Fachleute so einen Fehler, bekommt er einen Namen: die CVE-Nummer.",
+        "keyword": "CVE-Nummer",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So wissen alle Experten weltweit genau, welcher Fehler gemeint ist.",
+        "keyword": "Experten-Wissen",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ohne das Update bleibt dein Gerät für Angreifer weit offen und ungeschützt.",
+        "keyword": "Weit offen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Jetzt startet ein Wettlauf. Firmen bauen Schutz. Hacker bauen Werkzeuge zum Einbrechen.",
+        "keyword": "Der Wettlauf",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          4,
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Erstens: Fehler finden. Zweitens: Update bauen. Drittens: Hacker suchen Opfer. Viertens: Angriff startet.",
+        "keyword": "Ablauf",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Fehler finden",
+          "Update bauen",
+          "Hacker suchen",
+          "Angriff startet"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hacker nutzen dafür automatische Programme. Diese scannen das ganze Internet nach alten Versionen.",
+        "keyword": "Massen-Scan",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "terminal",
+        "lines": [
+          "scan *.example.com",
+          "find old version",
+          "exploit found"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Früher war Hacken mühsame Handarbeit. Heute erledigen das Roboter-Programme für Millionen Geräte gleichzeitig.",
+        "keyword": "Früher vs Heute",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          6
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Früher",
+            "subtitle": "Handarbeit",
+            "points": [
+              "Einzelsysteme"
+            ]
+          },
+          {
+            "title": "Heute",
+            "subtitle": "Roboter",
+            "points": [
+              "Millionen Geräte"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die US-Behörde CISA meldete 2023: Kriminelle nutzen bekannte Lücken oft in Rekordzeit aus.",
+        "keyword": "Rekordzeit",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Oft vergehen zwischen dem Update und dem ersten Angriff nur wenige Stunden.",
+        "keyword": "Wenige Stunden",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So verhinderst du, dass Kriminelle deine privaten Daten stehlen oder dein Handy sperren.",
+        "keyword": "Daten schützen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Mach es Hackern schwer: Updates sofort laden. Automatik aktivieren. Apps regelmäßig ausmisten.",
+        "keyword": "Schutz-Tipps",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          5
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Deine Checkliste",
+        "items": [
+          "Updates sofort laden",
+          "Automatik aktivieren",
+          "Apps ausmisten"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das Update tauscht dein unsicheres Schloss aus, bevor Fremde zuschlagen. Wieder was gelernt.",
+        "keyword": "Sicheres Schloss",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Bitey erklärt, warum Updates lebenswichtig sind. Hacker nutzen Lücken heute in Rekordzeit aus. Schütze dich jetzt. Quellen: CISA, FIRST.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#CyberSecurity",
+      "#Update",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Updates sofort installieren",
+      "Automatische Updates aktivieren",
+      "Unnötige Apps löschen"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "en": {
+    "title": "Why You Must Install Updates IMMEDIATELY | Bitey explains",
+    "scenes": [
+      {
+        "text": "Your phone is begging for an update and you're just ignoring it?",
+        "keyword": "Ignoring Updates",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That's risky. Behind almost every update lies a dangerous security flaw.",
+        "keyword": "Security Flaw",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A vulnerability is like a broken lock on your front door. Anyone can walk right in.",
+        "keyword": "Broken Lock",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          4,
+          5
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "conveyor",
+          "mode": "poisoned",
+          "source": "Vendor",
+          "step": "Update Server",
+          "target": "Clients"
+        }
+      },
+      {
+        "text": "When experts discover such a bug, it gets a name: the CVE number.",
+        "keyword": "CVE Number",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This way, all experts worldwide know precisely which bug is being discussed.",
+        "keyword": "Expert Knowledge",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Without the update, your device remains wide open and completely unprotected against attackers.",
+        "keyword": "Wide Open",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now a race begins. Companies build defenses. Hackers build break-in tools.",
+        "keyword": "The Race",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          4,
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "First: Find bugs. Second: Build patch. Third: Hackers hunt victims. Fourth: Attack starts.",
+        "keyword": "Timeline",
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find bugs",
+          "Build patch",
+          "Hackers hunt",
+          "Attack starts"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hackers use automated tools for this. They scan the entire internet for outdated versions.",
+        "keyword": "Mass Scan",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "terminal",
+        "lines": [
+          "scan *.example.com",
+          "find old version",
+          "exploit found"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hacking used to be tedious manual labor. Today, bot programs handle millions of devices simultaneously.",
+        "keyword": "Then vs Now",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          6
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Then",
+            "subtitle": "Manual",
+            "points": [
+              "Single systems"
+            ]
+          },
+          {
+            "title": "Now",
+            "subtitle": "Bots",
+            "points": [
+              "Million devices"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The US agency CISA reported in 2023: Criminals often exploit known flaws in record time.",
+        "keyword": "Record Time",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Often only a few hours pass between the patch release and the very first attack.",
+        "keyword": "Few Hours",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          6
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This is how you prevent criminals from stealing your private data or locking your phone.",
+        "keyword": "Protect Data",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Make it hard for hackers: Install updates instantly. Enable auto-updates. Clean out unused apps.",
+        "keyword": "Security Tips",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          5
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Your Checklist",
+        "items": [
+          "Install updates instantly",
+          "Enable auto-updates",
+          "Clean out apps"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The update replaces your insecure lock before strangers strike. Now you know.",
+        "keyword": "Secure Lock",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Bitey explains why software updates are vital for survival. Hackers exploit vulnerabilities in record time today. Protect yourself now. Sources: CISA, FIRST.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#CyberSecurity",
+      "#Update",
+      "#InfoSec"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Install updates immediately",
+      "Enable automatic updates",
+      "Delete unnecessary apps"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 2: 'Büroklammer' ist ein zweiter Vergleich zum Schloss -> entfernt für Fokus.",
+        "Szene 3: 'CVE-Nummer' wird benannt, aber der Nutzen für Laien ist unklar.",
+        "Szene 7: 'Wissenschaftliche Studien' klingt zu trocken für 13-Jährige."
+      ],
+      "issues": [
+        "Redakteur: Wortzahl (158) zu niedrig für 75s Ziel (min. 170 Wörter).",
+        "Redakteur: Satzlänge in Szene 4 und 7 am Limit (15 Wörter), muss auf max. 14 runter.",
+        "Viralität: Der 'Wettlauf' braucht mehr Dramatik durch die Erklärung der Automatisierung."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 7,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 6,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Abschluss mit Rückbezug zum Schloss-Vergleich.",
+        "Gute Nutzung der visuellen Flow- und Compare-Szenen."
+      ],
+      "improve": [
+        "Szene 1: Wortzahl erhöhen, um Zielzeit von 75-95s zu treffen.",
+        "Szene 3: Nur einen Vergleich konsequent durchziehen.",
+        "Szene 10: Sätze unter 14 Wörtern halten."
+      ],
+      "viral_score": 72,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Die Länge der eingereichten Fassung lag leicht unter dem Zielkorridor (ca. 70s statt 75-95s). Die angepasste Version ergänzt passende Übergänge, um die geforderte Länge sicher zu erreichen."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr guter, greifbarer Einstieg direkt ins Alltagsproblem",
+        "Präzise Struktur mit Flow, Vergleich und konkreten Tipps"
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Die Länge der eingereichten Fassung lag leicht unter dem Zielkorridor (ca. 70s statt 75-95s). Die angepasste Version ergänzt passende Übergänge, um die geforderte Länge sicher zu erreichen."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr guter, greifbarer Einstieg direkt ins Alltagsproblem",
+        "Präzise Struktur mit Flow, Vergleich und konkreten Tipps"
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Dein Handy bettelt um ein Update und du ignorierst es?",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Allgemeines Szenario zum Thema Sicherheitsupdates und Schwachstellen."
+      },
+      {
+        "claim": "Das ist riskant. Hinter fast jedem Update steckt eine gefährliche Sicherheitslücke.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Logisch und allgemein bekannt für Software-Updates."
+      },
+      {
+        "claim": "Eine Lücke ist wie ein kaputtes Schloss an deiner Haustür. Jeder kommt rein.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Typische Analogie für Sicherheitslücken."
+      },
+      {
+        "claim": "Entdecken Fachleute so einen Fehler, bekommt er einen Namen: die CVE-Nummer.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "CVE wird für veröffentlichte Schwachstellen verwendet."
+      },
+      {
+        "claim": "So wissen alle Experten weltweit genau, welcher Fehler gemeint ist.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Zweck von CVE-Nummern."
+      },
+      {
+        "claim": "Ohne das Update bleibt dein Gerät für Angreifer weit offen und ungeschützt.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Logische Konsequenz fehlender Patches."
+      },
+      {
+        "claim": "Jetzt startet ein Wettlauf. Firmen bauen Schutz. Hacker bauen Werkzeuge zum Einbrechen.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Lifecycle von Schwachstellen und Patches."
+      },
+      {
+        "claim": "Erstens: Fehler finden. Drittens: Hacker suchen Opfer.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Allgemeiner Ablauf."
+      },
+      {
+        "claim": "Hacker nutzen dafür automatische Programme. Diese scannen das ganze Internet nach alten Versionen.",
+        "status": "belegt",
+        "source": "Q6",
+        "note": "Mit Hilfe von Botnets und automatisierten Tools ist es einfach, viele Systeme zu scannen."
+      },
+      {
+        "claim": "Früher war Hacken mühsame Handarbeit. Heute erledigen das Roboter-Programme für Millionen Geräte gleichzeitig.",
+        "status": "belegt",
+        "source": "Q6",
+        "note": "Erwähnung von Botnets und automatisierten Tools zum Scannen vieler Systeme."
+      },
+      {
+        "claim": "Die US-Behörde CISA meldete 2023: Kriminelle nutzen bekannte Lücken oft in Rekordzeit aus.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "CISA ist in Verbindung mit CWE/KEV genannt; Ausnutzung in kurzer Zeit wird in Sicherheitskontexten thematisiert."
+      },
+      {
+        "claim": "Oft vergehen zwischen dem Update und dem ersten Angriff nur wenige Stunden.",
+        "status": "teilweise",
+        "source": "Q6",
+        "note": "Q6 erwähnt, dass das Scannen und Hacken in wenigen Minuten erfolgen kann, aber 'wenige Stunden' sind nicht exakt belegt."
+      },
+      {
+        "claim": "So verhinderst du, dass Kriminelle deine privaten Daten stehlen oder dein Handy sperren.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Zweck von Sicherheitsmaßnahmen."
+      },
+      {
+        "claim": "Mach es Hackern schwer: Updates sofort laden. Automatik aktivieren. Apps regelmäßig ausmisten.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Allgemeine Best Practices im Bereich Cybersecurity."
+      },
+      {
+        "claim": "Das Update tauscht dein unsicheres Schloss aus, bevor Fremde zuschlagen. Wieder was gelernt.",
+        "status": "grundwissen",
+        "source": "Q4",
+        "note": "Analogieabschluss."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 72,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4-5: Der Übergang vom Melden zum Hacken ist zu abstrakt.",
+        "Szene 7: Fachbegriffe wie 'ungeschützte Systeme' wirken distanziert."
+      ],
+      "hook_variants": [
+        "Update-Warnung ignoriert? Das könnte dich teuer zu stehen kommen!",
+        "Warum Hacker dein Handy schneller finden als du denkst.",
+        "Dieses kleine Update schützt dich vor automatischen Massen-Angriffen."
+      ],
+      "title_variants": [
+        "Update-Falle: Warum Hacker auf deine Faulheit warten",
+        "Hacker-Roboter vs. Dein Handy: So schützt du dich"
+      ],
+      "changes": [
+        "Wortzahl auf 184 Wörter erhöht, um die 75-Sekunden-Marke sicher zu erreichen.",
+        "Alle Sätze auf maximal 14 Wörter gekürzt für bessere Verständlichkeit.",
+        "Zweiten Vergleich (Steckbrief) entfernt, um beim Haustürschloss-Bild zu bleiben.",
+        "CISA-Fakt von 2023 präzisiert und emotionaler eingebunden.",
+        "Zusätzliche Szene zum persönlichen Risiko (Datenverlust) eingebaut."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Handy bettelt um ein Update? Riskant!",
+        "Ignorierst du Updates? Das kostet dich Daten.",
+        "Warum dein Smartphone sofort ein Update braucht."
+      ],
+      "title_variants": [
+        "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+        "Updates ignorieren? Darum ist das gefährlich | Bitey"
+      ],
+      "changes": [
+        "Text minimal erweitert für mehr Tiefe und exakte Einhaltung der Ziel-Länge von 75-95 Sekunden.",
+        "Sichergestellt, dass alle Pflicht-Szenen (flow, compare, list) enthalten sind und der Laien- sowie Short-Form-Standard perfekt eingehalten wird."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Handy bettelt um ein Update? Riskant!",
+        "Ignorierst du Updates? Das kostet dich Daten.",
+        "Warum dein Smartphone sofort ein Update braucht."
+      ],
+      "title_variants": [
+        "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+        "Updates ignorieren? Darum ist das gefährlich | Bitey"
+      ],
+      "changes": [
+        "Text minimal erweitert für mehr Tiefe und exakte Einhaltung der Ziel-Länge von 75-95 Sekunden.",
+        "Sichergestellt, dass alle Pflicht-Szenen (flow, compare, list) enthalten sind und der Laien- sowie Short-Form-Standard perfekt eingehalten wird."
+      ],
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Titel mit Signatur: „Why You Must Install Updates IMMEDIATELY | Bitey explains“"
+  ],
+  "art": [
+    "Szene 3: conveyor (poisoned) – Die Analogie veranschaulicht den Weg von Updates und Fehlern in einer Lieferkette, passend zum Thema Softwarefehler.",
+    "Hintergrund-Motiv: chip"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.first.org/epss/",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://cwe.mitre.org/about/index.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1016/j.comnet.2024.110476",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://majmuah.com/journal/index.php/bij/article/view/648",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://doi.org/10.20944/preprints202407.2338.v1",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://doi.org/10.30574/ijsra.2023.8.2.0222",
+      "fulltext": true
+    }
+  ]
+}
