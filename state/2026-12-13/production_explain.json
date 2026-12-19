@@ -19,6 +19,22 @@
       "topic_id": "auth-bypass",
       "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
       "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
+    },
+    {
+      "version": 3,
+      "storyboard": true,
+      "created": "2026-12-19T10:13:59.054159+00:00",
+      "feedback": "Neues Storyboard nach den aktuellen Kriterien: so lange verbessern, bis Verständlichkeit mindestens 9/10 und Viralität mindestens 85/100 erreicht sind; bisheriges Feedback (leichter erklären, Hook schärfen, bessere Beispiele) beibehalten.",
+      "release": "",
+      "topic_id": "auth-bypass",
+      "improve": [
+        "Szene 2: Begriff 'Authentication Bypass' sofort bildlich übersetzen.",
+        "Szene 6: Terminal-Code noch simpler halten.",
+        "Länge: 57 s (geschätzt) · Ziel 75–95 s",
+        "Längster Satz: 17 Wörter · Ziel ≤ 14"
+      ],
+      "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
     }
   ],
   "status": "awaiting_approval",
