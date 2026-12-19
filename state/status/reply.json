@@ -1,9 +1,13 @@
 {
-  "time": "2026-12-19T20:18:36.608360+00:00",
+  "time": "2026-12-19T21:55:37.561029+00:00",
   "replies": [
     {
       "kind": "explain",
-      "first_line": "Ok"
+      "first_line": "Es rauscht im abspann bei 2sek vor Ende"
+    },
+    {
+      "kind": "explain",
+      "first_line": "Hier rauscht auch noch vor Ende etwas bei wieder was gelernt"
     }
   ],
   "token": "[BITEY-2026-12-19]"
