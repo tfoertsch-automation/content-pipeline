@@ -110,6 +110,11 @@
       "title_en": "Authentication Bypass: In Without a Password | Bitey explains"
     }
   ],
-  "status": "awaiting_approval",
-  "tag_base": "bitey-erkl-2026-12-13"
+  "status": "approved",
+  "tag_base": "bitey-erkl-2026-12-13",
+  "approved": {
+    "version": 8,
+    "received": "2026-12-19T22:31:10+00:00",
+    "note": "Ok"
+  }
 }
