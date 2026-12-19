@@ -59,6 +59,12 @@ VIRALITÄTS-CHECK je Thema (du bist hier zusätzlich Viralitäts-Experte für Yo
 - "viral_score": 0–100, wie wahrscheinlich das Video viel geschaut und geteilt wird (Bekanntheit, Betroffenheit
   der Zuschauer selbst, Story/Emotion, Neuigkeit, "community"-Diskussion). Streng und ehrlich bewerten.
 - "viral_why": max. 15 Wörter, der wichtigste Grund für den Wert.
+- Weitere Bewertungen je 1–10: "news_score" (Neuigkeitswert – heute neu oder schon breit berichtet?),
+  "viewer_impact" (betrifft es die Zuschauer persönlich oder ihren Arbeitgeber?), "story_score" (gibt es eine
+  Geschichte mit Spannung: Täter, Opfer, Wendung?), "visual_score" (lässt es sich gut und einfach bebildern?),
+  "action_score" (gibt es einen klaren Tipp, den Zuschauer sofort umsetzen können?).
+- "strength_de": max. 12 Wörter, größte Stärke als Video. "weakness_de": max. 12 Wörter, größte Schwäche
+  und wie man sie im Video ausgleicht.
 Ordne die Themen nach einer Mischung aus Relevanz und viral_score; ein sehr relevantes Thema mit niedriger
 Viralität kommt nicht auf Platz 1, wenn ein fast genauso relevantes, deutlich virales Thema existiert.
 
@@ -90,7 +96,9 @@ Antworte als JSON:
   "cves": ["CVE-..."],
   "sources": ["https://..."],
   "confidence": "hoch" | "mittel" | "niedrig",
-  "reach_de": "...", "known_public": 5, "known_it": 8, "viral_score": 60, "viral_why": "..."
+  "reach_de": "...", "known_public": 5, "known_it": 8, "viral_score": 60, "viral_why": "...",
+  "news_score": 7, "viewer_impact": 5, "story_score": 6, "visual_score": 7, "action_score": 8,
+  "strength_de": "...", "weakness_de": "..."
 }}]}}
 
 KANDIDATEN (JSON):
@@ -256,19 +264,28 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
   <div style="margin:6px 0"><b>Tipp:</b> {html.escape(t.get('action_de',''))}</div>
   <div style="font-size:13px;color:#667">Warum heute: {html.escape(t.get('why',''))}</div>
   <div style="margin:8px 0 2px;padding:8px;border:1px solid #e3e8ee;border-radius:6px">
-    <div style="font-size:11px;letter-spacing:1px;color:#5f7891;font-weight:bold">VIRALITÄTS-CHECK</div>
+    <div style="font-size:11px;letter-spacing:1px;color:#5f7891;font-weight:bold">BEWERTUNG &amp; VIRALITÄTS-CHECK</div>
     <table style="width:100%;border-collapse:separate;border-spacing:4px 4px"><tr>
       {_meter("Viralität", t.get("viral_score"), 100)}{_meter("bekannt bei Laien", t.get("known_public"), 10)}{_meter("bekannt in der IT", t.get("known_it"), 10)}
+    </tr><tr>
+      {_meter("Neuigkeit", t.get("news_score"), 10)}{_meter("betrifft Zuschauer", t.get("viewer_impact"), 10)}{_meter("Story", t.get("story_score"), 10)}
+    </tr><tr>
+      {_meter("Bebilderbar", t.get("visual_score"), 10)}{_meter("klarer Tipp", t.get("action_score"), 10)}<td></td>
     </tr></table>
     <div style="font-size:13px"><b>Verbreitung:</b> {html.escape(t.get('reach_de',''))}</div>
     <div style="font-size:13px"><b>Eintrittswahrscheinlichkeit:</b> {html.escape((t.get('likelihood') or {}).get('label',''))}</div>
     <div style="font-size:12px;color:#667">{html.escape(t.get('viral_why',''))}</div>
+    <div style="font-size:13px;margin-top:4px">💪 <b>Stärke:</b> {html.escape(t.get('strength_de',''))}</div>
+    <div style="font-size:13px">🔧 <b>Schwäche:</b> {html.escape(t.get('weakness_de',''))}</div>
   </div>
   <div style="font-size:13px;margin-top:4px">{src}</div>
 </td></tr>""")
         text += [f"{t['rank']}. {t.get('title_de','')} [{t.get('ampel','')}] · Viralität {t.get('viral_score','?')}/100 · "
                  f"Laien {t.get('known_public','?')}/10 · {(t.get('likelihood') or {}).get('label','')}",
                  f"   Verbreitung: {t.get('reach_de','')}",
+                 f"   Neuigkeit {t.get('news_score','?')} · betrifft Zuschauer {t.get('viewer_impact','?')} · Story "
+                 f"{t.get('story_score','?')} · Bebilderbar {t.get('visual_score','?')} · Tipp {t.get('action_score','?')} (je /10)",
+                 f"   Stärke: {t.get('strength_de','')} | Schwäche: {t.get('weakness_de','')}",
                  f"   Hook: {t.get('hook_de','')}", f"   {t.get('summary_de','')}",
                  "   " + " ".join(t.get("sources", [])[:3]), ""]
     parts.append("</table>")

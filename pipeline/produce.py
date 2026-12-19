@@ -18,7 +18,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
-from . import llm, mailer, render, script_agent, tts
+from . import scorecard, llm, mailer, render, script_agent, tts
 
 BERLIN = ZoneInfo("Europe/Berlin")
 ROOT = Path(__file__).resolve().parent.parent
@@ -55,6 +55,13 @@ def release(tag: str, title: str, files: list[Path], notes: str) -> str:
 VIS_LABEL = {"terminal": "Terminal", "versions": "Versionen", "mitigations": "Maßnahmen", "flow": "Ablauf",
              "compare": "Vergleich", "list": "Liste",
              "doors": "Gebäude-Grafik"}
+
+
+def _improve(res: dict, explain: bool, qa: dict | None = None) -> list[str]:
+    """Nummerierte Nachbesserungen wie in der Telegram-Bewertung (für Antworten wie „Punkt 2 umsetzen“)."""
+    rv = scorecard._review(res)
+    return ((rv.get("improve") or []) + [f"{n}: {v}" for n, v, ok in scorecard.metrics(res.get("de") or {}, explain, qa)
+                                          if not ok])[:5]
 
 
 def _agents_html(res: dict, rev: dict, fc_ok) -> str:
@@ -152,7 +159,7 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
     h2 = lambda t: (f'<div style="font-size:13px;letter-spacing:1px;color:#5f7891;font-weight:bold;margin:20px 0 8px;'  # noqa: E731
                     f'border-bottom:2px solid #39ff88;padding-bottom:4px">{t}</div>')
     words = script_agent.word_count(de)
-    agents_html = _agents_html(res, rev, fc_ok)
+    agents_html = scorecard.html_block(res, explain, res.get("qa")) + _agents_html(res, rev, fc_ok)
     body = f"""<div style="font-family:Arial,Helvetica,sans-serif;max-width:640px;color:#1b2a3a">
 <div style="background:#0d1b2a;color:#e8eef4;padding:14px 16px;border-radius:8px">
   <div style="font-size:12px;letter-spacing:2px;color:#39ff88;font-weight:bold">BITEY · {"ERKLÄRVIDEO" if explain else "VIDEO"} ZUR FREIGABE · VERSION {version}</div>
@@ -239,6 +246,11 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     version = len(prod["versions"]) + 1
     previous = None
     if job["feedback"] and prod["versions"]:
+        imp = prod["versions"][-1].get("improve") or []
+        def _expand(m):
+            i = int(m.group(1)) - 1
+            return f"„{imp[i]}“" if 0 <= i < len(imp) else m.group(0)
+        job["feedback"] = re.sub(r"(?i)\bpunkt\s*(\d)\b", _expand, job["feedback"])
         previous = json.loads(fl["script"](version - 1).read_text())["de"]
     log(f"Produziere {kind} {day} v{version}: {topic['title_de']}")
     if job.get("reuse_script") and prod["versions"]:
@@ -337,6 +349,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         mailer.send_html(subject, body, text, attachments=[(str(p), "video/mp4") for p in previews])
     prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(),
                              "feedback": job["feedback"], "release": rel_url, "topic_id": topic.get("id"),
+                             "improve": _improve(res, explain, res.get("qa")),
                              "title_de": res["de"].get("title"), "title_en": res["en"].get("title")})
     prod["status"] = "awaiting_approval"
     fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
@@ -380,6 +393,7 @@ def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
     if telegram.enabled():
         telegram.send_file(sb, head + "\n\nAuf dieses Bild <b>antworten</b>: <b>ok</b> = Video produzieren, "
                            "sonst Änderungswunsch schreiben.", "photo", ref=ref)
+        telegram.send(scorecard.telegram_text(res, explain), ref=ref)
         msg = "📝 <b>Sprechtext</b>\n" + "\n".join(lines)
         for i in range(0, len(msg), 3800):
             telegram.send(msg[i:i + 3800], ref=ref)
@@ -391,6 +405,7 @@ def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
     prod = job["prod"]
     prod["versions"].append({"version": version, "storyboard": True, "created": datetime.now(timezone.utc).isoformat(),
                              "feedback": job["feedback"], "release": "", "topic_id": topic.get("id"),
+                             "improve": _improve(res, explain),
                              "title_de": res["de"].get("title"), "title_en": res["en"].get("title")})
     prod["status"] = "awaiting_approval"
     fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
@@ -422,6 +437,7 @@ def _send_telegram(kind, day, version, res, previews, body_html, warn, rel_url, 
         de = next((p for p in previews if "_de_" in p.name), previews[0])
         en = next((p for p in previews if "_en_" in p.name), None)
         telegram.send_file(de, cap, "video", buttons=buttons, ref=ref)
+        telegram.send(scorecard.telegram_text(res, kind == "explain", res.get("qa")), ref=ref)
         if en:
             telegram.send_file(en, f"🇬🇧 {html.escape(res['en'].get('title', ''))}", "video", ref=ref)
         rep = Path(previews[0]).parent / f"Bericht_{'Erklaer' if kind == 'explain' else 'Bug'}_{day}_v{version}.html"

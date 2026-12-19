@@ -1,0 +1,84 @@
+"""Bewertungsübersicht ("Zeugnis") für Storyboard und Video: wo ist das Video stark, wo muss nachgebessert werden.
+
+Werte aus dem Review (Laien-Prüferin, Redakteur, Viralitäts-Experte) plus gemessene Werte aus dem Skript und dem
+fertigen Video (Länge, Sprechtempo, Satzlänge, Ton, Bildprüfung)."""
+from __future__ import annotations
+
+import html
+import re
+
+LABELS = [("hook", "Hook (stoppt das Wischen)"), ("verstaendlich", "Verständlichkeit für Laien"),
+          ("spannung", "Spannungsbogen"), ("emotion", "Neugier / Betroffenheit"), ("nutzen", "Nutzen / Tipp"),
+          ("bildsprache", "Bildsprache"), ("ende", "Schluss")]
+WPS = 2.6  # Sprechtempo der Stimme (Wörter pro Sekunde), gemessen an früheren Videos
+
+
+def _icon(v: float, top: float = 10) -> str:
+    r = v / top
+    return "🟢" if r >= 0.85 else ("🟡" if r >= 0.7 else "🔴")
+
+
+def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[str, str, bool]]:
+    """Gemessene Werte: (Name, Wert, im Zielbereich?)."""
+    texts = [s.get("text", "") for s in script.get("scenes", [])]
+    words = sum(len(t.split()) for t in texts)
+    lo, hi = (75, 95) if explain else (40, 58)
+    dur = None
+    a = ((qa or {}).get("de") or {}).get("audio") or {}
+    if a.get("duration"):
+        dur = float(a["duration"])
+    est = dur or words / WPS
+    sents = [x for t in texts for x in re.split(r"(?<=[.!?])\s+", t) if x.strip()]
+    longest = max((len(x.split()) for x in sents), default=0)
+    out = [("Länge", f"{est:.0f} s{' (geschätzt)' if not dur else ''} · Ziel {lo}–{hi} s", lo - 3 <= est <= hi + 3),
+           ("Längster Satz", f"{longest} Wörter · Ziel ≤ 14", longest <= 14),
+           ("Szenen", f"{len(texts)} · je ~{est / max(len(texts), 1):.0f} s", 3 <= est / max(len(texts), 1) <= 9)]
+    if a:
+        if a.get("lufs") is not None:
+            out.append(("Lautheit", f"{a['lufs']} LUFS · Ziel −16 bis −12", -17 <= float(a["lufs"]) <= -11))
+        if a.get("sync_max_s") is not None:
+            out.append(("Untertitel-Sync", f"max. {a['sync_max_s']} s Versatz", float(a["sync_max_s"]) <= 0.25))
+    v = ((qa or {}).get("de") or {}).get("vision") or {}
+    if v.get("ok") is not None:
+        n = len(v.get("issues") or [])
+        out.append(("Bildprüfung", "ohne Befund" if not n else f"{n} Hinweis(e)", n == 0))
+    return out
+
+
+def _review(res: dict) -> dict:
+    rv = res.get("reviews") or []
+    return next((r for r in reversed(rv) if r.get("chosen")), rv[-1] if rv else {})
+
+
+def telegram_text(res: dict, explain: bool, qa: dict | None = None) -> str:
+    rev = _review(res)
+    sc = rev.get("scorecard") or {}
+    vir = ((res.get("viral") or [{}])[-1]).get("viral_score")
+    lines = ["📊 <b>Bewertung</b>"]
+    if vir is not None:
+        lines.append(f"{_icon(vir, 100)} Viralität gesamt: <b>{vir}</b>/100")
+    if rev.get("laien_score") is not None:
+        lines.append(f"{_icon(rev['laien_score'])} Verständlichkeit gesamt: <b>{rev['laien_score']}</b>/10")
+    for k, lab in LABELS:
+        v = sc.get(k)
+        if isinstance(v, (int, float)):
+            lines.append(f"{_icon(v)} {lab}: {v:g}/10")
+    lines.append("\n📏 <b>Gemessen</b>")
+    for name, val, ok in metrics(res.get("de") or {}, explain, qa):
+        lines.append(f"{'✅' if ok else '⚠️'} {name}: {html.escape(val, quote=False)}")
+    fc = res.get("factcheck") or {}
+    lines.append(f"{'✅' if fc.get('all_ok') else '⚠️'} Fakten: {'alles belegt' if fc.get('all_ok') else 'Hinweise im Bericht'}")
+    if rev.get("strengths"):
+        lines.append("\n💪 <b>Stark</b>\n" + "\n".join(f"• {html.escape(x, quote=False)}" for x in rev["strengths"][:3]))
+    imp = (rev.get("improve") or []) + [f"{n}: {v}" for n, v, ok in metrics(res.get("de") or {}, explain, qa) if not ok]
+    if imp:
+        lines.append("\n🔧 <b>Nachbessern</b>\n" + "\n".join(f"{i}. {html.escape(x, quote=False)}" for i, x in enumerate(imp[:5], 1)))
+        lines.append("\n<i>Tipp: Antworte z. B. „Punkt 1 umsetzen“ oder schreib deinen eigenen Wunsch.</i>")
+    return "\n".join(lines)
+
+
+def html_block(res: dict, explain: bool, qa: dict | None = None) -> str:
+    """Für den ausführlichen Bericht (HTML)."""
+    t = telegram_text(res, explain, qa)
+    return ('<div style="font-family:Arial,sans-serif;font-size:14px;line-height:1.5;background:#f6f8fa;'
+            'border-radius:8px;padding:10px 12px;margin:10px 0">' + t.replace("\n", "<br>") + "</div>")

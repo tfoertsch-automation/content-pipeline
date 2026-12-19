@@ -117,6 +117,10 @@ Fakten, Zahlen, CVE-Nummern, Versionen und Jahreszahlen sind gegen aktuelle Quel
 SKRIPT: {json.dumps(script, ensure_ascii=False)}
 {("ÄNDERUNGSWÜNSCHE DES NUTZERS (sind umgesetzt und MÜSSEN beim Überarbeiten erhalten bleiben): " + keep) if keep else ""}
 Bewertet ehrlich und streng – die Werte entscheiden, ob das Video in Produktion geht.
+SCORECARD (bewertet die EINGEREICHTE Fassung, nicht eure Überarbeitung): hook = stoppt das Wischen in 2 s;
+verstaendlich = Laien verstehen alles; spannung = Spannungsbogen, kein Durchhänger bis zum Ende; nutzen = konkreter,
+machbarer Tipp für Zuschauer; emotion = Neugier/Betroffenheit ("betrifft mich das?"); bildsprache = Szenen lassen
+sich klar bebildern und Bild passt zum Text; ende = starker Schluss, idealerweise Rückbezug auf den Anfang.
 Mehr als EIN Vergleich/Bild im ganzen Skript (z. B. Rezeption + Schaufenster + Tresor) -> laien_score höchstens 6.
 Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn laien_issues nicht leer ist,
 laien_score < {LAIEN_MIN}, hook_score < 8,
@@ -125,7 +129,12 @@ eine Pflicht-Szene fehlt oder die Länge nicht passt.
 Antworte als JSON: {{"score": 1-10, "hook_score": 1-10, "laien_score": 1-10,
 "laien_issues": ["Szene N: '<Zitat>' -> einfacher: '...'"], "issues": ["Redakteur: ..."], "viral_score": 0-100,
 "retention_risks": ["Szene N: ..."], "hook_variants": ["3 alternative Hooks, max. 10 Wörter"],
-"title_variants": ["2 Titel"], "changes": ["was ihr geändert habt / ändern würdet"], "rewrite_needed": true|false,
+"title_variants": ["2 Titel"], "changes": ["was ihr geändert habt / ändern würdet"],
+"scorecard": {{"hook": 1-10, "verstaendlich": 1-10, "spannung": 1-10, "nutzen": 1-10, "emotion": 1-10,
+  "bildsprache": 1-10, "ende": 1-10}},
+"strengths": ["2 konkrete Stärken, je max. 12 Wörter"],
+"improve": ["2–3 konkrete Nachbesserungen der bewerteten Fassung, je 'Szene N: …', max. 15 Wörter"],
+"rewrite_needed": true|false,
 "improved": <vollständiges Skript im selben Schema, nur wenn rewrite_needed, sonst null>}}"""
     data, _ = llm.generate_json(prompt)
     data["viral_score"] = int(data.get("viral_score") or 0)

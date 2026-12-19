@@ -658,7 +658,8 @@ def _review(script: dict, explain: bool, minimal: bool, log, feedback: str = "")
             f"Viralität {vs}/100" + (" ✓ Ziel erreicht" if ok else " → überarbeiten"))
         viral.append({**{k: rev.get(k) for k in ("viral_score", "hook_score", "retention_risks", "hook_variants",
                                                  "title_variants", "changes")}, "round": r})
-        reviews.append({**{k: rev.get(k) for k in ("score", "hook_score", "laien_score", "laien_issues", "issues")},
+        reviews.append({**{k: rev.get(k) for k in ("score", "hook_score", "laien_score", "laien_issues", "issues",
+                                                   "scorecard", "strengths", "improve")},
                         "viral_score": vs, "round": r})
         rank = (min(laien / virality.LAIEN_MIN, vs / virality.THRESHOLD), laien + vs / 10)
         if best is None or rank > best[0]:
