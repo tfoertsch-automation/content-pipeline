@@ -1,0 +1,127 @@
+{
+  "time": "2026-12-19T23:12:30.025086+00:00",
+  "de": {
+    "channel": "Bitey - Security erklärt",
+    "subscribers": 3,
+    "views": 36,
+    "videos": [
+      {
+        "id": "9vo74B6iM0Q",
+        "title": "Unsichtbare Hacker: Warum dein Virenscanner versagt | Bitey erklärt",
+        "published": "2026-12-19T22:57:06Z",
+        "duration": "PT1M14S",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "keLyjr1cxSE",
+        "title": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+        "published": "2026-12-19T22:35:44Z",
+        "duration": "PT1M13S",
+        "views": 27,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "ZlfXIWZ51rA",
+        "title": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+        "published": "2026-12-19T19:05:55Z",
+        "duration": "PT1M26S",
+        "views": 31,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "rptwPYUK1Uo",
+        "title": "Acronis Backup: Server-Übernahme durch Plugin-Lücke | Bitey",
+        "published": "2026-12-19T09:01:03Z",
+        "duration": "PT48S",
+        "views": 38,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "HU9tWnR2aaA",
+        "title": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+        "published": "2026-12-18T12:36:47Z",
+        "duration": "PT1M12S",
+        "views": 16,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "ytFZCadnpkg",
+        "title": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
+        "published": "2026-12-18T12:34:17Z",
+        "duration": "PT52S",
+        "views": 21,
+        "likes": 0,
+        "comments": 0
+      }
+    ],
+    "analytics_note": null
+  },
+  "en": {
+    "channel": "Bitey - Bug Security of the Day",
+    "subscribers": 1,
+    "views": 11,
+    "videos": [
+      {
+        "id": "UagogHT6hT8",
+        "title": "Invisible Hackers: Why Your Antivirus Fails | Bitey explains",
+        "published": "2026-12-19T22:56:00Z",
+        "duration": "PT1M11S",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "DkVOi-XF3ko",
+        "title": "Authentication Bypass: In Without a Password | Bitey explains",
+        "published": "2026-12-19T22:37:05Z",
+        "duration": "PT1M22S",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "dmc7eRuq91I",
+        "title": "Why You Must Install Updates IMMEDIATELY | Bitey explains",
+        "published": "2026-12-19T19:07:20Z",
+        "duration": "PT1M16S",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "clGU32JuL8U",
+        "title": "Acronis Backup: Server Takeover via Plugin Flaw | Bitey",
+        "published": "2026-12-19T09:02:06Z",
+        "duration": "PT41S",
+        "views": 5,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "3iuVyC2jR00",
+        "title": "CVSS, EPSS & KEV: Which Vulnerability Actually | Bitey explains",
+        "published": "2026-12-18T12:41:27Z",
+        "duration": "PT1M10S",
+        "views": 8,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "id": "jB57EoTprDE",
+        "title": "Cisco VPN Alert: CVSS 10.0 Actively Exploited | Bitey",
+        "published": "2026-12-18T12:39:48Z",
+        "duration": "PT52S",
+        "views": 7,
+        "likes": 0,
+        "comments": 0
+      }
+    ],
+    "analytics_note": null
+  }
+}
