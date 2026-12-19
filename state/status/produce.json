@@ -1,22 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-19",
-  "started": "2026-12-19T09:04:00.711194+00:00",
+  "started": "2026-12-19T09:30:48.314904+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 3,
-      "storyboard": true,
+      "version": 4,
       "title": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-19-v4",
       "factcheck_ok": true,
-      "viral": 88
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 95%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
+      },
+      "score": 9,
+      "viral": 88,
+      "qa": {
+        "de": true,
+        "en": true
+      }
     }
   ],
-  "finished": "2026-12-19T09:27:17.345590+00:00",
-  "version": 3,
+  "finished": "2026-12-19T09:40:57.122232+00:00",
+  "version": 4,
   "title": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-19-v4",
   "factcheck_ok": true,
-  "viral": 88
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 95%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
+  },
+  "score": 9,
+  "viral": 88,
+  "qa": {
+    "de": true,
+    "en": true
+  }
 }
