@@ -20,6 +20,17 @@ FLOSKELN = {"de": [r"\bin der heutigen zeit\b", r"\bheute geht es um\b", r"\bhal
             "en": [r"\bin today'?s video\b", r"\bhey guys\b", r"\bwelcome back\b", r"\bdon'?t forget to subscribe\b",
                    r"\bin this video\b"]}
 KEYWORD_MAX = 22
+# Fester Abschluss-Aufruf nach jedem Video (Vorgabe Nutzer 19.12.2026), eigene Szene mit Like/Abo/Kommentar-Animation
+CTA = {("threat", "de"): "Für mehr solcher Security-Bugs lasst gerne ein Like und ein Abo da. Und falls ihr noch mehr "
+                         "Beispiele habt, kommentiert gerne unter dem Video.",
+       ("threat", "en"): "For more security bugs like this, leave a like and subscribe. And if you know more examples, "
+                         "drop them in the comments.",
+       ("explain", "de"): "Für mehr solcher Erklärvideos zu Cybersecurity-Themen lasst gerne ein Like oder ein Abo da. "
+                          "Und schreibt in die Kommentare, welches Thema ihr im nächsten Video sehen möchtet.",
+       ("explain", "en"): "For more cybersecurity explainers, leave a like or subscribe. And tell us in the comments "
+                          "which topic you want to see next."}
+CTA_KEYWORD = {"de": "Like, Abo & Kommentar", "en": "Like & Subscribe"}
+CTA_SECONDS = 14  # Puffer für die Sprechzeit des Aufrufs
 
 
 STOP = {"de": {"im", "in", "am", "an", "auf", "aus", "bei", "mit", "nach", "von", "vom", "zu", "zum", "zur", "für", "über",
@@ -48,9 +59,26 @@ def _strip_signoff(text: str) -> str:
     return text
 
 
+def strip_cta(script: dict) -> None:
+    """Abschluss-Aufruf entfernen (wird immer frisch und unverändert ans Ende gesetzt)."""
+    starts = tuple(v[:20].lower() for v in CTA.values())
+    script["scenes"] = [sc for sc in script.get("scenes") or []
+                        if sc.get("visual") != "cta" and not sc.get("text", "").strip().lower().startswith(starts)]
+
+
+def add_cta(script: dict, kind: str, lang: str) -> None:
+    """Feste Schluss-Szene: Like, Abo, Kommentar (Text wird von keinem Agenten verändert)."""
+    strip_cta(script)
+    script.setdefault("scenes", []).append({
+        "text": CTA[(kind, lang)], "keyword": CTA_KEYWORD[lang], "display": "shield", "expression": "happy",
+        "visual": "cta", "src": [], "lines": [], "steps": [], "columns": [], "list_title": "", "items": [],
+        "doors": {}, "analogy": None})
+
+
 def enforce(script: dict, kind: str, lang: str) -> list[str]:
     """Korrigiert das Skript in place, gibt die Liste der Korrekturen zurück."""
     fixes: list[str] = []
+    strip_cta(script)
     scenes = script.get("scenes") or []
     if not scenes:
         return fixes

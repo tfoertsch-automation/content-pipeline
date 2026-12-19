@@ -20,13 +20,14 @@ def _icon(v: float, top: float = 10) -> str:
 
 def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[str, str, bool]]:
     """Gemessene Werte: (Name, Wert, im Zielbereich?)."""
-    texts = [s.get("text", "") for s in script.get("scenes", [])]
+    texts = [s.get("text", "") for s in script.get("scenes", []) if s.get("visual") != "cta"]  # ohne festen Abschluss
     words = sum(len(t.split()) for t in texts)
     lo, hi = (75, 95) if explain else (40, 58)
     dur = None
     a = ((qa or {}).get("de") or {}).get("audio") or {}
     if a.get("duration"):
-        dur = float(a["duration"])
+        cta_words = sum(len(s.get("text", "").split()) for s in script.get("scenes", []) if s.get("visual") == "cta")
+        dur = float(a["duration"]) - cta_words / WPS
     est = dur or words / WPS
     sents = [x for t in texts for x in re.split(r"(?<=[.!?])\s+", t) if x.strip()]
     longest = max((len(x.split()) for x in sents), default=0)

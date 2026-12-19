@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 
 BRANCH, PATH = "progress", "progress.json"
 STEPS = {
-    "storyboard": ["Recherche & Quellen", "Skript schreiben", "Qualitätsrunden", "Faktencheck", "Szenenbild, Marke & Überschriften",
+    "storyboard": ["Recherche & Quellen", "Skript schreiben", "Qualitätsrunden", "Faktencheck", "Szenenbild, Marke, Überschriften & Rechtschreibung",
                    "Storyboard zeichnen & senden"],
     "video": ["Skript übernehmen/überarbeiten", "Stimme DE & EN", "Rendern DE & EN", "Video-Prüfung",
               "Hochladen", "An Telegram senden"],
@@ -114,8 +114,8 @@ def from_log(msg: str) -> None:
             step("Qualitätsrunden", msg.split(" → ")[0].split(" ✓")[0][:120])
         elif msg.startswith(("Faktencheck", "Korrektur des Faktenprüfers")):
             step("Faktencheck", msg[:80])
-        elif msg.startswith(("Szenenbild", "Marken", "Überschriften")):
-            step("Szenenbild, Marke & Überschriften", msg[:80])
+        elif msg.startswith(("Szenenbild", "Marken", "Überschriften", "Rechtschreib")):
+            step("Szenenbild, Marke, Überschriften & Rechtschreibung", msg[:80])
     else:
         if msg.startswith("Stimme"):
             step("Stimme DE & EN", msg[:80])

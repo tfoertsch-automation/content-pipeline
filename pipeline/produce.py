@@ -299,7 +299,8 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
                            check=True, capture_output=True)
         except Exception as e:  # noqa: BLE001
             log("Keine Stimme der Vorversion verfügbar:", getattr(e, "stderr", e))
-    max_speech = 92.0 if explain else 56.0
+    from .brand import CTA_SECONDS
+    max_speech = (92.0 if explain else 56.0) + CTA_SECONDS  # + fester Abschluss-Aufruf (Like/Abo/Kommentar)
     progress.step("Stimme DE & EN", force=True)
     metas, voices = {}, {}
     for lang in ("de", "en"):
