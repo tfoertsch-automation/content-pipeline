@@ -11,6 +11,8 @@ import requests
 API = "https://generativelanguage.googleapis.com/v1beta"
 PREFERRED = ["gemini-3-flash", "gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"]
 AVAILABLE: list[str] = []
+_MODELS: list[str] = []     # Modellliste nur einmal pro Lauf abfragen
+_EXHAUSTED: set[str] = set()  # Modelle mit aufgebrauchtem Tageskontingent / nicht verfügbar: im Lauf nicht mehr versuchen
 
 
 def _key() -> str:
@@ -35,6 +37,8 @@ def redact(text: str) -> str:
 def candidate_models() -> list[str]:
     if os.environ.get("GEMINI_MODEL"):
         return [os.environ["GEMINI_MODEL"]]
+    if _MODELS:
+        return [m for m in _MODELS if m not in _EXHAUSTED]
     r = requests.get(f"{API}/models", headers=_headers(), params={"pageSize": 200}, timeout=30)
     if r.status_code != 200:
         raise RuntimeError(f"Modellliste nicht abrufbar: HTTP {r.status_code} {redact(r.text[:300])}")
@@ -55,7 +59,28 @@ def candidate_models() -> list[str]:
         if n not in seen:
             seen.add(n)
             out.append(n)
-    return out
+    _MODELS[:] = out
+    return [m for m in out if m not in _EXHAUSTED]
+
+
+def _retry_delay(r) -> tuple[bool, float]:
+    """(Tageskontingent aufgebraucht?, empfohlene Wartezeit). Warten lohnt nur bei Minuten-Limits –
+    jede Wartesekunde kostet GitHub-Minuten."""
+    try:
+        det = r.json().get("error", {}).get("details", [])
+    except Exception:  # noqa: BLE001
+        det = []
+    daily, wait = False, 0.0
+    for d in det:
+        for v in d.get("violations", []) or []:
+            if "PerDay" in (v.get("quotaId", "") + v.get("quotaMetric", "")):
+                daily = True
+        if d.get("retryDelay"):
+            try:
+                wait = float(str(d["retryDelay"]).rstrip("s"))
+            except ValueError:
+                pass
+    return daily, wait
 
 
 def generate_json(prompt: str, retries: int = 3, images: list[bytes] | None = None) -> tuple[dict, str]:
@@ -69,27 +94,36 @@ def generate_json(prompt: str, retries: int = 3, images: list[bytes] | None = No
     }
     errors = []
     for model in candidate_models()[:8]:
-        for attempt in range(retries):
+        for attempt in range(2):
             try:
                 r = requests.post(f"{API}/models/{model}:generateContent", headers=_headers(),
                                   json=body, timeout=180)
             except requests.RequestException as e:
                 errors.append(f"{model}: {redact(str(e))[:150]}")
-                time.sleep(5)
+                time.sleep(3)
                 continue
             if r.status_code in (404, 400, 403):
                 errors.append(f"{model}: HTTP {r.status_code} {redact(r.text[:150])}")
+                _EXHAUSTED.add(model)
                 break  # nächstes Modell
-            if r.status_code in (429, 500, 503):
+            if r.status_code == 429:
+                daily, wait = _retry_delay(r)
+                errors.append(f"{model}: HTTP 429{' (Tageskontingent)' if daily else ''}")
+                if daily or wait > 20 or attempt:
+                    _EXHAUSTED.add(model)  # sofort nächstes Modell statt lange (bezahlt) zu warten
+                    break
+                time.sleep(max(2.0, wait))
+                continue
+            if r.status_code in (500, 503):
                 errors.append(f"{model}: HTTP {r.status_code}")
-                time.sleep(20 * (attempt + 1))
+                time.sleep(5)
                 continue
             try:
                 text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                 return json.loads(text), model
             except (KeyError, IndexError, ValueError) as e:
                 errors.append(f"{model}: Antwort nicht lesbar ({e})")
-                time.sleep(3)
+                time.sleep(2)
     raise RuntimeError("Gemini fehlgeschlagen: " + " | ".join(errors[-6:]))
 
 

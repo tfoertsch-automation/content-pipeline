@@ -29,6 +29,15 @@ def token(kind: str, day: str) -> str:
     return f"[{p}-VIDEO-{day}]" if kind == "threat" else f"[{p}-ERKL-{day}]"
 
 
+def llm_cooldown() -> bool:
+    """Nach erschöpftem Gemini-Kontingent eine Stunde Pause – verhindert teure Fehlversuche im Minutentakt."""
+    f = STATE / "llm_cooldown.json"
+    if not f.exists():
+        return False
+    from datetime import datetime, timezone
+    return datetime.now(timezone.utc).isoformat() < json.loads(f.read_text()).get("until", "")
+
+
 def backfill_days() -> list[str]:
     """Ältere Tage, deren Videos nachträglich (neu) produziert werden – state/backfill.json."""
     f = STATE / "backfill.json"

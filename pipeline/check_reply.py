@@ -413,7 +413,8 @@ def main() -> int:
         final_reminder(day, d)
 
     from .jobs import pending_jobs
-    need = any(pending_jobs(x) for x in [day, *backfill_days()])
+    from .jobs import llm_cooldown
+    need = any(pending_jobs(x) for x in [day, *backfill_days()]) and not llm_cooldown()
     print("Produktion nötig:", need)
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:

@@ -648,7 +648,7 @@ def _review(script: dict, explain: bool, minimal: bool, log, feedback: str = "")
     """Redaktion + Laien-Prüferin + Viralitäts-Experte überarbeiten so lange, bis Verständlichkeit >= 9/10 und
     Viralität >= 85/100 erreicht sind (höchstens MAX_ROUNDS Runden). Änderungswünsche des Nutzers bleiben erhalten."""
     from . import scorecard
-    MAX_ROUNDS = 6
+    MAX_ROUNDS = 4
     reviews, viral, best, passed = [], [], None, False
     for r in range(1, MAX_ROUNDS + 1):
         bad = [f"{n}: {v}" for n, v, okm in scorecard.metrics(script, explain) if not okm]
