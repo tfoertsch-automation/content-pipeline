@@ -38,6 +38,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GMX_USER: ${{ secrets.GMX_USER }}
           GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
           FORCE: ${{ github.event_name != 'schedule' && '1' || '0' }}
         run: python -m pipeline.research
       - name: Status speichern

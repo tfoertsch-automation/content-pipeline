@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import html as _html
 import json
+from pathlib import Path
 import re
 
 import requests
@@ -395,7 +396,7 @@ def gather_explain_sources(topic: dict, candidates: list[dict], extra_urls: list
 
 
 def write_explainer(topic: dict, sources: list[dict], brief: str = "") -> dict:
-    prompt = f"""{STYLE_EXPLAIN}
+    prompt = f"""{_style(True)}
 
 Schreibe das deutsche Skript für dieses Erklärvideo.
 THEMA: {topic.get('title_de')}
@@ -416,7 +417,7 @@ Antworte als JSON nach diesem Schema:
 
 
 def revise_explainer(previous: dict, feedback: str, sources: list[dict]) -> dict:
-    prompt = f"""{STYLE_EXPLAIN}
+    prompt = f"""{_style(True)}
 
 Hier ist das bisherige Skript. Der Redakteur wünscht NUR folgende Änderungen:
 FEEDBACK: {feedback}
@@ -479,7 +480,7 @@ def write_script(topic: dict, sources: list[dict], note: str = "", feedback: str
     if feedback and previous:
         extra += (f"\n\nÜBERARBEITE dieses bisherige Skript nach dem FEEDBACK DES REDAKTEURS (hat Vorrang):\n"
                   f"FEEDBACK: {feedback}\nBISHERIGES SKRIPT: {json.dumps(previous, ensure_ascii=False)}")
-    prompt = f"""{STYLE}
+    prompt = f"""{_style(False)}
 
 Schreibe das deutsche Skript für dieses Thema in 6–8 Szenen, insgesamt 95–112 gesprochene Wörter (das Video darf höchstens 58 Sekunden dauern).
 Für "affected" nutze vor allem den offiziellen CVE-Eintrag (Quelle "Betroffene Versionen laut Hersteller"): nenne
@@ -501,7 +502,7 @@ Antworte als JSON nach diesem Schema:
 
 
 def revise_minimal(previous: dict, feedback: str, sources: list[dict]) -> dict:
-    prompt = f"""{STYLE}
+    prompt = f"""{_style(False)}
 
 Hier ist das bereits freigegebene Skript. Der Redakteur wünscht NUR folgende Änderungen:
 FEEDBACK: {feedback}
@@ -637,6 +638,41 @@ def _accept_correction(orig: dict, corr: dict, explain: bool) -> bool:
     return word_count(corr) >= 0.75 * word_count(orig)
 
 
+STATE = Path(__file__).resolve().parent.parent / "state"
+HOOK_TYPES = """HOOK-TYPEN (wechsle täglich, nicht zweimal hintereinander denselben Typ):
+1) "Was wäre, wenn …?" – ein Gedankenexperiment ("Was wäre, wenn dein Router heute Nacht für Fremde arbeitet?")
+2) Alltagsszene, die jeder kennt, mit überraschender Wendung ("Du klickst auf 'Update später' – genau das nutzen sie aus.")
+3) Provokante Behauptung, die gleich aufgelöst wird ("Dein Virenscanner sieht diesen Angriff nicht.")
+4) Konkrete Zahl mit Folge ("40.000 Firewalls stehen gerade offen – vielleicht auch deine.")
+5) Direkte Frage an "dich" mit Betroffenheit ("Nutzt deine Firma Cisco? Dann solltest du das sehen.")
+Der Hook muss relatable sein (betrifft den Zuschauer) und in 2 Sekunden neugierig machen. Kein Clickbait: alles im
+Video muss das Versprechen des Hooks einlösen.
+VIELFALT (gegen austauschbare KI-Massenware): Aufbau, Formulierungen und Vergleiche dürfen sich nicht wie eine
+Schablone wiederholen; jedes Video braucht mindestens einen eigenen Gedanken – eine Einordnung, die man so nicht in
+der Pressemeldung liest (z. B. warum gerade diese Lücke für kleine Firmen gefährlich ist)."""
+
+
+def _recent_hooks(n: int = 6) -> list[str]:
+    hooks = []
+    for d in sorted(STATE.glob("2026-*"), reverse=True)[:5]:
+        for pat in ("script_v*.json", "explain_script_v*.json"):
+            fs = sorted(d.glob(pat), key=lambda f: int(f.stem.rsplit("v", 1)[1]) if f.stem.rsplit("v", 1)[1].isdigit() else 0)
+            if fs:
+                try:
+                    hooks.append(json.loads(fs[-1].read_text())["de"]["scenes"][0]["text"].split(".")[0][:90])
+                except Exception:  # noqa: BLE001
+                    pass
+    return hooks[:n]
+
+
+def _style(explain: bool) -> str:
+    from . import vorbild
+    recent = _recent_hooks()
+    return "\n".join(x for x in [STYLE_EXPLAIN if explain else STYLE, HOOK_TYPES,
+                                  ("LETZTE HOOKS (anderen Typ und andere Formulierung wählen): " + " | ".join(recent))
+                                  if recent else "", vorbild.rules_text()] if x)
+
+
 def _rules(explain: bool) -> str:
     return ("Länge 75–95 s ≈ 155–190 Wörter; Pflicht: mind. eine flow-Szene und eine compare-, list- oder doors-Szene; "
             "verständlich für Laien, jedes Fachwort sofort erklärt, Alltagsvergleich korrekt, mind. eine belegte Zahl mit Jahr"
@@ -653,7 +689,7 @@ def _review(script: dict, explain: bool, minimal: bool, log, feedback: str = "")
     for r in range(1, MAX_ROUNDS + 1):
         bad = [f"{n}: {v}" for n, v, okm in scorecard.metrics(script, explain) if not okm]
         try:
-            rev = virality.review(script, explain, STYLE_EXPLAIN if explain else STYLE, _rules(explain),
+            rev = virality.review(script, explain, _style(explain), _rules(explain),
                                   keep=feedback if minimal else "", fix=bad)
         except Exception as e:  # noqa: BLE001
             log(f"Redaktion/Viralität nicht erreichbar: {llm.redact(str(e))[:120]}")

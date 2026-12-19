@@ -37,3 +37,9 @@ def send(kind: str, day: str, prod: dict, script: dict) -> None:
         telegram.send(f"<code>{html.escape(s.get('title', ''))}</code>")
         desc = (s.get("description", "") + "\n\n" + " ".join(s.get("hashtags") or [])).strip()
         telegram.send(f"<code>{html.escape(desc[:3900])}</code>")
+        # Tipp aus dem MarcIt-Video: dieselben Videos zusätzlich auf Instagram Reels / TikTok (kostenlos, mehr Reichweite)
+        tags = " ".join((s.get("hashtags") or [])[:5] + (["#reels", "#cybersecurity"] if lang == "en"
+                                                           else ["#reels", "#itsicherheit"]))
+        short = (s.get("title", "").split(" | ")[0] + "\n\n" + (s.get("description", "").split("\n")[0])[:180]
+                 + ("\n\nFolge für mehr! 🐞" if lang == "de" else "\n\nFollow for more! 🐞") + "\n\n" + tags)
+        telegram.send(f"📱 {flag} Instagram Reels / TikTok (optional):\n<code>{html.escape(short)}</code>")

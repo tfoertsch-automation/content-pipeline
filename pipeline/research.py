@@ -401,6 +401,11 @@ def main() -> int:
                          html_body, text_body)
         status.update(ok=True, kev=len(kev), items=len(items), candidates=len(cands),
                       topics=[t.get("title_de") for t in topics], model=model, source_errors=errors)
+        try:  # einmal pro Woche: Vorbild-Analyse erfolgreicher Security-Shorts (nach der Mail, verzögert sie nicht)
+            from . import vorbild
+            vorbild.run()
+        except Exception as e:  # noqa: BLE001
+            print("Vorbild-Agent:", e)
         return 0
     except Exception as e:  # noqa: BLE001
         status["error"] = llm.redact(f"{type(e).__name__}: {e}")
