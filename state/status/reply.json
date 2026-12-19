@@ -1,18 +1,13 @@
 {
-  "time": "2026-12-19T05:23:36.554270+00:00",
+  "time": "2026-12-19T08:19:36.268626+00:00",
   "replies": [
     {
-      "kind": "topic",
-      "first_line": "4 A",
-      "parsed": {
-        "skip": false,
-        "ranks": [
-          4
-        ],
-        "note": "",
-        "explainer": "A",
-        "received": "2026-12-19T05:22:53+00:00"
-      }
+      "kind": "threat",
+      "first_line": "Ok"
+    },
+    {
+      "kind": "explain",
+      "first_line": "Hook schärfen"
     }
   ],
   "token": "[BITEY-2026-12-19]"
