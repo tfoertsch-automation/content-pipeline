@@ -9,6 +9,7 @@ import tempfile
 from pathlib import Path
 
 from . import telegram
+from .brand import social_platforms
 
 CHANNEL = {"de": "Bitey - Security erklärt", "en": "Bitey - Bug Security of the Day"}
 WHEN = {"threat": "heute 7:30 Uhr (bzw. sofort, falls schon später)", "explain": "heute 16:00 Uhr (bzw. sofort, falls schon später)"}
@@ -38,20 +39,38 @@ def send(kind: str, day: str, prod: dict, script: dict) -> None:
         links = cross_links(lang, "youtube")
         desc = (s.get("description", "") + (f"\n\n{links}" if links else "") + "\n\n" + " ".join(s.get("hashtags") or [])).strip()
         telegram.send(f"▶️ {flag} <b>YouTube</b> – Beschreibung:\n<code>{html.escape(desc[:3900])}</code>")
-        # Dieselben Videos zusätzlich auf Instagram Reels und TikTok, je Plattform mit Verweis auf die anderen Kanäle
-        hook = s.get("title", "").split(" | ")[0]
-        lead = (s.get("description", "").split("\n")[0])[:180]
-        follow = "Folge für mehr! 🐞" if lang == "de" else "Follow for more! 🐞"
-        base = (s.get("hashtags") or [])[:5]
-        ig = cross_links(lang, "instagram")
-        ig_txt = f"{hook}\n\n{lead}\n\n{follow}" + (f"\n\n{ig}" if ig else "") + "\n\n" + " ".join(
-            base + ["#reels", "#cybersecurity" if lang == "en" else "#itsicherheit"])
-        telegram.send(f"📸 {flag} <b>Instagram Reels</b> – Beschreibung:\n<code>{html.escape(ig_txt)}</code>")
-        tt = cross_links(lang, "tiktok")
-        tt_txt = f"{hook}\n\n{lead}\n\n{follow}" + (f"\n\n{tt}" if tt else "") + "\n\n" + " ".join(
-            base[:4] + ["#fyp", "#cybersecurity" if lang == "en" else "#itsicherheit"])
-        telegram.send(f"🎵 {flag} <b>TikTok</b> – Titel/Beschreibung:\n<code>{html.escape(tt_txt[:2200])}</code>")
+        telegram.send(f"📸 {flag} <b>Instagram Reels</b> – Beschreibung:\n<code>{html.escape(ig_caption(s, lang))}</code>")
+        if "tiktok" in social_platforms():
+            telegram.send(f"🎵 {flag} <b>TikTok</b> – Titel/Beschreibung:\n<code>{html.escape(tt_caption(s, lang))}</code>")
 
+
+def _parts(s: dict, lang: str) -> tuple[str, str, str, list]:
+    hook = s.get("title", "").split(" | ")[0]
+    lead = (s.get("description", "").split("\n")[0])[:180]
+    follow = "Folge für mehr! 🐞" if lang == "de" else "Follow for more! 🐞"
+    return hook, lead, follow, (s.get("hashtags") or [])[:5]
+
+
+def _tags(tags: list) -> str:
+    seen, out = set(), []
+    for t in tags:
+        if t and t.lower() not in seen:
+            seen.add(t.lower()); out.append(t)
+    return " ".join(out)
+
+
+def ig_caption(s: dict, lang: str) -> str:
+    hook, lead, follow, base = _parts(s, lang)
+    ig = cross_links(lang, "instagram")
+    return f"{hook}\n\n{lead}\n\n{follow}" + (f"\n\n{ig}" if ig else "") + "\n\n" + _tags(
+        base + ["#reels", "#cybersecurity" if lang == "en" else "#itsicherheit"])
+
+
+def tt_caption(s: dict, lang: str) -> str:
+    hook, lead, follow, base = _parts(s, lang)
+    tt = cross_links(lang, "tiktok")
+    return (f"{hook}\n\n{lead}\n\n{follow}" + (f"\n\n{tt}" if tt else "") + "\n\n" + _tags(
+        base[:4] + ["#fyp", "#cybersecurity" if lang == "en" else "#itsicherheit"]))[:2200]
 
 YT = {"de": "bitey_bug_de", "en": "bitey_bug_en"}
 

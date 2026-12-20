@@ -1,0 +1,21 @@
+name: Instagram-Texte Altvideos
+on:
+  push:
+    branches: [main]
+    paths: [".github/ig-backlog-now"]
+permissions:
+  contents: write
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 -m pipeline.ig_backlog
+      - if: always()
+        run: bash scripts/commit-state.sh "Instagram-Texte ${{ github.run_id }}"
