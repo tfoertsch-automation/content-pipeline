@@ -1,31 +1,40 @@
 {
   "stage": "produce",
   "day": "2026-12-20",
-  "started": "2026-12-20T05:41:33.423253+00:00",
+  "started": "2026-12-20T05:51:06.229905+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 1,
-      "storyboard": true,
+      "version": 2,
       "title": "Behörden-Skandal: Uralt-Lücke verschwiegen | Bitey",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-20-v2",
       "factcheck_ok": false,
-      "viral": 90
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 87%)",
+        "en": "gemini-3.1-flash-tts-preview / Charon (Abgleich 94%)"
+      },
+      "score": 9,
+      "viral": 90,
+      "qa": {
+        "de": true,
+        "en": true
+      }
     },
     {
       "kind": "explain",
       "ok": true,
-      "version": 1,
+      "version": 2,
       "storyboard": true,
       "title": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
       "factcheck_ok": false,
-      "viral": 92
+      "viral": 90
     }
   ],
-  "finished": "2026-12-20T05:42:54.614718+00:00",
-  "version": 1,
+  "finished": "2026-12-20T05:57:26.527240+00:00",
+  "version": 2,
   "title": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
   "factcheck_ok": false,
-  "viral": 92
+  "viral": 90
 }

@@ -12,6 +12,17 @@
       ],
       "title_de": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
       "title_en": "Why your firewall is the ultimate open door | Bitey explains"
+    },
+    {
+      "version": 2,
+      "storyboard": true,
+      "created": "2026-12-20T05:57:24.817239+00:00",
+      "feedback": "Nenne die 3 Schritte die durchgeführt werden",
+      "release": "",
+      "topic_id": "edge-devices",
+      "improve": [],
+      "title_de": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+      "title_en": "Why your firewall is the ultimate open door | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

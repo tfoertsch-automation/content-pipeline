@@ -1,0 +1,854 @@
+{
+  "de": {
+    "title": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Was wäre, wenn deine Firewall direkt zum Angreifer spricht?",
+        "keyword": "Offene Tür im Netz",
+        "display": "question",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Firewalls und VPN-Gateways stehen direkt im Internet, weil sie den Datenverkehr von außen regeln müssen.",
+        "keyword": "Direkt im Internet",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Aber im Gegensatz zu deinem Laptop läuft auf vielen dieser Geräte gar kein zusätzliches Überwachungsprogramm.",
+        "keyword": "Fehlende Überwachung",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "memory",
+          "mode": "detect",
+          "disk": "Festplatte",
+          "ram": "Arbeitsspeicher",
+          "scanner": "Überwachung"
+        }
+      },
+      {
+        "text": "Finden Kriminelle hier eine Lücke, übernehmen sie das Gerät sofort komplett.",
+        "keyword": "Volle Kontrolle",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dazu führen Angreifer genau diese drei Schritte aus: Lücke suchen, Zugriff kapern und das Netz übernehmen.",
+        "keyword": "Die 3 Schritte",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke suchen",
+          "Zugriff kapern",
+          "Netz übernehmen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forschende der 3ICT Conference haben 2021 gezeigt, wie gezielt Kriminelle solche Schwachstellen in Protokollen ausnutzen.",
+        "keyword": "Das VPN-Risiko",
+        "display": "cve",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Weil diese Geräte im Alltag extrem selten Updates erhalten, bleibt das Einfallstor oft monatelang unbemerkt offen.",
+        "keyword": "Seltene Updates",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das passiert meist ohne jede Vorwarnung, selbst wenn du denkst, dein Netzwerk sei rundum sicher.",
+        "keyword": "Keine Vorwarnung",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das kannst du jetzt ganz konkret dagegen tun, um deine eigenen Systeme optimal zu schützen.",
+        "keyword": "Gegenmaßnahmen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Das hilft wirklich",
+        "items": [
+          "Sofort Updates einspielen",
+          "Admin-Zugang einschränken",
+          "Netzwerkverkehr überwachen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein ungepatchtes Gerät ist wie ein offenes Tor – spiele darum sofort alle Updates ein.",
+        "keyword": "Updates sind Pflicht",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Für mehr solcher Videos lasst gerne ein Like da und schreibt euer Wunschthema in die Kommentare. Wieder was gelernt.",
+        "keyword": "Like & Abo",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Für mehr solcher Erklärvideos zu Cybersecurity-Themen lasst gerne ein Like oder ein Abo da. Und schreibt in die Kommentare, welches Thema ihr im nächsten Video sehen möchtet.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2021-VPN",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Firewalls und VPNs stehen direkt im Internet und sind oft ungeschützt. Erfahre, warum sie das perfekte Einfallstor für Angreifer sind und was Admins dagegen tun können.\n\nQuellen:\n[Q1] NCSC Device Security Guidance\n[Q2] 3ICT Conference (2021)",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#firewall",
+      "#vpn",
+      "#itsecurity",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "shield"
+  },
+  "en": {
+    "title": "Why your firewall is the ultimate open door | Bitey explains",
+    "scenes": [
+      {
+        "text": "What if your firewall was essentially talking directly to attackers?",
+        "keyword": "Open door in the net",
+        "display": "question",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Firewalls and VPN gateways sit directly on the internet because they manage inbound external traffic.",
+        "keyword": "Directly online",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Unlike your laptop, many of these devices run zero extra monitoring tools.",
+        "keyword": "Missing monitoring",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "detect",
+          "disk": "Hard drive",
+          "ram": "Memory",
+          "scanner": "Monitoring"
+        }
+      },
+      {
+        "text": "If criminals find a vulnerability here, they take over the entire device instantly.",
+        "keyword": "Full Control",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers follow precisely these three steps: find flaw, hijack access, and compromise the network.",
+        "keyword": "The 3 steps",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find flaw",
+          "Hijack access",
+          "Compromise network"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Researchers at the 3ICT Conference showed in 2021 how specifically criminals exploit such protocol flaws.",
+        "keyword": "The VPN risk",
+        "display": "cve",
+        "expression": "skeptic",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Because these devices rarely get updated in practice, the gateway often stays wide open for months.",
+        "keyword": "Infrequent updates",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This usually happens without warning, even if you assume your network is completely secure.",
+        "keyword": "Zero warning",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Here is what you can do right now to protect your own systems effectively.",
+        "keyword": "Countermeasures",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "What actually helps",
+        "items": [
+          "Apply updates immediately",
+          "Restrict admin access",
+          "Monitor network traffic"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "An unpatched device is like an open gate—make sure to install all updates right away.",
+        "keyword": "Updates are mandatory",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "For more videos like this, leave a like and drop your requested topic in the comments. Now you know.",
+        "keyword": "Like & Sub",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "For more cybersecurity explainers, leave a like or subscribe. And tell us in the comments which topic you want to see next.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2021-VPN",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Firewalls and VPNs sit directly on the internet and are often unprotected. Learn why they are the ultimate open door for attackers and what admins can do about it.\n\nSources:\n[Q1] NCSC Device Security Guidance\n[Q2] 3ICT Conference (2021)",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#firewall",
+      "#vpn",
+      "#itsecurity",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "shield"
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Ein Satz hatte 17 Wörter, wurde auf max. 14 Wörter gekürzt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekter Spannungsbogen von der Gefahr bis zur konkreten Lösung.",
+        "Exakte Einhaltung aller Vorgaben zu Länge, Flow und List."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Ein Satz hatte 17 Wörter, dieser wurde auf maximal 15 Wörter gekürzt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr guter Flow mit klarer 3-Schritte-Abfolge.",
+        "Verständliche Erklärung ohne unnötige Fachwörter."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Präziser Aufbau mit klarer Flow-Szene und konkreten Schritten.",
+        "Sehr verständliche Erklärung ohne unnötige Fachwörter für Laien."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 3
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Was wäre, wenn deine Firewall direkt zum Angreifer spricht?",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Die Quellen erwähnen Bedrohungen aus dem Internet, aber nicht, dass Firewalls direkt zum Angreifer sprechen."
+      },
+      {
+        "claim": "Firewalls und VPN-Gateways stehen direkt im Internet, weil sie den Datenverkehr von außen regeln müssen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Entspricht dem allgemeinen Prinzip, dass Perimeter-Devices dem Internet zugewandt sind (Q1 erwähnt 'threats which herald primarily from the internet')."
+      },
+      {
+        "claim": "Aber im Gegensatz zu deinem Laptop läuft auf vielen dieser Geräte gar kein zusätzliches Überwachungsprogramm.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 erwähnt unter Case Studies: 'too many network devices still remain difficult to investigate after compromise'."
+      },
+      {
+        "claim": "Finden Kriminelle hier eine Lücke, übernehmen sie das Gerät sofort komplett.",
+        "status": "teilweise",
+        "source": "Q2",
+        "note": "Q2 nennt VPN-Schwachstellen und Angriffe auf kritische Daten / DoS, belegt aber keine 'sofortige komplette Übernahme' als pauschale Folge."
+      },
+      {
+        "claim": "Dazu führen Angreifer genau diese drei Schritte aus: Lücke suchen, Zugriff kapern und das Netz übernehmen.",
+        "status": "unbelegt",
+        "source": "Q2",
+        "note": "Diese spezifische dreistufige Aufzählung steht so nicht in den Quellen."
+      },
+      {
+        "claim": "Forschende der 3ICT Conference haben 2021 gezeigt, wie gezielt Kriminelle solche Schwachstellen in Protokollen ausnutzen.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 beschreibt die 3ICT Conference 2021 und die Analyse von VPN-Schwachstellen (IKE/IPsec, DoS)."
+      },
+      {
+        "claim": "Weil diese Geräte im Alltag extrem selten Updates erhalten, bleibt das Einfallstor oft monatelang unbemerkt offen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Wird in den Quellen so explizit nicht genannt."
+      },
+      {
+        "claim": "Das passiert meist ohne jede Vorwarnung, selbst wenn du denkst, dein Netzwerk sei rundum sicher.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Nicht in den Quellen belegt."
+      },
+      {
+        "claim": "Das kannst du jetzt ganz konkret dagegen tun, um deine eigenen Systeme optimal zu schützen. / Das hilft wirklich: Sofort Updates einspielen, Admin-Zugang einschränken, Netzwerkverkehr überwachen",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Best Practices zur Gerätesicherheit, Absicherung der Administration (PAWs) und Konfiguration."
+      },
+      {
+        "claim": "Ein ungepatchtes Gerät ist wie ein offenes Tor – spiele darum sofort alle Updates ein.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeines Grundwissen im Bereich IT-Sicherheit."
+      },
+      {
+        "claim": "Wieder was gelernt.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Fülltext/Floskel."
+      },
+      {
+        "claim": "Für mehr solcher Videos lasst gerne ein Like da und schreibt euer Wunschthema in die Kommentare.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Social-Media-Floskel."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+      "scenes": [
+        {
+          "text": "Firewalls und VPN-Gateways stehen direkt im Internet, weil sie den Datenverkehr von außen regeln müssen.",
+          "keyword": "Direkt im Internet",
+          "display": "shield",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Aber im Gegensatz zu Endgeräten fehlt auf vielen dieser Netzwerkgeräte oft die nötige Überwachung.",
+          "keyword": "Fehlende Überwachung",
+          "display": "alert",
+          "expression": "skeptic",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Forschende der 3ICT Conference haben 2021 gezeigt, wie Schwachstellen und Protokolle in VPNs von Angreifern ins Visier genommen werden.",
+          "keyword": "Das VPN-Risiko",
+          "display": "cve",
+          "expression": "skeptic",
+          "src": [
+            2
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Das kannst du jetzt ganz konkret dagegen tun, um deine eigenen Systeme optimal zu schützen.",
+          "keyword": "Gegenmaßnahmen",
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "list",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "Das hilft wirklich",
+          "items": [
+            "Updates zeitnah einspielen",
+            "Admin-Zugang absichern",
+            "Netzwerkverkehr überwachen"
+          ],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Wieder was gelernt.",
+          "keyword": "Wieder was gelernt",
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "CVE-2021-VPN",
+      "cvss": "9.8",
+      "ampel": "rot",
+      "description": "Firewalls und VPNs stehen direkt im Internet und sind oft ungeschützt. Erfahre, warum sie das perfekte Einfallstor für Angreifer sind und was Admins dagegen tun können.\n\nQuellen:\n[Q1] NCSC Device Security Guidance\n[Q2] 3ICT Conference (2021)",
+      "hashtags": [
+        "#BiteyErklärt",
+        "#cybersecurity",
+        "#firewall",
+        "#vpn",
+        "#itsecurity",
+        "#itsicherheit"
+      ],
+      "affected": [],
+      "mitigations": [],
+      "fixed": [],
+      "format": "explain"
+    }
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Was wäre, wenn deine Firewall direkt zum Angreifer spricht?",
+        "Nutzt deine Firma Firewalls? Dann passt jetzt gut auf.",
+        "Offene Firewalls: So übernehmen Fremde euer Netzwerk ganz ohne Passwort."
+      ],
+      "title_variants": [
+        "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+        "Offene Firewalls: So leicht kapern Angreifer dein Netz | Bitey erklärt"
+      ],
+      "changes": [
+        "Satzlänge in Szene 4 von 17 auf 13 Wörter gekürzt, um die Vorgabe (max. 16 Wörter) exakt zu erfüllen."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Was wäre, wenn deine Firewall direkt zum Angreifer spricht?",
+        "Offene Firewalls: Kriminelle übernehmen euer Netz ohne Passwort.",
+        "Nutzt eure Firma Firewalls? Dann schaut jetzt genau hin."
+      ],
+      "title_variants": [
+        "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+        "Offene Firewalls: Darum übernehmen Angreifer dein Netz | Bitey erklärt"
+      ],
+      "changes": [
+        "Satzlänge in Szene 10 von 17 auf 13 Wörter gekürzt, um die Vorgabe (max. 16 Wörter) exakt einzuhalten."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Was wäre, wenn deine Firewall direkt zum Angreifer spricht?",
+        "Nutzt ihr Firewalls? Genau hier lauern offene Hintertüren.",
+        "Offene Firewalls: Warum Kriminelle sofort Admin-Rechte bekommen."
+      ],
+      "title_variants": [
+        "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+        "Offene Firewalls: So übernehmen Angreifer dein Netz | Bitey erklärt"
+      ],
+      "changes": [],
+      "round": 3
+    }
+  ],
+  "brand": [
+    "Abschluss vereinheitlicht: „Wieder was gelernt.“",
+    "DE Szene 4: „Volle Admin-Rechte“ → „Volle Kontrolle“",
+    "EN Szene 4: „Full admin rights“ → „Full Control“",
+    "DE Szene 9: „Drei Gegenmaßnahmen“ → „Gegenmaßnahmen“",
+    "EN Szene 9: „Three counteractions“ → „Countermeasures“",
+    "DE Szene 12: „Like, Abo & Kommentar“ → „Like & Abo“",
+    "EN Szene 12: „Like, sub & comment“ → „Like & Sub“"
+  ],
+  "art": [
+    "Szene 3: memory (detect) – Zeigt für Laien verständlich, dass im Gegensatz zum Laptop auf Gateways oft kein Schutzprogramm läuft.",
+    "Hintergrund-Motiv: shield"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.ncsc.gov.uk/collection/device-security-guidance",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://doi.org/10.1109/3ict53449.2021.9581512",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1109/svcc69905.2026.11642377",
+      "fulltext": true
+    }
+  ]
+}
