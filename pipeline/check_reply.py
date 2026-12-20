@@ -19,6 +19,24 @@ QUOTE_START = re.compile(r"^(>|-{2,}|Am .+ schrieb|On .+ wrote|Von:|From:|Gesend
                          r"(mit )?(freundlichen|besten|viele|liebe|lg|vg|mfg)\b.*gr(ü|ue)(ß|ss)|gru(ß|ss)\b|"
                          r"cheers|best regards|von meinem)", re.I)
 APPROVE = re.compile(r"^(ok(ay)?|passt|freigabe|freigegeben|go|ja|yes|top|perfekt|läuft|lgtm|👍)\b", re.I)
+APPROVE_ANY = re.compile(r"\b(freigegeben|freigabe|approved)\b|👍", re.I)
+CHANGE_HINT = re.compile(r"\b(aber|bitte|änder\w*|noch|statt|nicht|kürz\w*|länger|besser|ergänz\w*|weg|raus|"
+                         r"nenn\w*|sprich\w*|aussprech\w*|füg\w*|mach\w*|neu\w*)\b", re.I)
+
+
+def classify(text: str) -> str:
+    """approve = nur Freigabe; approve_after = Änderung umsetzen und danach ohne weitere Rückfrage freigeben;
+    feedback = Änderungswunsch."""
+    t = text.strip()
+    if t.startswith(("👍", "✅")) and len(t) < 20:
+        return "approve"
+    if APPROVE.match(t) and len(t) < 60 and not CHANGE_HINT.search(t):
+        return "approve"
+    if APPROVE_ANY.search(t) and CHANGE_HINT.search(t):
+        return "approve_after"
+    if APPROVE.match(t) and len(t) < 60:
+        return "feedback"  # „Ok, aber …“ = Änderungswunsch
+    return "feedback"
 
 
 def own_text(body: str) -> str:
@@ -151,13 +169,14 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
     version = len(prod["versions"])
     name = "Erklärvideo" if kind == "explain" else "Bug des Tages"
     last = prod["versions"][-1] if prod["versions"] else {}
-    if APPROVE.match(text) and len(text) < 60 and last.get("storyboard"):
+    mode = classify(text) if text != "__edit__" else "edit"
+    if mode == "approve" and last.get("storyboard"):
         # Storyboard passt -> jetzt erst vertonen und rendern (gleiches Skript)
         fl["fb"].write_text(json.dumps({"text": "Storyboard freigegeben", "received": received, "reuse_script": True,
                                         "from_storyboard": True}, ensure_ascii=False))
         notify.send(f"🎬 {name}: Storyboard freigegeben", "Das Video wird jetzt vertont und gerendert. "
                     "Es kommt in ca. 10–20 Minuten.", f"{token} Storyboard freigegeben.")
-    elif APPROVE.match(text) and len(text) < 60:
+    elif mode == "approve":
         prod["status"] = "approved"
         prod["approved"] = {"version": version, "received": received, "note": text}
         pfile.write_text(json.dumps(prod, ensure_ascii=False, indent=2))
@@ -177,8 +196,16 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
         voice_only = (re.search(r"stimme|sprecher|klang|voice|aussprache|robot", text, re.I) is not None
                       and re.search(r"hook|skript|text|szene|titel|quelle|version|cve|terminal|panel|bild|farbe",
                                     re.sub(r"stimme\w*", "", text, flags=re.I), re.I) is None)
-        fl["fb"].write_text(json.dumps({"text": text, "received": received,
-                                        "reuse_script": voice_only}, ensure_ascii=False))
+        auto = mode == "approve_after"
+        fl["fb"].write_text(json.dumps({"text": APPROVE_ANY.sub("", text).strip(" .,;!"), "received": received,
+                                        "reuse_script": voice_only, "auto_approve": auto,
+                                        "from_storyboard": auto and bool(last.get("storyboard"))}, ensure_ascii=False))
+        if auto:
+            notify.send(f"🔄✅ {name}: Änderung wird umgesetzt, danach direkt freigegeben",
+                        f"Dein Feedback: <i>{_esc(text)}</i>\nEs kommt kein weiteres Storyboard: Das fertige Video wird "
+                        "nach der Änderung automatisch freigegeben und mit Titel und Beschreibung übergeben.",
+                        f"{token} Feedback + Freigabe: {text}")
+            return
         notify.send(f"🔄 {name}: Änderung übernommen – v{version + 1} kommt",
                     f"Dein Feedback: <i>{_esc(text)}</i>\n" + ("Neues Storyboard kommt in ca. 5–10 Minuten."
                     if last.get("storyboard") else f"Version {version + 1} kommt in ca. 15–25 Minuten."),

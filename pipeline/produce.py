@@ -270,7 +270,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         previous = json.loads(fl["script"](version - 1).read_text())["de"]
     log(f"Produziere {kind} {day} v{version}: {topic['title_de']}")
     pv0 = prod["versions"]
-    sb_stage = (os.environ.get("STORYBOARD", "1") == "1" and not job.get("reuse_script")
+    sb_stage = (os.environ.get("STORYBOARD", "1") == "1" and not job.get("reuse_script") and not job.get("auto_approve")
                 and (not pv0 or pv0[-1].get("storyboard")))
     progress.start(day, kind, version, "storyboard" if sb_stage else "video")
     if not sb_stage:
@@ -386,7 +386,8 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     warn = "⚠ Prüfer-Hinweis · " if any(q.get("ok") is False for q in res["qa"].values()) else ""
     subject = f"{token} {warn}{what + ' ' if what else ''}v{version} zur Freigabe: {res['de'].get('title','')}"
     progress.step("An Telegram senden", force=True)
-    if not _send_telegram(kind, day, version, res, previews, body, warn, rel_url, job["feedback"]):
+    auto = bool(job.get("auto_approve"))  # „Änderung … Freigegeben“: nach der Änderung direkt übergeben
+    if not auto and not _send_telegram(kind, day, version, res, previews, body, warn, rel_url, job["feedback"]):
         mailer.send_html(subject, body, text, attachments=[(str(p), "video/mp4") for p in previews])
     prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(),
                              "feedback": job["feedback"], "release": rel_url, "topic_id": topic.get("id"),
@@ -396,6 +397,20 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
     fl["fb"].unlink(missing_ok=True)
     fl["fail"].unlink(missing_ok=True)
+    if auto:
+        from . import check_reply, telegram
+        name = "Erklärvideo" if explain else "Bug des Tages"
+        prod["status"] = "approved"
+        prod["approved"] = {"version": version, "received": datetime.now(timezone.utc).isoformat(),
+                            "note": "automatisch nach Änderung (Freigabe war im Feedback enthalten)"}
+        fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
+        try:
+            telegram.send(f"✅ <b>{html.escape(name)} v{version}</b> mit deiner Änderung fertig und – wie gewünscht – "
+                          "direkt freigegeben. Videos, Titel und Beschreibung folgen.")
+            telegram.send(scorecard.telegram_text(res, explain, res.get("qa")))
+        except Exception as e:  # noqa: BLE001
+            log("Telegram:", e)
+        check_reply.do_handover(d, day, kind, prod, fl, version, name, rel_url)
     return {"kind": kind, "ok": True, "version": version, "title": res["de"].get("title"), "release": rel_url,
             "factcheck_ok": res["factcheck"].get("all_ok"), "voices": voices,
             "score": (res["reviews"] or [{}])[-1].get("score"),
@@ -453,6 +468,20 @@ def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
     fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
     fl["fb"].unlink(missing_ok=True)
     fl["fail"].unlink(missing_ok=True)
+    if auto:
+        from . import check_reply, telegram
+        name = "Erklärvideo" if explain else "Bug des Tages"
+        prod["status"] = "approved"
+        prod["approved"] = {"version": version, "received": datetime.now(timezone.utc).isoformat(),
+                            "note": "automatisch nach Änderung (Freigabe war im Feedback enthalten)"}
+        fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
+        try:
+            telegram.send(f"✅ <b>{html.escape(name)} v{version}</b> mit deiner Änderung fertig und – wie gewünscht – "
+                          "direkt freigegeben. Videos, Titel und Beschreibung folgen.")
+            telegram.send(scorecard.telegram_text(res, explain, res.get("qa")))
+        except Exception as e:  # noqa: BLE001
+            log("Telegram:", e)
+        check_reply.do_handover(d, day, kind, prod, fl, version, name, rel_url)
     return {"kind": kind, "ok": True, "version": version, "storyboard": True, "title": res["de"].get("title"),
             "factcheck_ok": res["factcheck"].get("all_ok"), "viral": viral}
 

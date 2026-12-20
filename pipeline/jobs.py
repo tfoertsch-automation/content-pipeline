@@ -60,10 +60,16 @@ def pending_jobs(day: str) -> list[dict]:
         if f["fail"].exists() and json.loads(f["fail"].read_text()).get("count", 0) >= 2:
             continue  # nach 2 Fehlversuchen nicht endlos wiederholen
         prod = json.loads(f["prod"].read_text()) if f["prod"].exists() else {"versions": []}
+        if prod.get("status") in ("approved", "duplicate"):
+            # Freigegeben (oder als Duplikat gestoppt): nie wieder produzieren – liegengebliebenes Feedback verwerfen
+            if f["fb"].exists():
+                f["fb"].unlink()
+            continue
         if f["fb"].exists():
             fb = json.loads(f["fb"].read_text())
             jobs.append({"kind": kind, "choice": choice, "prod": prod, "feedback": fb.get("text", ""),
-                         "reuse_script": bool(fb.get("reuse_script")), "from_storyboard": bool(fb.get("from_storyboard"))})
+                         "reuse_script": bool(fb.get("reuse_script")), "from_storyboard": bool(fb.get("from_storyboard")),
+                         "auto_approve": bool(fb.get("auto_approve"))})
         elif not prod["versions"]:
             jobs.append({"kind": kind, "choice": choice, "prod": prod, "feedback": "", "reuse_script": False})
     return jobs
