@@ -182,7 +182,11 @@ def pick(proposed: list[dict], yest: list[dict], backlog: list[dict], allowed_ur
             break
         if o["id"] not in seen:
             out.append({**o, "origin": "backlog"})
-    out = sorted(out[:3], key=lambda o: -(o.get("viral_score") or 0))
+    for o in out:  # Gesamtscore: Viralität 60 %, Laien-Interesse 40 %; Vortags-Themen leicht abgewertet
+        v, k = o.get("viral_score"), o.get("known_public")
+        if v is not None:
+            o["total_score"] = max(0, round(0.6 * float(v) + 0.4 * float(k or 5) * 10) - (5 if o.get("origin") == "vortag" else 0))
+    out = sorted(out[:3], key=lambda o: -(o.get("total_score") or o.get("viral_score") or 0))
     for letter, o in zip("ABC", out):
         o["letter"] = letter
     return out

@@ -124,6 +124,45 @@ def compact(c: dict, epss: dict, cvss: dict) -> dict:
     }
 
 
+def covered(local, days: int = 14) -> tuple[set, list[str]]:
+    """CVEs und Titel, zu denen in den letzten Tagen schon ein Video entstanden ist (nicht nochmal vorschlagen)."""
+    from datetime import timedelta
+    cves, titles = set(), []
+    for i in range(1, days + 1):
+        dx = STATE / (local - timedelta(days=i)).strftime("%Y-%m-%d")
+        tf, cf = dx / "topics.json", dx / "choice.json"
+        if not (tf.exists() and cf.exists()):
+            continue
+        ch, tp = json.loads(cf.read_text()), json.loads(tf.read_text())
+        if ch.get("skip") or not (dx / "production.json").exists():
+            continue
+        for t in tp.get("topics", []):
+            if t.get("rank") in ch.get("ranks", []):
+                cves |= set(t.get("cves") or [])
+                titles.append(t.get("title_de", ""))
+    return cves, titles
+
+
+GEWICHTE = {"viral_score": (0.20, 100), "likelihood": (0.15, 100), "viewer_impact": (0.15, 10),
+            "news_score": (0.10, 10), "known_public": (0.10, 10), "story_score": (0.10, 10),
+            "action_score": (0.10, 10), "known_it": (0.05, 10), "visual_score": (0.05, 10)}
+CONF_ABZUG = {"hoch": 0, "mittel": 5, "niedrig": 15}
+
+
+def total_score(t: dict) -> int:
+    """Gesamtscore 0–100 aus allen Kategorien (fest gewichtet, unabhängig von der Reihenfolge der KI).
+    Fehlende Werte zählen neutral (50 %), unsichere Faktenlage gibt Abzug."""
+    s = 0.0
+    for k, (w, top) in GEWICHTE.items():
+        v = (t.get("likelihood") or {}).get("pct") if k == "likelihood" else t.get(k)
+        try:
+            r = max(0.0, min(1.0, float(v) / top))
+        except (TypeError, ValueError):
+            r = 0.5
+        s += w * r
+    return max(0, round(s * 100) - CONF_ABZUG.get(t.get("confidence", "mittel"), 5))
+
+
 def likelihood(t: dict, top: list[dict]) -> dict:
     """Eintrittswahrscheinlichkeit aus Daten statt KI: KEV = wird bereits ausgenutzt, sonst höchster EPSS-Wert."""
     cves = set(t.get("cves") or [])
@@ -229,24 +268,33 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
     heads = briefing.get("headlines") or []
     if heads:
         parts.append(_h2("WEITERE MELDUNGEN"))
-        text.append("Weitere Meldungen:")
+        parts.append('<p style="font-size:13px;color:#445;margin:2px 0 6px">Auch diese kannst du als Bug des Tages '
+                     'wählen – einfach mit der Nummer antworten (ohne Vorab-Bewertung).</p>')
+        text.append("Weitere Meldungen (auch wählbar, mit Nummer antworten):")
         for h in heads[:6]:
+            num = f'<span style="background:#0b1a2a;color:#fff;border-radius:4px;padding:1px 7px;margin-right:6px">{h["rank"]}</span>' if h.get("rank") else ""
             col = AMPEL.get(h.get("ampel", "gelb"), AMPEL["gelb"])[0]
             link = (f' <a href="{html.escape(h["url"])}" style="color:#1565c0;font-size:12px">Quelle</a>'
                     if h.get("url") else "")
             parts.append(f'<div style="margin:6px 0;padding-left:10px;border-left:4px solid {col}">'
-                         f'<b>{html.escape(h.get("title_de", ""))}</b>{link}<br>'
+                         f'{num}<b>{html.escape(h.get("title_de", ""))}</b>{link}<br>'
                          f'<span style="font-size:13px;color:#445">{html.escape(h.get("note_de", ""))}</span></div>')
-            text.append(f"- {h.get('title_de','')}: {h.get('note_de','')} {h.get('url','')}")
+            text.append(f"{str(h['rank']) + '.' if h.get('rank') else '-'} {h.get('title_de','')}: {h.get('note_de','')} {h.get('url','')}")
         text.append("")
 
     # --- Themenauswahl
     parts.append(_h2("THEMEN FÜR DAS VIDEO – BITTE WÄHLEN"))
+    parts.append('<p style="font-size:12px;color:#667;margin:2px 0">Sortiert nach <b>Gesamtscore</b> (fest gewichtet): '
+                 'Viralität 20 % · Eintrittswahrscheinlichkeit 15 % · betrifft Zuschauer 15 % · Neuigkeit 10 % · '
+                 'bekannt bei Laien 10 % · Story 10 % · klarer Tipp 10 % · bekannt in der IT 5 % · bebilderbar 5 %; '
+                 'Abzug bei unsicherer Faktenlage.</p>')
     parts.append('<p style="font-size:14px;margin:4px 0 6px"><b>Antworte einfach auf diese Mail</b> mit der Nummer, '
                  'z.&nbsp;B. <code>2</code> oder <code>Thema 2 – Fokus Fortinet</code>. Mit <code>nix</code> '
                  'fällt das Video heute aus.</p><table style="width:100%;border-collapse:collapse">')
     text += ["Themen für das Video (antworte mit der Nummer):", ""]
     for t in topics:
+        if t.get("extra"):
+            continue
         src = " · ".join(f'<a href="{html.escape(u)}" style="color:#1565c0">Quelle {i+1}</a>'
                          for i, u in enumerate(t.get("sources", [])[:4]))
         tags = (["OT"] if t.get("ot") else []) + (["Grundlagen"] if t.get("kind") == "basics" else []) \
@@ -255,7 +303,8 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
                             f'{html.escape(x)}</span>' for x in tags)
         parts.append(f"""
 <tr><td style="padding:14px 0;border-bottom:1px solid #e3e8ee">
-  <div style="font-size:13px;color:#667">THEMA {t['rank']} · Vertrauen: {html.escape(t.get('confidence',''))}</div>
+  <div style="font-size:13px;color:#667">THEMA {t['rank']} · Vertrauen: {html.escape(t.get('confidence',''))}
+    <span style="float:right;background:{'#2e9e5b' if t.get('total_score', 0) >= 70 else '#f5a623' if t.get('total_score', 0) >= 55 else '#e53935'};color:#fff;border-radius:6px;padding:3px 9px;font-size:15px;font-weight:bold">Gesamt {t.get('total_score', '–')}/100</span></div>
   <div style="font-size:18px;font-weight:bold;margin:4px 0">{html.escape(t.get('title_de',''))}</div>
   <div style="font-size:13px;color:#667;margin-bottom:6px">EN: {html.escape(t.get('title_en',''))}</div>
   <div>{_badge(t.get('ampel','gelb'))} {tag_html}</div>
@@ -280,7 +329,7 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
   </div>
   <div style="font-size:13px;margin-top:4px">{src}</div>
 </td></tr>""")
-        text += [f"{t['rank']}. {t.get('title_de','')} [{t.get('ampel','')}] · Viralität {t.get('viral_score','?')}/100 · "
+        text += [f"{t['rank']}. {t.get('title_de','')} [{t.get('ampel','')}] · GESAMT {t.get('total_score','?')}/100 · Viralität {t.get('viral_score','?')}/100 · "
                  f"Laien {t.get('known_public','?')}/10 · {(t.get('likelihood') or {}).get('label','')}",
                  f"   Verbreitung: {t.get('reach_de','')}",
                  f"   Neuigkeit {t.get('news_score','?')} · betrifft Zuschauer {t.get('viewer_impact','?')} · Story "
@@ -299,6 +348,8 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
         text += [f"Erklärvideo (Buchstabe mit angeben, z. B. '2 B'; ohne Angabe = {explainers.default_letter()}):", ""]
         for o in explain_opts:
             tag = {"vortag": "vom Vortag", "backlog": "aus der Themenliste"}.get(o.get("origin"), "neu heute")
+            if o.get("total_score") is not None:
+                tag = f"GESAMT {o['total_score']}/100 · " + tag
             if o.get("viral_score") is not None:
                 tag += f" · Viralität {o['viral_score']}/100 · Laien-Interesse {o.get('known_public', '?')}/10"
             parts.append(f'<table style="width:100%;margin:6px 0;border-collapse:collapse"><tr>'
@@ -357,6 +408,11 @@ def main() -> int:
         community, c_err = sources.fetch_community()
         errors += c_err
         cands = sources.build_candidates(kev, items)
+        done_cves, done_titles = covered(local)
+        before = len(cands)
+        cands = [c for c in cands if not (set(c.get("cves") or []) & done_cves)]
+        if before - len(cands):
+            print(f"{before - len(cands)} Kandidaten ausgeschlossen – dazu gab es schon ein Video")
         for c in cands:
             sources.score(c, {}, {})
         cands.sort(key=lambda c: c["score"], reverse=True)
@@ -374,7 +430,10 @@ def main() -> int:
         yest_opts = explainers.yesterday_leftovers(local)
         backlog = explainers.next_backlog(3)
         result, model = llm.generate_json(PROMPT.format(
-            n=n, cands=json.dumps(top, ensure_ascii=False),
+            n=n, cands=json.dumps(top, ensure_ascii=False) + (
+                "\n\nBEREITS ALS VIDEO BEHANDELT (dasselbe Produkt nur vorschlagen, wenn es eine NEUE, schwerere Lücke "
+                "ist – dann im \"why\" sagen, was neu ist): " + json.dumps(done_titles, ensure_ascii=False)
+                if done_titles else ""),
             yesterday=json.dumps([{k: o.get(k) for k in ("id", "title_de", "title_en", "angle", "sources", "viral_score")}
                                   for o in yest_opts], ensure_ascii=False) or "[]",
             backlog=json.dumps([{k: o.get(k) for k in ("id", "title_de", "angle")} for o in backlog], ensure_ascii=False)))
@@ -389,6 +448,19 @@ def main() -> int:
                 h["url"] = ""
         for t in topics:
             t["likelihood"] = likelihood(t, top)
+            t["total_score"] = total_score(t)
+        topics.sort(key=lambda t: -t["total_score"])
+        for i, t in enumerate(topics, 1):
+            t["rank"] = i
+        for h in (briefing.get("headlines") or [])[:9 - len(topics)]:  # weitere Meldungen ebenfalls wählbar
+            if not h.get("title_de"):
+                continue
+            h["rank"] = len(topics) + 1
+            import re as _re
+            topics.append({"rank": h["rank"], "extra": True, "title_de": h["title_de"], "title_en": h["title_de"],
+                           "why": h.get("note_de", ""), "hook_de": "", "hook_en": "", "ampel": h.get("ampel", "gelb"),
+                           "cves": sorted(set(_re.findall(r"CVE-\d{4}-\d{4,7}", h.get("title_de", "") + h.get("note_de", ""))) - done_cves),
+                           "sources": [h["url"]] if h.get("url") else [], "confidence": "mittel"})
         explain_opts = explainers.pick(result.get("explainers") or [], yest_opts, backlog, allowed)
         write_state(day, "topics.json", {"token": token, "model": model, "topics": topics,
                                          "briefing": briefing, "kev": kev, "explainers": explain_opts})
