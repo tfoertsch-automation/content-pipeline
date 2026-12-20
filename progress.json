@@ -2,16 +2,5 @@
  "_queue": {
   "items": [],
   "updated": "2026-12-20T05:42:06.290269+00:00"
- },
- "2026-12-20:explain": {
-  "version": 1,
-  "stage": "storyboard",
-  "step": "Storyboard zeichnen & senden",
-  "detail": "",
-  "n": 6,
-  "of": 6,
-  "started": "2026-12-20T05:42:07.930149+00:00",
-  "updated": "2026-12-20T05:42:48.442655+00:00",
-  "run": "50587116028"
  }
 }
