@@ -2,13 +2,13 @@
  "2026-12-20:threat": {
   "version": 3,
   "stage": "video",
-  "step": "Rendern DE & EN",
-  "detail": "beide Sprachen parallel, dauert ca. 5–10 Min.",
-  "n": 3,
+  "step": "Skript übernehmen/überarbeiten",
+  "detail": "",
+  "n": 1,
   "of": 6,
-  "started": "2026-12-20T06:09:33.080615+00:00",
-  "updated": "2026-12-20T06:13:08.505299+00:00",
-  "run": "50589403767"
+  "started": "2026-12-20T07:58:33.992999+00:00",
+  "updated": "2026-12-20T07:58:33.993028+00:00",
+  "run": "50599111539"
  },
  "_queue": {
   "items": [
