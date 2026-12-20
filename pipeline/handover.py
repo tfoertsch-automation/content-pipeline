@@ -53,7 +53,7 @@ def send(kind: str, day: str, prod: dict, script: dict) -> None:
         telegram.send(f"🎵 {flag} <b>TikTok</b> – Titel/Beschreibung:\n<code>{html.escape(tt_txt[:2200])}</code>")
 
 
-YT = {"de": "bitey-bug-de", "en": "bitey-bug-en"}
+YT = {"de": "bitey_bug_de", "en": "bitey_bug_en"}
 
 
 def cross_links(lang: str, platform: str) -> str:
