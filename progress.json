@@ -6,12 +6,12 @@
  "2026-12-20:explain": {
   "version": 2,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (12 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Szene 3: memory (detect) – Zeigt für Laien verständlich, dass im Geg",
+  "n": 5,
   "of": 6,
   "started": "2026-12-20T05:56:38.037801+00:00",
-  "updated": "2026-12-20T05:57:07.302060+00:00",
+  "updated": "2026-12-20T05:57:09.670091+00:00",
   "run": "50587869131"
  }
 }
