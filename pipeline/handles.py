@@ -3,7 +3,7 @@ import json, sys, urllib.request
 from pathlib import Path
 from pipeline import youtube
 
-CANDS = ["bitey_bug_de", "bitey_bug_en", "bitey.bug_de", "bitey.bug_en", "biteybug_de", "biteybug_en", "bitey.bug.en", "bitey.bug.de"]
+CANDS = ["bitey_bug_de", "bitey_bug_en"]
 
 def main():
     tok = youtube.access_token("de")
@@ -12,7 +12,8 @@ def main():
         req = urllib.request.Request(f"https://www.googleapis.com/youtube/v3/channels?part=id&forHandle=@{h}",
                                      headers={"Authorization": f"Bearer {tok}"})
         try:
-            out[h] = "vergeben" if json.load(urllib.request.urlopen(req, timeout=20)).get("items") else "frei"
+            items = json.load(urllib.request.urlopen(req, timeout=20)).get("items") or []
+            out[h] = items[0]["id"] if items else "frei"
         except Exception as e:
             out[h] = f"unklar ({getattr(e, 'code', '?')})"
         print(h, out[h], flush=True)
