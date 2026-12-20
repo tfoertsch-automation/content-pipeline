@@ -1,10 +1,10 @@
 {
- "bitey.bug.de": "frei",
+ "bitey_bug_de": "frei",
+ "bitey_bug_en": "frei",
+ "bitey.bug_de": "frei",
+ "bitey.bug_en": "frei",
+ "biteybug_de": "frei",
+ "biteybug_en": "frei",
  "bitey.bug.en": "frei",
- "bitey.bug": "frei",
- "biteybug": "frei",
- "bitey_bug": "frei",
- "biteysecurity": "frei",
- "bitey.security": "frei",
- "bitey_security": "frei"
+ "bitey.bug.de": "frei"
 }
