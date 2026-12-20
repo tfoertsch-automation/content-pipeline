@@ -1,16 +1,16 @@
 {
   "stage": "research",
-  "day": "2026-12-19",
-  "started": "2026-12-19T03:40:55.287522+00:00",
+  "day": "2026-12-20",
+  "started": "2026-12-20T03:40:56.974324+00:00",
   "ok": true,
-  "kev": 13,
-  "items": 378,
-  "candidates": 359,
+  "kev": 10,
+  "items": 323,
+  "candidates": 281,
   "topics": [
-    "Mitel MiCollab: Acht kritische Lücken unter Beschuss",
-    "Barracuda ESG: Dritte Zero-Day-Welle im Gange",
-    "Ping Identity PingAM: Kritische Umgehung im Visier",
-    "Acronis Backup: cPanel-Schwachstellen für Angriffe genutzt"
+    "Mitel-Produkte unter Beschuss: Acht Schwachstellen aktiv ausgenutzt",
+    "Acronis Backup-Plugin für cPanel: Kritische Lücken in freier Wildbahn",
+    "Das 9-Jahres-Versagen: Britische Steuerbehörde verschwieg Millionen-Leak",
+    "Neue Linux-Lücke „Dirty Wrap“ verschafft Angreifern Root-Rechte"
   ],
   "model": "gemini-flash-lite-latest",
   "source_errors": [
@@ -18,5 +18,5 @@
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-19T03:54:17.947125+00:00"
+  "finished": "2026-12-20T03:42:22.933241+00:00"
 }

@@ -1,0 +1,382 @@
+{
+  "token": "[BITEY-2026-12-20]",
+  "model": "gemini-flash-lite-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Mitel-Produkte unter Beschuss: Acht Schwachstellen aktiv ausgenutzt",
+      "title_en": "Mitel products under fire: Eight vulnerabilities actively exploited",
+      "hook_de": "Angreifer attackieren derzeit massiv acht kritische Schwachstellen in Mitel MiCollab.",
+      "hook_en": "Attackers are currently actively targeting eight critical vulnerabilities in Mitel MiCollab.",
+      "summary_de": "CISA hat gleich mehrere Schwachstellen von Mitel in den KEV-Katalog aufgenommen, nachdem Angreifer begannen, diese aktiv auszunutzen. Darunter sind kritische Command-Injection-Fehler sowie unbeschränkte Datei-Uploads mit RCE-Risiko. Unternehmen müssen sofort die vom Hersteller bereitgestellten Härtungsskripte und Patches einspielen.",
+      "action_de": "Prüfen Sie sofort Ihre Mitel-Systeme auf Internet-Exposition und wenden Sie die aktuellen Vendor-Mitigations an.",
+      "why": "Aktive Ausnutzung und massiver Eintrag in den CISA-KEV-Katalog machen das Thema zum dringenden Patch-Aufruf.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-146888",
+        "CVE-2026-146868",
+        "CVE-2026-146859"
+      ],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Kommunikations- und VoIP-Infrastruktur in vielen Unternehmen weltweit.",
+      "known_public": 2,
+      "known_it": 8,
+      "viral_score": 85,
+      "viral_why": "Klassischer KEV-Notfall mit aktiver Ausnutzung zwingt Admins weltweit zum schnellen Handeln.",
+      "news_score": 9,
+      "viewer_impact": 8,
+      "story_score": 7,
+      "visual_score": 6,
+      "action_score": 10,
+      "strength_de": "Höchste Dringlichkeit und klarer Handlungsbedarf für Admins.",
+      "weakness_de": "Mitel ist primär im B2B-Umfeld bekannt; durch cPanel/Acronis-Zusatz aber breiter relevant.",
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      }
+    },
+    {
+      "rank": 2,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Acronis Backup-Plugin für cPanel: Kritische Lücken in freier Wildbahn",
+      "title_en": "Acronis backup plugin for cPanel: Critical flaws in the wild",
+      "hook_de": "Zwei kritische Schwachstellen im Acronis Backup-Plugin werden aktuell massiv attackiert.",
+      "hook_en": "Two critical vulnerabilities in the Acronis backup plugin are currently being heavily attacked.",
+      "summary_de": "CISA warnt vor der aktiven Ausnutzung zweier Sicherheitslücken im Acronis Backup-Plugin für cPanel und WHM. Die Schwachstellen ermöglichen lokale Privilegienausweitung und Command-Injection, was Linux-Hosting-Server massiv gefährdet.",
+      "action_de": "Aktualisieren Sie das Acronis Backup-Plugin für cPanel und WHM umgehend auf die sicheren Versionen.",
+      "why": "Betrifft gängige Hosting-Infrastrukturen und steht frisch im KEV-Katalog.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-152079",
+        "CVE-2026-152070"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Linux-Hosting-Server und Webhoster weltweit, die cPanel und Acronis einsetzen.",
+      "known_public": 3,
+      "known_it": 8,
+      "viral_score": 80,
+      "viral_why": "Webhosting-Sicherheit berührt extrem viele IT-Dienstleister und Administratoren.",
+      "news_score": 9,
+      "viewer_impact": 7,
+      "story_score": 7,
+      "visual_score": 6,
+      "action_score": 9,
+      "strength_de": "Sehr praxisnah für Webhoster und Admins.",
+      "weakness_de": "Nischenprodukt im Vergleich zu Consumer-Software.",
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      }
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Das 9-Jahres-Versagen: Britische Steuerbehörde verschwieg Millionen-Leak",
+      "title_en": "The 9-year failure: British tax agency hid million-record data leak",
+      "hook_de": "Eine uralte, ungesicherte Oracle-Lücke führte zum Abfluss von 8,5 Millionen Datensätzen.",
+      "hook_en": "An ancient, unpatched Oracle bug led to the leak of 8.5 million records.",
+      "summary_de": "Die britische Datenschutzbehörde hat die Steuerbehörde HMRC scharf gerügt, weil sie es versäumt hatte, die bereits seit 2017 bekannte WebLogic-Schwachstelle CVE-2017-10271 zu patchen. In der Folge wurden die Daten von 8,5 Millionen Menschen gestohlen, ohne dass die Betroffenen jemals informiert wurden.",
+      "action_de": "Prüfen Sie historische Software-Bestände konsequent auf Uralt-Schwachstellen.",
+      "why": "Ein massiver Skandal um unterlassenes Patching und verschwiegene Opfer.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [
+        "CVE-2017-10271"
+      ],
+      "sources": [
+        "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Große Behörden und Unternehmen mit Legacy-Systemen und WebLogic-Servern.",
+      "known_public": 7,
+      "known_it": 8,
+      "viral_score": 78,
+      "viral_why": "Gleichermaßen schockierende Story über Behördenversagen und Millionen betroffene Bürger.",
+      "news_score": 8,
+      "viewer_impact": 6,
+      "story_score": 9,
+      "visual_score": 6,
+      "action_score": 7,
+      "strength_de": "Hervorragende Story über Behördenversagen.",
+      "weakness_de": "Die Schwachstelle selbst ist bereits seit 2017 bekannt.",
+      "likelihood": {
+        "label": "100 % Ausnutzung in den nächsten 30 Tagen (EPSS)",
+        "pct": 100.0
+      }
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Neue Linux-Lücke „Dirty Wrap“ verschafft Angreifern Root-Rechte",
+      "title_en": "New Linux vulnerability 'Dirty Wrap' grants root privileges to attackers",
+      "hook_de": "Unter Linux ermöglicht eine frisch entdeckte Schwachstelle lokalen Nutzern die Root-Übernahme.",
+      "hook_en": "A newly discovered vulnerability on Linux allows local users to take over root.",
+      "summary_de": "Sicherheitsforscher haben unter dem Namen „Dirty Wrap“ eine neue Linux-Schwachstelle öffentlich gemacht. Lokale Nutzer können den Bug ausnutzen, um erweiterte Root-Rechte zu erlangen und vollständige Kontrolle über betroffene Systeme zu erhalten.",
+      "action_de": "Spielen Sie die aktuellen Kernel-Updates Ihres Linux-Distributionen zeitnah ein.",
+      "why": "Linux-Kernel-Sicherheit betrifft nahezu jede IT-Umgebung und Cloud-Instanz.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Steckt in fast jedem Server, jeder Cloud-Instanz und unzähligen Workstations weltweit.",
+      "known_public": 5,
+      "known_it": 9,
+      "viral_score": 74,
+      "viral_why": "Jeder Linux-Bug mit coolem Namen und Root-Rechten zieht sofort große Aufmerksamkeit auf sich.",
+      "news_score": 8,
+      "viewer_impact": 7,
+      "story_score": 6,
+      "visual_score": 6,
+      "action_score": 8,
+      "strength_de": "Enorme Relevanz für die gesamte Linux-Welt.",
+      "weakness_de": "Setzt meist lokalen Zugriff voraus.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      }
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die Sicherheitslage ist kritisch, da CISA zehn neue aktiv ausgenutzte Schwachstellen in den KEV-Katalog aufgenommen hat. Besonders im Fokus stehen dabei kritische RCE-Schwachstellen bei Mitel-Produkten sowie Mängel am Acronis Backup-Plugin für cPanel. Zudem sorgte eine jahrelang ungematchte WebLogic-Schwachstelle bei der britischen Steuerbehörde für ein massives Datenleck, während unter Linux die neue Schwachstelle 'Dirty Wrap' für Aufsehen sorgt.",
+    "incidents": [
+      {
+        "company": "Mitel",
+        "what_de": "Angreifer nutzen aktiv acht kritische Schwachstellen in MiCollab und MiVoice aus.",
+        "impact_de": "Unternehmenskommunikation und Collaboration-Server weltweit.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Acronis",
+        "what_de": "Zwei hochstufige Sicherheitslücken im Backup-Plugin für cPanel werden aktiv attackiert.",
+        "impact_de": "Linux-Hosting-Server mit aktivem cPanel und Acronis Backup.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "HMRC (British Tax Agency)",
+        "what_de": "Wurde über eine seit 2017 bekannte Oracle WebLogic-Schwachstelle gehackt.",
+        "impact_de": "Daten von 8,5 Millionen Menschen waren unbemerkt abgeflossen.",
+        "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+        "ampel": "rot"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Linux-Lücke „Dirty Wrap“",
+        "note_de": "Lokale Nutzer können sich unter Linux Root-Rechte verschaffen.",
+        "url": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Tails 7.19.1 veröffentlicht",
+        "note_de": "Das anonymisierende Linux-System schließt wichtige Sicherheitslücken.",
+        "url": "https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-1-schliesst-Sicherheitsluecken-11566079.html",
+        "ampel": "gruen"
+      },
+      {
+        "title_de": "Iranische Spionagekampagne",
+        "note_de": "Angreifer nutzen gefälschte News-Seiten für macOS- und Windows-Backdoors.",
+        "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Linux Kernel Updates",
+        "note_de": "BSI meldet mehrere neue Schwachstellen im Linux Kernel mit hohem Risiko.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab SQL Injection Vulnerability",
+      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+    }
+  ],
+  "explainers": [
+    {
+      "id": "edge-devices",
+      "scholar_query": "VPN vulnerability exploitation",
+      "title_de": "Warum Firewalls und VPNs ständig das Einfallstor sind",
+      "title_en": "Why firewalls and VPNs keep being the way in",
+      "angle": "Edge-Geräte (VPN, Firewall, Gateways) sind aus dem Internet erreichbar, laufen ohne EDR, haben hohe Rechte und werden selten gepatcht. Was Admins konkret tun sollten.",
+      "sources": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://www.ncsc.gov.uk/collection/device-security-guidance",
+        "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Netzwerk/netzwerk_node.html"
+      ],
+      "letter": "A",
+      "viral_score": 75,
+      "known_public": 4,
+      "viral_why": "Betrifft jeden Admin direkt und erklärt das größte Netzwerkrisiko.",
+      "origin": "vortag"
+    },
+    {
+      "id": "cve-lifecycle",
+      "title_de": "Wie aus einer Sicherheitslücke ein aktiver Angriff wird",
+      "title_en": "How a security flaw becomes an active exploit",
+      "angle": "Wir erklären den Weg von der Entdeckung eines CVE über den Exploit-Code bis zur Aufnahme in den KEV-Katalog von CISA. Warum das Schließen von Lücken ein Wettlauf mit der Zeit ist.",
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+      ],
+      "viral_score": 70,
+      "known_public": 5,
+      "viral_why": "Verständlicher Einblick in die Mechanik von Cyberangriffen und Patches.",
+      "origin": "neu",
+      "letter": "B"
+    },
+    {
+      "id": "linux-privesc",
+      "title_de": "Was bedeutet eigentlich lokale Rechteausweitung unter Linux?",
+      "title_en": "What does local privilege escalation on Linux actually mean?",
+      "angle": "Wie ein Angreifer mit begrenztem Zugriff durch Bugs wie 'Dirty Wrap' die vollste Kontrolle über das System erlangt. Warum Kernel-Updates so wichtig sind.",
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+        "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html"
+      ],
+      "viral_score": 68,
+      "known_public": 3,
+      "viral_why": "Schön anschauliches Prinzip, wie Berechtigungen im Betriebssystem ausgehebelt werden.",
+      "origin": "neu",
+      "letter": "C"
+    }
+  ]
+}
