@@ -1,13 +1,9 @@
 {
-  "time": "2026-12-20T05:49:37.960073+00:00",
+  "time": "2026-12-20T06:05:37.442979+00:00",
   "replies": [
     {
       "kind": "threat",
-      "first_line": "Ok"
-    },
-    {
-      "kind": "explain",
-      "first_line": "Nenne die 3 Schritte die durchgeführt werden"
+      "first_line": "Alle eingeblendeten Punkte aussprechen"
     }
   ],
   "token": "[BITEY-2026-12-20]"
