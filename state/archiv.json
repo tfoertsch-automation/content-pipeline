@@ -22,7 +22,7 @@
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 31
+        "views": 38
       }
     },
     {
@@ -40,12 +40,12 @@
       "youtube_de": {
         "id": "9vo74B6iM0Q",
         "published": "2026-12-19T22:57:06Z",
-        "views": 2
+        "views": 1
       },
       "youtube_en": {
         "id": "UagogHT6hT8",
         "published": "2026-12-19T22:56:00Z",
-        "views": 6
+        "views": 11
       }
     },
     {
@@ -65,12 +65,12 @@
       "youtube_de": {
         "id": "ytFZCadnpkg",
         "published": "2026-12-18T12:34:17Z",
-        "views": 25
+        "views": 27
       },
       "youtube_en": {
         "id": "jB57EoTprDE",
         "published": "2026-12-18T12:39:48Z",
-        "views": 14
+        "views": 19
       }
     },
     {
@@ -88,7 +88,7 @@
       "youtube_de": {
         "id": "HU9tWnR2aaA",
         "published": "2026-12-18T12:36:47Z",
-        "views": 19
+        "views": 21
       },
       "youtube_en": {
         "id": "3iuVyC2jR00",
@@ -114,7 +114,7 @@
       "youtube_de": {
         "id": "rptwPYUK1Uo",
         "published": "2026-12-19T09:01:03Z",
-        "views": 46
+        "views": 45
       },
       "youtube_en": {
         "id": "clGU32JuL8U",
@@ -137,7 +137,7 @@
       "youtube_de": {
         "id": "ZlfXIWZ51rA",
         "published": "2026-12-19T19:05:55Z",
-        "views": 39
+        "views": 35
       },
       "youtube_en": {
         "id": "dmc7eRuq91I",
@@ -167,7 +167,7 @@
       "youtube_en": {
         "id": "PUr8is3fEjE",
         "published": "2026-12-20T08:45:46Z",
-        "views": 7
+        "views": 8
       }
     },
     {
@@ -181,8 +181,18 @@
       "topic_id": "edge-devices",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-20-v7",
-      "handed_over": "2026-12-20T15:14:53.491973+00:00"
+      "handed_over": "2026-12-20T15:14:53.491973+00:00",
+      "youtube_de": {
+        "id": "tFbVdTE2F-Q",
+        "published": "2026-12-20T16:41:50Z",
+        "views": 0
+      },
+      "youtube_en": {
+        "id": "7bypd5EVWGs",
+        "published": "2026-12-20T16:44:12Z",
+        "views": 0
+      }
     }
   ],
-  "youtube_sync": "2026-12-20T14:46:09.816268+00:00"
+  "youtube_sync": "2026-12-20T18:03:41.833291+00:00"
 }
