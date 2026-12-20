@@ -2,12 +2,12 @@
  "2026-12-20:explain": {
   "version": 4,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (10 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Szene 3: memory (hide) – Veranschaulicht, dass ohne installierte Wäc",
+  "n": 5,
   "of": 6,
   "started": "2026-12-20T10:33:31.998885+00:00",
-  "updated": "2026-12-20T10:39:49.325896+00:00",
+  "updated": "2026-12-20T10:40:13.156006+00:00",
   "run": "50613832097"
  }
 }
