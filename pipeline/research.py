@@ -477,11 +477,11 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             print("Vorbild-Agent:", e)
         try:
-        from . import plan
-        plan.refresh()  # neuer Tag: Plan mit den heutigen Terminen neu anheften
-    except Exception as e:  # noqa: BLE001
-        print("Upload-Plan:", e)
-    return 0
+            from . import plan
+            plan.refresh()  # neuer Tag: Plan mit den heutigen Terminen neu anheften
+        except Exception as e:  # noqa: BLE001
+            print("Upload-Plan:", e)
+        return 0
     except Exception as e:  # noqa: BLE001
         status["error"] = llm.redact(f"{type(e).__name__}: {e}")
         status["trace"] = llm.redact(traceback.format_exc()[-2000:])
