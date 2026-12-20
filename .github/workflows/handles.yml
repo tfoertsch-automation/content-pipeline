@@ -1,0 +1,21 @@
+name: Namens-Check YouTube
+on:
+  push:
+    branches: [main]
+    paths: [".github/handles-now"]
+permissions:
+  contents: write
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+        run: python3 -m pipeline.handles
+      - if: always()
+        run: bash scripts/commit-state.sh "Namens-Check ${{ github.run_id }}"
