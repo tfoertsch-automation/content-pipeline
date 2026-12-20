@@ -1,21 +1,6 @@
 {
   "videos": [
     {
-      "key": "2026-12-12:threat",
-      "day": "2026-12-12",
-      "kind": "threat",
-      "version": 11,
-      "title_de": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv attackiert",
-      "title_en": "Fortinet FortiManager & FortiAnalyzer: Admin Bypass Under Active Attack",
-      "topic_title": "Fortinet: FortiManager und FortiAnalyzer unter Beschuss",
-      "topic_id": "",
-      "cves": [
-        "CVE-2026-147577"
-      ],
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v11",
-      "handed_over": "2026-12-20T07:59:06.131079+00:00"
-    },
-    {
       "key": "2026-12-13:explain",
       "day": "2026-12-13",
       "kind": "explain",
