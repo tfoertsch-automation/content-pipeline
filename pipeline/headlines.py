@@ -28,7 +28,9 @@ Antworte als JSON: {{"fixes": [{{"i": 0, "de": "neue DE-Überschrift oder null",
     notes = []
     try:
         data, _ = llm.generate_json(prompt)
-        for f in data.get("fixes") or []:
+        for f in (data if isinstance(data, list) else (data.get("fixes") or [])):
+            if not isinstance(f, dict):
+                continue
             i = f.get("i")
             if not isinstance(i, int) or i >= len(sd):
                 continue

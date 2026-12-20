@@ -77,6 +77,15 @@ def _small_change(a: str, b: str) -> bool:
 
 
 def check(de: dict, en: dict, log=print) -> list[str]:
+    """Darf die Produktion nie abbrechen: bei jedem unerwarteten Fehler wird nur protokolliert."""
+    try:
+        return _check(de, en, log)
+    except Exception as e:  # noqa: BLE001
+        log(f"Rechtschreib-Agent übersprungen: {type(e).__name__}: {str(e)[:120]}")
+        return []
+
+
+def _check(de: dict, en: dict, log=print) -> list[str]:
     notes: list[str] = []
     for lang, script in (("de", de), ("en", en)):
         fields = _fields(script)
@@ -97,7 +106,10 @@ Antworte als JSON: {{"fixes": [{{"id": 0, "new": "vollständig korrigierter Text
         except Exception as e:  # noqa: BLE001
             log(f"Rechtschreib-Agent {lang.upper()} nicht erreichbar: {llm.redact(str(e))[:120]}")
             continue
-        for fx in data.get("fixes") or []:
+        fixes = data if isinstance(data, list) else (data.get("fixes") or []) if isinstance(data, dict) else []
+        for fx in fixes:
+            if not isinstance(fx, dict):
+                continue
             i, new = fx.get("id"), (fx.get("new") or "").strip()
             if not isinstance(i, int) or not 0 <= i < len(fields):
                 continue
