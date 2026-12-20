@@ -18,7 +18,7 @@ def script(day, kind):
 
 
 def main():
-    telegram.send("📸 <b>Instagram-Texte für die Videos, die schon auf YouTube sind</b>\n"
+    telegram.send("📸 <b>Instagram-Texte (neu, max. 5 Hashtags) für die Videos, die schon auf YouTube sind</b>\n"
                   "In Upload-Reihenfolge, je Video DE und EN. Video aus den früheren Übergaben hier im Chat nehmen. "
                   "Zwischen den alten Videos kommen die neuen wie gewohnt.")
     for i, (day, kind, when) in enumerate(PLAN, 1):

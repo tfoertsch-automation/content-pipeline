@@ -63,11 +63,31 @@ def _tags(tags: list) -> str:
     return " ".join(out)
 
 
+# Instagram erlaubt höchstens 5 Hashtags: 1 themenspezifischer + 4 reichweitenstarke, zur Zielgruppe passende
+IG_CORE = {"de": ["#cybersecurity", "#itsicherheit", "#hacker", "#datenschutz"],
+           "en": ["#cybersecurity", "#hacking", "#infosec", "#techtips"]}
+_GENERIC = {"#cybersecurity", "#itsicherheit", "#infosec", "#reels", "#hacker", "#hacking", "#datenschutz", "#techtips",
+            "#security", "#itsecurity", "#cyber", "#fyp", "#shorts"}
+
+
+def _topic_tag(s: dict) -> str:
+    for t in s.get("hashtags") or []:
+        tl = t.lower()
+        if tl.startswith("#") and tl not in _GENERIC and not tl.startswith(("#bitey", "#cve")) and len(tl) > 3:
+            return t.lower()
+    return ""
+
+
+def ig_tags(s: dict, lang: str) -> str:
+    topic = _topic_tag(s)
+    core = IG_CORE[lang]
+    return " ".join(_tags(([topic] if topic else []) + core).split(" ")[:5])
+
+
 def ig_caption(s: dict, lang: str) -> str:
     hook, lead, follow, base = _parts(s, lang)
     ig = cross_links(lang, "instagram")
-    return f"{hook}\n\n{lead}\n\n{follow}" + (f"\n\n{ig}" if ig else "") + "\n\n" + _tags(
-        base + ["#reels", "#cybersecurity" if lang == "en" else "#itsicherheit"])
+    return f"{hook}\n\n{lead}\n\n{follow}" + (f"\n\n{ig}" if ig else "") + "\n\n" + ig_tags(s, lang)
 
 
 def tt_caption(s: dict, lang: str) -> str:
