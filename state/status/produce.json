@@ -1,15 +1,16 @@
 {
   "stage": "produce",
-  "day": "2026-12-12",
-  "started": "2026-12-20T08:38:38.043553+00:00",
-  "ok": true,
+  "day": "2026-12-20",
+  "started": "2026-12-20T10:33:31.997067+00:00",
+  "ok": false,
   "jobs": [
     {
-      "kind": "threat",
-      "version": 0,
-      "duplicate": "2026-12-13:explain"
+      "kind": "explain",
+      "ok": false,
+      "error": "NameError: name 'auto' is not defined",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 549, in main\n    status[\"jobs\"].append(run_job(job, day, local))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 302, in run_job\n    return _storyboard_stage(job, kind, day, version, topic, res, local, fl)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 471, in _storyboard_stage\n    if auto:\n       ^^^^\nNameError: name 'auto' is not defined\n"
     }
   ],
-  "finished": "2026-12-20T08:38:38.352495+00:00",
-  "version": 0
+  "finished": "2026-12-20T10:44:10.860406+00:00",
+  "error": "NameError: name 'auto' is not defined"
 }

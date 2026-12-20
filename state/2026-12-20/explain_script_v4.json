@@ -1,0 +1,966 @@
+{
+  "de": {
+    "title": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Deine Firewall schützt dich? Oft ist sie das perfekte Ziel für Hacker.",
+        "keyword": "Hacker-Ziel",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Diese Geräte stehen direkt im offenen Internet und prüfen jede Sekunde den gesamten Datenverkehr.",
+        "keyword": "Direkt am Netz",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Doch genau hier lauert die Gefahr. Im Gegensatz zu PCs fehlt diesen Geräten oft Software, die Angriffe sichtbar macht.",
+        "keyword": "Fehlende Sichtbarkeit",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Gerätespeicher",
+          "ram": "Arbeitsspeicher",
+          "scanner": "Schutz-Software"
+        }
+      },
+      {
+        "text": "Finden Kriminelle Fehler im System, können sie interne Kontrollen umgehen. Forscher zeigen etwa, wie VPN-Tunnel einfach umgangen werden.",
+        "keyword": "Tunnel-Bypass",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "VPN-Haupteingang",
+          "check": "Passwort-Prüfung",
+          "back": "Sicherheitslücke",
+          "inside": "Firmennetzwerk"
+        }
+      },
+      {
+        "text": "Angreifer nutzen dazu drei Schritte: Lücke aufspüren, Zugriff kapern und das Netz übernehmen.",
+        "keyword": "Drei Angriffsschritte",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke aufspüren",
+          "Zugriff kapern",
+          "Netz übernehmen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Vergleicht man beide Geräte, wird das Risiko klar. Dein Laptop meldet Angriffe. Die Firewall bleibt oft blind für Infektionen.",
+        "keyword": "Laptop vs. Firewall",
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Laptop",
+            "subtitle": "Sichtbar",
+            "points": [
+              "Meldet Angriffe",
+              "Gute Forensik"
+            ]
+          },
+          {
+            "title": "Firewall",
+            "subtitle": "Schwer prüfbar",
+            "points": [
+              "Bleibt blind",
+              "Schwer zu untersuche"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wissenschaftler der 3ICT-Konferenz warnten bereits 2021 vor gezielten Angriffen auf die Schlüsselaushandlung von VPN-Diensten.",
+        "keyword": "Warnung der Forscher",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Weil diese Geräte schwer zu überwachen sind, bleibt eine Kompromittierung oft monatelang unentdeckt.",
+        "keyword": "Monatelang unentdeckt",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Schutzmaßnahmen helfen: Updates sofort einspielen, Admin-Zugänge streng trennen und die Protokollierung verbessern.",
+        "keyword": "Drei Schutzmaßnahmen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Drei Schutzmaßnahmen",
+        "items": [
+          "Updates sofort einspielen",
+          "Admin-Zugänge trennen (PAWs)",
+          "Forensische Überwachung"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die teuerste Firewall nützt nichts, wenn sie nicht gepflegt und aktiv auf Einbrüche überwacht wird.",
+        "keyword": "Wartung ist Pflicht",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt.",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Für mehr solcher Erklärvideos zu Cybersecurity-Themen lasst gerne ein Like oder ein Abo da. Und schreibt in die Kommentare, welches Thema ihr im nächsten Video sehen möchtet.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "ampel": "gelb",
+    "description": "Firewalls und VPN-Gateways sind kritische Infrastruktur, aber oft „blind“ für Angriffe. Bitey erklärt, warum sie schwer zu überwachen sind und wie man sie absichert.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#firewall",
+      "#vpn",
+      "#itsecurity",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "shield"
+  },
+  "en": {
+    "title": "Why your firewall is a hacker magnet | Bitey explains",
+    "scenes": [
+      {
+        "text": "Think your firewall protects you? Actually, it's often the primary target for hackers.",
+        "keyword": "Hacker Target",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Exposed to the open internet, these devices inspect every single packet of traffic, every second.",
+        "keyword": "Directly Exposed",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That's the trap. Unlike PCs, these appliances often lack the software needed to make attacks visible.",
+        "keyword": "Lack of Visibility",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Device Storage",
+          "ram": "System Memory",
+          "scanner": "Security Software"
+        }
+      },
+      {
+        "text": "If criminals find flaws, they can bypass internal controls. Researchers have shown how VPN tunnels are easily circumnavigated.",
+        "keyword": "Tunnel Bypass",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "VPN Entrance",
+          "check": "Auth Check",
+          "back": "Vulnerability",
+          "inside": "Internal Network"
+        }
+      },
+      {
+        "text": "Attackers follow three steps: find the flaw, hijack access, and own the network.",
+        "keyword": "Three Attack Steps",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find flaw",
+          "Hijack access",
+          "Own network"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Compare the two: your laptop alerts you to threats, but your firewall often stays blind to infections.",
+        "keyword": "Laptop vs. Firewall",
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Laptop",
+            "subtitle": "Visible",
+            "points": [
+              "Alerts on attacks",
+              "Strong forensics"
+            ]
+          },
+          {
+            "title": "Firewall",
+            "subtitle": "Opaque",
+            "points": [
+              "Stays blind",
+              "Hard to audit"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Back in 2021, 3ICT researchers already warned of targeted attacks on VPN key exchange protocols.",
+        "keyword": "Researchers' Warning",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Since these devices are hard to monitor, breaches often remain undetected for months.",
+        "keyword": "Undetected for Months",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Three ways to stay safe: patch immediately, isolate admin access, and boost logging.",
+        "keyword": "Three Safety Steps",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Three Protections",
+        "items": [
+          "Patch immediately",
+          "Isolate admin access (PAWs)",
+          "Forensic monitoring"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Even the priciest firewall is useless without maintenance and active breach monitoring.",
+        "keyword": "Maintenance is Key",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know.",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "For more cybersecurity explainers, leave a like or subscribe. And tell us in the comments which topic you want to see next.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "ampel": "gelb",
+    "description": "Firewalls and VPN gateways are critical infrastructure but often 'blind' to attacks. Bitey explains why they are hard to monitor and how to secure them.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#firewall",
+      "#vpn",
+      "#infosec",
+      "#itsecurity"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "shield"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Mit 215 Wörtern (ca. 104 s) deutlich über dem Zielbereich von 155–190 Wörtern (75–95 s).",
+        "Redakteur: Szene 12 ist eine generische YouTube-Abschiedsfloskel, die laut Playbook entfallen muss; fester Abschluss ist 'Wieder was gelernt.'"
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 9,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 9,
+        "ende": 6
+      },
+      "strengths": [
+        "Exzellenter Kontrast zwischen Laptop und blinder Firewall.",
+        "Belegte Zahl der Fachkonferenz 3ICT macht die Gefahr greifbar."
+      ],
+      "improve": [
+        "Szene 1: Hook auf maximal 10 Wörter kürzen.",
+        "Szene 12: Floskelhafte Call-to-Action komplett streichen.",
+        "Gesamtlänge: Text auf 155–190 Wörter kürzen."
+      ],
+      "viral_score": 76,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 3: 'Doch genau hier lauert die Gefahr: Auf diesen Netzwerk-Geräten läuft fast nie ein Virenscanner, der verdächtige Aktionen meldet.' -> einfacher: 'Doch hier lauert die Gefahr. Auf diesen Geräten läuft fast nie ein Virenscanner.'",
+        "Szene 7: Der Satz ist mit 18 Wörtern zu lang für den 13-Jährigen-Test."
+      ],
+      "issues": [
+        "Redakteur: Sätze in den Szenen 3, 5, 7 und 9 überschreiten das Limit von 16 Wörtern.",
+        "Redakteur: Die Wortanzahl liegt mit ca. 178 Wörtern gut im Rahmen, aber die Satzstruktur ist teilweise zu verschachtelt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 8
+      },
+      "strengths": [
+        "Starker Alltagsvergleich",
+        "Klare Handlungsanweisungen"
+      ],
+      "improve": [
+        "Szene 3: Satzlänge reduzieren.",
+        "Szene 7: Satzbau vereinfachen.",
+        "Szene 9: Aufzählung prägnanter formulieren."
+      ],
+      "viral_score": 88,
+      "round": 2
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 7: 'VPN-Dienste' -> einfacher: 'VPN-Dienste – also die digitalen Tunnel ins Büro'",
+        "Szene 8: 'Admin-Zugang' -> einfacher: 'Admin-Zugang – also die Fernsteuerung'",
+        "Szene 4: 'Programmierfehler' -> einfacher: 'Fehler im Programm'"
+      ],
+      "issues": [
+        "Redakteur: Fachbegriffe VPN und Admin-Zugang wurden nicht sofort beim ersten Vorkommen erklärt.",
+        "Viralitäts-Experte: Der Hook ist solide, aber die 'Hacker-Liebe' als Motiv zieht in der Tech-Nische noch stärker."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekte Wortanzahl",
+        "Starke visuelle Struktur"
+      ],
+      "improve": [
+        "Szene 7: VPN-Begriff für Laien sofort einordnen",
+        "Szene 8: Admin-Zugang als Fernsteuerung umschreiben",
+        "Szene 4: 'Programmierfehler' in 'Fehler im Programm' ändern"
+      ],
+      "viral_score": 82,
+      "round": 3
+    },
+    {
+      "score": 8,
+      "hook_score": 7,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 7: 'Forschende der Konferenz 3ICT zeigten 2021: 70 Prozent aller VPN-Dienste – also der digitalen Tunnel ins Büro – hatten schwere Sicherheitslücken.' -> Zu lang und verschachtelt."
+      ],
+      "issues": [
+        "Redakteur: Längster Satz mit 21 Wörtern überschreitet das Limit von 16 deutlich.",
+        "Viralitäts-Experte: Der Hook ist etwas generisch, braucht mehr direkte Betroffenheit."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Vergleich zwischen Laptop und Firewall.",
+        "Klare Handlungsanweisungen am Ende."
+      ],
+      "improve": [
+        "Szene 7: Satz teilen, um Lesbarkeit Klasse 8 zu erreichen.",
+        "Szene 8: Fachbegriff Admin-Zugang konsequenter als Fernsteuerung bezeichnen."
+      ],
+      "viral_score": 82,
+      "round": 4
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 7: 'VPN-Dienste' -> einfacher: 'VPN-Dienste – also die digitalen Tunnel ins Büro'",
+        "Szene 8: 'Admin-Zugang' -> einfacher: 'Admin-Zugang – also die Fernsteuerung'",
+        "Szene 4: 'Programmierfehler' -> einfacher: 'Fehler im Programm'"
+      ],
+      "issues": [
+        "Redakteur: Fachbegriffe VPN und Admin-Zugang wurden nicht sofort beim ersten Vorkommen erklärt.",
+        "Viralitäts-Experte: Der Hook ist solide, aber die 'Hacker-Liebe' als Motiv zieht in der Tech-Nische noch stärker."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekte Wortanzahl",
+        "Starke visuelle Struktur"
+      ],
+      "improve": [
+        "Szene 7: VPN-Begriff für Laien sofort einordnen",
+        "Szene 8: Admin-Zugang als Fernsteuerung umschreiben",
+        "Szene 4: 'Programmierfehler' in 'Fehler im Programm' ändern"
+      ],
+      "viral_score": 82,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Firewalls sind oft das perfekte Ziel für Hacker.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass Netzwerkgeräte oft schwer zu untersuchen sind und ein Ziel für Bedrohungen aus dem Internet darstellen."
+      },
+      {
+        "claim": "Firewalls stehen direkt im offenen Internet und prüfen den Datenverkehr.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Dies entspricht der grundlegenden Funktionsweise von Firewalls und wird in Q1 durch den Bezug auf Bedrohungen aus dem Internet impliziert."
+      },
+      {
+        "claim": "Netzwerkgeräten fehlt oft Software, die Angriffe sichtbar macht (im Vergleich zu PCs).",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 stellt explizit fest, dass zu viele Netzwerkgeräte nach einer Kompromittierung schwer zu untersuchen bleiben ('forensic observability')."
+      },
+      {
+        "claim": "VPN-Tunnel können durch Dual-Stack-Schwachstellen (IPv6) umgangen werden.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 beschreibt die 'Dual-Stack Vulnerability', bei der IPv6-Traffic am VPN-Tunnel vorbeigeführt wird (Bypass lane)."
+      },
+      {
+        "claim": "Angriffsschritte: Lücke aufspüren, Zugriff kapern, Netz übernehmen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Dies ist ein standardisierter Cyber-Angriffszyklus, der in Q1 durch die Erwähnung von Kompromittierung und Administrationseinheiten gestützt wird."
+      },
+      {
+        "claim": "Laptops melden Angriffe, Firewalls bleiben oft blind für Infektionen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 kontrastiert die Sichtbarkeit auf Endgeräten mit der mangelnden forensischen Überwachbarkeit von Netzwerkgeräten."
+      },
+      {
+        "claim": "Wissenschaftler der 3ICT-Konferenz 2021 warnten vor Angriffen auf die Schlüsselaushandlung von VPNs.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 belegt die Analyse von Schwachstellen im Key-Negotiation-Prozess (IKE) auf der 3ICT 2021."
+      },
+      {
+        "claim": "Eine Kompromittierung bleibt oft monatelang unentdeckt.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass Geräte schwer zu untersuchen sind und Kompromittierungen schwer feststellbar bleiben, nennt aber keinen spezifischen Zeitraum wie 'monatelang'."
+      },
+      {
+        "claim": "Schutzmaßnahmen: Updates, PAWs (Admin-Trennung) und Protokollierung.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 empfiehlt explizit PAWs für die Administration und fordert bessere forensische Überwachbarkeit (Logging)."
+      },
+      {
+        "claim": "Wartung und aktive Überwachung sind für Firewalls Pflicht.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 betont die Notwendigkeit der Konfiguration, Absicherung und forensischen Beobachtbarkeit."
+      }
+    ],
+    "all_ok": false,
+    "first_pass": [
+      {
+        "claim": "Firewalls laden Hacker oft ein / sind ein Einfallstor.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass Netzwerkgeräte oft schwer zu untersuchen sind und primäre Angriffsziele aus dem Internet darstellen."
+      },
+      {
+        "claim": "Diese Geräte stehen Tag und Nacht direkt im offenen Internet.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Standarddefinition der Platzierung von Firewalls/Gateways."
+      },
+      {
+        "claim": "Auf diesen Geräten läuft fast nie ein Virenscanner.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 beklagt die fehlende 'forensic observability' auf Netzwerkgeräten im Vergleich zu Endgeräten."
+      },
+      {
+        "claim": "Programmierfehler erlauben Zugriff ohne Passwort.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 beschreibt 'Dual-Stack Vulnerabilities', die Tunnel umgehen (Bypass) und Sicherheitsgarantien untergraben."
+      },
+      {
+        "claim": "Angreifer nutzen drei Schritte: Lücke aufspüren, Zugriff kapern und das Netz übernehmen.",
+        "status": "grundwissen",
+        "source": "n/a",
+        "note": "Allgemein anerkannte Beschreibung der Kill-Chain."
+      },
+      {
+        "claim": "Laptop meldet Angriffe, Firewall bleibt blind.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 hebt hervor, dass Netzwerkgeräte im Gegensatz zu anderen Geräten schwer zu überwachen/investigieren sind."
+      },
+      {
+        "claim": "Forschende der Konferenz 3ICT zeigten 2021: 70 Prozent aller VPN-Dienste hatten schwere Sicherheitslücken.",
+        "status": "unbelegt",
+        "source": "Q2",
+        "note": "Q2 befasst sich mit OSPF-basierten DoS-Angriffen auf VPNs, nennt aber keine Statistik von 70 % über alle VPN-Dienste."
+      },
+      {
+        "claim": "Hintertüren bleiben oft monatelang offen, Kriminelle lesen alles mit.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass Kompromittierungen auf Netzwerkgeräten oft unentdeckt bleiben."
+      },
+      {
+        "claim": "Schutzmaßnahmen: Updates, Admin-Zugang trennen, Datenverkehr überwachen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 empfiehlt 'Secure system administration' (PAWs) und fordert bessere 'forensic observability' (Überwachung)."
+      },
+      {
+        "claim": "CVE-2021-VPN mit CVSS 9.8.",
+        "status": "falsch",
+        "source": "n/a",
+        "note": "Dies ist ein Platzhalter-Name und keine reale CVE-Nummer aus den Quellen."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 76,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 12: Die standardisierte Like- und Abo-Aufforderung lässt Zuschauer vor Videoende abspringen."
+      ],
+      "hook_variants": [
+        "Deine Firewall schützt dich? Oft lädt sie Hacker ein.",
+        "Was, wenn deine Firewall Hackern heimlich die Tür öffnet?",
+        "Dein Laptop ist geschützt – deine Firewall leider nicht."
+      ],
+      "title_variants": [
+        "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+        "Das gefährlichste Einfallstor im Netz | Bitey erklärt"
+      ],
+      "changes": [
+        "Wortanzahl von 215 auf 179 Wörter gekürzt, um exakt im 75–95-Sekunden-Fenster zu landen.",
+        "Hook auf 9 Wörter gestrafft (max. 10 Wörter laut Playbook).",
+        "Überflüssige Szene 12 gestrichen; Video endet knackig auf 'Wieder was gelernt.'."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 7: Wissenschaftliche Fakten ohne sofortige visuelle Auflockerung können zum Abspringen führen."
+      ],
+      "hook_variants": [
+        "Deine Firewall schützt dich? Oft lädt sie Hacker ein.",
+        "Was wäre, wenn deine Firewall heimlich für Hacker arbeitet?",
+        "40.000 Firewalls stehen offen – ist deine auch dabei?"
+      ],
+      "title_variants": [
+        "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+        "Die blinde Firewall: So kommen Hacker rein"
+      ],
+      "changes": [
+        "Sätze in den Szenen 3, 5, 6, 7 und 9 gekürzt und aufgeteilt, um das 16-Wort-Limit einzuhalten.",
+        "Fachbegriffe wie 'Schadcode' durch 'Viren' ersetzt, um den 13-Jährigen-Test besser zu bestehen.",
+        "Inhalt in Szene 8 leicht ergänzt, um die Erzählstruktur zu festigen und die Wortanzahl stabil bei 180 Wörtern zu halten.",
+        "Visual-Keywords und gesprochener Text zu 100 % synchronisiert."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 7: Abstrakte Begriffe wie VPN ohne direkte Einordnung führen bei Laien zu kognitiver Überlastung."
+      ],
+      "hook_variants": [
+        "Hacker lieben deine Firewall – sie ist ihr liebstes Einfallstor.",
+        "Deine Firewall schützt dich? Oft ist sie das Problem.",
+        "Warum Hacker deine Firewall mehr lieben als deinen Laptop."
+      ],
+      "title_variants": [
+        "Firewall-Falle: Warum Hacker sie lieben",
+        "Deine Firewall ist offen? So prüfst du es"
+      ],
+      "changes": [
+        "VPN und Admin-Zugang für Laien durch Alltagsbegriffe (Tunnel, Fernsteuerung) erklärt.",
+        "Hook geschärft, um direkte Betroffenheit und Neugier zu steigern.",
+        "Wortwahl in Szene 4 ('Programmierfehler') vereinfacht.",
+        "Szenen-Übergänge durch 'Doch' und 'Weil' logisch enger verknüpft."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 7: Informationsdichte zu hoch, Satzbau zu komplex für 13-Jährige."
+      ],
+      "hook_variants": [
+        "Deine Firewall schützt dich? Oft ist sie das perfekte Einfallstor.",
+        "Hacker lieben deine Firewall – und du lässt sie rein.",
+        "Warum deine Firewall gerade jetzt dein größtes Risiko ist."
+      ],
+      "title_variants": [
+        "Das Firewall-Risiko | Bitey erklärt",
+        "Hacker-Liebling Firewall?"
+      ],
+      "changes": [
+        "Satzlängen auf maximal 16 Wörter reduziert.",
+        "Komplexe Sätze in Szene 7 und 8 aufgeteilt.",
+        "Hook für direktere Zuschaueransprache geschärft.",
+        "Wortwahl vereinfacht (z. B. 'VPN-Dienste' direkt als Tunnel erklärt)."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 7: Abstrakte Begriffe wie VPN ohne direkte Einordnung führen bei Laien zu kognitiver Überlastung."
+      ],
+      "hook_variants": [
+        "Hacker lieben deine Firewall – sie ist ihr liebstes Einfallstor.",
+        "Deine Firewall schützt dich? Oft ist sie das Problem.",
+        "Warum Hacker deine Firewall mehr lieben als deinen Laptop."
+      ],
+      "title_variants": [
+        "Firewall-Falle: Warum Hacker sie lieben",
+        "Deine Firewall ist offen? So prüfst du es"
+      ],
+      "changes": [
+        "VPN und Admin-Zugang für Laien durch Alltagsbegriffe (Tunnel, Fernsteuerung) erklärt.",
+        "Hook geschärft, um direkte Betroffenheit und Neugier zu steigern.",
+        "Wortwahl in Szene 4 ('Programmierfehler') vereinfacht.",
+        "Szenen-Übergänge durch 'Doch' und 'Weil' logisch enger verknüpft."
+      ],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "DE Szene 5: „3 Angriffsschritte“ → „Drei Angriffsschritte“",
+    "EN Szene 5: „3 Attack Steps“ → „Three Attack Steps“",
+    "DE Szene 7: „VPN-Angriffe“ → „Warnung der Forscher“",
+    "EN Szene 7: „VPN Attacks“ → „Researchers' Warning“",
+    "DE Szene 9: „Was jetzt hilft“ → „Drei Schutzmaßnahmen“",
+    "EN Szene 9: „How to fix it“ → „Three safety steps“",
+    "DE Rechtschreibung: „Firewalls und VPN-Gateways sind kritische Infrastruktur, abe“ → „Firewalls und VPN-Gateways sind kritische Infrastruktur, abe“",
+    "DE Rechtschreibung: „Wieder was gelernt“ → „Wieder was gelernt.“",
+    "EN Rechtschreibung: „Three safety steps“ → „Three Safety Steps“",
+    "EN Rechtschreibung: „Now you know“ → „Now you know.“"
+  ],
+  "art": [
+    "Szene 3: memory (hide) – Veranschaulicht, dass ohne installierte Wächter-Software (EDR) schädliche Prozesse im Arbeitsspeicher für Admins unsichtbar bleiben.",
+    "Szene 4: doors (bypass) – Erklärt bildlich, wie eine Schwachstelle im System als Hintertür dient, die den regulären VPN-Login einfach umgeht.",
+    "Hintergrund-Motiv: shield"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.ncsc.gov.uk/collection/device-security-guidance",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://doi.org/10.1109/3ict53449.2021.9581512",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1109/svcc69905.2026.11642377",
+      "fulltext": true
+    }
+  ]
+}

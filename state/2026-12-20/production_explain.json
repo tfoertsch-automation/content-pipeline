@@ -36,6 +36,22 @@
       ],
       "title_de": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
       "title_en": "Why Your Firewall Is the Perfect Entry Point | Bitey explains"
+    },
+    {
+      "version": 4,
+      "storyboard": true,
+      "created": "2026-12-20T10:44:08.778275+00:00",
+      "feedback": "Hook schärfen",
+      "release": "",
+      "topic_id": "edge-devices",
+      "improve": [
+        "Szene 7: VPN-Begriff für Laien sofort einordnen",
+        "Szene 8: Admin-Zugang als Fernsteuerung umschreiben",
+        "Szene 4: 'Programmierfehler' in 'Fehler im Programm' ändern",
+        "Bild = Text: Szene 9: Punkt „Forensische Überwachung“ wird eingeblendet, aber nicht gesprochen – im Sprechtext dieser Szene nennen"
+      ],
+      "title_de": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+      "title_en": "Why your firewall is a hacker magnet | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
