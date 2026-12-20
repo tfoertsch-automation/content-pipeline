@@ -161,6 +161,12 @@ def yesterday_leftovers(local) -> list[dict]:
 
 
 def pick(proposed: list[dict], yest: list[dict], backlog: list[dict], allowed_urls: set) -> list[dict]:
+    from . import archiv
+    _, done_titles, done_ids = archiv.covered(120)
+    done_norm = {archiv._norm(t) for t in done_titles}
+    proposed = [p for p in proposed if (p.get("id") not in done_ids) and archiv._norm(p.get("title_de", "")) not in done_norm]
+    backlog = [b for b in backlog if b.get("id") not in done_ids]
+    yest = [y for y in yest if y.get("id") not in done_ids]
     """3 Erklär-Optionen A–C aus den KI-Vorschlägen; übernommene Vortags-/Backlog-Themen behalten ihre Quellen."""
     known = {o["id"]: ("backlog", o) for o in backlog} | {o["id"]: ("vortag", o) for o in yest}
     out, seen = [], set()

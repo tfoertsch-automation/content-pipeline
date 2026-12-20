@@ -140,7 +140,9 @@ def covered(local, days: int = 14) -> tuple[set, list[str]]:
             if t.get("rank") in ch.get("ranks", []):
                 cves |= set(t.get("cves") or [])
                 titles.append(t.get("title_de", ""))
-    return cves, titles
+    from . import archiv  # dauerhaftes Archiv (übergebene + auf YouTube veröffentlichte Videos)
+    a_cves, a_titles, _ = archiv.covered(30)
+    return cves | a_cves, list(dict.fromkeys(titles + a_titles))
 
 
 GEWICHTE = {"viral_score": (0.20, 100), "likelihood": (0.15, 100), "viewer_impact": (0.15, 10),

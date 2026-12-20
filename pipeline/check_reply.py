@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import html
 import json
 import os
 import re
@@ -275,8 +276,21 @@ def do_handover(d: Path, day: str, kind: str, prod: dict, fl: dict, version: int
     v = prod["versions"][-1]
     try:
         from . import handover
-        handover.send(kind, day, prod, json.loads(fl["script"](version).read_text()))
+        script = json.loads(fl["script"](version).read_text())
+        handover.send(kind, day, prod, script)
         v["handed_over"] = True
+        try:  # Archiv-Agent: fertiges Video dauerhaft eintragen (Schutz vor Duplikaten)
+            from . import archiv
+            tp = json.loads((d / "topics.json").read_text())
+            ch = json.loads((d / "choice.json").read_text())
+            topic = (next((t for t in tp.get("topics", []) if t.get("rank") in ch.get("ranks", [])), {})
+                     if kind == "threat" else
+                     next((o for o in tp.get("explainers", []) if o.get("letter") == ch.get("explainer")), {}))
+            archiv.record(day, kind, version, script, topic, v.get("release", ""))
+        except Exception as e:  # noqa: BLE001
+            print("Archiv: Eintrag fehlgeschlagen:", e)
+            notify.send("⚠️ Archiv-Agent", f"Video {html.escape(name)} {day} konnte nicht im Archiv gespeichert werden: "
+                        f"{html.escape(str(e)[:150])}", str(e), important=True)
         v.pop("handover_error", None)
         ok = True
     except Exception as e:  # noqa: BLE001
@@ -446,6 +460,11 @@ def main() -> int:
             handle_video(d, day, log, "threat", tg)
             handle_video(d, day, log, "explain", tg)
         retry_handovers([day, *backfill_days()])
+        try:
+            from . import archiv
+            archiv.sync_youtube()  # höchstens alle 6 h: welche Videos sind wirklich online?
+        except Exception as e:  # noqa: BLE001
+            print("Archiv: YouTube-Abgleich:", e)
         for x in extra:  # Nachhol-Videos älterer Tage
             handle_video(STATE / x, x, log, "threat", tg)
             handle_video(STATE / x, x, log, "explain", tg)

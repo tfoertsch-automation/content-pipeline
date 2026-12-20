@@ -1,0 +1,105 @@
+{
+  "videos": [
+    {
+      "key": "2026-12-12:threat",
+      "day": "2026-12-12",
+      "kind": "threat",
+      "version": 11,
+      "title_de": "Fortinet FortiManager & FortiAnalyzer: Admin-Bypass aktiv attackiert",
+      "title_en": "Fortinet FortiManager & FortiAnalyzer: Admin Bypass Under Active Attack",
+      "topic_title": "Fortinet: FortiManager und FortiAnalyzer unter Beschuss",
+      "topic_id": "",
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-12-v11",
+      "handed_over": "2026-12-20T07:59:06.131079+00:00"
+    },
+    {
+      "key": "2026-12-13:explain",
+      "day": "2026-12-13",
+      "kind": "explain",
+      "version": 8,
+      "title_de": "Authentication Bypass: Rein ohne Passwort | Bitey erklärt",
+      "title_en": "Authentication Bypass: In Without a Password | Bitey explains",
+      "topic_title": "Authentication Bypass erklärt: Rein ohne Passwort",
+      "topic_id": "auth-bypass",
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-13-v8",
+      "handed_over": "2026-12-20T07:59:06.135286+00:00"
+    },
+    {
+      "key": "2026-12-14:explain",
+      "day": "2026-12-14",
+      "kind": "explain",
+      "version": 6,
+      "title_de": "Unsichtbare Hacker: Warum dein Virenscanner versagt | Bitey erklärt",
+      "title_en": "Invisible Hackers: Why Your Antivirus Fails | Bitey explains",
+      "topic_title": "Was ist eine In-Memory-Codeausführung?",
+      "topic_id": "tagesbezug",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-14-v6",
+      "handed_over": "2026-12-20T07:59:06.138149+00:00"
+    },
+    {
+      "key": "2026-12-18:threat",
+      "day": "2026-12-18",
+      "kind": "threat",
+      "version": 5,
+      "title_de": "Cisco VPN-Alarm: CVSS 10.0 aktiv attackiert | Bitey",
+      "title_en": "Cisco VPN Alert: CVSS 10.0 Actively Exploited | Bitey",
+      "topic_title": "Cisco VPN-GAU: CVSS 10.0 aktiv ausgenutzt",
+      "topic_id": "",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-18-v5",
+      "handed_over": "2026-12-20T07:59:06.143078+00:00"
+    },
+    {
+      "key": "2026-12-18:explain",
+      "day": "2026-12-18",
+      "kind": "explain",
+      "version": 4,
+      "title_de": "CVSS, EPSS & KEV: Welche Lücke ist wirklich wichtig? | Bitey erklärt",
+      "title_en": "CVSS, EPSS & KEV: Which Vulnerability Actually | Bitey explains",
+      "topic_title": "CVSS, EPSS und KEV: Wie gefährlich ist eine Lücke wirklich?",
+      "topic_id": "cvss-epss-kev",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v4",
+      "handed_over": "2026-12-20T07:59:06.144527+00:00"
+    },
+    {
+      "key": "2026-12-19:threat",
+      "day": "2026-12-19",
+      "kind": "threat",
+      "version": 2,
+      "title_de": "Acronis Backup: Server-Übernahme durch Plugin-Lücke | Bitey",
+      "title_en": "Acronis Backup: Server Takeover via Plugin Flaw | Bitey",
+      "topic_title": "Acronis Backup: cPanel-Schwachstellen für Angriffe genutzt",
+      "topic_id": "",
+      "cves": [
+        "CVE-2026-152070",
+        "CVE-2026-152079"
+      ],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-19-v2",
+      "handed_over": "2026-12-20T07:59:06.146482+00:00"
+    },
+    {
+      "key": "2026-12-19:explain",
+      "day": "2026-12-19",
+      "kind": "explain",
+      "version": 6,
+      "title_de": "Warum du Updates SOFORT installieren musst | Bitey erklärt",
+      "title_en": "Why You Must Install Updates IMMEDIATELY | Bitey explains",
+      "topic_title": "Vom Zero-Day zum Massenangriff",
+      "topic_id": "zero-day-lifecycle",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-19-v6",
+      "handed_over": "2026-12-20T07:59:06.148605+00:00"
+    }
+  ],
+  "youtube_sync": ""
+}

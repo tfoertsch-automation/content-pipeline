@@ -245,6 +245,21 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         topic = next(t for t in topics["topics"] if t["rank"] == rank)
     prod = job["prod"]
     version = len(prod["versions"]) + 1
+    if not prod["versions"]:  # Archiv-Agent: neues Thema nie doppelt produzieren
+        from . import archiv
+        dup = archiv.duplicate_of(kind, topic, day)
+        if dup:
+            from . import telegram
+            prod["status"] = "duplicate"
+            fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
+            if fl["fb"].exists():
+                fl["fb"].unlink()
+            yt = " (auf YouTube online)" if dup.get("youtube_de") or dup.get("youtube_en") else ""
+            telegram.send(f"🛑 <b>Doppeltes Thema verhindert</b>\n„{html.escape(topic.get('title_de', ''))}“ wurde schon am "
+                          f"{dup['day'][8:10]}.{dup['day'][5:7]}. als „{html.escape(dup.get('title_de', ''))}“ veröffentlicht{yt}.\n"
+                          "Antworte mit einer anderen Themennummer bzw. einem anderen Buchstaben.")
+            log(f"Duplikat verhindert: {topic.get('title_de')} = {dup['key']}")
+            return {"kind": kind, "version": 0, "duplicate": dup["key"]}
     previous = None
     if job["feedback"] and prod["versions"]:
         imp = prod["versions"][-1].get("improve") or []
