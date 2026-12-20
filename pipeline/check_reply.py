@@ -297,8 +297,17 @@ def telegram_events(day: str, d: Path) -> list[dict]:
             continue
         if txt.lower().startswith(("/hilfe", "/help")):
             telegram.send("<b>Befehle</b>\n/status – was wartet, was läuft, was ist freigegeben\n"
-                          "/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/kanal NAME – Instagram/TikTok-Name im Abspann einblenden\n/kanal tiktok – TikTok-Konto ist fertig, Verweise aktivieren\n/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
+                          "/plan – Upload-Plan: wann welches Video wohin (ist auch oben angeheftet)\n/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/kanal NAME – Instagram/TikTok-Name im Abspann einblenden\n/kanal tiktok – TikTok-Konto ist fertig, Verweise aktivieren\n/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
                           "„ok“ = weiter, jeder andere Text = Änderungswunsch.")
+            continue
+        if txt.lower().startswith("/plan"):
+            from . import plan
+            plan.refresh(force_new=True)
+            continue
+        mp = re.fullmatch(r"/(ig|yt)_(\d{4}[be])(@\w+)?", txt.strip().lower())
+        if mp:
+            from . import plan
+            telegram.send(plan.mark(mp.group(1), mp.group(2)))
             continue
         if txt.lower().startswith("/status"):
             telegram.send(status_text(day))
@@ -496,8 +505,14 @@ def main() -> int:
     from .jobs import backfill_days
     extra = [x for x in backfill_days() if x != day and (STATE / x / "topics.json").exists() and not day_done(STATE / x)]
     if tfile.exists() and day_done(d) and not extra:
-        print("Heute alles erledigt – Postfach wird nicht geprüft.")
+        print("Heute alles erledigt – nur Befehle (/plan, /status …) werden verarbeitet.")
+        telegram_events(day, d)
         retry_handovers([day, *backfill_days()])
+        try:
+            from . import archiv
+            archiv.sync_youtube()
+        except Exception as e:  # noqa: BLE001
+            print("Archiv: YouTube-Abgleich:", e)
     elif tfile.exists() or extra:
         data = json.loads(tfile.read_text()) if tfile.exists() else {"token": ""}
         log["token"] = data["token"]
@@ -524,6 +539,12 @@ def main() -> int:
             handle_video(STATE / x, x, log, "explain", tg)
     else:
         print("Heute noch kein Briefing.")
+        telegram_events(day, d)
+    try:
+        from . import plan
+        plan.refresh()  # angehefteten Upload-Plan aktuell halten
+    except Exception as e:  # noqa: BLE001
+        print("Upload-Plan:", e)
     if log["replies"]:  # nur bei neuen Antworten schreiben -> keine leeren Commits
         (STATE / "status").mkdir(parents=True, exist_ok=True)
         (STATE / "status" / "reply.json").write_text(json.dumps(log, ensure_ascii=False, indent=2))

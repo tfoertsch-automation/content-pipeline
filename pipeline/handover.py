@@ -25,15 +25,16 @@ def send(kind: str, day: str, prod: dict, script: dict) -> None:
         subprocess.run(["gh", "release", "download", tag, "-p", "*_de.mp4", "-p", "*_en.mp4", "-D", str(tmp)],
                        check=False, capture_output=True)
     name = "Erklärvideo" if kind == "explain" else "Bug des Tages"
-    telegram.send(f"📤 <b>Zum Hochladen: {name}</b>\nJe Sprache folgen: Video, Titel, Beschreibung. "
-                  f"Lange auf den Text drücken → Kopieren.\nEmpfohlene Veröffentlichung: {WHEN[kind]}.\n"
+    tag = f"#V{day[5:7]}{day[8:10]}{'b' if kind == 'threat' else 'e'}"
+    telegram.send(f"📤 <b>Zum Hochladen: {name}</b>  {tag}\nJe Sprache folgen: Video, Titel, Beschreibung. "
+                  f"Lange auf den Text drücken → Kopieren.\nWann auf welche Plattform: siehe angehefteten Upload-Plan (/plan).\n"
                   f"Beim Hochladen: „Nicht speziell für Kinder“, als Short.")
     for lang in ("de", "en"):
         s = script.get(lang) or {}
         vids = sorted(tmp.glob(f"*_{lang}.mp4"))
         flag = "🇩🇪" if lang == "de" else "🇬🇧"
         if vids:
-            telegram.send_file(vids[0], f"{flag} Kanal: <b>{html.escape(CHANNEL[lang])}</b>", "video",
+            telegram.send_file(vids[0], f"{flag} {tag} Kanal: <b>{html.escape(CHANNEL[lang])}</b>", "video",
                                name=f"Bitey_{'Erklaer_' if kind == 'explain' else ''}{day}_{lang}.mp4")
         telegram.send(f"▶️ {flag} <b>YouTube</b> – Titel:")
         telegram.send(f"<code>{html.escape(s.get('title', ''))}</code>")

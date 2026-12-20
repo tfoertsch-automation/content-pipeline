@@ -1,0 +1,31 @@
+{
+ "ig_done": {
+  "2026-12-20:threat": "2026-12-20T12:00:00+01:00"
+ },
+ "yt_done": {
+  "2026-12-13:explain": "laut Kanal-Statistik",
+  "2026-12-18:threat": "laut Kanal-Statistik",
+  "2026-12-19:threat": "laut Kanal-Statistik",
+  "2026-12-19:explain": "laut Kanal-Statistik",
+  "2026-12-14:explain": "laut Kanal-Statistik",
+  "2026-12-18:explain": "laut Kanal-Statistik",
+  "2026-12-20:threat": "laut Kanal-Statistik"
+ },
+ "backlog_order": [
+  "2026-12-13:explain",
+  "2026-12-18:threat",
+  "2026-12-19:threat",
+  "2026-12-19:explain",
+  "2026-12-14:explain",
+  "2026-12-18:explain"
+ ],
+ "tags": {
+  "2026-12-20:explain": "#Termin1",
+  "2026-12-13:explain": "#Termin2",
+  "2026-12-18:threat": "#Termin3",
+  "2026-12-19:threat": "#Termin4",
+  "2026-12-19:explain": "#Termin5",
+  "2026-12-14:explain": "#Termin6",
+  "2026-12-18:explain": "#Termin7"
+ }
+}

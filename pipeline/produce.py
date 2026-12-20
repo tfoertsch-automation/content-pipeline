@@ -566,6 +566,11 @@ def main() -> int:
     (STATE / "status" / "produce.json").write_text(json.dumps(status, ensure_ascii=False, indent=2))
     if len(jobs) > 1:
         progress.clear_queue()
+    try:
+        from . import plan
+        plan.refresh()
+    except Exception as e:  # noqa: BLE001
+        print("Upload-Plan:", e)
     return rc
 
 
