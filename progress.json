@@ -8,12 +8,12 @@
  "2026-12-20:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (7 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften-Agent nicht erreichbar: 'list' object has no attribute 'get'",
+  "n": 5,
   "of": 6,
   "started": "2026-12-20T05:41:35.439183+00:00",
-  "updated": "2026-12-20T05:41:50.623891+00:00",
+  "updated": "2026-12-20T05:41:55.613306+00:00",
   "run": "50587116028"
  }
 }
