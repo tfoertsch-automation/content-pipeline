@@ -268,9 +268,25 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                            capture_output=True, text=True)
             telegram.send("📈 Statistik wird abgerufen – kommt in 1–2 Minuten.")
             continue
+        if txt.lower().startswith("/kanal"):
+            arg = txt.split(None, 1)[1].strip() if len(txt.split(None, 1)) > 1 else ""
+            m = re.fullmatch(r"(?:(de|en)\s+)?@?([a-z0-9._]{2,30})", arg.lower())
+            if m:
+                sp = STATE / "social.json"
+                try:
+                    soc = json.loads(sp.read_text())
+                except Exception:
+                    soc = {}
+                soc[m.group(1) or "de"] = m.group(2)
+                sp.write_text(json.dumps(soc, indent=1))
+                telegram.send(f"✅ Kanalname <b>@{m.group(2)}</b> gespeichert ({(m.group(1) or 'de').upper()}). "
+                              "Er erscheint ab dem nächsten Video im Abspann unter Like, Abo und Kommentar.")
+            else:
+                telegram.send("Kanalname setzen: <code>/kanal bitey.bug</code> (gilt für DE; für EN: <code>/kanal en bitey.bug.en</code>).")
+            continue
         if txt.lower().startswith(("/hilfe", "/help")):
             telegram.send("<b>Befehle</b>\n/status – was wartet, was läuft, was ist freigegeben\n"
-                          "/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
+                          "/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/kanal NAME – Instagram/TikTok-Name im Abspann einblenden\n/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
                           "„ok“ = weiter, jeder andere Text = Änderungswunsch.")
             continue
         if txt.lower().startswith("/status"):

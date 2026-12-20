@@ -496,6 +496,14 @@ def _cta_panel(lang: str, age: float, dur: float, p: float, accent: str) -> str:
         b = 0.5 + 0.5 * math.sin(age * 7 - i * 0.9)
         out.append(f'<circle cx="{-50 + 50 * i}" cy="{-10 - 12 * b:.1f}" r="16" fill="#ffffff" opacity="{0.45 + 0.55 * b:.2f}"/>')
     out.append(f'<text y="178" text-anchor="middle" font-family="{FONT}" font-weight="800" font-size="40" fill="#ffffff">{com_l}</text></g>')
+    from .brand import social_handle
+    handle = social_handle(lang)
+    if handle:  # nur eingeblendet, nicht gesprochen; ohne Plattform-Logos
+        a, k = _pop(age, t_com + 0.9)
+        w = _text_w(handle, 46) + 90
+        out.append(f'<g opacity="{a:.2f}" transform="translate(540,640) scale({k:.3f})">'
+                   f'<rect x="{-w / 2:.0f}" y="-46" width="{w:.0f}" height="92" rx="46" fill="#0e2034" stroke="{accent}" stroke-width="5"/>'
+                   f'<text y="16" text-anchor="middle" font-family="{FONT}" font-weight="800" font-size="46" fill="#ffffff">{escape(handle)}</text></g>')
     out.append('</g>')
     return "".join(out)
 

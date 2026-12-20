@@ -141,3 +141,15 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
     if added:
         fixes.append("Pflicht-Hashtags ergänzt: " + " ".join(added))
     return fixes
+
+
+def social_handle(lang: str = "de") -> str:
+    """Kanalname für Instagram/TikTok (per Telegram /kanal gesetzt). Leer = im Abspann nicht anzeigen."""
+    import json
+    from pathlib import Path
+    try:
+        d = json.loads(Path("state/social.json").read_text())
+    except Exception:
+        return ""
+    h = (d.get(lang) or d.get("de") or "").strip().lstrip("@")
+    return f"@{h}" if h else ""
