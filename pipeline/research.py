@@ -68,7 +68,7 @@ VIRALITÄTS-CHECK je Thema (du bist hier zusätzlich Viralitäts-Experte für Yo
 Ordne die Themen nach einer Mischung aus Relevanz und viral_score; ein sehr relevantes Thema mit niedriger
 Viralität kommt nicht auf Platz 1, wenn ein fast genauso relevantes, deutlich virales Thema existiert.
 
-ERKLÄRVIDEO (75–95 s, Format "Bitey erklärt", zeitlos, für Laien): "explainers" – GENAU 3 Vorschläge, beste zuerst.
+ERKLÄRVIDEO (75–95 s, Format "Bitey erklärt", zeitlos, für Laien): "explainers" – GENAU 5 Vorschläge, beste zuerst.
 Suche jeden Tag NEUE Konzepte, die zu heutigen Meldungen passen (z. B. "Was ist eine Deserialisierungs-Lücke?",
 "Warum Router-Updates so wichtig sind"). Du darfst Vorschläge aus VORTAG_ERKLÄR oder BACKLOG übernehmen, aber nur,
 wenn heute nichts Besseres da ist (dann deren "id" unverändert lassen). Je Vorschlag: "id" (neu: kurzer slug),
@@ -268,9 +268,7 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
     heads = briefing.get("headlines") or []
     if heads:
         parts.append(_h2("WEITERE MELDUNGEN"))
-        parts.append('<p style="font-size:13px;color:#445;margin:2px 0 6px">Auch diese kannst du als Bug des Tages '
-                     'wählen – einfach mit der Nummer antworten (ohne Vorab-Bewertung).</p>')
-        text.append("Weitere Meldungen (auch wählbar, mit Nummer antworten):")
+        text.append("Weitere Meldungen:")
         for h in heads[:6]:
             num = f'<span style="background:#0b1a2a;color:#fff;border-radius:4px;padding:1px 7px;margin-right:6px">{h["rank"]}</span>' if h.get("rank") else ""
             col = AMPEL.get(h.get("ampel", "gelb"), AMPEL["gelb"])[0]
@@ -292,9 +290,14 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
                  'z.&nbsp;B. <code>2</code> oder <code>Thema 2 – Fokus Fortinet</code>. Mit <code>nix</code> '
                  'fällt das Video heute aus.</p><table style="width:100%;border-collapse:collapse">')
     text += ["Themen für das Video (antworte mit der Nummer):", ""]
+    shown_extra = False
     for t in topics:
-        if t.get("extra"):
-            continue
+        if t.get("extra") and not shown_extra:
+            shown_extra = True
+            parts.append('<tr><td style="padding:18px 0 4px"><div style="font-size:16px;font-weight:bold;color:#0b1a2a">'
+                         'WEITERE THEMEN – AUCH WÄHLBAR</div><div style="font-size:12px;color:#667">Genauso bewertet, '
+                         'nur mit niedrigerem Gesamtscore. Einfach mit der Nummer antworten.</div></td></tr>')
+            text += ["", "Weitere Themen (auch wählbar):"]
         src = " · ".join(f'<a href="{html.escape(u)}" style="color:#1565c0">Quelle {i+1}</a>'
                          for i, u in enumerate(t.get("sources", [])[:4]))
         tags = (["OT"] if t.get("ot") else []) + (["Grundlagen"] if t.get("kind") == "basics" else []) \
@@ -426,9 +429,9 @@ def main() -> int:
         top = [compact(c, epss, cvss) for c in cands[:32]]
         write_state(day, "candidates.json", top)
 
-        n = 4
+        n = 8  # 4 Hauptthemen + 4 weitere, alle voll bewertet
         yest_opts = explainers.yesterday_leftovers(local)
-        backlog = explainers.next_backlog(3)
+        backlog = explainers.next_backlog(5)
         result, model = llm.generate_json(PROMPT.format(
             n=n, cands=json.dumps(top, ensure_ascii=False) + (
                 "\n\nBEREITS ALS VIDEO BEHANDELT (dasselbe Produkt nur vorschlagen, wenn es eine NEUE, schwerere Lücke "
@@ -437,7 +440,7 @@ def main() -> int:
             yesterday=json.dumps([{k: o.get(k) for k in ("id", "title_de", "title_en", "angle", "sources", "viral_score")}
                                   for o in yest_opts], ensure_ascii=False) or "[]",
             backlog=json.dumps([{k: o.get(k) for k in ("id", "title_de", "angle")} for o in backlog], ensure_ascii=False)))
-        topics = result.get("topics", [])[:5]
+        topics = result.get("topics", [])[:8]
         briefing = result.get("briefing") or {}
         allowed = {i["url"] for c in top for i in c["news"]} | {c["kev"]["url"] for c in top if c.get("kev")}
         for i, t in enumerate(topics, 1):
@@ -452,15 +455,8 @@ def main() -> int:
         topics.sort(key=lambda t: -t["total_score"])
         for i, t in enumerate(topics, 1):
             t["rank"] = i
-        for h in (briefing.get("headlines") or [])[:9 - len(topics)]:  # weitere Meldungen ebenfalls wählbar
-            if not h.get("title_de"):
-                continue
-            h["rank"] = len(topics) + 1
-            import re as _re
-            topics.append({"rank": h["rank"], "extra": True, "title_de": h["title_de"], "title_en": h["title_de"],
-                           "why": h.get("note_de", ""), "hook_de": "", "hook_en": "", "ampel": h.get("ampel", "gelb"),
-                           "cves": sorted(set(_re.findall(r"CVE-\d{4}-\d{4,7}", h.get("title_de", "") + h.get("note_de", ""))) - done_cves),
-                           "sources": [h["url"]] if h.get("url") else [], "confidence": "mittel"})
+        for t in topics[4:]:
+            t["extra"] = True  # weitere Themen: kompakt in der Mail, aber genauso bewertet und wählbar
         explain_opts = explainers.pick(result.get("explainers") or [], yest_opts, backlog, allowed)
         write_state(day, "topics.json", {"token": token, "model": model, "topics": topics,
                                          "briefing": briefing, "kev": kev, "explainers": explain_opts})

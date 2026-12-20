@@ -30,7 +30,7 @@ def own_text(body: str) -> str:
     return " ".join(lines)[:1000]
 
 
-LETTER = re.compile(r"(?:(?<=\d)|(?<=\s)|(?<=^)|(?<=[,;:+&]))([abcABC])(?=$|\s|[.,;:!)\-–])")
+LETTER = re.compile(r"(?:(?<=\d)|(?<=\s)|(?<=^)|(?<=[,;:+&]))([a-eA-E])(?=$|\s|[.,;:!)\-–])")
 
 
 def default_letter() -> str:

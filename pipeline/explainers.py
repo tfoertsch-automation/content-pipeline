@@ -177,8 +177,8 @@ def pick(proposed: list[dict], yest: list[dict], backlog: list[dict], allowed_ur
                  "sources": [u for u in p.get("sources", []) if u in allowed_urls]}
         seen.add(o["id"])
         out.append(o)
-    for o in backlog:  # Fallback, falls die KI weniger als 3 liefert
-        if len(out) >= 3:
+    for o in backlog:  # Fallback, falls die KI weniger als 5 liefert
+        if len(out) >= 5:
             break
         if o["id"] not in seen:
             out.append({**o, "origin": "backlog"})
@@ -186,7 +186,7 @@ def pick(proposed: list[dict], yest: list[dict], backlog: list[dict], allowed_ur
         v, k = o.get("viral_score"), o.get("known_public")
         if v is not None:
             o["total_score"] = max(0, round(0.6 * float(v) + 0.4 * float(k or 5) * 10) - (5 if o.get("origin") == "vortag" else 0))
-    out = sorted(out[:3], key=lambda o: -(o.get("total_score") or o.get("viral_score") or 0))
-    for letter, o in zip("ABC", out):
+    out = sorted(out[:5], key=lambda o: -(o.get("total_score") or o.get("viral_score") or 0))
+    for letter, o in zip("ABCDE", out):
         o["letter"] = letter
     return out
