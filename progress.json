@@ -4,5 +4,16 @@
    "2026-12-20 Erklärvideo"
   ],
   "updated": "2026-12-20T05:41:33.423288+00:00"
+ },
+ "2026-12-20:threat": {
+  "version": 1,
+  "stage": "storyboard",
+  "step": "Recherche & Quellen",
+  "detail": "",
+  "n": 1,
+  "of": 6,
+  "started": "2026-12-20T05:41:35.439183+00:00",
+  "updated": "2026-12-20T05:41:35.439209+00:00",
+  "run": "50587116028"
  }
 }
