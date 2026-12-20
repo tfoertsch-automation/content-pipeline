@@ -1,13 +1,13 @@
 {
  "2026-12-20:explain": {
-  "version": 5,
+  "version": 6,
   "stage": "storyboard",
-  "step": "Fehler",
-  "detail": "name 'auto' is not defined",
-  "n": 6,
+  "step": "Recherche & Quellen",
+  "detail": "",
+  "n": 1,
   "of": 6,
-  "started": "2026-12-20T11:04:33.937630+00:00",
-  "updated": "2026-12-20T11:08:31.215929+00:00",
-  "run": "50616794736"
+  "started": "2026-12-20T12:28:50.197882+00:00",
+  "updated": "2026-12-20T12:28:50.197899+00:00",
+  "run": "50625053732"
  }
 }
