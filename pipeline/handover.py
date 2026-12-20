@@ -57,19 +57,18 @@ YT = {"de": "bitey-bug-de", "en": "bitey-bug-en"}
 
 
 def cross_links(lang: str, platform: str) -> str:
-    """Verweise auf die jeweils anderen Kanäle. Instagram/TikTok erst, wenn per /kanal gesetzt."""
-    from .brand import social_handle
+    """Verweise auf die jeweils anderen Kanäle – nur auf Plattformen, die schon existieren (per /kanal gesetzt)."""
+    from .brand import social_handle, social_platforms
     h = social_handle(lang).lstrip("@")
+    plats = social_platforms() if h else []
     de = lang == "de"
-    yt = f"https://youtube.com/@{YT[lang]}"
     if platform == "youtube":
-        if not h:
-            return ""
-        return ("📲 Bitey auch auf\n" if de else "📲 Bitey is also on\n") + \
-               f"Instagram: https://instagram.com/{h}\nTikTok: https://tiktok.com/@{h}"
-    if platform == "instagram":  # Links in Instagram-Beschreibungen sind nicht klickbar → Handle nennen
+        rows = [f"Instagram: https://instagram.com/{h}"] * ("instagram" in plats) + \
+               [f"TikTok: https://tiktok.com/@{h}"] * ("tiktok" in plats)
+        return (("📲 Bitey auch auf\n" if de else "📲 Bitey is also on\n") + "\n".join(rows)) if rows else ""
+    if platform == "instagram":  # Links in Instagram-Beschreibungen sind nicht klickbar → Namen nennen
         return (f"▶️ Mehr Videos auf YouTube: @{YT[lang]}" if de else f"▶️ More on YouTube: @{YT[lang]}") + \
-               (f"\n🎵 TikTok: @{h}" if h else "")
+               (f"\n🎵 TikTok: @{h}" if "tiktok" in plats else "")
     if platform == "tiktok":
-        return (f"▶️ YouTube: @{YT[lang]}" + (f" · 📸 Instagram: @{h}" if h else ""))
-    return yt
+        return f"▶️ YouTube: @{YT[lang]}" + (f" · 📸 Instagram: @{h}" if "instagram" in plats else "")
+    return ""

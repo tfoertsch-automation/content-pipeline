@@ -270,6 +270,16 @@ def telegram_events(day: str, d: Path) -> list[dict]:
             continue
         if txt.lower().startswith("/kanal"):
             arg = txt.split(None, 1)[1].strip() if len(txt.split(None, 1)) > 1 else ""
+            if arg.lower() in ("tiktok", "instagram"):
+                sp = STATE / "social.json"
+                try:
+                    soc = json.loads(sp.read_text())
+                except Exception:
+                    soc = {}
+                soc["platforms"] = sorted(set((soc.get("platforms") or []) + [arg.lower()]))
+                sp.write_text(json.dumps(soc, indent=1))
+                telegram.send(f"✅ {arg.capitalize()} ist jetzt aktiv – ab der nächsten Übergabe stehen die Verweise darauf in den Texten.")
+                continue
             m = re.fullmatch(r"(?:(de|en)\s+)?@?([a-z0-9._]{2,30})", arg.lower())
             if m:
                 sp = STATE / "social.json"
@@ -277,7 +287,7 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                     soc = json.loads(sp.read_text())
                 except Exception:
                     soc = {}
-                lg = m.group(1) or ("en" if m.group(2).endswith(".en") else "de")
+                lg = m.group(1) or ("en" if m.group(2).endswith(("en", ".en", "_en")) and not m.group(2).endswith("_de") else "de")
                 soc[lg] = m.group(2)
                 sp.write_text(json.dumps(soc, indent=1))
                 telegram.send(f"✅ Kanalname <b>@{m.group(2)}</b> gespeichert ({lg.upper()}). "
@@ -287,7 +297,7 @@ def telegram_events(day: str, d: Path) -> list[dict]:
             continue
         if txt.lower().startswith(("/hilfe", "/help")):
             telegram.send("<b>Befehle</b>\n/status – was wartet, was läuft, was ist freigegeben\n"
-                          "/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/kanal NAME – Instagram/TikTok-Name im Abspann einblenden\n/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
+                          "/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/kanal NAME – Instagram/TikTok-Name im Abspann einblenden\n/kanal tiktok – TikTok-Konto ist fertig, Verweise aktivieren\n/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
                           "„ok“ = weiter, jeder andere Text = Änderungswunsch.")
             continue
         if txt.lower().startswith("/status"):

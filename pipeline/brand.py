@@ -143,6 +143,16 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
     return fixes
 
 
+def social_platforms() -> list[str]:
+    """Plattformen, auf denen die Kanäle schon existieren (z. B. ["instagram"]); per /kanal ergänzt."""
+    import json
+    from pathlib import Path
+    try:
+        return list(json.loads(Path("state/social.json").read_text()).get("platforms") or ["instagram", "tiktok"])
+    except Exception:
+        return []
+
+
 def social_handle(lang: str = "de") -> str:
     """Kanalname für Instagram/TikTok (per Telegram /kanal gesetzt). Leer = im Abspann nicht anzeigen."""
     import json
