@@ -89,8 +89,14 @@
         "Untertitel-Sync: max. 0.67 s Versatz"
       ],
       "title_de": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
-      "title_en": "Why your firewall invites hackers | Bitey explains"
+      "title_en": "Why your firewall invites hackers | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 7,
+    "received": "2026-12-20T15:13:57+00:00",
+    "note": "Ok"
+  }
 }

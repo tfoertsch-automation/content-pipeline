@@ -169,6 +169,19 @@
         "published": "2026-12-20T08:45:46Z",
         "views": 7
       }
+    },
+    {
+      "key": "2026-12-20:explain",
+      "day": "2026-12-20",
+      "kind": "explain",
+      "version": 7,
+      "title_de": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+      "title_en": "Why your firewall invites hackers | Bitey explains",
+      "topic_title": "Warum Firewalls und VPNs ständig das Einfallstor sind",
+      "topic_id": "edge-devices",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-20-v7",
+      "handed_over": "2026-12-20T15:14:53.491973+00:00"
     }
   ],
   "youtube_sync": "2026-12-20T14:46:09.816268+00:00"
