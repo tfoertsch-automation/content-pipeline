@@ -63,6 +63,19 @@
       "improve": [],
       "title_de": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
       "title_en": "Why your firewall invites hackers | Bitey explains"
+    },
+    {
+      "version": 6,
+      "storyboard": true,
+      "created": "2026-12-20T12:38:14.857189+00:00",
+      "feedback": "Verwende ein anders wording bei 11 und 12 für Tagebuch führen. Der Rest ist optimal. Bitte nichts am Rest ändern",
+      "release": "",
+      "topic_id": "edge-devices",
+      "improve": [
+        "Szene 5: 'VPN' erst in Szene 6 zu erklären, erzeugt einen kurzen Moment der Unklarheit."
+      ],
+      "title_de": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+      "title_en": "Why your firewall invites hackers | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

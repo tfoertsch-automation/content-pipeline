@@ -1,16 +1,22 @@
 {
   "stage": "produce",
   "day": "2026-12-20",
-  "started": "2026-12-20T11:04:33.935098+00:00",
-  "ok": false,
+  "started": "2026-12-20T12:28:50.195715+00:00",
+  "ok": true,
   "jobs": [
     {
       "kind": "explain",
-      "ok": false,
-      "error": "NameError: name 'auto' is not defined",
-      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 549, in main\n    status[\"jobs\"].append(run_job(job, day, local))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 302, in run_job\n    return _storyboard_stage(job, kind, day, version, topic, res, local, fl)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 471, in _storyboard_stage\n    if auto:\n       ^^^^\nNameError: name 'auto' is not defined\n"
+      "ok": true,
+      "version": 6,
+      "storyboard": true,
+      "title": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+      "factcheck_ok": true,
+      "viral": 89
     }
   ],
-  "finished": "2026-12-20T11:08:33.258421+00:00",
-  "error": "NameError: name 'auto' is not defined"
+  "finished": "2026-12-20T12:38:16.412662+00:00",
+  "version": 6,
+  "title": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+  "factcheck_ok": true,
+  "viral": 89
 }
