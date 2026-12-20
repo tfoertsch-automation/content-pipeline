@@ -1,18 +1,13 @@
 {
-  "time": "2026-12-20T05:40:37.708334+00:00",
+  "time": "2026-12-20T05:49:37.960073+00:00",
   "replies": [
     {
-      "kind": "topic",
-      "first_line": "3 A",
-      "parsed": {
-        "skip": false,
-        "ranks": [
-          3
-        ],
-        "note": "",
-        "explainer": "A",
-        "received": "Sun, 20 Dec 2026 06:40:02 +0100"
-      }
+      "kind": "threat",
+      "first_line": "Ok"
+    },
+    {
+      "kind": "explain",
+      "first_line": "Nenne die 3 Schritte die durchgeführt werden"
     }
   ],
   "token": "[BITEY-2026-12-20]"
