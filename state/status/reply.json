@@ -1,9 +1,9 @@
 {
-  "time": "2026-12-20T06:05:37.442979+00:00",
+  "time": "2026-12-20T06:06:36.067939+00:00",
   "replies": [
     {
-      "kind": "threat",
-      "first_line": "Alle eingeblendeten Punkte aussprechen"
+      "kind": "explain",
+      "first_line": "Alle eingeblendeten Punkte aussprechen. Freigegeben"
     }
   ],
   "token": "[BITEY-2026-12-20]"
