@@ -28,7 +28,17 @@
         "CVE-2026-147577"
       ],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-13-v8",
-      "handed_over": "2026-12-20T07:59:06.135286+00:00"
+      "handed_over": "2026-12-20T07:59:06.135286+00:00",
+      "youtube_de": {
+        "id": "keLyjr1cxSE",
+        "published": "2026-12-19T22:35:44Z",
+        "views": 49
+      },
+      "youtube_en": {
+        "id": "DkVOi-XF3ko",
+        "published": "2026-12-19T22:37:05Z",
+        "views": 10
+      }
     },
     {
       "key": "2026-12-14:explain",
@@ -41,7 +51,17 @@
       "topic_id": "tagesbezug",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/bitey-erkl-2026-12-14-v6",
-      "handed_over": "2026-12-20T07:59:06.138149+00:00"
+      "handed_over": "2026-12-20T07:59:06.138149+00:00",
+      "youtube_de": {
+        "id": "9vo74B6iM0Q",
+        "published": "2026-12-19T22:57:06Z",
+        "views": 1
+      },
+      "youtube_en": {
+        "id": "UagogHT6hT8",
+        "published": "2026-12-19T22:56:00Z",
+        "views": 4
+      }
     },
     {
       "key": "2026-12-18:threat",
@@ -56,7 +76,17 @@
         "CVE-2026-131524"
       ],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-18-v5",
-      "handed_over": "2026-12-20T07:59:06.143078+00:00"
+      "handed_over": "2026-12-20T07:59:06.143078+00:00",
+      "youtube_de": {
+        "id": "ytFZCadnpkg",
+        "published": "2026-12-18T12:34:17Z",
+        "views": 23
+      },
+      "youtube_en": {
+        "id": "jB57EoTprDE",
+        "published": "2026-12-18T12:39:48Z",
+        "views": 10
+      }
     },
     {
       "key": "2026-12-18:explain",
@@ -69,7 +99,17 @@
       "topic_id": "cvss-epss-kev",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-18-v4",
-      "handed_over": "2026-12-20T07:59:06.144527+00:00"
+      "handed_over": "2026-12-20T07:59:06.144527+00:00",
+      "youtube_de": {
+        "id": "HU9tWnR2aaA",
+        "published": "2026-12-18T12:36:47Z",
+        "views": 19
+      },
+      "youtube_en": {
+        "id": "3iuVyC2jR00",
+        "published": "2026-12-18T12:41:27Z",
+        "views": 8
+      }
     },
     {
       "key": "2026-12-19:threat",
@@ -85,7 +125,17 @@
         "CVE-2026-152079"
       ],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-19-v2",
-      "handed_over": "2026-12-20T07:59:06.146482+00:00"
+      "handed_over": "2026-12-20T07:59:06.146482+00:00",
+      "youtube_de": {
+        "id": "rptwPYUK1Uo",
+        "published": "2026-12-19T09:01:03Z",
+        "views": 46
+      },
+      "youtube_en": {
+        "id": "clGU32JuL8U",
+        "published": "2026-12-19T09:02:06Z",
+        "views": 7
+      }
     },
     {
       "key": "2026-12-19:explain",
@@ -98,8 +148,18 @@
       "topic_id": "zero-day-lifecycle",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-19-v6",
-      "handed_over": "2026-12-20T07:59:06.148605+00:00"
+      "handed_over": "2026-12-20T07:59:06.148605+00:00",
+      "youtube_de": {
+        "id": "ZlfXIWZ51rA",
+        "published": "2026-12-19T19:05:55Z",
+        "views": 37
+      },
+      "youtube_en": {
+        "id": "dmc7eRuq91I",
+        "published": "2026-12-19T19:07:20Z",
+        "views": 5
+      }
     }
   ],
-  "youtube_sync": ""
+  "youtube_sync": "2026-12-20T07:59:54.988826+00:00"
 }
