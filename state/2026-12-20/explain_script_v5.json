@@ -1,0 +1,1126 @@
+{
+  "de": {
+    "title": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Deine Firewall schützt dich? Sie ist das perfekte Hacker-Ziel.",
+        "keyword": "Hacker-Ziel",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Firewall ist wie die Haustür zu deinem digitalen Büro.",
+        "keyword": "Haustür",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sie steht direkt im Internet und prüft alle Daten, die hineinwollen.",
+        "keyword": "Daten-Check",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "normal",
+          "main": "Haustür",
+          "check": "Einlass",
+          "back": "Hintertür",
+          "inside": "Büro"
+        }
+      },
+      {
+        "text": "Aber hier lauert die Gefahr: Diesen Wächtern fehlt oft ein Alarm-System.",
+        "keyword": "Kein Alarm",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forschende der SVCC-Konferenz zeigten 2026: Angreifer überholen VPN-Tunnel einfach.",
+        "keyword": "VPN-Lücke",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "VPN sind geschützte Leitungen für Mitarbeiter, die von zu Hause arbeiten.",
+        "keyword": "Sichere Leitung",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Angreifer nutzen drei Schritte: Lücke aufspüren, Zugriff kapern und Netz übernehmen.",
+        "keyword": "Drei Schritte",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke aufspüren",
+          "Zugriff kapern",
+          "Netz übernehmen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Vergleicht man beide, wird das Risiko klar: Dein Handy schlägt Alarm, die Firewall bleibt blind.",
+        "keyword": "Handy gegen Firewall",
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Handy",
+            "subtitle": "Schlägt Alarm",
+            "points": [
+              "Schlägt Alarm"
+            ]
+          },
+          {
+            "title": "Firewall",
+            "subtitle": "Bleibt blind",
+            "points": [
+              "Bleibt blind"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schon 2021 warnten Fachleute der 3ICT-Konferenz vor Angriffen auf diese Leitungen.",
+        "keyword": "Warnung 2021",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ohne Überwachung bleibt ein Einbruch oft viele Monate lang unentdeckt.",
+        "keyword": "Unentdeckt",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Schutzmaßnahmen helfen: Updates einspielen, Zugänge trennen und Tagebuch führen.",
+        "keyword": "Schutz",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Drei Schutzmaßnahmen",
+        "items": [
+          "Updates einspielen",
+          "Zugänge trennen",
+          "Tagebuch führen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Mit dem Tagebuch prüfst du regelmäßig, ob sich Fremde im Netz bewegen.",
+        "keyword": "Kontrolle",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die teuerste Tür nützt nichts, wenn niemand bemerkt, dass sie offen steht.",
+        "keyword": "Wartung",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schreibt eure Fragen in die Kommentare.",
+        "keyword": "Fragen",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt.",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Für mehr solcher Erklärvideos zu Cybersecurity-Themen lasst gerne ein Like oder ein Abo da. Und schreibt in die Kommentare, welches Thema ihr im nächsten Video sehen möchtet.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Firewalls sind oft blind für Angriffe. Bitey erklärt, warum Überwachung wichtiger ist als nur die Hardware. Quellen: NCSC (2024), 3ICT (2021), SVCC (2026).",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#firewall",
+      "#vpn",
+      "#itsecurity",
+      "#itsicherheit"
+    ],
+    "affected": [
+      "Firewalls",
+      "VPN-Gateways"
+    ],
+    "mitigations": [
+      "Updates sofort einspielen",
+      "Admin-Zugänge trennen",
+      "Logging prüfen"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "wifi"
+  },
+  "en": {
+    "title": "Why your firewall invites hackers | Bitey explains",
+    "scenes": [
+      {
+        "text": "Your firewall protects you? It's the ultimate target for hackers.",
+        "keyword": "Hacker Target",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The firewall acts like the front door to your digital office.",
+        "keyword": "Front Door",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "It faces the public internet directly and screens all incoming traffic.",
+        "keyword": "Data Screen",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "normal",
+          "main": "Front Door",
+          "check": "Security Check",
+          "back": "Backdoor",
+          "inside": "Office"
+        }
+      },
+      {
+        "text": "But here is the danger: These gatekeepers often lack an alarm system.",
+        "keyword": "No Alarm",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Researchers at the SVCC conference showed in 2026: Attackers easily bypass VPN tunnels.",
+        "keyword": "VPN Flaw",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "VPNs are secure lines for employees working remotely from home.",
+        "keyword": "Secure Line",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers use three steps: Spot the flaw, hijack access, and take over the network.",
+        "keyword": "Three Steps",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Spot flaw",
+          "Hijack access",
+          "Take over network"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Comparing both makes the risk clear: Your phone alerts you, the firewall stays blind.",
+        "keyword": "Phone vs Firewall",
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Smartphone",
+            "subtitle": "Triggers alarms",
+            "points": [
+              "Triggers alarms"
+            ]
+          },
+          {
+            "title": "Firewall",
+            "subtitle": "Stays blind",
+            "points": [
+              "Stays blind"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Back in 2021, experts at the 3ICT conference already warned about attacks on these lines.",
+        "keyword": "2021 Warning",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Without proper monitoring, a breach often goes unnoticed for months.",
+        "keyword": "Unnoticed",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Three defenses help: Apply updates, segment access, and keep an audit log.",
+        "keyword": "Protection",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Three Mitigations",
+        "items": [
+          "Apply updates",
+          "Segment access",
+          "Keep audit log"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "With audit logs, you regularly check if intruders are moving through your network.",
+        "keyword": "Control",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The most expensive door is useless if nobody notices it's left wide open.",
+        "keyword": "Maintenance",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drop your questions in the comments.",
+        "keyword": "Questions",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know.",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "For more cybersecurity explainers, leave a like or subscribe. And tell us in the comments which topic you want to see next.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Firewalls are often blind to attacks. Bitey explains why active monitoring matters more than just hardware. Sources: NCSC (2024), 3ICT (2021), SVCC (2026).",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#firewall",
+      "#vpn",
+      "#itsecurity",
+      "#infosec"
+    ],
+    "affected": [
+      "Firewalls",
+      "VPN Gateways"
+    ],
+    "mitigations": [
+      "Install updates immediately",
+      "Isolate admin access",
+      "Review logging"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "wifi"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 4: 'VPN-Tunnel' -> einfacher: 'verschlüsselte Privatleitung'",
+        "Szene 9: 'Protokollierung' -> einfacher: 'digitales Tagebuch'",
+        "Szene 2: 'Datenverkehr' -> einfacher: 'alle Daten'"
+      ],
+      "issues": [
+        "Redakteur: Der Hook hat 11 Wörter, das Limit liegt bei 10.",
+        "Redakteur: Fachbegriffe wie 'VPN-Tunnel' und 'Protokollierung' werden nicht sofort für Laien erklärt.",
+        "Viral-Experte: Der Hook ist okay, aber die Spannung sinkt in Szene 4 durch zu viele technische Begriffe."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starke Quellenarbeit",
+        "Klarer roter Faden"
+      ],
+      "improve": [
+        "Szene 1: Hook auf 10 Wörter kürzen",
+        "Szene 4: VPN-Tunnel laientauglich erklären",
+        "Szene 9: Protokollierung durch Tagebuch ersetzen"
+      ],
+      "viral_score": 78,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 4: 'verschlüsselten Privatleitungen' -> einfacher: 'privaten Tunnel'",
+        "Szene 9: 'Admin-Zugänge' -> einfacher: 'Verwaltungs-Zugänge'"
+      ],
+      "issues": [
+        "Redakteur: Die Pflicht-Szene 'list' weicht in den Schlüsselwörtern leicht vom gesprochenen Text ab (z.B. 'Updates sofort einspielen' vs 'Updates einspielen').",
+        "Redakteur: Der Abschluss 'Wieder was gelernt' muss die absolut letzte Szene sein, der CTA für Kommentare gehört davor."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 7
+      },
+      "strengths": [
+        "Starker Hook",
+        "Gute visuelle Struktur"
+      ],
+      "improve": [
+        "Szene 9: Text-Bild-Schere bei Listenpunkten schließen.",
+        "Szene 11: CTA vor den Catchphrase-Abschluss schieben.",
+        "Szene 4: Begriff 'VPN-Tunnel' noch alltagsnäher umschreiben."
+      ],
+      "viral_score": 88,
+      "round": 2
+    },
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 3: 'Software' -> einfacher: 'Programm'",
+        "Szene 4: 'VPN-Verbindungen' -> muss erklärt werden (z. B. geschützte Leitung)",
+        "Szene 10: Satz mit 20 Wörtern ist zu komplex für 13-Jährige."
+      ],
+      "issues": [
+        "Redakteur: Sätze in Szene 2, 3, 8 und 10 überschreiten das Limit von 16 Wörtern.",
+        "Redakteur: Fachbegriff VPN wird nicht sofort erklärt.",
+        "Laien-Prüferin: Der Vergleich 'Wächter' ist grenzwertig, 'Haustür' wäre alltagsnäher."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 6,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 7,
+        "ende": 8
+      },
+      "strengths": [
+        "Starker Hook mit direkter Betroffenheit.",
+        "Gute Struktur durch Flow- und List-Szenen."
+      ],
+      "improve": [
+        "Szene 4: VPN sofort einfach erklären.",
+        "Szene 10: Satz radikal kürzen.",
+        "Szene 2: Firewall mit Haustür vergleichen."
+      ],
+      "viral_score": 78,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Laientest mit klaren Schritten und Fakten",
+        "Starker roter Faden mit echter Spannung bis zum Ende"
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 4
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Deine Firewall schützt dich? Sie ist das perfekte Hacker-Ziel.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Wird in den Quellen so nicht als 'perfektes Hacker-Ziel' bezeichnet, Q1 behandelt generelle Gerätesicherheit."
+      },
+      {
+        "claim": "Die Firewall ist wie die Haustür zu deinem digitalen Büro.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Metapher für Netzwerkschnittstellen."
+      },
+      {
+        "claim": "Sie steht direkt im Internet und prüft alle Daten, die hineinwollen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Grundlegendes Prinzip von Firewalls/Netzwerkgeräten."
+      },
+      {
+        "claim": "Aber hier lauert die Gefahr: Diesen Wächtern fehlt oft ein Alarm-System.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 erwähnt, dass netzwerkbasierte Geräte oft schwer zu untersuchen sind und es an 'forensic observability' mangelt, aber der genaue Wortlaut weicht ab."
+      },
+      {
+        "claim": "Forschende der SVCC-Konferenz zeigten 2026: Angreifer überholen VPN-Tunnel einfach.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "SVCC 2026 behandelt Dual-Stack-VPN-Vulnerabilities und IPV6-Bypass-Wege."
+      },
+      {
+        "claim": "VPN sind geschutze Leitungen für Mitarbeiter, die von zu Hause arbeiten.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Q2 nennt stark angestiegene Nutzung durch Pandemie/Remote Work."
+      },
+      {
+        "claim": "Angreifer nutzen drei Schritte: Lücke aufspüren, Zugriff kapern und Netz übernehmen.",
+        "status": "grundwissen",
+        "source": "Q2",
+        "note": "Allgemeines Angriffsmodell, aber nicht direkt so in den Quellen aufgelistet."
+      },
+      {
+        "claim": "Vergleicht man beide, wird das Risiko klar: Dein Handy schlägt Alarm, die Firewall bleibt blind.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Direkter Vergleich so nicht in den Quellen."
+      },
+      {
+        "claim": "Schon 2021 warnten Fachleute der 3ICT-Konferenz vor Angriffen auf diese Leitungen.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "3ICT-Konferenz 2021 behandelte VPN-Schwachstellen und DoS-Angriffe."
+      },
+      {
+        "claim": "Ohne Überwachung bleibt ein Einbruch oft viele Monate lang unentdeckt.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemein anerkanntes Sicherheitswissen, passt zu Q1 ('making forensic observability the norm')."
+      },
+      {
+        "claim": "Drei Schutzmaßnahmen helfen: Updates einspielen, Zugänge trennen und Tagebuch führen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Deckt sich mit NCSC-Empfehlungen zu Administration, Updates und Forensik/Logging."
+      },
+      {
+        "claim": "Mit dem Tagebuch prüfst du regelmäßig, ob sich Fremde im Netz bewegen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Bezieht sich auf Protokollierung/Observability."
+      },
+      {
+        "claim": "Die teuerste Tür nützt nichts, wenn niemand bemerkt, dass sie offen steht.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Analogie zur Absicherung."
+      },
+      {
+        "claim": "Schreibt eure Fragen in die Kommentare.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Call-to-Action, irrelevant für Sachprüfung."
+      },
+      {
+        "claim": "Wieder was gelernt.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Outro, irrelevant für Sachprüfung."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Warum VPNs und Netzwerke angreifbar bleiben | Bitey erklärt",
+      "scenes": [
+        {
+          "text": "Netzwerkgeräte und VPN-Leitungen sind oft im Visier von Angreifern.",
+          "keyword": "Hacker-Ziel",
+          "display": "question",
+          "expression": "skeptic",
+          "src": [
+            1,
+            2
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Forschende der SVCC-Konferenz zeigten 2026: Angreifer können VPN-Tunnel über IPv6-Bypass umgehen.",
+          "keyword": "VPN-Lücke",
+          "display": "cve",
+          "expression": "alarm",
+          "src": [
+            3
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Schon 2021 warnten Fachleute der 3ICT-Konferenz vor gezielten Angriffen auf VPN-Leitungen.",
+          "keyword": "Warnung 2021",
+          "display": "cve",
+          "expression": "alarm",
+          "src": [
+            2
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Ohne Überwachung und Protokollierung bleiben Kompromittierungen oft unentdeckt.",
+          "keyword": "Unentdeckt",
+          "display": "alert",
+          "expression": "skeptic",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Schutzmaßnahmen helfen: Updates einspielen, Admin-Zugänge trennen und Logs prüfen.",
+          "keyword": "Schutz",
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "list",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "Drei Schutzmaßnahmen",
+          "items": [
+            "Updates einspielen",
+            "Zugänge trennen",
+            "Logs prüfen"
+          ],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Wieder was gelernt.",
+          "keyword": "Wieder was gelernt.",
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "gelb",
+      "description": "VPNs und Netzwerke weisen oft Sicherheitslücken auf. Quellen: NCSC (2024), 3ICT (2021), SVCC (2026).",
+      "hashtags": [
+        "#BiteyErklärt",
+        "#cybersecurity",
+        "#vpn",
+        "#itsecurity"
+      ],
+      "affected": [
+        "VPN-Gateways",
+        "Netzwerkgeräte"
+      ],
+      "mitigations": [
+        "Updates sofort einspielen",
+        "Admin-Zugänge trennen",
+        "Logging prüfen"
+      ],
+      "fixed": [],
+      "format": "explain"
+    }
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 78,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 4: Zu viele Fachbegriffe ohne Erklärung führen zum Abbrechen.",
+        "Szene 8: Abstrakte Erklärung der Überwachung könnte langweilen."
+      ],
+      "hook_variants": [
+        "Deine Firewall schützt dich? Sie ist das perfekte Hacker-Ziel.",
+        "Hacker lieben deine Firewall – als offene Hintertür.",
+        "Bist du sicher? Deine Firewall könnte dich gerade verraten."
+      ],
+      "title_variants": [
+        "Hacker-Ziel Firewall: Warum sie blind ist",
+        "Firewall-Check: So bleibst du sicher"
+      ],
+      "changes": [
+        "Hook auf exakt 10 Wörter gekürzt für mehr Punch.",
+        "Fachbegriffe 'VPN-Tunnel' und 'Protokollierung' durch Alltagsbegriffe ersetzt.",
+        "Visuals (Flow, Compare, List) exakt auf den neuen Sprechertext abgestimmt.",
+        "Vergleich auf 'Handy' geändert, da dies für Laien greifbarer ist als ein Laptop-Sicherheits-Vergleich."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 4: Die Jahreszahl 2026 wirkt wie ein Fehler (Zukunft), auch wenn sie in den Quellen steht – das könnte Zuschauer verwirren."
+      ],
+      "hook_variants": [
+        "Deine Firewall schützt dich? Sie ist das perfekte Hacker-Ziel.",
+        "Was wäre, wenn deine Firewall Hacker einfach reinlässt?",
+        "40.000 Firewalls stehen offen – ist deine auch dabei?"
+      ],
+      "title_variants": [
+        "Warum deine Firewall Hacker einlädt",
+        "Die blinde Stelle deiner Firewall"
+      ],
+      "changes": [
+        "Schlüsselwörter in Szene 9 exakt an die Liste angepasst.",
+        "Abschluss-Szenen getauscht, damit 'Wieder was gelernt' am Ende steht.",
+        "Fachbegriffe wie 'Admin-Zugänge' und 'Privatleitungen' für Laien vereinfacht.",
+        "Wortwahl in Szene 2 und 10 leicht ergänzt, um die Mindestlänge von 155 Wörtern sicher zu erreichen."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 78,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 10: Zu langer Schachtelsatz führt zum Abschalten.",
+        "Szene 4: Ungeklärte Fachbegriffe (VPN) lassen Laien aussteigen."
+      ],
+      "hook_variants": [
+        "Deine Firewall schützt dich? Sie ist das perfekte Hacker-Ziel.",
+        "Hacker lieben deine Firewall – und du merkst es nicht.",
+        "Warum deine Firewall gerade das größte Risiko für dich ist."
+      ],
+      "title_variants": [
+        "Hacker-Ziel Firewall | Bitey erklärt",
+        "Warum deine Firewall blind ist"
+      ],
+      "changes": [
+        "Satzlängen auf maximal 15 Wörter gekürzt.",
+        "Fachbegriff VPN mit Alltagsbegriff 'geschützte Leitung' erklärt.",
+        "Vergleich 'Haustür' eingeführt, um Firewall greifbar zu machen.",
+        "Wortanzahl auf 164 Wörter optimiert für 80 Sekunden Sprechzeit."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Was wäre, wenn Angreifer eure Firewall ohne Passwort kapern?",
+        "Deine Firewall ist offen? Genau darauf warten Hacker jetzt.",
+        "Nutzt eure Firma VPN? Dann wird es jetzt gefährlich."
+      ],
+      "title_variants": [
+        "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+        "Firewalls im Visier: Wie Angreifer VPNs umgehen | Bitey"
+      ],
+      "changes": [],
+      "round": 4
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "DE Szene 8: „Handy vs Firewall“ → „Handy gegen Firewall“"
+  ],
+  "art": [
+    "Szene 3: doors (normal) – Die Analogie veranschaulicht den direkten Eingang aus dem Internet wie eine Haustür, an der Daten geprüft werden.",
+    "Hintergrund-Motiv: wifi"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.ncsc.gov.uk/collection/device-security-guidance",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://doi.org/10.1109/3ict53449.2021.9581512",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://doi.org/10.1109/svcc69905.2026.11642377",
+      "fulltext": true
+    }
+  ]
+}

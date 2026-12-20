@@ -52,6 +52,17 @@
       ],
       "title_de": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
       "title_en": "Why your firewall is a hacker magnet | Bitey explains"
+    },
+    {
+      "version": 5,
+      "storyboard": true,
+      "created": "2026-12-20T11:08:31.038778+00:00",
+      "feedback": "Bessere alle Punkte unter nachbessern nach",
+      "release": "",
+      "topic_id": "edge-devices",
+      "improve": [],
+      "title_de": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+      "title_en": "Why your firewall invites hackers | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
