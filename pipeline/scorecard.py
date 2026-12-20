@@ -22,7 +22,7 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
     """Gemessene Werte: (Name, Wert, im Zielbereich?)."""
     texts = [s.get("text", "") for s in script.get("scenes", []) if s.get("visual") != "cta"]  # ohne festen Abschluss
     words = sum(len(t.split()) for t in texts)
-    lo, hi = (75, 95) if explain else (40, 58)
+    lo, hi = (40, 50) if explain else (30, 42)
     dur = None
     a = ((qa or {}).get("de") or {}).get("audio") or {}
     if a.get("duration"):

@@ -60,11 +60,14 @@ VIRALITÄTS-CHECK je Thema (du bist hier zusätzlich Viralitäts-Experte für Yo
   der Zuschauer selbst, Story/Emotion, Neuigkeit, "community"-Diskussion). Streng und ehrlich bewerten.
 - "viral_why": max. 15 Wörter, der wichtigste Grund für den Wert.
 - Weitere Bewertungen je 1–10: "news_score" (Neuigkeitswert – heute neu oder schon breit berichtet?),
-  "viewer_impact" (betrifft es die Zuschauer persönlich oder ihren Arbeitgeber?), "story_score" (gibt es eine
+  "viewer_impact" (betrifft es normale Leute PRIVAT – eigenes Handy, PC, Router, WhatsApp, Banking, Shopping,
+  Smart Home? Privat = 8–10, nur über den Arbeitgeber = 3–5, nur Spezial-IT = 1–2), "story_score" (gibt es eine
   Geschichte mit Spannung: Täter, Opfer, Wendung?), "visual_score" (lässt es sich gut und einfach bebildern?),
   "action_score" (gibt es einen klaren Tipp, den Zuschauer sofort umsetzen können?).
 - "strength_de": max. 12 Wörter, größte Stärke als Video. "weakness_de": max. 12 Wörter, größte Schwäche
   und wie man sie im Video ausgleicht.
+Unter den Themen muss mindestens eines sein, das normale Leute privat betrifft (Verbraucher-Thema: Handy,
+Messenger, Browser, Router, Online-Konten, Betrugsmasche), sofern es im Zeitraum eines gibt.
 Ordne die Themen nach einer Mischung aus Relevanz und viral_score; ein sehr relevantes Thema mit niedriger
 Viralität kommt nicht auf Platz 1, wenn ein fast genauso relevantes, deutlich virales Thema existiert.
 
@@ -145,9 +148,9 @@ def covered(local, days: int = 14) -> tuple[set, list[str]]:
     return cves | a_cves, list(dict.fromkeys(titles + a_titles))
 
 
-GEWICHTE = {"viral_score": (0.20, 100), "likelihood": (0.15, 100), "viewer_impact": (0.15, 10),
-            "news_score": (0.10, 10), "known_public": (0.10, 10), "story_score": (0.10, 10),
-            "action_score": (0.10, 10), "known_it": (0.05, 10), "visual_score": (0.05, 10)}
+GEWICHTE = {"viral_score": (0.20, 100), "viewer_impact": (0.20, 10), "known_public": (0.15, 10),
+            "likelihood": (0.10, 100), "story_score": (0.10, 10), "action_score": (0.10, 10),
+            "news_score": (0.05, 10), "visual_score": (0.05, 10), "known_it": (0.05, 10)}
 CONF_ABZUG = {"hoch": 0, "mittel": 5, "niedrig": 15}
 
 
@@ -285,8 +288,8 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
     # --- Themenauswahl
     parts.append(_h2("THEMEN FÜR DAS VIDEO – BITTE WÄHLEN"))
     parts.append('<p style="font-size:12px;color:#667;margin:2px 0">Sortiert nach <b>Gesamtscore</b> (fest gewichtet): '
-                 'Viralität 20 % · Eintrittswahrscheinlichkeit 15 % · betrifft Zuschauer 15 % · Neuigkeit 10 % · '
-                 'bekannt bei Laien 10 % · Story 10 % · klarer Tipp 10 % · bekannt in der IT 5 % · bebilderbar 5 %; '
+                 'Viralität 20 % · betrifft Zuschauer privat 20 % · bekannt bei Laien 15 % · Eintrittswahrscheinlichkeit 10 % · '
+                 'Story 10 % · klarer Tipp 10 % · Neuigkeit 5 % · bebilderbar 5 % · bekannt in der IT 5 %; '
                  'Abzug bei unsicherer Faktenlage.</p>')
     parts.append('<p style="font-size:14px;margin:4px 0 6px"><b>Antworte einfach auf diese Mail</b> mit der Nummer, '
                  'z.&nbsp;B. <code>2</code> oder <code>Thema 2 – Fokus Fortinet</code>. Mit <code>nix</code> '

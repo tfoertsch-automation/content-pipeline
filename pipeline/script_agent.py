@@ -127,9 +127,13 @@ STYLE = """KANAL: "Bitey" – ein Roboter-Käfer erklärt jeden Morgen den wicht
 ZIELGRUPPE: IT-Admins, Security-Leute, technisch interessierte Entscheider.
 TON: knapp, präzise, sachlich mit trockenem Unterton (max. 1 kleiner Gag), nie reißerisch, keine Panikmache,
 keine Umgangssprache wie "brennt die Hütte".
-FORMAT: Hochkant-Short, 40–55 Sekunden. Gesprochen von Bitey in der Ich-Form ("Ich hab da was gefunden …").
+FORMAT: Hochkant-Short, 30–42 Sekunden (kurz = mehr Leute schauen bis zum Ende). Gesprochen von Bitey in der Ich-Form ("Ich hab da was gefunden …").
+ERSTE ÜBERSCHRIFT (keyword von Szene 1): eine Folge oder Frage für den Zuschauer als Mini-Satz, ab der ersten
+Sekunde groß im Bild, z. B. "Dein Passwort hilft nicht" (max. 24 Zeichen).
 AUFBAU: 1) Hook 2) Was ist passiert 3) So läuft der Angriff (Terminal-Szene) 4) Betroffene Versionen
 5) Wie schlimm (KEV/CVSS/aktive Ausnutzung) 6) Gegenmaßnahmen 7) Abschluss: der feste Slogan "Know the bite. Sleep tight." (auch im deutschen Kanal englisch; der Satz davor ist die konkrete Handlungsaufforderung).
+ERSTE ÜBERSCHRIFT (keyword von Szene 1): eine Folge für den Zuschauer als Mini-Satz, steht ab der ersten Sekunde
+groß im Bild, z. B. "Dein Router ist offen" oder "Dein Backup verrät dich" (max. 24 Zeichen, kein Produktname allein).
 HOOK: max. 10 Wörter, nennt Produkt UND konkrete Folge, beginnt NICHT mit Begrüßung oder Floskel
 ("Hey", "Achtung", "Aufgepasst", "Ich hab da was gefunden"). Muster: "Wer <Produkt> offen im Netz hat, <Folge>."
 oder "<Produkt>: Angreifer <tun gerade X> – ohne <Y>." Kein Clickbait, keine Übertreibung.
@@ -210,7 +214,9 @@ TIPPS am Ende: 2–3 konkrete Dinge, die man SELBST tun kann (Privatleute und Fi
 dieses Problem wirken (gegen einen Authentication Bypass hilft 2FA NICHT; dort helfen Updates, Admin-Zugänge nicht ins
 Internet, Monitoring).
 TON: freundlich, ruhig, sachlich, mit einem Augenzwinkern (max. 1 Gag).
-LÄNGE: 75–95 Sekunden ≈ 155–190 gesprochene Wörter, 8–11 Szenen.
+LÄNGE: 40–50 Sekunden ≈ 82–100 gesprochene Wörter, 6–8 Szenen. Eine Kernidee, kein Nebenstrang; Listen höchstens 3 Punkte.
+ERSTE ÜBERSCHRIFT (keyword von Szene 1): eine Folge oder Frage für den Zuschauer als Mini-Satz, ab der ersten
+Sekunde groß im Bild, z. B. "Dein Passwort hilft nicht" (max. 24 Zeichen).
 AUFBAU: 1) Hook: Alltagssituation oder Frage, in der man sich wiedererkennt (max. 12 Wörter) 2) Was da eigentlich
 passiert – einfach erklärt 3) Wie der Angriff abläuft – Schritt für Schritt (flow) 4) Unterschied/Vergleich (compare)
 5) Echtes Beispiel mit aktueller Zahl 6) Was du tun kannst (list) 7) Lehre in einem Satz 8) Schluss: "Wieder was gelernt."
@@ -464,8 +470,10 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     brand_fixes += headlines.check(script, en, log=log)
     from . import spelling
     brand_fixes += spelling.check(script, en, log=log)
-    brand.add_cta(script, "explain", "de")
-    brand.add_cta(en, "explain", "en")
+    from . import cta
+    q = cta.question(script, en, "explain", log=log) if cta.active() else {"de": "", "en": ""}
+    brand.add_cta(script, "explain", "de", q["de"])
+    brand.add_cta(en, "explain", "en", q["en"])
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "research": brief,
             "viral": viral, "brand": brand_fixes, "art": art,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
@@ -482,7 +490,7 @@ def write_script(topic: dict, sources: list[dict], note: str = "", feedback: str
                   f"FEEDBACK: {feedback}\nBISHERIGES SKRIPT: {json.dumps(previous, ensure_ascii=False)}")
     prompt = f"""{_style(False)}
 
-Schreibe das deutsche Skript für dieses Thema in 6–8 Szenen, insgesamt 95–112 gesprochene Wörter (das Video darf höchstens 58 Sekunden dauern).
+Schreibe das deutsche Skript für dieses Thema in 5–7 Szenen, insgesamt 62–85 gesprochene Wörter (das Video darf höchstens 42 Sekunden dauern). Nur die eine Geschichte: was passiert, wen trifft es, was tun – Listen höchstens 3 Punkte.
 Für "affected" nutze vor allem den offiziellen CVE-Eintrag (Quelle "Betroffene Versionen laut Hersteller"): nenne
 Produkt + Versionsbereich kompakt, z. B. "FortiManager 7.6.0–7.6.2". Im gesprochenen Text reicht eine Kurzform
 ("FortiManager ab Version sieben Punkt vier"). Für "mitigations" nenne die konkreten Fix-Versionen aus
@@ -521,12 +529,12 @@ Antworte mit dem vollständigen Skript als JSON im selben Schema:
 
 
 def critique(script: dict, explain: bool = False) -> dict:
-    rules = ("Länge 75–95 s ≈ 155–190 Wörter; Pflicht: mind. eine flow-Szene und eine compare- oder list-Szene; "
+    rules = ("Länge 40–50 s ≈ 82–100 Wörter; Pflicht: mind. eine flow-Szene und eine compare- oder list-Szene; "
              "VERSTÄNDLICH FÜR LAIEN ohne IT-Wissen (würde ein 12-Jähriger es verstehen?), jedes Fachwort sofort erklärt, "
              "Alltagsvergleich fachlich korrekt, nichts Wichtiges weggelassen, mind. eine aktuelle belegte Zahl mit Jahr; "
              "ein roter Faden; Hook als neugierige Alltagsfrage"
              if explain else
-             "Länge max. 58 s ≈ 95–112 Wörter; Pflicht-Szenen terminal/versions/mitigations vorhanden; "
+             "Länge max. 42 s ≈ 62–85 Wörter; Pflicht-Szenen terminal/versions/mitigations vorhanden; "
              "Hook: Produkt + konkrete Folge, keine Floskel")
     prompt = f"""Du bist ein strenger Short-Form-Editor für Tech-Content (YouTube Shorts, Reels).
 Bewerte das Skript: Hook-Stärke (stoppt es den Daumen in 1,5 s?), Klarheit, Tempo, {rules}.
@@ -678,10 +686,10 @@ def _style(explain: bool) -> str:
 
 
 def _rules(explain: bool) -> str:
-    return ("Länge 75–95 s ≈ 155–190 Wörter; Pflicht: mind. eine flow-Szene und eine compare-, list- oder doors-Szene; "
+    return ("Länge 40–50 s ≈ 82–100 Wörter; Pflicht: mind. eine flow-Szene und eine compare-, list- oder doors-Szene; "
             "verständlich für Laien, jedes Fachwort sofort erklärt, Alltagsvergleich korrekt, mind. eine belegte Zahl mit Jahr"
             if explain else
-            "Länge max. 58 s ≈ 95–112 Wörter; Pflicht-Szenen terminal/versions/mitigations; Hook: Produkt + konkrete Folge")
+            "Länge max. 42 s ≈ 62–85 Wörter; Pflicht-Szenen terminal/versions/mitigations; Hook: Produkt + konkrete Folge")
 
 
 def _review(script: dict, explain: bool, minimal: bool, log, feedback: str = "") -> tuple[dict, list, list]:
@@ -768,8 +776,10 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     brand_fixes += headlines.check(script, en, log=log)
     from . import spelling
     brand_fixes += spelling.check(script, en, log=log)
-    brand.add_cta(script, "threat", "de")
-    brand.add_cta(en, "threat", "en")
+    from . import cta
+    q = cta.question(script, en, "threat", log=log) if cta.active() else {"de": "", "en": ""}
+    brand.add_cta(script, "threat", "de", q["de"])
+    brand.add_cta(en, "threat", "en", q["en"])
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "viral": viral, "brand": brand_fixes,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
                         for s in sources]}

@@ -20,6 +20,8 @@ Regeln für JEDE Überschrift:
   Aussage ("Angreifer übernehmen Geräte"). NIE ein abgeschnittener Satzanfang ("Cisco-Firewalls im", "Volle Kontrolle
   per", "Kritischer").
 - 1–4 Wörter, max. 24 Zeichen, passt zum gesprochenen Text der Szene, für Laien verständlich.
+- Szene 0 (i = 0) ist die erste Einblendung im Feed: dort ein vollständiger Mini-Satz mit Folge für den Zuschauer
+  ("Dein Router ist offen", "Your router is open") statt eines bloßen Produktnamens.
 - Zahlen, CVE-Nummern und Versionen exakt übernehmen. Abkürzungen nur, wenn sie im Text erklärt werden.
 - Gute Überschriften unverändert lassen.
 SZENEN: {json.dumps(rows, ensure_ascii=False)}

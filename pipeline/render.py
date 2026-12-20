@@ -699,7 +699,9 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             parts.append(f'<text x="540" y="1470" text-anchor="middle" font-family="{FONT}" font-weight="700" '
                          f'font-size="46" fill="#ffffff" opacity="{k:.2f}">{escape(outro)}</text>')
         else:
-            parts.append(_keyword(sc.get("keyword", ""), t - sc["start"], sc["expression"] == "alarm", accent))
+            # Szene 1: Überschrift ab dem ersten Bild voll sichtbar (entscheidet im Feed übers Weiterwischen)
+            kw_age = t - sc["start"] + (1.0 if si == 0 else 0.0)
+            parts.append(_keyword(sc.get("keyword", ""), kw_age, sc["expression"] == "alarm", accent))
             parts.append(_subtitle(chunk, t, accent))
         if sources_line:
             parts.append(f'<text x="540" y="1640" text-anchor="middle" font-family="{FONT}" font-size="28" '

@@ -42,6 +42,9 @@ def send(kind: str, day: str, prod: dict, script: dict) -> None:
         desc = (s.get("description", "") + (f"\n\n{links}" if links else "") + "\n\n" + " ".join(s.get("hashtags") or [])).strip()
         telegram.send(f"▶️ {flag} <b>YouTube</b> – Beschreibung:")
         telegram.send(f"<code>{html.escape(desc[:3900])}</code>")
+        if s.get("cta_question"):  # gleiche Frage als erster Kommentar -> anheften (YouTube und Instagram)
+            telegram.send(f"📌 {flag} Erster Kommentar zum Anheften:")
+            telegram.send(f"<code>{html.escape(s['cta_question'])} 👇</code>")
         telegram.send(f"📸 {flag} <b>Instagram Reels</b> – Beschreibung:")
         telegram.send(f"<code>{html.escape(ig_caption(s, lang))}</code>")
         if "tiktok" in social_platforms():

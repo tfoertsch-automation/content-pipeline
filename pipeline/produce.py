@@ -314,7 +314,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         except Exception as e:  # noqa: BLE001
             log("Keine Stimme der Vorversion verfügbar:", getattr(e, "stderr", e))
     from .brand import CTA_SECONDS
-    max_speech = (92.0 if explain else 56.0) + CTA_SECONDS  # + fester Abschluss-Aufruf (Like/Abo/Kommentar)
+    max_speech = (50.0 if explain else 42.0) + CTA_SECONDS  # + fester Abschluss-Aufruf (Like/Abo/Kommentar)
     progress.step("Stimme DE & EN", force=True)
     metas, voices = {}, {}
     for lang in ("de", "en"):
@@ -343,7 +343,8 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
             log(f"Video-Prüfer {lang} fehlgeschlagen: {llm.redact(str(e))[:150]}")
         # Rausch-Wächter (Pflicht, ganz am Ende): kein Rauschen nach dem letzten Wort – schneiden und nachprüfen
         from . import endnoise
-        ec = endnoise.END_CLASS.get((kind, lang)) if res[lang]["scenes"][-1].get("visual") == "cta" else None
+        ec = (endnoise.end_class(kind, lang, res[lang]["scenes"][-1].get("text", ""))
+              if res[lang]["scenes"][-1].get("visual") == "cta" else None)
         for attempt in range(2):
             r = endnoise.clean(full[lang], video=True, end_class=ec)
             if r["cut_at"] is not None:

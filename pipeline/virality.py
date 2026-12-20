@@ -40,7 +40,7 @@ def _learnings() -> str:
 
 
 def evaluate(script: dict, explain: bool) -> dict:
-    fmt = "Erklärvideo 'Bitey erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
+    fmt = "Erklärvideo 'Bitey erklärt' (40–50 s, für Laien)" if explain else "News-Short 'Bug des Tages' (30–42 s, für Laien ohne IT-Vorwissen)"
     prompt = f"""Du bist der Viralitäts-Experte des Kanals Bitey ({fmt}). Deine einzige Aufgabe: die Chance erhöhen, dass
 das Video weitergeschaut und geteilt wird. Fakten, Zahlen, CVE-Nummern und Versionen darfst du NICHT ändern oder
 bezweifeln (sie sind geprüft und dein Wissen kann veraltet sein).
@@ -104,7 +104,7 @@ def negotiate(script: dict, explain: bool, style: str, schema: str, clean, log=p
 def review(script: dict, explain: bool, style: str, rules: str, keep: str = "", fix: list | None = None) -> dict:
     """Redakteur + Viralitäts-Experte in EINEM Aufruf (spart Kontingent): bewertet und liefert bei Bedarf
     direkt die überarbeitete Fassung."""
-    fmt = "Erklärvideo 'Bitey erklärt' (75–95 s, für Laien)" if explain else "News-Short 'Bug des Tages' (max. 58 s, für Admins)"
+    fmt = "Erklärvideo 'Bitey erklärt' (40–50 s, für Laien)" if explain else "News-Short 'Bug des Tages' (30–42 s, für Laien ohne IT-Vorwissen)"
     prompt = f"""Ihr seid zu dritt: eine LAIEN-PRÜFERIN (keine IT-Kenntnisse, prüft jeden Satz mit dem
 13-Jährigen-Test und jeden Vergleich mit dem Fünf-Punkte-Test: wirklich nötig, macht es leichter, kürzer als direkt,
 fachlich genau, klingt natürlich – Vergleiche aus Theater/Film/Sport/Krieg o. Ä. fallen immer durch), ein strenger Short-Form-REDAKTEUR (Klarheit, Aufbau, Pflicht-Szenen, Länge: {rules}) und der

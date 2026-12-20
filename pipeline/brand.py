@@ -75,11 +75,15 @@ def strip_cta(script: dict) -> None:
                         and not _is_cta_like(sc.get("text", ""))]
 
 
-def add_cta(script: dict, kind: str, lang: str) -> None:
-    """Feste Schluss-Szene: Like, Abo, Kommentar (Text wird von keinem Agenten verändert)."""
+def add_cta(script: dict, kind: str, lang: str, question: str = "") -> None:
+    """Feste Schluss-Szene: Like, Abo, Kommentar (Text wird von keinem Agenten verändert).
+    Mit question (Modus "frage"): konkrete Frage zum Thema + kurzer Folgen-Aufruf."""
     strip_cta(script)
+    if question:
+        from .cta import text as cta_text
+        script["cta_question"] = question
     script.setdefault("scenes", []).append({
-        "text": CTA[(kind, lang)], "keyword": CTA_KEYWORD[lang], "display": "shield", "expression": "happy",
+        "text": cta_text(question, kind, lang) if question else CTA[(kind, lang)], "keyword": CTA_KEYWORD[lang], "display": "shield", "expression": "happy",
         "visual": "cta", "src": [], "lines": [], "steps": [], "columns": [], "list_title": "", "items": [],
         "doors": {}, "analogy": None})
 

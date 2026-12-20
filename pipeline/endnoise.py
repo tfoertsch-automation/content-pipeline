@@ -50,7 +50,20 @@ def _frames(a: np.ndarray):
 END_CLASS = {("threat", "de"): "vowel",      # „… unter dem Video.“
              ("threat", "en"): "fricative",  # „… in the comments.“
              ("explain", "de"): "plosive",   # „… sehen möchtet.“
-             ("explain", "en"): "plosive"}   # „… want to see next.“
+             ("explain", "en"): "plosive"}
+# Modus „Schluss-Frage“ (state/cta.json): andere letzte Wörter
+END_CLASS_FRAGE = {("threat", "de"): "plosive",   # „… nächsten Bug.“
+                   ("threat", "en"): "plosive",   # „… next bug.“
+                   ("explain", "de"): "vowel",    # „… nächste Thema.“
+                   ("explain", "en"): "plosive"}  # „… next topic.“
+
+
+def end_class(kind: str, lang: str, scene_text: str) -> str | None:
+    from .brand import CTA
+    if scene_text.strip() == CTA.get((kind, lang), "").strip():
+        return END_CLASS.get((kind, lang))
+    return END_CLASS_FRAGE.get((kind, lang))
+   # „… want to see next.“
 
 
 def find_cut(a: np.ndarray, end_class: str | None = None) -> float | None:
