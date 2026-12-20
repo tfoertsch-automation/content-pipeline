@@ -2,5 +2,6 @@
  "auth-bypass",
  "tagesbezug",
  "cvss-epss-kev",
- "zero-day-lifecycle"
+ "zero-day-lifecycle",
+ "edge-devices"
 ]

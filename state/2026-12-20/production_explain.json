@@ -1,0 +1,18 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-20T05:42:52.895951+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "edge-devices",
+      "improve": [
+        "Längster Satz: 17 Wörter · Ziel ≤ 16"
+      ],
+      "title_de": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+      "title_en": "Why your firewall is the ultimate open door | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

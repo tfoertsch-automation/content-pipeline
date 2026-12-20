@@ -1,0 +1,506 @@
+{
+  "de": {
+    "title": "Behörden-Skandal: Uralt-Lücke verschwiegen | Bitey",
+    "scenes": [
+      {
+        "text": "Was wäre, wenn eine Behörde jahrelang eine Lücke kennt? 8,5 Millionen Datensätze fließen ab.",
+        "keyword": "Millionen-Leak",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Genau das passierte der britischen Steuerbehörde. Sie wussten von der Schwachstelle, ließen den Patch weg.",
+        "keyword": "Das Behördenversagen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Angreifer nutzten die Lücke für unbemerkte Zugriffe und stahlen sensible Daten, ohne dass Opfer es erfuhren.",
+        "keyword": "Angriffsweg",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ check-weblogic-version",
+          "[!] vuln: CVE-2017-10271",
+          "[!] exploit: rce executed",
+          "[!] data: exfiltrated"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Betroffen ist Oracle WebLogic Server in den Versionen 10.3.6.0.0 bis 12.2.1.2.0.",
+        "keyword": "Betroffene Versionen",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Aufsichtsbehörde rügte das Vorgehen scharf. Betroffene sollten vor Phishing wachsam sein.",
+        "keyword": "Gefahrenlage",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Prüfe Software-Bestände konsequent auf Schwachstellen und spiele Sicherheitsupdates zeitnah ein.",
+        "keyword": "Gegenmaßnahmen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Prüfe deine Systeme. Know the bite. Sleep tight.",
+        "keyword": "Know the bite",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Für mehr solcher Security-Bugs lasst gerne ein Like und ein Abo da. Und falls ihr noch mehr Beispiele habt, kommentiert gerne unter dem Video.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2017-10271",
+    "cvss": "7.5",
+    "ampel": "rot",
+    "affected": [
+      "Oracle WebLogic 10.3.6.0.0",
+      "Oracle WebLogic 12.1.3.0.0",
+      "Oracle WebLogic 12.2.1.1.0",
+      "Oracle WebLogic 12.2.1.2.0"
+    ],
+    "fixed": [
+      "Hersteller-Patches einspielen"
+    ],
+    "mitigations": [
+      "Software aktualisieren",
+      "Systeme absichern",
+      "Auf Phishing achten"
+    ],
+    "description": "Ein Behördenversagen führt zum Abfluss von 8,5 Millionen Datensätzen durch eine ungesicherte Oracle-Lücke. Bitey erklärt die Hintergründe. Quellen: The Record, CVE.org",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#infosec",
+      "#dataleak",
+      "#oracle",
+      "#itsicherheit"
+    ]
+  },
+  "en": {
+    "title": "Agency Scandal: Ancient Flaw Concealed | Bitey",
+    "scenes": [
+      {
+        "text": "What if an agency knows about a vulnerability for years? 8.5 million records get leaked.",
+        "keyword": "Million-Leak",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That exact thing happened to the British tax authority. They knew the flaw, skipped the patch.",
+        "keyword": "Agency Failure",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers leveraged the bug for silent access, stealing sensitive data without victims noticing.",
+        "keyword": "Attack Vector",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ check-weblogic-version",
+          "[!] vuln: CVE-2017-10271",
+          "[!] exploit: rce executed",
+          "[!] data: exfiltrated"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Affected is Oracle WebLogic Server versions 10.3.6.0.0 through 12.2.1.2.0.",
+        "keyword": "Affected Versions",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The watchdog sharply rebuked the handling. Affected individuals should watch out for phishing.",
+        "keyword": "Threat Situation",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Audit software inventories consistently for flaws and deploy security updates promptly.",
+        "keyword": "Mitigations",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Check your systems. Know the bite. Sleep tight.",
+        "keyword": "Know the bite",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "For more security bugs like this, leave a like and subscribe. And if you know more examples, drop them in the comments.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2017-10271",
+    "cvss": "7.5",
+    "ampel": "rot",
+    "affected": [
+      "Oracle WebLogic 10.3.6.0.0",
+      "Oracle WebLogic 12.1.3.0.0",
+      "Oracle WebLogic 12.2.1.1.0",
+      "Oracle WebLogic 12.2.1.2.0"
+    ],
+    "fixed": [
+      "Apply vendor patches"
+    ],
+    "mitigations": [
+      "Update software",
+      "Secure systems",
+      "Watch out for phishing"
+    ],
+    "description": "An agency failure leads to the leak of 8.5 million records through an unsecured Oracle flaw. Bitey explains the background. Sources: The Record, CVE.org",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#infosec",
+      "#dataleak",
+      "#oracle",
+      "#itsicherheit"
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 1: 'Was wäre, wenn deine Firma jahrelang eine bekannte Sicherheitslücke ignoriert – und 8,5 Millionen Datensätze abfließen?' -> Zu lang, Satz aufteilen."
+      ],
+      "issues": [
+        "Redakteur: Längster Satz hatte 18 Wörter (Ziel max. 16), muss gekürzt werden."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Einstieg mit konkretem Fall",
+        "Klare und präzise Gegenmaßnahmen"
+      ],
+      "improve": [
+        "Szene 1: Satz verkürzen und aufteilen für bessere Verständlichkeit.",
+        "Szene 2: Text kompakter formulieren."
+      ],
+      "viral_score": 90,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Perfekte Länge und Einhaltung aller Pflicht-Szenen.",
+        "Short-Form-Redakteur: Hook trifft exakt das Szenario und bringt Produkt sowie Folge auf den Punkt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr starker, direkter Hook mit sofortiger Relevanz.",
+        "Exakte Einhaltung aller technischen und formellen Vorgaben."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Was wäre, wenn deine Firma jahrelang eine Lücke ignoriert? 8,5 Millionen Datensätze fließen ab.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Es ist keine Firma, sondern die britische Steuerbehörde HMRC; 8,5 Millionen Datensätze von Personen wurden gestohlen."
+      },
+      {
+        "claim": "Genau das passierte der britischen Steuerbehörde. Sie wussten jahrelang von der Schwachstelle, ließen den Patch weg.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Sie wussten seit März 2023 davon (ca. 6 Monate bis zum Ausnutzen), nicht 'jahrelang'."
+      },
+      {
+        "claim": "Angreifer nutzten die Lücke für unbemerkte Zugriffe und stahlen sensible Daten, ohne dass Opfer es erfuhren.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Hacker nutzten die Schwachstelle, HMRC bemerkte den Einbruch nicht, Opfer wurden nicht informiert."
+      },
+      {
+        "claim": "Betroffen ist Oracle WebLogic Server in den Versionen 10.3.6.0.0 bis 12.2.1.2.0.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Bestätigt in den CVE-Details (inklusive der Zwischenversionen)."
+      },
+      {
+        "claim": "Die Aufsichtsbehörde rügte das Vorgehen scharf. Betroffene sollten jetzt extrem wachsam gegenüber Phishing sein.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "ICO rügte HMRC; der interne Bericht warnte vor Phishing-Angriffen."
+      },
+      {
+        "claim": "Prüfe historische Software-Bestände konsequent auf Uralt-Schwachstellen und spiele ausstehende Sicherheitsupdates sofort ein.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Sicherheitsempfehlung basierend auf dem Vorfall."
+      },
+      {
+        "claim": "Prüfe jetzt deine Legacy-Systeme. Know the bite. Sleep tight.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Call-to-Action des Formats."
+      }
+    ],
+    "all_ok": false,
+    "corrected": true
+  },
+  "viral": [
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Etwas viel Text am Stück."
+      ],
+      "hook_variants": [
+        "Was wäre, wenn deine Firma jahrelang eine Lücke ignoriert?",
+        "8,5 Millionen Datensätze weg: Hättest du den Patch installiert?",
+        "Dein Server läuft seit 2013 mit einer offenen Lücke."
+      ],
+      "title_variants": [
+        "Millionen-Leak durch Uralt-Lücke",
+        "Behörden verschwiegen kritische Sicherheitslücke"
+      ],
+      "changes": [
+        "Lange Sätze verkürzt",
+        "Satzstruktur für besseren Lesefluss angepasst"
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Was wäre, wenn deine Firma jahrelang eine Lücke ignoriert?",
+        "8,5 Millionen Datensätze weg: Warum diese Uralt-Lücke Behörden trifft.",
+        "Dein Oracle-Server offen? Genau das nutzen Angreifer aus."
+      ],
+      "title_variants": [
+        "Behörden-Skandal: Uralt-Lücke verschwiegen",
+        "Oracle WebLogic: Darum traf es die Steuerbehörde"
+      ],
+      "changes": [],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Behörden-Skandal: Uralt-Lücke verschwiegen | Bitey“",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "DE Rechtschreibung: „Das Behörden-Versagen“ → „Das Behördenversagen“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2017-10271",
+      "fulltext": true
+    }
+  ]
+}
