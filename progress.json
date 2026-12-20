@@ -2,13 +2,13 @@
  "2026-12-20:threat": {
   "version": 3,
   "stage": "video",
-  "step": "Fehler",
-  "detail": "'list' object has no attribute 'get'",
+  "step": "Skript übernehmen/überarbeiten",
+  "detail": "",
   "n": 1,
   "of": 6,
-  "started": "2026-12-20T06:06:47.662544+00:00",
-  "updated": "2026-12-20T06:08:33.367033+00:00",
-  "run": "50589227212"
+  "started": "2026-12-20T06:09:33.080615+00:00",
+  "updated": "2026-12-20T06:09:33.080655+00:00",
+  "run": "50589403767"
  },
  "_queue": {
   "items": [
