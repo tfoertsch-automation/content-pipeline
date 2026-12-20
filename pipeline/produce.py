@@ -342,6 +342,19 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
             res["qa"][lang] = qa.check(full[lang], metas[lang], res[lang], kind, lang, log=log)
         except Exception as e:  # noqa: BLE001
             log(f"Video-Prüfer {lang} fehlgeschlagen: {llm.redact(str(e))[:150]}")
+        # Rausch-Wächter (Pflicht, ganz am Ende): kein Rauschen nach dem letzten Wort – schneiden und nachprüfen
+        from . import endnoise
+        ec = endnoise.END_CLASS.get((kind, lang)) if res[lang]["scenes"][-1].get("visual") == "cta" else None
+        for attempt in range(2):
+            r = endnoise.clean(full[lang], video=True, end_class=ec)
+            if r["cut_at"] is not None:
+                log(f"Rausch-Wächter {lang}: Rauschen am Ende ab {r['cut_at']} s entfernt ({r['removed_db']} dB)")
+            if r["ok"] and endnoise.find_cut(endnoise._pcm(full[lang]), ec) is None:
+                break
+        else:
+            log(f"Rausch-Wächter {lang}: Ende nach 2 Versuchen nicht sauber")
+        res["qa"].setdefault(lang, {}).setdefault("audio", {})["end_clean"] = bool(
+            endnoise.find_cut(endnoise._pcm(full[lang]), ec) is None)
     fl["script"](version).write_text(json.dumps(res, ensure_ascii=False, indent=2))  # inkl. Prüfer-Ergebnis
     files, previews, audio_files = [], [], []
     import shutil

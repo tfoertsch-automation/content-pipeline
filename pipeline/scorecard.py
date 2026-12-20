@@ -40,6 +40,9 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
     if a:
         if a.get("lufs") is not None:
             out.append(("Lautheit", f"{a['lufs']} LUFS · Ziel −16 bis −12", -17 <= float(a["lufs"]) <= -11))
+        if a.get("end_clean") is not None:
+            out.append(("Ende ohne Rauschen", "geprüft und sauber" if a["end_clean"] else "Rauschen nach dem letzten Wort",
+                        bool(a["end_clean"])))
         if a.get("sync_max_s") is not None:
             out.append(("Untertitel-Sync", f"max. {a['sync_max_s']} s Versatz", float(a["sync_max_s"]) <= 0.4))
     v = ((qa or {}).get("de") or {}).get("vision") or {}
