@@ -76,6 +76,20 @@
       ],
       "title_de": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
       "title_en": "Why your firewall invites hackers | Bitey explains"
+    },
+    {
+      "version": 7,
+      "created": "2026-12-20T13:02:41.725736+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-20-v7",
+      "topic_id": "edge-devices",
+      "improve": [
+        "Szene 5: 'VPN' erst in Szene 6 zu erklären, erzeugt einen kurzen Moment der Unklarheit.",
+        "Länge: 63 s · Ziel 75–95 s",
+        "Untertitel-Sync: max. 0.67 s Versatz"
+      ],
+      "title_de": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+      "title_en": "Why your firewall invites hackers | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

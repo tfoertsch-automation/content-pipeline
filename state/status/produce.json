@@ -1,22 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-20",
-  "started": "2026-12-20T12:28:50.195715+00:00",
+  "started": "2026-12-20T12:55:11.110945+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 6,
-      "storyboard": true,
+      "version": 7,
       "title": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-20-v7",
       "factcheck_ok": true,
-      "viral": 89
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 92%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
+      },
+      "score": 9,
+      "viral": 89,
+      "qa": {
+        "de": false,
+        "en": true
+      }
     }
   ],
-  "finished": "2026-12-20T12:38:16.412662+00:00",
-  "version": 6,
+  "finished": "2026-12-20T13:02:43.450205+00:00",
+  "version": 7,
   "title": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-20-v7",
   "factcheck_ok": true,
-  "viral": 89
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 92%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
+  },
+  "score": 9,
+  "viral": 89,
+  "qa": {
+    "de": false,
+    "en": true
+  }
 }
