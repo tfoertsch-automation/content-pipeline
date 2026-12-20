@@ -1,6 +1,7 @@
 {
  "ig_done": {
-  "2026-12-20:threat": "2026-12-20T12:00:00+01:00"
+  "2026-12-20:threat": "2026-12-20T12:00:00+01:00",
+  "2026-12-20:explain": "2026-12-20T19:24:35.936055+01:00"
  },
  "yt_done": {
   "2026-12-13:explain": "laut Kanal-Statistik",
@@ -29,6 +30,6 @@
   "2026-12-18:explain": "#Termin7"
  },
  "pin_id": 494,
- "hash": "f22a38a0689f5c40bf23be76c70d134881a22c543b29aa",
+ "hash": "28e97f36adea5cf77fe634d2ff5283e69ec938e07f51c8",
  "commands_set": true
 }
