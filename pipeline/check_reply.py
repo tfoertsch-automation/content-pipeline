@@ -277,9 +277,10 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                     soc = json.loads(sp.read_text())
                 except Exception:
                     soc = {}
-                soc[m.group(1) or "de"] = m.group(2)
+                lg = m.group(1) or ("en" if m.group(2).endswith(".en") else "de")
+                soc[lg] = m.group(2)
                 sp.write_text(json.dumps(soc, indent=1))
-                telegram.send(f"✅ Kanalname <b>@{m.group(2)}</b> gespeichert ({(m.group(1) or 'de').upper()}). "
+                telegram.send(f"✅ Kanalname <b>@{m.group(2)}</b> gespeichert ({lg.upper()}). "
                               "Er erscheint ab dem nächsten Video im Abspann unter Like, Abo und Kommentar.")
             else:
                 telegram.send("Kanalname setzen: <code>/kanal bitey.bug</code> (gilt für DE; für EN: <code>/kanal en bitey.bug.en</code>).")

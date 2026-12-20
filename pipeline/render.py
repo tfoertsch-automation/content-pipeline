@@ -466,7 +466,7 @@ def _cta_panel(lang: str, age: float, dur: float, p: float, accent: str) -> str:
     a, k = _pop(age, t_like)
     on = age > t_like + 0.5
     col = "#3ea6ff" if on else "#ffffff"
-    out.append(f'<g opacity="{a:.2f}" transform="translate(250,830) scale({k:.3f})">'
+    out.append(f'<g opacity="{a:.2f}" transform="translate(250,770) scale({k:.3f})">'
                f'<circle r="118" fill="#0e2034" stroke="{col}" stroke-width="7"/>'
                f'<path d="M-52 -6 h26 v74 h-26 z" fill="{col}"/>'
                f'<path d="M-16 -6 L12 -62 Q22 -80 36 -70 Q46 -62 40 -42 L32 -14 H62 Q80 -14 78 6 L68 54 Q64 70 46 70 H-16 Z" fill="{col}"/>'
@@ -481,7 +481,7 @@ def _cta_panel(lang: str, age: float, dur: float, p: float, accent: str) -> str:
     on = age > t_sub + 0.6
     wig = math.sin((age - t_sub - 0.6) * 18) * 14 * max(0.0, 1 - (age - t_sub - 0.6) / 1.2) if on else 0
     fill, txt, tcol = ("#3a4756", subbed_l + " ✓", "#d7e0ea") if on else ("#e53935", sub_l, "#ffffff")
-    out.append(f'<g opacity="{a:.2f}" transform="translate(540,1060) scale({k:.3f})">'
+    out.append(f'<g opacity="{a:.2f}" transform="translate(540,1100) scale({k:.3f})">'
                f'<rect x="-250" y="-62" width="500" height="124" rx="62" fill="{fill}"/>'
                f'<text x="-30" y="16" text-anchor="middle" font-family="{FONT}" font-weight="800" font-size="44" fill="{tcol}">{escape(txt)}</text>'
                f'<g transform="translate(190,0) rotate({wig:.1f} 0 -30)">'
@@ -489,7 +489,7 @@ def _cta_panel(lang: str, age: float, dur: float, p: float, accent: str) -> str:
                f'<circle cy="34" r="8" fill="{tcol}"/></g></g>')
     # Kommentar-Blase mit Tipp-Punkten
     a, k = _pop(age, t_com)
-    out.append(f'<g opacity="{a:.2f}" transform="translate(830,830) scale({k:.3f})">'
+    out.append(f'<g opacity="{a:.2f}" transform="translate(830,770) scale({k:.3f})">'
                f'<path d="M-110 -80 H110 Q130 -80 130 -60 V40 Q130 60 110 60 H-20 L-70 105 L-60 60 H-110 Q-130 60 -130 40 V-60 Q-130 -80 -110 -80 Z" '
                f'fill="#0e2034" stroke="{accent}" stroke-width="7"/>')
     for i in range(3):
@@ -501,7 +501,7 @@ def _cta_panel(lang: str, age: float, dur: float, p: float, accent: str) -> str:
     if handle:  # nur eingeblendet, nicht gesprochen; ohne Plattform-Logos
         a, k = _pop(age, t_com + 0.9)
         w = _text_w(handle, 46) + 90
-        out.append(f'<g opacity="{a:.2f}" transform="translate(540,640) scale({k:.3f})">'
+        out.append(f'<g opacity="{a:.2f}" transform="translate(540,560) scale({k:.3f})">'
                    f'<rect x="{-w / 2:.0f}" y="-46" width="{w:.0f}" height="92" rx="46" fill="#0e2034" stroke="{accent}" stroke-width="5"/>'
                    f'<text y="16" text-anchor="middle" font-family="{FONT}" font-weight="800" font-size="46" fill="#ffffff">{escape(handle)}</text></g>')
     out.append('</g>')
@@ -671,7 +671,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         pm = p
         if vis != "mascot" and ((prev_vis != "mascot" and age_s < 0.45) or (next_vis != "mascot" and rest < 0.45)):
             pm = 1.0
-        tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1250, 0.45) if vis == "cta" else (540, 1215, 0.75) if vis == "compare"
+        tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1300, 0.45) if vis == "cta" else (540, 1215, 0.75) if vis == "compare"
                       else (985, 252, 0.34))  # klein oben rechts zwischen Kopfzeile und Einblendung: sicherer Bereich, keine Überdeckung
         mx, my, ms = 540 + (tx - 540) * pm, 1000 + (ty - 1000) * pm, 1.72 - (1.72 - ts) * pm
         parts = [_background(t, ampel, CY if explain else None), anal.motif_layer(script.get("bg_motif"), t),

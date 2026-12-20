@@ -34,12 +34,42 @@ def send(kind: str, day: str, prod: dict, script: dict) -> None:
         if vids:
             telegram.send_file(vids[0], f"{flag} Kanal: <b>{html.escape(CHANNEL[lang])}</b>", "video",
                                name=f"Bitey_{'Erklaer_' if kind == 'explain' else ''}{day}_{lang}.mp4")
-        telegram.send(f"<code>{html.escape(s.get('title', ''))}</code>")
-        desc = (s.get("description", "") + "\n\n" + " ".join(s.get("hashtags") or [])).strip()
-        telegram.send(f"<code>{html.escape(desc[:3900])}</code>")
-        # Tipp aus dem MarcIt-Video: dieselben Videos zusätzlich auf Instagram Reels / TikTok (kostenlos, mehr Reichweite)
-        tags = " ".join((s.get("hashtags") or [])[:5] + (["#reels", "#cybersecurity"] if lang == "en"
-                                                           else ["#reels", "#itsicherheit"]))
-        short = (s.get("title", "").split(" | ")[0] + "\n\n" + (s.get("description", "").split("\n")[0])[:180]
-                 + ("\n\nFolge für mehr! 🐞" if lang == "de" else "\n\nFollow for more! 🐞") + "\n\n" + tags)
-        telegram.send(f"📱 {flag} Instagram Reels / TikTok (optional):\n<code>{html.escape(short)}</code>")
+        telegram.send(f"▶️ {flag} <b>YouTube</b> – Titel:\n<code>{html.escape(s.get('title', ''))}</code>")
+        links = cross_links(lang, "youtube")
+        desc = (s.get("description", "") + (f"\n\n{links}" if links else "") + "\n\n" + " ".join(s.get("hashtags") or [])).strip()
+        telegram.send(f"▶️ {flag} <b>YouTube</b> – Beschreibung:\n<code>{html.escape(desc[:3900])}</code>")
+        # Dieselben Videos zusätzlich auf Instagram Reels und TikTok, je Plattform mit Verweis auf die anderen Kanäle
+        hook = s.get("title", "").split(" | ")[0]
+        lead = (s.get("description", "").split("\n")[0])[:180]
+        follow = "Folge für mehr! 🐞" if lang == "de" else "Follow for more! 🐞"
+        base = (s.get("hashtags") or [])[:5]
+        ig = cross_links(lang, "instagram")
+        ig_txt = f"{hook}\n\n{lead}\n\n{follow}" + (f"\n\n{ig}" if ig else "") + "\n\n" + " ".join(
+            base + ["#reels", "#cybersecurity" if lang == "en" else "#itsicherheit"])
+        telegram.send(f"📸 {flag} <b>Instagram Reels</b> – Beschreibung:\n<code>{html.escape(ig_txt)}</code>")
+        tt = cross_links(lang, "tiktok")
+        tt_txt = f"{hook}\n\n{lead}\n\n{follow}" + (f"\n\n{tt}" if tt else "") + "\n\n" + " ".join(
+            base[:4] + ["#fyp", "#cybersecurity" if lang == "en" else "#itsicherheit"])
+        telegram.send(f"🎵 {flag} <b>TikTok</b> – Titel/Beschreibung:\n<code>{html.escape(tt_txt[:2200])}</code>")
+
+
+YT = {"de": "bitey-bug-de", "en": "bitey-bug-en"}
+
+
+def cross_links(lang: str, platform: str) -> str:
+    """Verweise auf die jeweils anderen Kanäle. Instagram/TikTok erst, wenn per /kanal gesetzt."""
+    from .brand import social_handle
+    h = social_handle(lang).lstrip("@")
+    de = lang == "de"
+    yt = f"https://youtube.com/@{YT[lang]}"
+    if platform == "youtube":
+        if not h:
+            return ""
+        return ("📲 Bitey auch auf\n" if de else "📲 Bitey is also on\n") + \
+               f"Instagram: https://instagram.com/{h}\nTikTok: https://tiktok.com/@{h}"
+    if platform == "instagram":  # Links in Instagram-Beschreibungen sind nicht klickbar → Handle nennen
+        return (f"▶️ Mehr Videos auf YouTube: @{YT[lang]}" if de else f"▶️ More on YouTube: @{YT[lang]}") + \
+               (f"\n🎵 TikTok: @{h}" if h else "")
+    if platform == "tiktok":
+        return (f"▶️ YouTube: @{YT[lang]}" + (f" · 📸 Instagram: @{h}" if h else ""))
+    return yt

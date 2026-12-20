@@ -3,7 +3,7 @@ import json, sys, urllib.request
 from pathlib import Path
 from pipeline import youtube
 
-CANDS = ["bitey.bug", "biteybug", "bitey_bug", "biteysecurity", "bitey.security", "bitey_security"]
+CANDS = ["bitey.bug.de", "bitey.bug.en", "bitey.bug", "biteybug", "bitey_bug", "biteysecurity", "bitey.security", "bitey_security"]
 
 def main():
     tok = youtube.access_token("de")
