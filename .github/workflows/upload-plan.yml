@@ -1,0 +1,23 @@
+name: Upload-Plan an Telegram
+on:
+  push:
+    branches: [main]
+    paths: [".github/upload-plan-now"]
+permissions:
+  contents: write
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m pipeline.upload_plan
+      - if: always()
+        run: bash scripts/commit-state.sh "Upload-Plan ${{ github.run_id }}"
