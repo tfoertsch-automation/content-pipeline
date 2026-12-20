@@ -34,6 +34,9 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
     out = [("Länge", f"{est:.0f} s{' (geschätzt)' if not dur else ''} · Ziel {lo}–{hi} s", lo - 3 <= est <= hi + 3),
            ("Längster Satz", f"{longest} Wörter · Ziel ≤ 16", longest <= 16),
            ("Szenen", f"{len(texts)} · je ~{est / max(len(texts), 1):.0f} s", 3 <= est / max(len(texts), 1) <= 9)]
+    from . import bildtext
+    bt = bildtext.check(script)
+    out.append(("Bild = Text", "alles Eingeblendete wird gesprochen" if not bt else "; ".join(bt[:4]), not bt))
     if a:
         if a.get("lufs") is not None:
             out.append(("Lautheit", f"{a['lufs']} LUFS · Ziel −16 bis −12", -17 <= float(a["lufs"]) <= -11))

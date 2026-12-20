@@ -649,7 +649,11 @@ Der Hook muss relatable sein (betrifft den Zuschauer) und in 2 Sekunden neugieri
 Video muss das Versprechen des Hooks einlösen.
 VIELFALT (gegen austauschbare KI-Massenware): Aufbau, Formulierungen und Vergleiche dürfen sich nicht wie eine
 Schablone wiederholen; jedes Video braucht mindestens einen eigenen Gedanken – eine Einordnung, die man so nicht in
-der Pressemeldung liest (z. B. warum gerade diese Lücke für kleine Firmen gefährlich ist)."""
+der Pressemeldung liest (z. B. warum gerade diese Lücke für kleine Firmen gefährlich ist).
+BILD = TEXT (Pflicht): Jeder Punkt, der eingeblendet wird (Schritte, Listenpunkte, Gegenmaßnahmen, Vergleichsspalten),
+wird in DERSELBEN Szene ausgesprochen, in derselben Reihenfolge und mit denselben Schlüsselwörtern. Kündigst du eine
+Anzahl an ("drei Schritte", "zwei Tipps"), müssen genau so viele Punkte eingeblendet UND genannt werden. Keine Liste,
+deren Punkte nur zu lesen sind – Zuschauer hören oft nur zu."""
 
 
 def _recent_hooks(n: int = 6) -> list[str]:

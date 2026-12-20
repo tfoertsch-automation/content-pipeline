@@ -59,11 +59,20 @@ def _strip_signoff(text: str) -> str:
     return text
 
 
+_CTA_LIKE = re.compile(r"\b(like|abo|abonnier\w*|subscribe\w*|kommentar\w*|kommentiert|comments?)\b", re.I)
+
+
+def _is_cta_like(text: str) -> bool:
+    """Von der KI selbst geschriebene Like/Abo-Aufrufe erkennen (es gibt nur unseren festen Abschluss)."""
+    return len(_CTA_LIKE.findall(text)) >= 2
+
+
 def strip_cta(script: dict) -> None:
-    """Abschluss-Aufruf entfernen (wird immer frisch und unverändert ans Ende gesetzt)."""
+    """Abschluss-Aufruf entfernen (wird immer frisch und unverändert ans Ende gesetzt) – auch selbst geschriebene."""
     starts = tuple(v[:20].lower() for v in CTA.values())
     script["scenes"] = [sc for sc in script.get("scenes") or []
-                        if sc.get("visual") != "cta" and not sc.get("text", "").strip().lower().startswith(starts)]
+                        if sc.get("visual") != "cta" and not sc.get("text", "").strip().lower().startswith(starts)
+                        and not _is_cta_like(sc.get("text", ""))]
 
 
 def add_cta(script: dict, kind: str, lang: str) -> None:
