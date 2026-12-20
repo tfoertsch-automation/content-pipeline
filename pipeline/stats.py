@@ -59,7 +59,8 @@ def channel_stats(lang: str) -> dict:
             v.update(avg_view_s=a.get("averageViewDuration"), avg_view_pct=a.get("averageViewPercentage"),
                      subs_gained=a.get("subscribersGained"), shares=a.get("shares"))
     s = ch["statistics"]
-    return {"channel": ch["snippet"]["title"], "subscribers": int(s.get("subscriberCount", 0)),
+    return {"channel": ch["snippet"]["title"], "handle": ch["snippet"].get("customUrl", ""),
+            "channel_id": ch["id"], "subscribers": int(s.get("subscriberCount", 0)),
             "views": int(s.get("viewCount", 0)), "videos": videos, "analytics_note": an.get("_error") if isinstance(an, dict) else None}
 
 
