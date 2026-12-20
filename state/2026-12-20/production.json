@@ -29,8 +29,14 @@
       "topic_id": null,
       "improve": [],
       "title_de": "Behörden-Skandal: Uralt-Lücke verschwiegen | Bitey",
-      "title_en": "Agency Scandal: Ancient Vulnerability Kept Secret | Bitey"
+      "title_en": "Agency Scandal: Ancient Vulnerability Kept Secret | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 3,
+    "received": "2026-12-20T08:25:57+00:00",
+    "note": "Freigegeben"
+  }
 }

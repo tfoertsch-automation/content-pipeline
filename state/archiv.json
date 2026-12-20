@@ -144,6 +144,21 @@
         "published": "2026-12-19T19:07:20Z",
         "views": 5
       }
+    },
+    {
+      "key": "2026-12-20:threat",
+      "day": "2026-12-20",
+      "kind": "threat",
+      "version": 3,
+      "title_de": "Behörden-Skandal: Uralt-Lücke verschwiegen | Bitey",
+      "title_en": "Agency Scandal: Ancient Vulnerability Kept Secret | Bitey",
+      "topic_title": "Das 9-Jahres-Versagen: Britische Steuerbehörde verschwieg Millionen-Leak",
+      "topic_id": "",
+      "cves": [
+        "CVE-2017-10271"
+      ],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-20-v3",
+      "handed_over": "2026-12-20T08:40:56.396748+00:00"
     }
   ],
   "youtube_sync": "2026-12-20T07:59:54.988826+00:00"
