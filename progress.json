@@ -6,12 +6,12 @@
  "2026-12-20:explain": {
   "version": 3,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (9 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Szene 4: doors (bypass) – Die Türen-Analogie im Bypass-Modus macht f",
+  "n": 5,
   "of": 6,
   "started": "2026-12-20T08:04:48.202821+00:00",
-  "updated": "2026-12-20T08:17:39.372197+00:00",
+  "updated": "2026-12-20T08:20:25.385938+00:00",
   "run": "50599111539"
  }
 }
