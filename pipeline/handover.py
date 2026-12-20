@@ -35,13 +35,17 @@ def send(kind: str, day: str, prod: dict, script: dict) -> None:
         if vids:
             telegram.send_file(vids[0], f"{flag} Kanal: <b>{html.escape(CHANNEL[lang])}</b>", "video",
                                name=f"Bitey_{'Erklaer_' if kind == 'explain' else ''}{day}_{lang}.mp4")
-        telegram.send(f"▶️ {flag} <b>YouTube</b> – Titel:\n<code>{html.escape(s.get('title', ''))}</code>")
+        telegram.send(f"▶️ {flag} <b>YouTube</b> – Titel:")
+        telegram.send(f"<code>{html.escape(s.get('title', ''))}</code>")
         links = cross_links(lang, "youtube")
         desc = (s.get("description", "") + (f"\n\n{links}" if links else "") + "\n\n" + " ".join(s.get("hashtags") or [])).strip()
-        telegram.send(f"▶️ {flag} <b>YouTube</b> – Beschreibung:\n<code>{html.escape(desc[:3900])}</code>")
-        telegram.send(f"📸 {flag} <b>Instagram Reels</b> – Beschreibung:\n<code>{html.escape(ig_caption(s, lang))}</code>")
+        telegram.send(f"▶️ {flag} <b>YouTube</b> – Beschreibung:")
+        telegram.send(f"<code>{html.escape(desc[:3900])}</code>")
+        telegram.send(f"📸 {flag} <b>Instagram Reels</b> – Beschreibung:")
+        telegram.send(f"<code>{html.escape(ig_caption(s, lang))}</code>")
         if "tiktok" in social_platforms():
-            telegram.send(f"🎵 {flag} <b>TikTok</b> – Titel/Beschreibung:\n<code>{html.escape(tt_caption(s, lang))}</code>")
+            telegram.send(f"🎵 {flag} <b>TikTok</b> – Titel/Beschreibung:")
+            telegram.send(f"<code>{html.escape(tt_caption(s, lang))}</code>")
 
 
 def _parts(s: dict, lang: str) -> tuple[str, str, str, list]:

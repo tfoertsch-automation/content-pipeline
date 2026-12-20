@@ -25,7 +25,8 @@ def main():
         s = script(day, kind)
         telegram.send(f"<b>{i}/7 · {when}</b>\n{html.escape(s['de'].get('title', '').split(' | ')[0])}")
         for lang, flag in (("de", "🇩🇪 @bitey_bug_de"), ("en", "🇬🇧 @bitey_bug_en")):
-            telegram.send(f"{flag}:\n<code>{html.escape(ig_caption(s.get(lang) or {}, lang))}</code>")
+            telegram.send(f"{flag}:")
+            telegram.send(f"<code>{html.escape(ig_caption(s.get(lang) or {}, lang))}</code>")
     return 0
 
 
