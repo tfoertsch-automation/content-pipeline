@@ -1,16 +1,40 @@
 {
   "stage": "produce",
   "day": "2026-12-20",
-  "started": "2026-12-20T06:06:47.661916+00:00",
-  "ok": false,
+  "started": "2026-12-20T07:58:31.923111+00:00",
+  "ok": true,
   "jobs": [
     {
       "kind": "threat",
-      "ok": false,
-      "error": "AttributeError: 'list' object has no attribute 'get'",
-      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 492, in main\n    status[\"jobs\"].append(run_job(job, day, local))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 274, in run_job\n    res = script_agent.produce_scripts(topic, cands, note=job[\"choice\"].get(\"note\", \"\"),\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/script_agent.py\", line 770, in produce_scripts\n    brand_fixes += spelling.check(script, en, log=log)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/spelling.py\", line 100, in check\n    for fx in data.get(\"fixes\") or []:\n              ^^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+      "ok": true,
+      "version": 3,
+      "title": "Behörden-Skandal: Uralt-Lücke verschwiegen | Bitey",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-20-v3",
+      "factcheck_ok": true,
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 91%)"
+      },
+      "score": 10,
+      "viral": 95,
+      "qa": {
+        "de": true,
+        "en": true
+      }
+    },
+    {
+      "kind": "explain",
+      "ok": true,
+      "version": 3,
+      "storyboard": true,
+      "title": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+      "factcheck_ok": false,
+      "viral": 88
     }
   ],
-  "finished": "2026-12-20T06:08:35.470626+00:00",
-  "error": "AttributeError: 'list' object has no attribute 'get'"
+  "finished": "2026-12-20T08:37:44.682909+00:00",
+  "version": 3,
+  "title": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+  "factcheck_ok": false,
+  "viral": 88
 }

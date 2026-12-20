@@ -23,6 +23,19 @@
       "improve": [],
       "title_de": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
       "title_en": "Why your firewall is the ultimate open door | Bitey explains"
+    },
+    {
+      "version": 3,
+      "storyboard": true,
+      "created": "2026-12-20T08:37:42.820778+00:00",
+      "feedback": "Alle eingeblendeten Punkte aussprechen. Freigegeben",
+      "release": "",
+      "topic_id": "edge-devices",
+      "improve": [
+        "Szene 1: Hook auf unter 10 Wörter kürzen für maximalen Stopp-Effekt."
+      ],
+      "title_de": "Warum deine Firewall das perfekte Einfallstor ist | Bitey erklärt",
+      "title_en": "Why Your Firewall Is the Perfect Entry Point | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

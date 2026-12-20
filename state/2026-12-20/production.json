@@ -20,6 +20,16 @@
       "improve": [],
       "title_de": "Behörden-Skandal: Uralt-Lücke verschwiegen | Bitey",
       "title_en": "Agency Scandal: Ancient Flaw Concealed | Bitey"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-20T08:04:44.440687+00:00",
+      "feedback": "Alle eingeblendeten Punkte aussprechen",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-20-v3",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "Behörden-Skandal: Uralt-Lücke verschwiegen | Bitey",
+      "title_en": "Agency Scandal: Ancient Vulnerability Kept Secret | Bitey"
     }
   ],
   "status": "awaiting_approval"
