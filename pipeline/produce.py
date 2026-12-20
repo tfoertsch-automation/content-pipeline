@@ -297,8 +297,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         from . import explainers
         explainers.mark_used(topic.get("id", ""))
     pv = job["prod"]["versions"]
-    if (os.environ.get("STORYBOARD", "1") == "1" and not job.get("reuse_script")
-            and (not pv or pv[-1].get("storyboard"))):  # Storyboard am Anfang und solange daran gefeilt wird
+    if sb_stage:  # Storyboard am Anfang und solange daran gefeilt wird
         return _storyboard_stage(job, kind, day, version, topic, res, local, fl)
 
     tag_base = job["prod"].get("tag_base") or (f"erkl-{day}" if explain else f"video-{day}")
@@ -468,20 +467,6 @@ def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
     fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
     fl["fb"].unlink(missing_ok=True)
     fl["fail"].unlink(missing_ok=True)
-    if auto:
-        from . import check_reply, telegram
-        name = "Erklärvideo" if explain else "Bug des Tages"
-        prod["status"] = "approved"
-        prod["approved"] = {"version": version, "received": datetime.now(timezone.utc).isoformat(),
-                            "note": "automatisch nach Änderung (Freigabe war im Feedback enthalten)"}
-        fl["prod"].write_text(json.dumps(prod, ensure_ascii=False, indent=2))
-        try:
-            telegram.send(f"✅ <b>{html.escape(name)} v{version}</b> mit deiner Änderung fertig und – wie gewünscht – "
-                          "direkt freigegeben. Videos, Titel und Beschreibung folgen.")
-            telegram.send(scorecard.telegram_text(res, explain, res.get("qa")))
-        except Exception as e:  # noqa: BLE001
-            log("Telegram:", e)
-        check_reply.do_handover(d, day, kind, prod, fl, version, name, rel_url)
     return {"kind": kind, "ok": True, "version": version, "storyboard": True, "title": res["de"].get("title"),
             "factcheck_ok": res["factcheck"].get("all_ok"), "viral": viral}
 
