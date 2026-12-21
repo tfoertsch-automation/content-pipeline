@@ -6,12 +6,12 @@
  "2026-12-21:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: ok (3 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Hintergrund-Motiv: box",
+  "n": 5,
   "of": 6,
   "started": "2026-12-21T05:09:10.564823+00:00",
-  "updated": "2026-12-21T05:09:43.156065+00:00",
+  "updated": "2026-12-21T05:09:54.066124+00:00",
   "run": "50732202665"
  }
 }
