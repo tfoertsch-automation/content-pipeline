@@ -71,7 +71,7 @@ Messenger, Browser, Router, Online-Konten, Betrugsmasche), sofern es im Zeitraum
 Ordne die Themen nach einer Mischung aus Relevanz und viral_score; ein sehr relevantes Thema mit niedriger
 Viralität kommt nicht auf Platz 1, wenn ein fast genauso relevantes, deutlich virales Thema existiert.
 
-ERKLÄRVIDEO (75–95 s, Format "Bitey erklärt", zeitlos, für Laien): "explainers" – GENAU 5 Vorschläge, beste zuerst.
+ERKLÄRVIDEO (40–50 s, Format "Bitey erklärt", zeitlos, für Laien): "explainers" – GENAU 5 Vorschläge, beste zuerst.
 Suche jeden Tag NEUE Konzepte, die zu heutigen Meldungen passen (z. B. "Was ist eine Deserialisierungs-Lücke?",
 "Warum Router-Updates so wichtig sind"). Du darfst Vorschläge aus VORTAG_ERKLÄR oder BACKLOG übernehmen, aber nur,
 wenn heute nichts Besseres da ist (dann deren "id" unverändert lassen). Je Vorschlag: "id" (neu: kurzer slug),
@@ -112,6 +112,10 @@ VORTAG_ERKLÄR (gestern vorgeschlagen, nicht gewählt):
 
 BACKLOG (zeitlose Erklär-Themen):
 {backlog}
+
+ZUSCHAUER_WÜNSCHE (aus Kommentaren; der meistgewünschte MUSS einer der 5 Vorschläge sein, mit "from_viewers": true
+und gern weit vorne – Zuschauer, die ihr Wunschthema sehen, kommentieren und teilen):
+{wishes}
 """
 
 
@@ -356,6 +360,8 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
         text += [f"Erklärvideo (Buchstabe mit angeben, z. B. '2 B'; ohne Angabe = {explainers.default_letter()}):", ""]
         for o in explain_opts:
             tag = {"vortag": "vom Vortag", "backlog": "aus der Themenliste"}.get(o.get("origin"), "neu heute")
+            if o.get("from_viewers"):
+                tag = "💬 von Zuschauern gewünscht · " + tag
             if o.get("total_score") is not None:
                 tag = f"GESAMT {o['total_score']}/100 · " + tag
             if o.get("viral_score") is not None:
@@ -437,6 +443,13 @@ def main() -> int:
         n = 8  # 4 Hauptthemen + 4 weitere, alle voll bewertet
         yest_opts = explainers.yesterday_leftovers(local)
         backlog = explainers.next_backlog(5)
+        try:
+            from . import comments
+            comments.collect()  # neue Kommentare holen, Wünsche fließen in die Erklär-Vorschläge
+            wishes = [w["topic"] + (f" ({w['count']}×)" if w.get("count", 1) > 1 else "") for w in comments.open_wishes()[:5]]
+        except Exception as e:  # noqa: BLE001
+            print("Kommentar-Agent:", str(e)[:120])
+            wishes = []
         result, model = llm.generate_json(PROMPT.format(
             n=n, cands=json.dumps(top, ensure_ascii=False) + (
                 "\n\nBEREITS ALS VIDEO BEHANDELT (dasselbe Produkt nur vorschlagen, wenn es eine NEUE, schwerere Lücke "
@@ -444,7 +457,8 @@ def main() -> int:
                 if done_titles else ""),
             yesterday=json.dumps([{k: o.get(k) for k in ("id", "title_de", "title_en", "angle", "sources", "viral_score")}
                                   for o in yest_opts], ensure_ascii=False) or "[]",
-            backlog=json.dumps([{k: o.get(k) for k in ("id", "title_de", "angle")} for o in backlog], ensure_ascii=False)))
+            backlog=json.dumps([{k: o.get(k) for k in ("id", "title_de", "angle")} for o in backlog], ensure_ascii=False),
+            wishes=json.dumps(wishes, ensure_ascii=False) if wishes else "(noch keine)"))
         topics = result.get("topics", [])[:8]
         briefing = result.get("briefing") or {}
         allowed = {i["url"] for c in top for i in c["news"]} | {c["kev"]["url"] for c in top if c.get("kev")}

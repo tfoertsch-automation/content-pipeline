@@ -176,7 +176,7 @@ def pick(proposed: list[dict], yest: list[dict], backlog: list[dict], allowed_ur
             continue
         if pid in known:
             origin, base = known[pid]
-            o = {**base, **{k: v for k, v in p.items() if k in ("viral_score", "known_public", "viral_why") and v is not None},
+            o = {**base, **{k: v for k, v in p.items() if k in ("viral_score", "known_public", "viral_why", "from_viewers") and v is not None},
                  "origin": origin}
         else:
             o = {**p, "id": pid or "tag-" + p["title_de"][:30].lower().replace(" ", "-"), "origin": "neu",
@@ -191,7 +191,8 @@ def pick(proposed: list[dict], yest: list[dict], backlog: list[dict], allowed_ur
     for o in out:  # Gesamtscore: Viralität 60 %, Laien-Interesse 40 %; Vortags-Themen leicht abgewertet
         v, k = o.get("viral_score"), o.get("known_public")
         if v is not None:
-            o["total_score"] = max(0, round(0.6 * float(v) + 0.4 * float(k or 5) * 10) - (5 if o.get("origin") == "vortag" else 0))
+            o["total_score"] = min(100, max(0, round(0.6 * float(v) + 0.4 * float(k or 5) * 10)
+                                   - (5 if o.get("origin") == "vortag" else 0) + (8 if o.get("from_viewers") else 0)))
     out = sorted(out[:5], key=lambda o: -(o.get("total_score") or o.get("viral_score") or 0))
     for letter, o in zip("ABCDE", out):
         o["letter"] = letter

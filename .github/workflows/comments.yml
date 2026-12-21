@@ -1,0 +1,23 @@
+name: Kommentar-Agent
+on:
+  push:
+    branches: [main]
+    paths: [".github/comments-now"]
+permissions:
+  contents: write
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+        run: python3 -c "from pipeline import comments; n = comments.collect(); print('neue Kommentare:', len(n))"
+      - if: always()
+        run: bash scripts/commit-state.sh "Kommentar-Agent ${{ github.run_id }}"
