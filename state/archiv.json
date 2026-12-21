@@ -192,6 +192,19 @@
         "published": "2026-12-20T16:44:12Z",
         "views": 1
       }
+    },
+    {
+      "key": "2026-12-21:threat",
+      "day": "2026-12-21",
+      "kind": "threat",
+      "version": 2,
+      "title_de": "Apple-Lücke: Jetzt iPhone und Mac updaten! | Bitey",
+      "title_en": "Apple Vulnerability: Update iPhone and Mac Now! | Bitey",
+      "topic_title": "Apple schließt kritische Lücken in iOS und macOS",
+      "topic_id": "",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-21-v2",
+      "handed_over": "2026-12-21T05:57:59.223575+00:00"
     }
   ],
   "youtube_sync": "2026-12-21T00:16:49.508218+00:00"

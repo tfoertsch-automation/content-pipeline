@@ -19,8 +19,14 @@
       "topic_id": null,
       "improve": [],
       "title_de": "Apple-Lücke: Jetzt iPhone und Mac updaten! | Bitey",
-      "title_en": "Apple Vulnerability: Update iPhone and Mac Now! | Bitey"
+      "title_en": "Apple Vulnerability: Update iPhone and Mac Now! | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 2,
+    "received": "2026-12-21T05:52:56+00:00",
+    "note": "Freigegeben"
+  }
 }
