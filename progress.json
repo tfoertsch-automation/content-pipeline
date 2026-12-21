@@ -3,11 +3,11 @@
   "version": 2,
   "stage": "video",
   "step": "Stimme DE & EN",
-  "detail": "",
+  "detail": "Stimme: gemini-3.8-flash-tts / Charon (Abgleich 88%)",
   "n": 2,
   "of": 6,
   "started": "2026-12-21T05:35:31.625273+00:00",
-  "updated": "2026-12-21T05:35:36.122404+00:00",
+  "updated": "2026-12-21T05:35:56.463974+00:00",
   "run": "50736257541"
  }
 }
