@@ -1,22 +1,26 @@
 {
   "stage": "research",
-  "day": "2026-12-20",
-  "started": "2026-12-20T03:40:56.974324+00:00",
+  "day": "2026-12-21",
+  "started": "2026-12-21T04:38:40.659734+00:00",
   "ok": true,
-  "kev": 10,
-  "items": 323,
-  "candidates": 281,
+  "kev": 0,
+  "items": 25,
+  "candidates": 25,
   "topics": [
-    "Mitel-Produkte unter Beschuss: Acht Schwachstellen aktiv ausgenutzt",
-    "Acronis Backup-Plugin für cPanel: Kritische Lücken in freier Wildbahn",
-    "Das 9-Jahres-Versagen: Britische Steuerbehörde verschwieg Millionen-Leak",
-    "Neue Linux-Lücke „Dirty Wrap“ verschafft Angreifern Root-Rechte"
+    "Apple schließt kritische Lücken in iOS und macOS",
+    "Shelly Cloud: Pflicht-Passwort-Reset nach Cybervorfall",
+    "Booking.com: Datenleck gefährdet Ausweisfotos von Nutzern",
+    "Hugendubel und ebook.de nach Cyberangriff erneut offline",
+    "Fake-Fixes auf GitHub: Malware zielt auf KI-Entwickler",
+    "Industriespionage: Neue Cyberwaffe attackiert US-Wasserwerke",
+    "Keycloak: Kritische Authentifizierungslücke aktiv ausgenutzt",
+    "Mitel MiCollab: CISA schlägt Alarm wegen 8 ausgenutzter Lücken"
   ],
-  "model": "gemini-flash-lite-latest",
+  "model": "gemini-flash-latest",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-20T03:42:22.933241+00:00"
+  "finished": "2026-12-21T04:41:08.516115+00:00"
 }

@@ -1,0 +1,465 @@
+[
+  {
+    "id": "attorney general james secures 1 1 million and cybersecurity",
+    "kind": "event",
+    "score": 37.1,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: OpenAI halts AI experiment after agents begin pursuing own goals",
+      "Hacker News: Signal Desktop Retains Contact Info After You Delete a Chat",
+      "Hacker News: Rozz Games quits the game industry after someone used ChatGPT to clone his game"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+        "summary": "December 15, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.1 million from Evolve Bank &#38; Trust (Evolve) following a November 2023 data breach that impacted more than 900,000 New Yorkers. At the time of the breach, Evolve worked with financial technology companies to provide products and services to their customers...",
+        "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+        "published": "2026-12-20T01:39:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "fake fixes in openai codex claude code github issues push ma",
+    "kind": "event",
+    "score": 35.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "Hacker News: Don't pay Claude API rates",
+      "Hacker News: Anthropic's developer backlash has officially broken a GitHub record",
+      "Hacker News: Cancel Claude and Keep AI Research Open"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+        "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+        "published": "2026-12-19T15:26:32+00:00"
+      }
+    ]
+  },
+  {
+    "id": "shelly cloud r cksetzen der zugangsdaten nach cybervorfall",
+    "kind": "event",
+    "score": 34.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Cloudflare blocks users who try to avoid being fingerprinted"
+    ],
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+        "summary": "Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen.",
+        "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html",
+        "published": "2026-12-19T11:49:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ios und macos apple updates m ssen wegen exploits eingespiel",
+    "kind": "event",
+    "score": 26.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "iOS und macOS: Apple-Updates müssen wegen Exploits eingespielt werden",
+        "summary": "Apple hat zahlreiche Sicherheitslücken in iOS und MacOS geschlossen. Es gibt bereits Exploits, weshalb das Aufspielen Pflicht ist. ( Apple , iPhone )",
+        "url": "https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html",
+        "published": "2026-12-20T14:25:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ai attack tools are making margin calls on tech debt",
+    "kind": "event",
+    "score": 23.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Please consider making Rattle private"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+        "summary": "Brian Krebs reports: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant s",
+        "url": "https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "published": "2026-12-19T13:10:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "hugendubel und ebook de erneut von cyberangriff betroffen",
+    "kind": "event",
+    "score": 22.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Hugendubel und ebook.de erneut von Cyberangriff betroffen",
+        "summary": "Nach einer Attacke sind die Shops von Hugendubel und ebook.de vorerst nicht erreichbar. Schon im November gab es einen ähnlichen Vorfall.",
+        "url": "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html",
+        "published": "2026-12-20T12:29:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "buchungsplattform trivago deals offenbar datenleck",
+    "kind": "event",
+    "score": 22.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Buchungsplattform Trivago Deals: Offenbar Datenleck",
+        "summary": "Phishing-Nachrichten zu Hotelbuchungen treffen nun auch Kunden, die bei Trivago Deals gebucht haben. Offenbar gab es einen IT-Vorfall.",
+        "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html",
+        "published": "2026-12-20T09:01:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mitel details eight exploited micollab flaws as cisa sounds ",
+    "kind": "event",
+    "score": 22.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+        "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+        "published": "2026-12-20T11:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "fresh acronis cpanel backup plugin flaws exploited in attack",
+    "kind": "event",
+    "score": 22.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+        "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+        "published": "2026-12-19T12:58:06+00:00"
+      }
+    ]
+  },
+  {
+    "id": "hacker sentenced for russian backed attacks on u s energy se",
+    "kind": "event",
+    "score": 18.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+        "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+        "published": "2026-12-20T15:26:44+00:00"
+      }
+    ]
+  },
+  {
+    "id": "konami breach impacts up to 2 24 million accounts dating bac",
+    "kind": "event",
+    "score": 18.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "published": "2026-12-19T15:17:34+00:00"
+      }
+    ]
+  },
+  {
+    "id": "russian jailed in us for role in ics hacking spree",
+    "kind": "event",
+    "score": 18.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+        "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+        "published": "2026-12-19T12:24:27+00:00"
+      }
+    ]
+  },
+  {
+    "id": "about 350 000 albertans may be affected by cyberattack provi",
+    "kind": "event",
+    "score": 17.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "About 350,000 Albertans may be affected by cyberattack, province says",
+        "summary": "Jennifer Keiller reports: The province estimates about 350,000 people may be affected by the recent cyberattack on Alberta government systems. In a news release Saturday, the province said the number could fluctuate as it reviews the leaked data and identifies duplicate records. The province says the exposed personal information may include names, ",
+        "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+        "published": "2026-12-19T20:38:37+00:00"
+      }
+    ]
+  },
+  {
+    "id": "oxnard union confirms data breach two weeks after cyberattac",
+    "kind": "event",
+    "score": 17.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+        "summary": "Here&#8217;s another recent breach where threat actors reached out directly to those affected when a district didn&#8217;t respond to their demands. Makena Huey reports: Oxnard Union High School District administration confirmed Dec. 18 that some student&#8217;s and staff member&#8217;s personal data was compromised in a cyberattack two weeks earli",
+        "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
+        "published": "2026-12-19T16:15:43+00:00"
+      }
+    ]
+  },
+  {
+    "id": "deloitte data breach exposed info of nearly 390 000 employee",
+    "kind": "event",
+    "score": 17.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+        "summary": "Sergiu Gatlan reports: Deloitte, one of the world&#8217;s largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. The company sent breach notification letters to affected employees on Friday, saying that it detected the breach on September 21 and that the stolen dat",
+        "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+        "published": "2026-12-19T13:11:13+00:00"
+      }
+    ]
+  },
+  {
+    "id": "sterreich verfassungsgerichtshof kippt den bundestrojaner",
+    "kind": "event",
+    "score": 14.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Österreich: Verfassungsgerichtshof kippt den Bundestrojaner",
+        "summary": "Der Verfassungsgerichtshof in Wien hebt die Messenger-Überwachung auf. Ein Einsatz staatlicher Malware bleibt prinzipiell möglich, aber nur in engen Grenzen.",
+        "url": "https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html",
+        "published": "2026-12-20T14:19:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "node js 26 15 1 wird zum kritischen sicherheitsupdate",
+    "kind": "event",
+    "score": 14.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
+        "summary": "Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären.",
+        "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html",
+        "published": "2026-12-19T12:51:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "epstein akten ki setzt 182 geschredderte dokumente zusammen",
+    "kind": "event",
+    "score": 14.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Epstein-Akten: KI setzt 182 geschredderte Dokumente zusammen",
+        "summary": "Ein Student hat per KI 182 geschredderte Dokumente von Jeffrey Epsteins Privatinsel rekonstruiert. Grundlage waren FBI-Fotos der Schnipsel. ( KI , Datenschutz )",
+        "url": "https://www.golem.de/news/epstein-akten-ki-setzt-182-geschredderte-dokumente-zusammen-2612-216582.html",
+        "published": "2026-12-20T12:39:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "g selfhosting im praxiseinsatz was es kostet die kontrolle b",
+    "kind": "event",
+    "score": 14.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "(g+) Selfhosting im Praxiseinsatz: Was es kostet, die Kontrolle über seine Daten zurückzuholen",
+        "summary": "Unser Autor betreibt seine Dienste auf einem Heimserver. Er zeigt, wie er ihn absichert und wo er Kompromisse eingehen muss. Ein Erfahrungsbericht von Alex Mansour ( Souveränität , Datenschutz )",
+        "url": "https://www.golem.de/news/selfhosting-im-praxiseinsatz-was-es-kostet-die-kontrolle-ueber-seine-daten-zurueckzuholen-2612-216554.html",
+        "published": "2026-12-20T09:00:01+00:00"
+      }
+    ]
+  },
+  {
+    "id": "datenpanne bei identit tspr fung booking com warnt vor diebs",
+    "kind": "event",
+    "score": 14.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Datenpanne bei Identitätsprüfung: Booking.com warnt vor Diebstahl von Ausweisdaten",
+        "summary": "Booking.com warnt vor einer Datenpanne bei einem Prüfdienstleister. Es könnten Ausweisdaten und Verifizierungsbilder betroffen sein. ( Booking.com , Datenschutz )",
+        "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html",
+        "published": "2026-12-19T10:08:01+00:00"
+      }
+    ]
+  },
+  {
+    "id": "critical keycloak flaw reportedly exploited to hijack accoun",
+    "kind": "event",
+    "score": 10.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+        "published": "2026-12-21T03:53:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "senate approves fisa renewal sending it to trump",
+    "kind": "event",
+    "score": 10.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "The Record",
+        "title": "Senate approves FISA renewal, sending it to Trump",
+        "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+        "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+        "published": "2026-12-20T16:43:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "cyber czar nominee in jeopardy as lawmakers adjourn for the ",
+    "kind": "event",
+    "score": 10.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "The Record",
+        "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+        "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+        "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+        "published": "2026-12-20T16:22:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "never before seen cyberweapon used in us water system attack",
+    "kind": "event",
+    "score": 9.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Never-before-seen cyberweapon used in US water system attacks",
+        "summary": "Jessica Lyons reports: The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks on US water systems. Operational technology (OT) security firm Dragos spotted the tenth known strain of industrial control system (ICS) malware and na",
+        "url": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
+        "published": "2026-12-19T13:11:30+00:00"
+      }
+    ]
+  },
+  {
+    "id": "clinic owner sentenced in multimillion dollar fraud scheme i",
+    "kind": "event",
+    "score": 9.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Clinic owner sentenced in multimillion-dollar fraud scheme involving non-existent psychotherapy services",
+        "summary": "HOUSTON – A 49-year-old Houston resident has been ordered to prison for submitting fraudulent Medicare claims for mental health services that were not provided. Dempsey Spears pleaded guilty July 10. U.S. District Judge Alfred Bennett ordered Spears to serve 60 months in federal prison to be immediately followed by two years of supervised release. ",
+        "url": "https://databreaches.net/2026/12/19/clinic-owner-sentenced-in-multimillion-dollar-fraud-scheme-involving-non-existent-psychotherapy-services/",
+        "published": "2026-12-19T13:11:04+00:00"
+      }
+    ]
+  }
+]

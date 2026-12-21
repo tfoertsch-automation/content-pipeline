@@ -1,0 +1,461 @@
+{
+  "token": "[BITEY-2026-12-21]",
+  "model": "gemini-flash-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Apple schließt kritische Lücken in iOS und macOS",
+      "title_en": "Apple Patches Critical Exploited Flaws in iOS and macOS",
+      "hook_de": "Schließe sofort diese gefährlichen Lücken auf deinem iPhone und Mac.",
+      "hook_en": "Install these critical updates immediately on your iPhone and Mac.",
+      "summary_de": "Apple hat zahlreiche Sicherheitslücken auf iPhones, iPads und Macs geschlossen. Laut Berichten existieren bereits fertige Exploits für diese Schwachstellen, weshalb ein sofortiges Update dringend erforderlich ist.",
+      "action_de": "Öffne die Systemeinstellungen deines Apple-Geräts und spiele die neuesten Updates sofort ein.",
+      "why": "Betrifft Milliarden Anwender weltweit und es kursieren bereits funktionierende Exploits.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Milliarden Smartphones, Tablets und Computer weltweit bei Privatleuten und Firmen.",
+      "known_public": 10,
+      "known_it": 10,
+      "viral_score": 92,
+      "viral_why": "Betrifft fast jeden Zuschauer privat auf dem eigenen Smartphone.",
+      "news_score": 9,
+      "viewer_impact": 10,
+      "story_score": 7,
+      "visual_score": 9,
+      "action_score": 10,
+      "strength_de": "Direkte Betroffenheit fast jedes Zuschauers mit sofortiger Handlungsempfehlung.",
+      "weakness_de": "Genaue CVE-Details fehlen noch, Fokus daher auf das Einspielen legen.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 89
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Shelly Cloud: Pflicht-Passwort-Reset nach Cybervorfall",
+      "title_en": "Shelly Cloud Forces Password Reset After Cyber Incident",
+      "hook_de": "Ändere dein Smart-Home-Passwort, bevor Unbefugte deine Geräte im Haus steuern.",
+      "hook_en": "Change your smart home password before strangers control your house.",
+      "summary_de": "Der beliebte Smart-Home-Hersteller Shelly zwingt Nutzer der Shelly Cloud zum Zurücksetzen ihrer Zugangsdaten. Grund dafür ist ein bestätigter IT-Sicherheitsvorfall bei der Plattform für Heimautomatisierung.",
+      "action_de": "Setze deine Zugangsdaten für die Shelly Cloud unverzüglich zurück und verwende ein neues Kennwort.",
+      "why": "Sehr populäres IoT-System im DACH-Raum mit direktem Zugriff auf Haustechnik.",
+      "ampel": "gelb",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Weit verbreitete WLAN-Schaltaktoren und Smart-Home-Geräte in Privathaushalten.",
+      "known_public": 6,
+      "known_it": 8,
+      "viral_score": 83,
+      "viral_why": "Angst vor Kontrollverlust über das eigene Zuhause triggert starke Emotionen.",
+      "news_score": 8,
+      "viewer_impact": 8,
+      "story_score": 8,
+      "visual_score": 8,
+      "action_score": 9,
+      "strength_de": "Reale Schnittstelle zwischen Cyberangriff und physischer Heimelektronik.",
+      "weakness_de": "Details des Vorfalls sind knapp, Fokus auf Zugangsdaten und Cloud-Risiko.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 76
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Booking.com: Datenleck gefährdet Ausweisfotos von Nutzern",
+      "title_en": "Booking.com Warns of ID Theft Risk After Verification Breach",
+      "hook_de": "Kriminelle erbeuteten sensible Ausweisfotos durch eine Datenpanne beim Buchungsriesen Booking.",
+      "hook_en": "Hackers stole personal passport photos in a major Booking.com breach.",
+      "summary_de": "Booking.com warnt vor einem Sicherheitsvorfall bei einem externen Partner für Identitätsprüfungen. Cyberkriminelle könnten Zugriff auf hochgeladene Ausweisdokumente und Verifizierungsaufnahmen von Kunden erlangt haben.",
+      "action_de": "Sei wachsam bei Phishing-Nachrichten und behalte deine Bank- sowie Ausweisdaten im Blick.",
+      "why": "Konkrete Gefahr von Identitätsdiebstahl durch gestohlene echte Reisepässe.",
+      "ampel": "gelb",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Weltweit genutztes Reiseportal mit Millionen aktiven Urlaubern und Hotelbuchern.",
+      "known_public": 9,
+      "known_it": 6,
+      "viral_score": 81,
+      "viral_why": "Ausweisdiebstahl ist der persönliche Albtraum jedes Online-Verbrauchers.",
+      "news_score": 7,
+      "viewer_impact": 9,
+      "story_score": 7,
+      "visual_score": 8,
+      "action_score": 6,
+      "strength_de": "Breite Bekanntheit der Plattform und direkte Betroffenheit von Reisenden.",
+      "weakness_de": "Vorfall geschah beim Dienstleister, Booking.com selbst wurde nicht direkt geknackt.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 76
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Hugendubel und ebook.de nach Cyberangriff erneut offline",
+      "title_en": "Hugendubel and ebook.de Struck Down Again by Cyberattack",
+      "hook_de": "Schon wieder legt ein massiver Cyberangriff die Onlineshops von Hugendubel lahm.",
+      "hook_en": "Another massive cyberattack has shut down Hugendubel online shopping platforms.",
+      "summary_de": "Die bekannten Buchhandelsportale Hugendubel und ebook.de sind nach einer erneuten Cyberattacke komplett unerreichbar. Bereits im November gab es bei dem deutschen Buchhandelsriesen einen vergleichbaren Sicherheitsvorfall.",
+      "action_de": "Vermeide Klicks auf verdächtige E-Mails zu angeblichen Bestellungen dieser Shops.",
+      "why": "Wiederholter Cybervorfall bei einem großen DACH-Händler mitten im Weihnachtsgeschäft.",
+      "ampel": "gelb",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Führender Buchhändler im DACH-Raum mit Millionen Kunden im Weihnachtsgeschäft.",
+      "known_public": 8,
+      "known_it": 5,
+      "viral_score": 73,
+      "viral_why": "Prominenter deutscher Markenname und peinlicher Wiederholungsangriff sorgen für Diskussionsstoff.",
+      "news_score": 8,
+      "viewer_impact": 7,
+      "story_score": 8,
+      "visual_score": 7,
+      "action_score": 6,
+      "strength_de": "Starker regionaler Bezug für die deutschsprachige Community.",
+      "weakness_de": "Bislang wenig technische Hintergründe zur Ursache des Ausfalls bekannt.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 70
+    },
+    {
+      "rank": 5,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Fake-Fixes auf GitHub: Malware zielt auf KI-Entwickler",
+      "title_en": "Fake Fixes on GitHub Issues Push Malware to AI Developers",
+      "hook_de": "Kopiere niemals leichtfertig Befehle aus Problemberichten auf Plattformen wie GitHub.",
+      "hook_en": "Never blindly copy terminal commands from GitHub issue comment threads.",
+      "summary_de": "Kriminelle antworten gezielt auf Fehlerberichte in Projekten wie OpenAI Codex und Claudes Code-Repositories mit scheinbaren Lösungen. Wer die vorgeschlagenen PowerShell-Befehle ausführt, installiert unbemerkt Schadsoftware auf dem eigenen Entwicklungsrechner.",
+      "action_de": "Führe fremde Befehle aus Issue-Kommentaren niemals ungeprüft in deinem Terminal aus.",
+      "why": "Neuer Social-Engineering-Angriffsvektor gegen Entwickler im KI-Hype-Umfeld.",
+      "ampel": "gelb",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Zehntausende Entwickler und Tech-Begeisterte in Open-Source- und KI-Projekten.",
+      "known_public": 5,
+      "known_it": 9,
+      "viral_score": 79,
+      "viral_why": "OpenAI und Claude im Titel ziehen enormes Entwickler- und Tech-Interesse.",
+      "news_score": 8,
+      "viewer_impact": 6,
+      "story_score": 8,
+      "visual_score": 7,
+      "action_score": 9,
+      "strength_de": "Konkrete Warnung vor Alltagsfalle für Programmierer und KI-Bastler.",
+      "weakness_de": "Betrifft nur Entwickler direkt, lässt sich aber als allgemeine Betrugsmasche erzählen.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 69,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "event",
+      "ot": true,
+      "title_de": "Industriespionage: Neue Cyberwaffe attackiert US-Wasserwerke",
+      "title_en": "New ICS Cyberweapon Targets US Water Infrastructure",
+      "hook_de": "Eine neuartige Schadsoftware greift gezielt die Steuerungen amerikanischer Wasserwerke an.",
+      "hook_en": "A brand new cyberweapon is specifically targeting American water systems.",
+      "summary_de": "Sicherheitsforscher von Dragos haben eine neuartige ICS-Malware entdeckt, die bei Angriffen mit Iran-Bezug auf US-Wassernetze eingesetzt wurde. Es handelt sich erst um die zehnte jemals dokumentierte Schadsoftware speziell für industrielle Leitsysteme.",
+      "action_de": "Trenne OT- und SCADA-Steuerungssysteme strikt vom Internet und überwache den Anlagen-Datenverkehr.",
+      "why": "Extrem seltene, neu entdeckte Spezial-Schadsoftware gegen kritische Infrastruktur.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Kritische Infrastruktur, kommunale Wasserversorger und SCADA-Anlagen weltweit.",
+      "known_public": 6,
+      "known_it": 8,
+      "viral_score": 77,
+      "viral_why": "Angriffe auf Trinkwasser-Infrastrukturen wirken bedrohlich und cineastisch.",
+      "news_score": 8,
+      "viewer_impact": 5,
+      "story_score": 9,
+      "visual_score": 8,
+      "action_score": 5,
+      "strength_de": "Hoher Thrill-Faktor durch reale physische Sabotagegefahr bei Versorgern.",
+      "weakness_de": "Zuschauer können privat nichts patchen, Fokus auf Sensibilisierung kritischer Netze.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 65,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Keycloak: Kritische Authentifizierungslücke aktiv ausgenutzt",
+      "title_en": "Critical Keycloak Flaw Reportedly Exploited in Account Takeovers",
+      "hook_de": "Angreifer kapern Administrator-Konten jetzt komplett ohne Passwörter oder Passkeys.",
+      "hook_en": "Attackers are hijacking admin accounts without any password or MFA.",
+      "summary_de": "Eine kritische Schwachstelle in der weit verbreiteten Open-Source-Identitätslösung Keycloak wird aktiv für Angriffe ausgenutzt. Angreifer können Konten inklusive Admin-Rechten übernehmen, ohne Passwörter zu kennen oder Multi-Faktor-Abfragen zu durchlaufen.",
+      "action_de": "Prüfe Keycloak-Instanzen umgehend auf Updates und kontrolliere die Authentifizierungs-Logs auf verdächtige Logins.",
+      "why": "Kerninfrastruktur für Single Sign-On und MFA in zahllosen Unternehmen weltweit.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Standard-Identitätslösung in zahllosen Cloud-Diensten, Behörden und Firmen.",
+      "known_public": 2,
+      "known_it": 9,
+      "viral_score": 75,
+      "viral_why": "MFA-Bypass bei Admins ist der absolute Albtraum jedes IT-Sicherheitsteams.",
+      "news_score": 9,
+      "viewer_impact": 4,
+      "story_score": 8,
+      "visual_score": 6,
+      "action_score": 8,
+      "strength_de": "Enorme IT-Relevanz, da IAM das Fundament moderner Netze bildet.",
+      "weakness_de": "Für Laien abstrakt, muss als Generalschlüssel fürs Schloss erklärt werden.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 59,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Mitel MiCollab: CISA schlägt Alarm wegen 8 ausgenutzter Lücken",
+      "title_en": "Mitel MiCollab: CISA Sounds Alarm Over 8 Exploited Vulnerabilities",
+      "hook_de": "Gleich acht Schwachstellen in Mitel-Telefonanlagen werden gerade aktiv attackiert.",
+      "hook_en": "Attackers are actively exploiting eight critical flaws in Mitel systems.",
+      "summary_de": "Die US-Behörde CISA hat acht Schwachstellen in Mitel MiCollab in ihren KEV-Katalog aufgenommen und US-Behörden eine dreitägige Frist gesetzt. Die Kommunikationsplattformen werden aktiv von Angreifern ins Visier genommen.",
+      "action_de": "Aktualisiere alle Mitel-MiCollab-Server umgehend auf die neuesten vom Hersteller bereitgestellten Patches.",
+      "why": "Acht zeitgleich ausgenutzte Lücken mit KEV-Aufnahme und ultrakurzer Patch-Frist.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [],
+      "sources": [
+        "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Weit verbreitete Telefonie- und Kollaborationslösung in Firmen und Behörden.",
+      "known_public": 2,
+      "known_it": 8,
+      "viral_score": 68,
+      "viral_why": "Behördliche 3-Tage-Frist unterstreicht die akute Gefahr für Firmennetze.",
+      "news_score": 8,
+      "viewer_impact": 3,
+      "story_score": 7,
+      "visual_score": 6,
+      "action_score": 8,
+      "strength_de": "Sehr klare KEV-Dringlichkeit mit handfestem Patch-Bedarf für Admins.",
+      "weakness_de": "Reines B2B-Thema, muss über Abhören und Betriebsunterbrechung vermittelt werden.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 54,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Apple warnt vor aktiven Exploits in iOS und macOS und mahnt zur sofortigen Installation von Updates. Zeitgleich häufen sich gezielte Angriffe auf Identitätsprüfer, Cloud-Dienste und industrielle Steuerungen von Versorgern. Administratoren müssen zudem ausgenutzte Schwachstellen in Mitel MiCollab und Keycloak priorisieren.",
+    "incidents": [
+      {
+        "company": "Hugendubel und ebook.de",
+        "what_de": "Online-Shops nach einem erneuten Cyberangriff vorübergehend nicht mehr erreichbar.",
+        "impact_de": "Kunden der Buchhandelsplattformen",
+        "url": "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Booking.com",
+        "what_de": "Prüfdienstleister erlitt Datenpanne bei digitaler Identitätsprüfung von Nutzern.",
+        "impact_de": "Ausweisdaten und Verifizierungsbilder betroffen",
+        "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Konami",
+        "what_de": "Unbefugte griffen auf Systeme des Online-Shops Konami Style zu.",
+        "impact_de": "Bis zu 2,24 Millionen Konten seit 2003",
+        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Deloitte",
+        "what_de": "Angreifer entwendeten bei einem Cyberangriff Gehaltsabrechnungsdaten des Unternehmens.",
+        "impact_de": "Fast 390.000 Mitarbeiter",
+        "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Evolve Bank & Trust",
+        "what_de": "Zahlung von 1,1 Millionen Dollar nach einem massiven Sicherheitsvorfall vereinbart.",
+        "impact_de": "Mehr als 900.000 Kunden in New York",
+        "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Regierung Alberta",
+        "what_de": "Cyberangriff auf behördliche IT-Systeme führte zu Offenlegung persönlicher Bürgerdaten.",
+        "impact_de": "Rund 350.000 Personen potenziell betroffen",
+        "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+        "ampel": "gelb"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Verfassungsgerichtshof in Österreich kippt Bundestrojaner",
+        "note_de": "Wien hebt Messenger-Überwachung auf und setzt staatlicher Malware sehr enge Grenzen.",
+        "url": "https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html",
+        "ampel": "gruen"
+      },
+      {
+        "title_de": "Haftstrafe für Angriffe auf US-Energiesektor verhängt",
+        "note_de": "Verurteilter Hacker muss wegen SCADA-Sabotage für 100 Monate ins Bundesgefängnis.",
+        "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Node.js 26.15.1 schließt kritische Sicherheitslücke sofort",
+        "note_de": "Projektteam stuft neue Version überraschend außerhalb der Kernzeiten als kritisch ein.",
+        "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Trivago Deals meldet Phishing-Angriffe nach Datenleck",
+        "note_de": "Hotelgäste erhalten gezielte Phishing-Nachrichten nach IT-Vorfall bei der Buchungsplattform.",
+        "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "KI-Angriffswerkzeuge beschleunigen Einbrüche in Unternehmensnetze",
+        "note_de": "Automatisierte Plattformen decken technische Schulden und bekannte Lücken rasant auf.",
+        "url": "https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [],
+  "explainers": [
+    {
+      "id": "identity-verification-leaks",
+      "title_de": "Wohin fließen eigentlich unsere digitalen Ausweisdaten wirklich?",
+      "title_en": "Digital ID verification: where do passport copies go?",
+      "angle": "Wir erklären, was im Hintergrund geschieht, wenn Online-Portale zur Identitätsprüfung Ausweisdokumente und Fotos anfordern. Zudem zeigen wir, welche konkreten Risiken durch Identitätsdiebstahl nach Datenlecks entstehen.",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html"
+      ],
+      "viral_score": 82,
+      "known_public": 9,
+      "viral_why": "Fast jeder Urlauber musste schon Ausweise hochladen und fürchtet Identitätsdiebstahl.",
+      "origin": "neu",
+      "total_score": 85,
+      "letter": "A"
+    },
+    {
+      "id": "smart-home-cloud-security",
+      "title_de": "Smart Home in der Cloud: Fluch oder Segen?",
+      "title_en": "Smart home in the cloud: convenience vs risk",
+      "angle": "Wie smarte Schalter und Steckdosen bei Cybervorfällen zum Einfallstor ins Eigenheim werden können. Wir zeigen, warum lokale Verbindungen oft sicherer als reine Cloud-Lösungen sind.",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html"
+      ],
+      "viral_score": 78,
+      "known_public": 8,
+      "viral_why": "Smart-Home-Nutzer fürchten den Kontrollverlust über eigene Lampen, Türen und Geräte.",
+      "origin": "neu",
+      "total_score": 79,
+      "letter": "B"
+    },
+    {
+      "id": "ics-cyberweapons",
+      "title_de": "Was sind ICS-Cyberwaffen und wie bedrohen sie Anlagen?",
+      "title_en": "What are ICS cyberweapons and how do they work?",
+      "angle": "Erklärung, wie hochspezialisierte Schadsoftware physische Industriesteuerungen und Versorgungsnetze manipulieren kann. Warum Standard-Sicherheitssoftware bei industriellen Steueranlagen an ihre Grenzen stößt.",
+      "cves": [],
+      "sources": [
+        "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/"
+      ],
+      "viral_score": 74,
+      "known_public": 5,
+      "viral_why": "Angriffe auf Trinkwasser und Strom erzeugen hohe Faszination und reale Verunsicherung.",
+      "origin": "neu",
+      "total_score": 64,
+      "letter": "C"
+    },
+    {
+      "id": "github-fake-fixes",
+      "title_de": "Fake-Fixes: Wenn die angebliche Lösung Malware enthält",
+      "title_en": "Fake fixes: when the solution contains malware",
+      "angle": "Wie Cyberkriminelle offene Fehlermeldungen in bekannten Softwareprojekten mit schädlichen Befehlen beantworten. Warum das unüberlegte Kopieren von Terminal-Befehlen zur direkten Infektion führt.",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+      ],
+      "viral_score": 72,
+      "known_public": 4,
+      "viral_why": "Trifft Entwickler und Bastler, die regelmäßig Code-Schnipsel aus Foren ausführen.",
+      "origin": "neu",
+      "total_score": 59,
+      "letter": "D"
+    },
+    {
+      "id": "cve-lifecycle",
+      "title_de": "Wie aus einer Sicherheitslücke ein aktiver Angriff wird",
+      "title_en": "How a security flaw becomes an active exploit",
+      "angle": "Wir erklären den Weg von der Entdeckung eines CVE über den Exploit-Code bis zur Aufnahme in den KEV-Katalog von CISA. Warum das Schließen von Lücken ein Wettlauf mit der Zeit ist.",
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+      ],
+      "viral_score": 70,
+      "known_public": 4,
+      "viral_why": "Gibt IT-Interessierten Orientierung im täglichen Dschungel aus Patches und Alarmen.",
+      "origin": "vortag",
+      "letter": "E",
+      "total_score": 53
+    }
+  ]
+}
