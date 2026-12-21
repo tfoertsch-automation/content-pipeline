@@ -8,12 +8,12 @@
  "2026-12-21:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Korrektur des Faktenprüfers verworfen (hätte Pflicht-Szenen/Länge entfernt) – Hi",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 2: „Kritische Lücken“ → „Kritische iOS-Lücken“; EN Szene",
+  "n": 5,
   "of": 6,
   "started": "2026-12-21T05:03:28.602627+00:00",
-  "updated": "2026-12-21T05:08:45.361081+00:00",
+  "updated": "2026-12-21T05:08:53.146409+00:00",
   "run": "50732202665"
  }
 }
