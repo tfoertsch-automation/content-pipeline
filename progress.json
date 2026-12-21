@@ -8,12 +8,12 @@
  "2026-12-21:threat": {
   "version": 2,
   "stage": "video",
-  "step": "Rendern DE & EN",
-  "detail": "beide Sprachen parallel, dauert ca. 5–10 Min.",
-  "n": 3,
+  "step": "Video-Prüfung",
+  "detail": "",
+  "n": 4,
   "of": 6,
   "started": "2026-12-21T05:44:39.394581+00:00",
-  "updated": "2026-12-21T05:45:28.267813+00:00",
+  "updated": "2026-12-21T05:46:49.915630+00:00",
   "run": "50737397267"
  }
 }
