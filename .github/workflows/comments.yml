@@ -18,6 +18,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python3 -c "from pipeline import comments; n = comments.collect(); print('neue Kommentare:', len(n))"
       - if: always()
         run: bash scripts/commit-state.sh "Kommentar-Agent ${{ github.run_id }}"

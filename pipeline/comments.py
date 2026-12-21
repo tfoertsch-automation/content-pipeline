@@ -40,15 +40,25 @@ def add_wish(topic: str, source: str, d: dict | None = None) -> dict:
     return d
 
 
+CHANNELS = {"de": "UCq4-81AAxL3RCBTgc3NYc3w", "en": "UCYV5pFcosNtQnxupYAIAO7A"}
+
+
 def _fetch(lang: str) -> list[dict]:
-    from . import stats, youtube
-    tok = youtube.access_token(lang)
-    ch = stats._get("https://www.googleapis.com/youtube/v3/channels", {"part": "id", "mine": "true"}, tok)
-    cid = ch["items"][0]["id"]
-    r = stats._get("https://www.googleapis.com/youtube/v3/commentThreads",
-                   {"part": "snippet", "allThreadsRelatedToChannelId": cid, "maxResults": 50, "order": "time"}, tok)
+    """Öffentliche Kommentare per API-Schlüssel (YOUTUBE_API_KEY) – die Kanal-Anmeldung darf Kommentare nicht lesen."""
+    import os
+    import urllib.parse
+    import urllib.request
+    key = os.environ.get("YOUTUBE_API_KEY", "")
+    if not key:
+        raise RuntimeError("YOUTUBE_API_KEY fehlt")
+    cid = CHANNELS[lang]
+    url = "https://www.googleapis.com/youtube/v3/commentThreads?" + urllib.parse.urlencode(
+        {"part": "snippet", "allThreadsRelatedToChannelId": cid, "maxResults": 50, "order": "time"})
+    req = urllib.request.Request(url, headers={"x-goog-api-key": key})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        data = json.load(r)
     out = []
-    for it in r.get("items", []):
+    for it in data.get("items", []):
         top = it["snippet"]["topLevelComment"]["snippet"]
         if top.get("authorChannelId", {}).get("value") == cid:
             continue  # eigene Kommentare (z. B. angeheftete Frage) überspringen
