@@ -1,5 +1,6 @@
-"""B-Roll: echte Stock-Clips (Pexels, frei nutzbar ohne Quellenangabe) als Hintergrund für Hook + 1 weitere Szene.
-Ohne PEXELS_API_KEY oder bei jedem Fehler: einfach der bisherige animierte Hintergrund (nie fatal)."""
+"""B-Roll: echte Stock-Clips als Hintergrund für Hook + 1 weitere Szene.
+Quelle: Pixabay (PIXABAY_API_KEY) oder Pexels (PEXELS_API_KEY) – beide frei nutzbar, auch kommerziell, ohne Quellenangabe.
+Ohne Schlüssel oder bei jedem Fehler: einfach der bisherige animierte Hintergrund (nie fatal)."""
 from __future__ import annotations
 
 import base64
@@ -20,7 +21,7 @@ MAX_SCENES = 2
 
 def plan(de: dict, en: dict, log=print) -> None:
     """Wählt Hook-Szene + höchstens eine weitere Bitey-Szene und schreibt eine englische Stock-Suche als "broll"."""
-    if not os.environ.get("PEXELS_API_KEY"):
+    if not (os.environ.get("PIXABAY_API_KEY") or os.environ.get("PEXELS_API_KEY")):
         return
     sc_de, sc_en = de.get("scenes") or [], en.get("scenes") or []
     cand = [i for i, s in enumerate(sc_en) if s.get("visual", "mascot") == "mascot" and i < len(sc_de)]
@@ -49,7 +50,34 @@ JSON: {{"scenes": [{{"i": 0, "q": "..."}}]}}"""
         log(f"B-Roll-Plan übersprungen: {str(e)[:120]}")
 
 
+def _search_pixabay(q: str) -> str | None:
+    """Pixabay hat fast nur Querformat – wir nehmen die höchste Auflösung und schneiden mittig auf Hochkant zu."""
+    key = os.environ.get("PIXABAY_API_KEY", "")
+    url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
+        {"key": key, "q": q, "safesearch": "true", "per_page": 10, "order": "popular"})
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "bitey-pipeline"}), timeout=20) as r:
+        hits = json.load(r).get("hits") or []
+    for h in hits:
+        if (h.get("duration") or 0) < 5:
+            continue
+        v = h.get("videos") or {}
+        for size in ("large", "medium"):
+            f = v.get(size) or {}
+            if f.get("url") and (f.get("height") or 0) >= 1080:
+                return f["url"]
+    return None
+
+
 def _search(q: str) -> str | None:
+    if os.environ.get("PIXABAY_API_KEY"):
+        try:
+            link = _search_pixabay(q)
+            if link or not os.environ.get("PEXELS_API_KEY"):
+                return link
+        except Exception as e:  # noqa: BLE001
+            print(f"Pixabay {q!r}: {str(e)[:100]}")
+            if not os.environ.get("PEXELS_API_KEY"):
+                return None
     key = os.environ.get("PEXELS_API_KEY", "")
     url = "https://api.pexels.com/videos/search?" + urllib.parse.urlencode(
         {"query": q, "orientation": "portrait", "size": "medium", "per_page": 8})
