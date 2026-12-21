@@ -30,7 +30,8 @@ def plan(de: dict, en: dict, log=print) -> None:
     lines = "\n".join(f"{i}: {sc_en[i].get('text', '')}" for i in cand)
     prompt = f"""Kurzes Security-Erklärvideo für Laien. Szenen, in denen nur das Maskottchen zu sehen ist:
 {lines}
-Wähle Szene {cand[0]} (Einstieg) und höchstens eine weitere, in der ein echtes Alltagsbild hilft.
+Wähle Szene {cand[0]} (Einstieg) und höchstens eine weitere, in der ein echtes Alltagsbild hilft – nicht die direkt
+folgende Szene (nie zwei Clip-Szenen hintereinander) und nicht die letzte.
 Gib je Szene eine englische Suche für Stock-Videos (2–4 Wörter, Alltagsszene, keine Marken, keine Logos, keine
 Gesichter in Großaufnahme, nichts Gruseliges), z. B. "person using smartphone", "typing on laptop night",
 "wifi router lights", "credit card online shopping". Wörtlich zeigen, was gesagt wird (Parkautomat, Brief, Handy),

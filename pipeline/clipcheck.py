@@ -163,7 +163,8 @@ def check(de: dict, en: dict, title: str, log=print) -> list[dict]:
         report.append({"scene": i + 1, "query": q, "ok": bool(pick),
                        **({k: pick[k] for k in ("fit", "readable", "why")} if pick else {})})
         log(f"Clip-Agent: Szene {i + 1} {q!r} → " + (f"übernommen (Passung {pick['fit']}/10, lesbar {pick['readable']}/10)"
-                                                     if pick else "kein passender, ruhiger Clip – bleibt animiert"))
+                                                     if pick else "nicht erlaubt (Maß: max. Clips/nie direkt hintereinander) – bleibt animiert"
+                                                     if i not in allowed else "kein passender, ruhiger Clip – bleibt animiert"))
     de["clip_report"] = report
     en["clip_report"] = report
     return report
