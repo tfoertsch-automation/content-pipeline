@@ -12,6 +12,19 @@
       ],
       "title_de": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
       "title_en": "Where does your ID go online? | Bitey explains"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-21T05:38:03.913347+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-21-v2",
+      "topic_id": "identity-verification-leaks",
+      "improve": [
+        "Längster Satz: 19 Wörter · Ziel ≤ 16",
+        "Bildprüfung: 1 Fehler: Text in der Vergleichstabelle ist abgeschnitten ('Kont', 'un (1 Kleinigkeit(en))"
+      ],
+      "title_de": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
+      "title_en": "Where does your ID go online? | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

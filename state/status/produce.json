@@ -1,31 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-21",
-  "started": "2026-12-21T05:03:26.279752+00:00",
+  "started": "2026-12-21T05:35:31.622784+00:00",
   "ok": true,
   "jobs": [
     {
-      "kind": "threat",
-      "ok": true,
-      "version": 1,
-      "storyboard": true,
-      "title": "Apple-Lücke: Jetzt iPhone und Mac updaten! | Bitey",
-      "factcheck_ok": false,
-      "viral": 95
-    },
-    {
       "kind": "explain",
       "ok": true,
-      "version": 1,
-      "storyboard": true,
+      "version": 2,
       "title": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-21-v2",
       "factcheck_ok": true,
-      "viral": 92
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
+      },
+      "score": 9,
+      "viral": 92,
+      "qa": {
+        "de": false,
+        "en": false
+      }
     }
   ],
-  "finished": "2026-12-21T05:10:13.532518+00:00",
-  "version": 1,
+  "finished": "2026-12-21T05:38:05.538109+00:00",
+  "version": 2,
   "title": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-21-v2",
   "factcheck_ok": true,
-  "viral": 92
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
+  },
+  "score": 9,
+  "viral": 92,
+  "qa": {
+    "de": false,
+    "en": false
+  }
 }
