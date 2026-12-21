@@ -8,12 +8,12 @@
  "2026-12-21:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Überschriften: DE Szene 2: „Kritische Lücken“ → „Kritische iOS-Lücken“; EN Szene",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-21T05:03:28.602627+00:00",
-  "updated": "2026-12-21T05:08:53.146409+00:00",
+  "updated": "2026-12-21T05:09:00.116513+00:00",
   "run": "50732202665"
  }
 }
