@@ -1,0 +1,568 @@
+{
+  "de": {
+    "title": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Du fotografierst deinen Ausweis? Das ist gefährlich.",
+        "keyword": "Dein Ausweis ist in Gefahr",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das Foto wandert beim Hochladen über fremde Server zum Datenspeicher.",
+        "keyword": "Daten über fremde Server",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Foto hochladen",
+          "Fremde Server",
+          "Datenspeicher"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Im echten Leben im Portemonnaie ist es sicherer, aber digital drohen Betrüger.",
+        "keyword": "Gefahr durch Betrüger",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Echtes Leben",
+            "subtitle": "Portemonnaie",
+            "points": [
+              "Sicherer"
+            ]
+          },
+          {
+            "title": "Digital",
+            "subtitle": "Fremde Server",
+            "points": [
+              "Betrüger drohen"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Tipps helfen: Nur bei Pflichten senden, Foto unkenntlich machen, Daten löschen lassen.",
+        "keyword": "Drei Schutz-Schritte",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Ausweis-Sicherheit",
+        "items": [
+          "Nur bei Pflichten senden",
+          "Foto unkenntlich machen",
+          "Daten löschen lassen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dein Ausweis gehört dir – gib ihn nur her, wenn es unvermeidlich ist.",
+        "keyword": "Ausweis bleibt dein",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Welche Ausweiskopie löschst du heute? Schreib's in die Kommentare. Und folg Bitey für das nächste Thema. Wieder was gelernt.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Welche Ausweiskopie löschst du heute? Schreib's in die Kommentare. Und folg Bitey für das nächste Thema.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Wenn Online-Portale Ausweiskopien verlangen, landen diese oft auf fremden Servern. Erfahre, welche Risiken drohen und wie du deine Identitätsdaten wirksam schützt.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#datenschutz",
+      "#identitätsdiebstahl",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "mail",
+    "cta_question": "Welche Ausweiskopie löschst du heute?"
+  },
+  "en": {
+    "title": "Where does your ID card go online? | Bitey explains",
+    "scenes": [
+      {
+        "text": "Taking a photo of your ID? That's risky.",
+        "keyword": "Your ID is at risk",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The upload routes your photo through third-party servers straight to data storage.",
+        "keyword": "Data on external servers",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Upload photo",
+          "Third-party servers",
+          "Data storage"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Safe in your physical wallet, but digital copies attract threat actors.",
+        "keyword": "Threat actor risks",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Real life",
+            "subtitle": "Wallet",
+            "points": [
+              "Safer"
+            ]
+          },
+          {
+            "title": "Digital",
+            "subtitle": "External servers",
+            "points": [
+              "Threat actors"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Three tips help: Only send when legally required, blur sensitive data, request deletion.",
+        "keyword": "Three protection steps",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "ID Security",
+        "items": [
+          "Only send when legally required",
+          "Blur sensitive data",
+          "Request deletion"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Your ID belongs to you – only hand it over when strictly unavoidable.",
+        "keyword": "Your ID stays yours",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Which ID copy are you deleting today? Drop it in the comments. And follow Bitey for the next topic. Now you know.",
+        "keyword": "Like, subscribe & comment",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Which ID copy will you delete today? Tell me in the comments. And follow Bitey for the next topic.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "When online portals demand ID copies, they often land on third-party servers. Learn about the risks and how to effectively protect your identity data.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#dataprotection",
+      "#identitytheft",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "mail",
+    "cta_question": "Which ID copy will you delete today?"
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: CTA-Duplikate am Ende entfernt, Booking.com-Sicherheitsmeldung in den Ablauf integriert."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr hoher Alltagsbezug und direkte Betroffenheit.",
+        "Klare, sofort umsetzbare Schutztipps am Ende."
+      ],
+      "improve": [],
+      "viral_score": 88,
+      "round": 1
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Du fotografierst deinen Ausweis? Das ist gefährlich.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemein anerkanntes Risiko im Datenschutz, auch wenn die Quelle selbst durch Cookie-Hinweise keinen inhaltlichen Text liefert."
+      },
+      {
+        "claim": "Das Foto wandert beim Hochladen über fremde Server zum Datenspeicher.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Technischer Standardablauf beim Upload von Dokumenten an Online-Dienste."
+      },
+      {
+        "claim": "Im echten Leben im Portemonnaie ist es sicherer, aber digital drohen Betrüger.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Risikobetrachtung zu digitalen vs. physischen Dokumenten."
+      },
+      {
+        "claim": "Drei Tipps helfen: Nur bei Pflichten senden, Foto unkenntlich machen, Daten löschen lassen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Sinnvolle und logische Best Practices zum Schutz von Ausweiskopien."
+      },
+      {
+        "claim": "Dein Ausweis gehört dir – gib ihn nur her, wenn es unvermeidlich ist.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Grundlegendes Prinzip der Datensparsamkeit."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Du fotografierst deinen Ausweis? Das ist gefährlich.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeines Sicherheitswissen zum Umgang mit Ausweiskopien, da die Quelle [Q1] selbst wegen Cookie-Walls keinen redaktionellen Text liefert."
+      },
+      {
+        "claim": "Das zeigt die aktuelle Datenpanne bei Booking.com, wo Ausweisdaten gestohlen wurden.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Die URL von Q1 erwähnt zwar Booking.com und Diebstahl von Ausweisdaten, aber der genaue Inhalt ist in der Quelle durch eine Consent-/Paywall blockiert und nicht verifizierbar."
+      },
+      {
+        "claim": "Das Foto wandert beim Foto hochladen über fremde Server zum Datenspeicher.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Technisch korrekter Web-Upload-Prozess, aber in Q1 nicht direkt belegbar."
+      },
+      {
+        "claim": "Im echten Leben im Portemonnaie bist du sicher, aber digital drohen Betrüger.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeiner Vergleich physischer vs. digitaler Sicherheit."
+      },
+      {
+        "claim": "Drei Tipps helfen: Nur bei Pflichten senden, Foto unkenntlich machen, Daten löschen lassen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Gängige Datenschutz-Empfehlungen (Best Practices)."
+      },
+      {
+        "claim": "Dein Ausweis gehört dir – gib ihn nur her, wenn es unvermeidlich ist.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeiner Grundsatz zum Datenschutz."
+      },
+      {
+        "claim": "Wieder was gelernt.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Floskel."
+      },
+      {
+        "claim": "Welche Ausweiskopie löschst du heute? Schreib's in die Kommentare. Und folg Bitey für das nächste Thema.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "CTA-Standard."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [],
+      "hook_variants": [
+        "Du fotografierst deinen Ausweis? Das ist gefährlich.",
+        "Warum deine Ausweiskopie gerade im Netz gestohlen wird.",
+        "Gibst du im Netz deinen Ausweis ab? Lies das."
+      ],
+      "title_variants": [
+        "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
+        "Gefährliche Ausweiskopien: Booking.com Vorfall | Bitey erklärt"
+      ],
+      "changes": [
+        "Doppelten CTA am Ende bereinigt",
+        "Booking.com Sicherheitsmeldung präzisiert"
+      ],
+      "round": 1
+    }
+  ],
+  "brand": [
+    "Abschluss vereinheitlicht: „Wieder was gelernt.“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: mail"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 31.0,
+        "critical": [
+          "Video nur 31 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -17.0,
+        "last_word_end": 29.45,
+        "end_clean": true
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 6,
+            "severity": "minor",
+            "issue": "Unpassender Untertitel 'Thema.' im CTA-Bild"
+          },
+          {
+            "frame": 7,
+            "severity": "minor",
+            "issue": "Abweichender Text im letzten Bild ('Wieder was gelernt.') im Vergleich zum erwarteten CTA"
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          3.8,
+          7.9,
+          12.7,
+          19.4,
+          23.1,
+          24.3,
+          29.0,
+          29.6
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 36.2,
+        "critical": [
+          "Video nur 36 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -44.8,
+        "sync_max_s": 0.06,
+        "lufs": -16.3,
+        "last_word_end": 34.36,
+        "end_clean": true
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

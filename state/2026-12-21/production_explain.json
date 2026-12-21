@@ -37,6 +37,18 @@
       ],
       "title_de": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
       "title_en": "Where does your ID card go online? | Bitey explains"
+    },
+    {
+      "version": 4,
+      "created": "2026-12-21T06:02:35.114075+00:00",
+      "feedback": "Es sind am Ende 2x die selben Fragen welche ausweiskopie löschst du heute drin. Ebenfalls fehlt das Beispiel zu einer bestehenden aktuellen sicherheitsmeldung z.B. von booking",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-21-v4",
+      "topic_id": "identity-verification-leaks",
+      "improve": [
+        "Länge: 23 s · Ziel 40–50 s"
+      ],
+      "title_de": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
+      "title_en": "Where does your ID card go online? | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

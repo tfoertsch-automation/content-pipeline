@@ -1,57 +1,39 @@
 {
   "stage": "produce",
   "day": "2026-12-21",
-  "started": "2026-12-21T05:44:37.289027+00:00",
+  "started": "2026-12-21T05:59:08.444018+00:00",
   "ok": true,
   "jobs": [
     {
-      "kind": "threat",
-      "ok": true,
-      "version": 2,
-      "title": "Apple-Lücke: Jetzt iPhone und Mac updaten! | Bitey",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-21-v2",
-      "factcheck_ok": false,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
-      },
-      "score": 10,
-      "viral": 95,
-      "qa": {
-        "de": true,
-        "en": true
-      }
-    },
-    {
       "kind": "explain",
       "ok": true,
-      "version": 3,
+      "version": 4,
       "title": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-21-v3",
-      "factcheck_ok": false,
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-21-v4",
+      "factcheck_ok": true,
       "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 80%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 77%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
       },
-      "score": 9,
-      "viral": 90,
+      "score": 8,
+      "viral": 88,
       "qa": {
         "de": false,
         "en": false
       }
     }
   ],
-  "finished": "2026-12-21T05:53:53.094955+00:00",
-  "version": 3,
+  "finished": "2026-12-21T06:02:36.729053+00:00",
+  "version": 4,
   "title": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-21-v3",
-  "factcheck_ok": false,
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-21-v4",
+  "factcheck_ok": true,
   "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 80%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 77%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
   },
-  "score": 9,
-  "viral": 90,
+  "score": 8,
+  "viral": 88,
   "qa": {
     "de": false,
     "en": false
