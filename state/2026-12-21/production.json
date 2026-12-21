@@ -10,6 +10,16 @@
       "improve": [],
       "title_de": "Apple-Lücke: Jetzt iPhone und Mac updaten! | Bitey",
       "title_en": "Apple Vulnerability: Update iPhone and Mac Now! | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-21T05:50:01.103086+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-21-v2",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "Apple-Lücke: Jetzt iPhone und Mac updaten! | Bitey",
+      "title_en": "Apple Vulnerability: Update iPhone and Mac Now! | Bitey"
     }
   ],
   "status": "awaiting_approval"

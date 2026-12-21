@@ -25,6 +25,18 @@
       ],
       "title_de": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
       "title_en": "Where does your ID go online? | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-21T05:53:50.799334+00:00",
+      "feedback": "Bessere beide Punkte unter nachbessern nach",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-21-v3",
+      "topic_id": "identity-verification-leaks",
+      "improve": [
+        "Länge: 28 s · Ziel 40–50 s"
+      ],
+      "title_de": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
+      "title_en": "Where does your ID card go online? | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
