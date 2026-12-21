@@ -1,0 +1,26 @@
+{
+ "token": "BITEY",
+ "model": "test",
+ "topics": [],
+ "briefing": {},
+ "kev": [],
+ "explainers": [
+  {
+   "id": "quishing-qr-code-betrug",
+   "title_de": "Quishing: Warum du nicht jeden QR-Code scannen solltest",
+   "title_en": "Quishing: why you shouldn't scan every QR code",
+   "angle": "Wir erklären, wie Betrüger gefälschte QR-Codes auf Bankbriefe, Parkautomaten und Ladesäulen bringen und Opfer so auf gefälschte Seiten locken. Und woran man einen echten Code erkennt.",
+   "cves": [],
+   "sources": [
+    "https://www.verbraucherzentrale.nrw/quishing",
+    "https://www.netzwelt.de/news/261648-verbraucherzentrale-warnt-gefaelschte-bank-briefe-kommen-per-einschreiben-steckt-quishing-masche.html"
+   ],
+   "viral_score": 86,
+   "known_public": 9,
+   "viral_why": "Jeder scannt QR-Codes, aktuelle Bankbrief-Welle",
+   "origin": "neu",
+   "letter": "A",
+   "total_score": 88
+  }
+ ]
+}
