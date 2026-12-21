@@ -38,6 +38,7 @@ jobs:
       - name: Skript, Faktencheck, Stimme, Video, Freigabe-Mail
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           GMX_USER: ${{ secrets.GMX_USER }}
           GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

@@ -608,6 +608,10 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1726"/><stop offset="1" stop-color="#132a42"/></linearGradient>
 <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="{CY if explain else AMPEL_COL.get(ampel, G)}" stop-opacity="0.16"/><stop offset="1" stop-color="#0b1726" stop-opacity="0"/></radialGradient>
 </defs>'''
+    from . import broll
+    for s_ in scenes:  # Stock-Clips für markierte Szenen (Hook + max. 1 weitere) vorbereiten
+        if s_.get("broll") and s_.get("visual", "mascot") == "mascot":
+            s_["_broll"] = broll.frames(s_["broll"], s_["end"] - s_["start"], FPS, W, H)
     for s_ in scenes:
         if s_.get("visual") == "versions":
             s_["_reveal"] = reveal_times(s_, meta["words"], (script.get("affected") or [])[:4], sequential=False)
@@ -674,7 +678,9 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1300, 0.45) if vis == "cta" else (540, 1215, 0.75) if vis == "compare"
                       else (985, 252, 0.34))  # klein oben rechts zwischen Kopfzeile und Einblendung: sicherer Bereich, keine Überdeckung
         mx, my, ms = 540 + (tx - 540) * pm, 1000 + (ty - 1000) * pm, 1.72 - (1.72 - ts) * pm
-        parts = [_background(t, ampel, CY if explain else None), anal.motif_layer(script.get("bg_motif"), t),
+        parts = [_background(t, ampel, CY if explain else None),
+                 broll.layer(sc.get("_broll") or [], age_s, rest, FPS, W, H) if sc.get("_broll") and not in_tail else "",
+                 anal.motif_layer(script.get("bg_motif"), t) if not sc.get("_broll") else "",
                  _topbar(label, date, ampel, CY if explain else None)]
         if vis == "analogy" and p > 0:
             if (sc.get("analogy") or {}).get("type") == "doors":

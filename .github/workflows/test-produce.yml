@@ -34,6 +34,7 @@ jobs:
       - name: "Test: Storyboard Erklärvideo (keine Telegram-/Mail-Zustellung)"
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           DAY: test-sb
           ONLY_KIND: explain
           MAIL_DRY_RUN: "1"

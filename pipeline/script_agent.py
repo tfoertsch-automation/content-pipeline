@@ -475,6 +475,8 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     q = cta.question(script, en, "explain", log=log) if cta.active() else {"de": "", "en": ""}
     brand.add_cta(script, "explain", "de", q["de"])
     brand.add_cta(en, "explain", "en", q["en"])
+    from . import broll
+    broll.plan(script, en, log=log)
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "research": brief,
             "viral": viral, "brand": brand_fixes, "art": art,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
@@ -648,12 +650,14 @@ def _accept_correction(orig: dict, corr: dict, explain: bool) -> bool:
 
 
 STATE = Path(__file__).resolve().parent.parent / "state"
-HOOK_TYPES = """HOOK-TYPEN (wechsle täglich, nicht zweimal hintereinander denselben Typ):
+HOOK_TYPES = """HOOK-TYPEN (6 Typen; wechsle täglich, nicht zweimal hintereinander denselben Typ):
 1) "Was wäre, wenn …?" – ein Gedankenexperiment ("Was wäre, wenn dein Router heute Nacht für Fremde arbeitet?")
 2) Alltagsszene, die jeder kennt, mit überraschender Wendung ("Du klickst auf 'Update später' – genau das nutzen sie aus.")
 3) Provokante Behauptung, die gleich aufgelöst wird ("Dein Virenscanner sieht diesen Angriff nicht.")
 4) Konkrete Zahl mit Folge ("40.000 Firewalls stehen gerade offen – vielleicht auch deine.")
 5) Direkte Frage an "dich" mit Betroffenheit ("Nutzt deine Firma Cisco? Dann solltest du das sehen.")
+6) "Ehrlich gesagt …" – räumt mit einem verbreiteten Irrglauben oder nutzlosen Tipps auf und schafft so Vertrauen
+   ("Die meisten Sicherheitstipps sind nutzlos. Dieser nicht." / "Antivirus reicht? Ehrlich gesagt: nein.")
 Der Hook muss relatable sein (betrifft den Zuschauer) und in 2 Sekunden neugierig machen. Kein Clickbait: alles im
 Video muss das Versprechen des Hooks einlösen.
 VIELFALT (gegen austauschbare KI-Massenware): Aufbau, Formulierungen und Vergleiche dürfen sich nicht wie eine
@@ -781,6 +785,8 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     q = cta.question(script, en, "threat", log=log) if cta.active() else {"de": "", "en": ""}
     brand.add_cta(script, "threat", "de", q["de"])
     brand.add_cta(en, "threat", "en", q["en"])
+    from . import broll
+    broll.plan(script, en, log=log)
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "viral": viral, "brand": brand_fixes,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
                         for s in sources]}
