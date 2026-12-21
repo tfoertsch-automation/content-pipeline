@@ -12,7 +12,8 @@
   "2026-12-14:explain": "laut Kanal-Statistik",
   "2026-12-18:explain": "laut Kanal-Statistik",
   "2026-12-20:threat": "laut Kanal-Statistik",
-  "2026-12-21:threat": "2026-12-21T07:07:40.945704+01:00"
+  "2026-12-21:threat": "2026-12-21T07:07:40.945704+01:00",
+  "2026-12-21:explain": "2026-12-21T17:35:37.921584+01:00"
  },
  "backlog_order": [
   "2026-12-13:explain",
@@ -32,6 +33,6 @@
   "2026-12-18:explain": "#Termin7"
  },
  "pin_id": 494,
- "hash": "e69f470db1a34372f16f02f7eb1316a3d1f7070188b838",
+ "hash": "a9dd17bc3edcbb697c3020b9f0476dc97748f50a5932eb",
  "commands_set": true
 }
