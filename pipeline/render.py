@@ -95,6 +95,45 @@ def _chunks(words: list[dict], max_words: int = 3, max_chars: int = 20) -> list[
     return out
 
 
+PUNCH_EVERY, PUNCH_ZOOM, PUNCH_EASE = 2.6, 1.045, 0.22
+
+
+def _punch(age: float) -> float:
+    """Zoomstufe in einer Bitey-Szene: 0–2,6 s normal, dann sanft auf 104,5 %, nach weiteren 2,6 s zurück …"""
+    k = int(age // PUNCH_EVERY)
+    if k == 0:
+        return 1.0
+    a = min(1.0, (age - k * PUNCH_EVERY) / PUNCH_EASE)
+    a = a * a * (3 - 2 * a)
+    frm, to = (1.0, PUNCH_ZOOM) if k % 2 else (PUNCH_ZOOM, 1.0)
+    return frm + (to - frm) * a
+
+
+def _sfx_track(times: list[float], total: float, path: Path, sr: int = 48000) -> Path:
+    """Leise, selbst erzeugte Übergangsgeräusche (kein Lizenzthema): weiches Whoosh je Szenenwechsel."""
+    out = np.zeros(int(total * sr) + sr, dtype=np.float32)
+    n = int(0.28 * sr)
+    rng = np.random.default_rng(7)
+    noise = rng.standard_normal(n).astype(np.float32)
+    # Rauschen weich filtern (gleitender Mittelwert) und mit Glocken-Hüllkurve formen
+    k = 24
+    noise = np.convolve(noise, np.ones(k) / k, mode="same")
+    env = np.sin(np.linspace(0, np.pi, n)) ** 2
+    whoosh = (noise * env).astype(np.float32)
+    whoosh *= 10 ** (-27 / 20) / (np.abs(whoosh).max() + 1e-9)
+    for t in times:
+        i = int(max(0.0, t - 0.12) * sr)
+        out[i:i + n] += whoosh[: len(out) - i]
+    import wave
+    pcm = (np.clip(out, -1, 1) * 32767).astype(np.int16)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(pcm.tobytes())
+    return path
+
+
 def _background(t: float, ampel: str, accent: str | None = None) -> str:
     off = (t * 40) % 80
     lines = "".join(f'<line x1="0" y1="{y + off:.1f}" x2="{W}" y2="{y + off:.1f}"/>' for y in range(-80, H, 80))
@@ -699,6 +738,13 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             parts.append(_panel(vis, sc, script, lang, t - sc["start"], sc["end"] - sc["start"], p))
         parts.append(mascot.bug(mx, my + bob * (1 - 0.5 * p), ms, expression=expr, display=disp, cve=cve, cvss=cvss,
                                 ampel=ampel, t=t, talk=float(talk[f]) if not in_tail else 0.0, blink=blink, rot=rot))
+        # Dezenter Punch-in (Design-Studie: alle 2–3 s ein visueller Reiz) – nur Hintergrund/Clip und Bitey,
+        # nie Texte, Grafiken, Kopfzeile oder Untertitel; in Grafik-Szenen und im Abspann gar nicht
+        if vis == "mascot" and not in_tail:
+            z = _punch(age_s)
+            if z != 1.0:
+                tf = f'transform="translate(540 960) scale({z:.4f}) translate(-540 -960)"'
+                parts = [f'<g {tf}>{"".join(parts[:3])}</g>', *parts[3:-1], f'<g {tf}>{parts[-1]}</g>']
         if not in_tail and not explain:
             parts.append(_cve_chip(cve, cvss, ampel))
         if in_tail:
@@ -728,9 +774,14 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
     ff.stdin.close()
     if ff.wait() != 0:
         raise RuntimeError("Video-Encoding fehlgeschlagen")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent_video), "-i", meta["audio"],
-                    "-af", f"apad=pad_dur={tail}", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest",
+    # Übergangsgeräusche: bei Szenenwechseln, nie in den letzten 2 s (Rausch-Wächter/Ende bleiben sauber)
+    sfx_times = [sc_["start"] for sc_ in scenes[1:] if sc_["start"] < meta["duration"] - 2.0]
+    sfx = _sfx_track(sfx_times, total, out_path.with_suffix(".sfx.wav"))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent_video), "-i", meta["audio"], "-i", str(sfx),
+                    "-filter_complex", f"[1:a]apad=pad_dur={tail}[v];[v][2:a]amix=inputs=2:duration=first:normalize=0[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest",
                     "-movflags", "+faststart", str(out_path)], check=True)
+    sfx.unlink(missing_ok=True)
     silent_video.unlink(missing_ok=True)
     return out_path
 

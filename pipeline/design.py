@@ -101,7 +101,10 @@ def rules_text() -> str:
         d = json.loads(FILE.read_text())
     except Exception:  # noqa: BLE001
         return ""
-    r = d.get("regeln") or []
+    # Was der Renderer selbst umsetzt (Zoom, Geräusche, Untertitel, Farben, Takt) oder unserem festen Schluss
+    # widerspricht (Loop-Ende), geht nicht an die Skript-Agenten
+    skip = ("loop", "beenden", "sfx", "zoom", "untertitel", "farb", "schnitte", "whoosh")
+    r = [x for x in (d.get("regeln") or []) if not any(k in x.lower() for k in skip)]
     return ("DESIGN-REGELN (aus den erfolgreichsten Erklär-Shorts abgeleitet):\n" + "\n".join(f"- {x}" for x in r[:10])) if r else ""
 
 
