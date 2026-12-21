@@ -67,12 +67,38 @@ def _is_cta_like(text: str) -> bool:
     return len(_CTA_LIKE.findall(text)) >= 2
 
 
+# Einzelne Sätze, die nach Abschluss-Aufruf klingen (Folgen, Kommentieren, „Schreib's mir“ …)
+_CTA_SENT = re.compile(r"\b(folg\w*|follow\w*|abonnier\w*|subscribe\w*|kommentar\w*|comments?|"
+                       r"schreib\w*['’]?s?\s+(es\s+)?(mir|uns|in)\b|let (me|us) know|tell (me|us)|"
+                       r"lass\w* (gerne )?(ein|einen) (like|abo))", re.I)
+_SENT_SPLIT = re.compile(r"(?<=[.!?])\s+")
+
+
+def _clean_ending(sc: dict, last: bool) -> dict | None:
+    """Selbst geschriebene Aufrufe/Abschlussfragen aus einer Szene entfernen, Rest (z. B. „Wieder was gelernt.“) behalten."""
+    parts = [p for p in _SENT_SPLIT.split(sc.get("text", "").strip()) if p]
+    keep = [p for p in parts if not _CTA_SENT.search(p)
+            and not (last and p.rstrip().endswith("?") and re.search(r"\b(du|dich|dein\w*|you|your)\b", p, re.I))]
+    if len(keep) == len(parts):
+        return sc
+    if not keep:
+        return None
+    return {**sc, "text": " ".join(keep)}
+
+
 def strip_cta(script: dict) -> None:
-    """Abschluss-Aufruf entfernen (wird immer frisch und unverändert ans Ende gesetzt) – auch selbst geschriebene."""
+    """Abschluss-Aufruf entfernen (wird immer frisch und unverändert ans Ende gesetzt) – auch selbst geschriebene,
+    auch einzelne Sätze („Schreib's mir! Und folg Bitey …“) und die Zuschauerfrage in der letzten Szene."""
     starts = tuple(v[:20].lower() for v in CTA.values())
-    script["scenes"] = [sc for sc in script.get("scenes") or []
-                        if sc.get("visual") != "cta" and not sc.get("text", "").strip().lower().startswith(starts)
-                        and not _is_cta_like(sc.get("text", ""))]
+    scenes = [sc for sc in script.get("scenes") or []
+              if sc.get("visual") != "cta" and not sc.get("text", "").strip().lower().startswith(starts)
+              and not _is_cta_like(sc.get("text", ""))]
+    out = []
+    for i, sc in enumerate(scenes):
+        c = _clean_ending(sc, last=i >= len(scenes) - 2) if i >= len(scenes) - 3 else sc
+        if c:
+            out.append(c)
+    script["scenes"] = out
 
 
 def add_cta(script: dict, kind: str, lang: str, question: str = "") -> None:

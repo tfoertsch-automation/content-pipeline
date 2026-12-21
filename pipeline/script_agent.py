@@ -219,7 +219,8 @@ ERSTE ÜBERSCHRIFT (keyword von Szene 1): eine Folge oder Frage für den Zuschau
 Sekunde groß im Bild, z. B. "Dein Passwort hilft nicht" (max. 24 Zeichen).
 AUFBAU: 1) Hook: Alltagssituation oder Frage, in der man sich wiedererkennt (max. 12 Wörter) 2) Was da eigentlich
 passiert – einfach erklärt 3) Wie der Angriff abläuft – Schritt für Schritt (flow) 4) Unterschied/Vergleich (compare)
-5) Echtes Beispiel mit aktueller Zahl 6) Was du tun kannst (list) 7) Lehre in einem Satz 8) Schluss: "Wieder was gelernt."
+5) Echtes Beispiel mit aktueller Zahl 6) Was du tun kannst (list) 7) Lehre in einem Satz 8) Schluss: "Wieder was gelernt." – KEINE eigene Frage an die Zuschauer, kein „Schreib's mir“, kein „Folg Bitey“:
+diese Schluss-Frage mit Aufruf hängt das System automatisch an
 VISUALS (Feld "visual"):
 - "flow": 3–5 Schritte in "steps" (je max. 24 Zeichen, Alltagswörter) – im Text mit denselben Schlüsselwörtern nennen.
 - "compare": 2–3 Zeilen in "columns" (title max. 12 Zeichen, subtitle max. 20, 1–2 points à max. 18 Zeichen);
