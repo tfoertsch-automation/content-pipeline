@@ -2,12 +2,12 @@
  "2026-12-21:explain": {
   "version": 5,
   "stage": "video",
-  "step": "Rendern DE & EN",
-  "detail": "beide Sprachen parallel, dauert ca. 5–10 Min.",
-  "n": 3,
+  "step": "Video-Prüfung",
+  "detail": "",
+  "n": 4,
   "of": 6,
   "started": "2026-12-21T06:13:41.469803+00:00",
-  "updated": "2026-12-21T06:14:36.809875+00:00",
+  "updated": "2026-12-21T06:15:30.231129+00:00",
   "run": "50741072308"
  }
 }
