@@ -133,6 +133,8 @@ def vision_check(mp4: Path, meta: dict, script: dict, kind: str, lang: str) -> d
     for i, sc in enumerate(scenes[:9]):
         times.append(max(sc["start"] + 0.3, sc["end"] - 0.35))  # Ende der Szene: Panel/Tipp-Animation fertig
         exp = {"bild": len(times), "einblendung": sc.get("keyword"), "grafik": sc.get("visual")}
+        if (sc.get("broll_pick") or {}).get("url"):
+            exp["hintergrund"] = f"echter Stock-Clip ({sc.get('broll')}), leicht abgedunkelt"
         for k in ("steps", "items", "lines", "columns", "doors", "analogy"):
             if sc.get(k) and (k != "doors" or sc.get("visual") == "doors"):
                 exp[k] = sc[k]
@@ -152,6 +154,8 @@ Prüfe NUR, was du siehst:
 - Zahlen/Versionen/CVE im Bild weichen vom Skript ab? Versionen als Ziffern?
 - Tippfehler, falsche Sprache, leere Kästen?
 - Maskottchen und Kopfzeile "BITEY" erkennbar?
+- Bei Bildern mit Stock-Clip im Hintergrund: Überschrift und Untertitel trotzdem klar lesbar? Wirkt das Bild unruhig
+  oder überladen (Clip + Grafik + Text gleichzeitig)? Passt der Clip zum Inhalt? Nur deutliche Probleme melden.
 Kleinigkeiten (Geschmack) sind KEIN Fehler. Antworte als JSON:
 {{"issues": [{{"frame": 1, "severity": "critical|minor", "issue": "konkret was falsch ist"}}], "brand_visible": true|false,
 "overall": "ok|problems"}}"""

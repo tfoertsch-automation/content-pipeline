@@ -439,6 +439,8 @@ def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
         vis = sc.get("visual", "mascot")
         if vis == "analogy":
             vis = f"Bild: {(sc.get('analogy') or {}).get('type')}"
+        if (sc.get("broll_pick") or {}).get("url"):
+            vis = f"{vis} + Clip: {sc.get('broll')}"
         lines.append(f"<b>{i}</b> [{html.escape(str(vis))}] {html.escape(sc.get('text', ''))}")
     viral = ((res.get("viral") or [{}])[-1]).get("viral_score", "–")
     fc = "✅ belegt" if res["factcheck"].get("all_ok") else "⚠️ Hinweise"

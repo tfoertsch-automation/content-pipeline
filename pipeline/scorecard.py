@@ -49,6 +49,12 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
     if v.get("ok") is not None:  # nur echte Bildfehler zählen, Kleinigkeiten ("minor") sind kein Nachbesserungspunkt
         major = [i for i in (v.get("issues") or []) if (i.get("severity") or "").lower() != "minor"]
         minor = len(v.get("issues") or []) - len(major)
+        rep = script.get("clip_report") or []
+        if rep:
+            ok = [r for r in rep if r.get("ok")]
+            out.append(("Clips", (f"{len(ok)} von {len(rep)} geprüft und übernommen"
+                                  + (f" · Passung {min(r['fit'] for r in ok)}/10 · lesbar {min(r['readable'] for r in ok)}/10" if ok else "")
+                                  if ok else f"{len(rep)} geprüft, keiner passend → animiert"), True))
         out.append(("Bildprüfung", ("ohne Befund" if not major else f"{len(major)} Fehler: " + "; ".join(
             str(i.get("issue", ""))[:60] for i in major[:2])) + (f" ({minor} Kleinigkeit(en))" if minor else ""), not major))
     return out

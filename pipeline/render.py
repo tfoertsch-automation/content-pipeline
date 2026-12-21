@@ -611,7 +611,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
     from . import broll
     for s_ in scenes:  # Stock-Clips für markierte Szenen (Hook + max. 1 weitere) vorbereiten
         if s_.get("broll") and s_.get("visual", "mascot") == "mascot":
-            s_["_broll"] = broll.frames(s_["broll"], s_["end"] - s_["start"], FPS, W, H)
+            s_["_broll"] = broll.frames(s_["broll"], s_["end"] - s_["start"], FPS, W, H, s_.get("broll_pick"))
     for s_ in scenes:
         if s_.get("visual") == "versions":
             s_["_reveal"] = reveal_times(s_, meta["words"], (script.get("affected") or [])[:4], sequential=False)
@@ -679,7 +679,8 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
                       else (985, 252, 0.34))  # klein oben rechts zwischen Kopfzeile und Einblendung: sicherer Bereich, keine Überdeckung
         mx, my, ms = 540 + (tx - 540) * pm, 1000 + (ty - 1000) * pm, 1.72 - (1.72 - ts) * pm
         parts = [_background(t, ampel, CY if explain else None),
-                 broll.layer(sc.get("_broll") or [], age_s, rest, FPS, W, H, first=1.0 if si == 0 else 0.0)
+                 broll.layer(sc.get("_broll") or [], age_s, rest, FPS, W, H, first=1.0 if si == 0 else 0.0,
+                             shade=(sc.get("broll_pick") or {}).get("shade", 0.22))
                  if sc.get("_broll") and not in_tail else "",
                  anal.motif_layer(script.get("bg_motif"), t) if not sc.get("_broll") else "",
                  _topbar(label, date, ampel, CY if explain else None)]

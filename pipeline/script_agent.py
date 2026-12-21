@@ -475,8 +475,10 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     q = cta.question(script, en, "explain", log=log) if cta.active() else {"de": "", "en": ""}
     brand.add_cta(script, "explain", "de", q["de"])
     brand.add_cta(en, "explain", "en", q["en"])
-    from . import broll
+    from . import broll, clipcheck
     broll.plan(script, en, log=log)
+    if any(sc.get("broll") for sc in script.get("scenes", [])):
+        clipcheck.check(script, en, script.get("title", ""), log=log)
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "research": brief,
             "viral": viral, "brand": brand_fixes, "art": art,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
@@ -683,11 +685,15 @@ def _recent_hooks(n: int = 6) -> list[str]:
 
 
 def _style(explain: bool) -> str:
-    from . import vorbild
+    from . import design, vorbild
     recent = _recent_hooks()
+    team = ("TEAM: Nach dir prüfen Redaktion, Faktencheck, Überschriften-, Rechtschreib- und Bild-Text-Agent; der "
+            "Clip-Agent legt danach höchstens 2 echte Stock-Clips hinter Bitey – nur in reinen Bitey-Szenen mit einem "
+            "konkreten, filmbaren Alltagsbild (Handy, Brief, Parkautomat). Schreib solche Szenen bildhaft, damit er "
+            "etwas Passendes findet; Grafik-Szenen bleiben ohne Clip.")
     return "\n".join(x for x in [STYLE_EXPLAIN if explain else STYLE, HOOK_TYPES,
                                   ("LETZTE HOOKS (anderen Typ und andere Formulierung wählen): " + " | ".join(recent))
-                                  if recent else "", vorbild.rules_text()] if x)
+                                  if recent else "", vorbild.rules_text(), design.rules_text(), team] if x)
 
 
 def _rules(explain: bool) -> str:
@@ -785,8 +791,10 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     q = cta.question(script, en, "threat", log=log) if cta.active() else {"de": "", "en": ""}
     brand.add_cta(script, "threat", "de", q["de"])
     brand.add_cta(en, "threat", "en", q["en"])
-    from . import broll
+    from . import broll, clipcheck
     broll.plan(script, en, log=log)
+    if any(sc.get("broll") for sc in script.get("scenes", [])):
+        clipcheck.check(script, en, script.get("title", ""), log=log)
     return {"de": script, "en": en, "reviews": reviews, "factcheck": fc, "viral": viral, "brand": brand_fixes,
             "sources": [{"n": s["n"], "url": s["url"], "fulltext": not s["text"].startswith("[nicht")}
                         for s in sources]}

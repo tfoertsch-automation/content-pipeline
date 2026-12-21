@@ -33,7 +33,9 @@ def plan(de: dict, en: dict, log=print) -> None:
 Wähle Szene {cand[0]} (Einstieg) und höchstens eine weitere, in der ein echtes Alltagsbild hilft.
 Gib je Szene eine englische Suche für Stock-Videos (2–4 Wörter, Alltagsszene, keine Marken, keine Logos, keine
 Gesichter in Großaufnahme, nichts Gruseliges), z. B. "person using smartphone", "typing on laptop night",
-"wifi router lights", "credit card online shopping".
+"wifi router lights", "credit card online shopping". Wörtlich zeigen, was gesagt wird (Parkautomat, Brief, Handy),
+keine abstrakten Begriffe ("security", "danger") – der Clip-Agent prüft danach Passung, Ruhe und Lesbarkeit und
+verwirft alles, was nicht eindeutig passt. Lieber eine Szene weniger als ein beliebiger Clip.
 JSON: {{"scenes": [{{"i": 0, "q": "..."}}]}}"""
     try:
         d, _ = llm.generate_json(prompt)
@@ -48,6 +50,54 @@ JSON: {{"scenes": [{{"i": 0, "q": "..."}}]}}"""
         log(f"B-Roll: {n} Szene(n) " + ", ".join(f"{s['broll']!r}" for s in sc_de if s.get("broll")))
     except Exception as e:  # noqa: BLE001
         log(f"B-Roll-Plan übersprungen: {str(e)[:120]}")
+
+
+def _cands_pixabay(q: str) -> list[str]:
+    key = os.environ.get("PIXABAY_API_KEY", "")
+    url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
+        {"key": key, "q": q, "safesearch": "true", "per_page": 12, "order": "popular"})
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "bitey-pipeline"}), timeout=20) as r:
+        hits = json.load(r).get("hits") or []
+    out = []
+    for h in hits:
+        if (h.get("duration") or 0) < 5:
+            continue
+        v = h.get("videos") or {}
+        for size in ("large", "medium"):
+            f = v.get(size) or {}
+            if f.get("url") and (f.get("height") or 0) >= 1080:
+                out.append(f["url"])
+                break
+    return out
+
+
+def _cands_pexels(q: str) -> list[str]:
+    key = os.environ.get("PEXELS_API_KEY", "")
+    url = "https://api.pexels.com/videos/search?" + urllib.parse.urlencode(
+        {"query": q, "orientation": "portrait", "size": "medium", "per_page": 8})
+    req = urllib.request.Request(url, headers={"Authorization": key, "User-Agent": "bitey-pipeline"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        vids = json.load(r).get("videos") or []
+    out = []
+    for v in vids:
+        if (v.get("duration") or 0) < 5:
+            continue
+        fs = [f for f in v.get("video_files") or [] if f.get("file_type") == "video/mp4"
+              and (f.get("height") or 0) > (f.get("width") or 0) and 1000 <= (f.get("height") or 0) <= 2200]
+        if fs:
+            out.append(min(fs, key=lambda f: abs(f["height"] - 1920))["link"])
+    return out
+
+
+def candidates(q: str, n: int = 4) -> list[str]:
+    out = []
+    for fn, env in ((_cands_pixabay, "PIXABAY_API_KEY"), (_cands_pexels, "PEXELS_API_KEY")):
+        if os.environ.get(env):
+            try:
+                out += fn(q)
+            except Exception as e:  # noqa: BLE001
+                print(f"B-Roll-Suche {q!r}: {str(e)[:100]}")
+    return out[:n]
 
 
 def _search_pixabay(q: str) -> str | None:
@@ -98,16 +148,17 @@ def _search(q: str) -> str | None:
     return best[0] if best else None
 
 
-def frames(q: str, seconds: float, fps: int, w: int, h: int) -> list[Path]:
+def frames(q: str, seconds: float, fps: int, w: int, h: int, pick: dict | None = None) -> list[Path]:
     """Lädt (einmal je Suche) einen Hochkant-Clip und zerlegt ihn in abgedunkelte JPEG-Einzelbilder."""
     import fcntl
     try:
-        d = CACHE / hashlib.sha1(f"{q}|{seconds:.1f}".encode()).hexdigest()[:16]
+        pick = pick or {}
+        d = CACHE / hashlib.sha1(f"{q}|{pick.get('url', '')}|{seconds:.1f}".encode()).hexdigest()[:16]
         CACHE.mkdir(parents=True, exist_ok=True)
         lock = open(CACHE / (d.name + ".lock"), "w")
         fcntl.flock(lock, fcntl.LOCK_EX)  # DE und EN rendern parallel – nur einer lädt, der andere wartet
         if not d.exists() or not any(d.glob("f*.jpg")):
-            link = _search(q)
+            link = pick.get("url") or _search(q)
             if not link:
                 return []
             d.mkdir(parents=True, exist_ok=True)
@@ -115,8 +166,10 @@ def frames(q: str, seconds: float, fps: int, w: int, h: int) -> list[Path]:
             req = urllib.request.Request(link, headers={"User-Agent": "bitey-pipeline"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 src.write_bytes(r.read())
-            vf = (f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={fps},"
-                  "eq=brightness=-0.04:saturation=0.9")
+            blur = f",gblur=sigma={pick['blur']}" if pick.get("blur") else ""
+            slow = f"setpts={pick['slow']}*PTS," if pick.get("slow") else ""
+            vf = (f"{slow}scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={fps},"
+                  f"eq=brightness=-0.04:saturation=0.9{blur}")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-t", f"{seconds + 0.6:.2f}",
                             "-vf", vf, "-q:v", "5", str(d / "f%04d.jpg")], check=True)
         return sorted(d.glob("f*.jpg"))
@@ -125,7 +178,8 @@ def frames(q: str, seconds: float, fps: int, w: int, h: int) -> list[Path]:
         return []
 
 
-def layer(fr: list[Path], age: float, rest: float, fps: int, w: int, h: int, first: float = 0.0) -> str:
+def layer(fr: list[Path], age: float, rest: float, fps: int, w: int, h: int, first: float = 0.0,
+          shade: float = 0.22) -> str:
     """SVG-Hintergrund aus dem passenden Einzelbild, sanft ein-/ausgeblendet, mit Abdunklung für Lesbarkeit."""
     if not fr:
         return ""
@@ -134,4 +188,4 @@ def layer(fr: list[Path], age: float, rest: float, fps: int, w: int, h: int, fir
     b64 = base64.b64encode(img.read_bytes()).decode()
     return (f'<g opacity="{a:.2f}"><image width="{w}" height="{h}" preserveAspectRatio="xMidYMid slice" '
             f'href="data:image/jpeg;base64,{b64}"/>'
-            f'<rect width="{w}" height="{h}" fill="#07111d" opacity="0.22"/></g>')
+            f'<rect width="{w}" height="{h}" fill="#07111d" opacity="{shade:.2f}"/></g>')
