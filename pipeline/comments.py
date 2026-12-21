@@ -77,7 +77,12 @@ def collect(notify: bool = True) -> list[dict]:
         try:
             new += [c for c in _fetch(lang) if c["id"] not in d["seen"]]
         except Exception as e:  # noqa: BLE001
-            print(f"Kommentare {lang}: {str(e)[:120]}")
+            body = ""
+            try:
+                body = json.loads(e.read().decode())["error"]["errors"][0].get("reason", "")  # type: ignore[attr-defined]
+            except Exception:  # noqa: BLE001
+                pass
+            print(f"Kommentare {lang}: {str(e)[:120]} {body}")
     if not new:
         save(d)
         return []
