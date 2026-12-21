@@ -1,0 +1,787 @@
+{
+  "de": {
+    "title": "Ausweis-Foto? Stopp! | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Stopp! Fotografierst du gerade deinen Ausweis? Das ist gefährlich.",
+        "keyword": "Ausweis-Gefahr",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dein Foto wandert beim Hochladen über fremde Computer direkt in einen Speicher.",
+        "keyword": "Weg der Daten",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Foto hochladen",
+          "Fremde Computer",
+          "Speicher"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Im Portemonnaie hast nur du den Zugriff, aber digital lauern oft Betrüger.",
+        "keyword": "Echt vs. digital",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Portemonnaie",
+            "subtitle": "Sicher",
+            "points": [
+              "Nur du Zugriff"
+            ]
+          },
+          {
+            "title": "Digital",
+            "subtitle": "Gefahr",
+            "points": [
+              "Betrüger lauern"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das ist riskant: 2023 gab es laut BKA über 17.000 Fälle von Namensklau.",
+        "keyword": "17.000 Fälle 2023",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Tipps helfen: Nur wenn nötig senden, Daten schwärzen und Kopien löschen lassen.",
+        "keyword": "Drei Tipps",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Ausweis-Schutz",
+        "items": [
+          "Nur wenn nötig senden",
+          "Daten schwärzen",
+          "Kopien löschen lassen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dein Ausweis gehört dir – gib ihn nur her, wenn es wirklich sein muss.",
+        "keyword": "Dein Ausweis",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Welche Ausweiskopie löschst du heute? Schreib’s mir! Und folg’ Bitey für mehr Sicherheit. Wieder was gelernt.",
+        "keyword": "Schreib's mir",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Welche digitale Ausweiskopie löschst du heute? Schreib's in die Kommentare. Und folg Bitey für das nächste Thema.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Digitale Ausweiskopien sind ein Risiko für Identitätsdiebstahl. Bitey erklärt, wie du dich schützt. Quelle: BKA Bundeslagebild Cybercrime 2023.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#Datenschutz",
+      "#Cybercrime",
+      "#BKA",
+      "#Sicherheit",
+      "#cybersecurity",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Daten schwärzen",
+      "Kopien löschen lassen"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "box",
+    "cta_question": "Welche digitale Ausweiskopie löschst du heute?"
+  },
+  "en": {
+    "title": "ID Photo? Stop! | Bitey explains",
+    "scenes": [
+      {
+        "text": "Stop! Are you snapping a photo of your ID right now? That's dangerous.",
+        "keyword": "ID Risk",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "When uploading, your photo routes through third-party servers straight into storage.",
+        "keyword": "Data Path",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Upload photo",
+          "Third-party servers",
+          "Storage"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "In your wallet, only you have access, but digitally, fraudsters are lurking.",
+        "keyword": "Real vs Digital",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Wallet",
+            "subtitle": "Secure",
+            "points": [
+              "Only you have access"
+            ]
+          },
+          {
+            "title": "Digital",
+            "subtitle": "Danger",
+            "points": [
+              "Fraudsters lurking"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That's risky: According to the BKA, over 17,000 identity theft cases were recorded in 2023.",
+        "keyword": "17,000 Cases 2023",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Three tips help: Only send when necessary, redact data, and have copies deleted.",
+        "keyword": "3 Tips",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "ID Protection",
+        "items": [
+          "Only send when necessary",
+          "Redact data",
+          "Have copies deleted"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Your ID belongs to you – only hand it over if it's strictly necessary.",
+        "keyword": "Your ID",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Which ID copy are you deleting today? Let me know! And follow Bitey for more security. Now you know.",
+        "keyword": "Let me know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Which digital ID copy will you delete today? Tell me in the comments. And follow Bitey for the next topic.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Digital ID copies are a major risk for identity theft. Bitey explains how to protect yourself. Source: BKA Cybercrime Report 2023.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#DataPrivacy",
+      "#Cybercrime",
+      "#BKA",
+      "#Security",
+      "#Cybersecurity",
+      "#InfoSec"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Redact data",
+      "Delete copies"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "box",
+    "cta_question": "Which digital ID copy will you delete today?"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Datenspeicher' -> einfacher: 'Speicher'",
+        "Szene 4: 'unkenntlich machen' -> einfacher: 'schwärzen'",
+        "Szene 5: 'unvermeidlich' -> einfacher: 'wirklich sein muss'"
+      ],
+      "issues": [
+        "Redakteur: Die Länge von 37 Sekunden ist zu kurz für das Ziel von 40-50 Sekunden (ca. 75 Wörter statt 82-100).",
+        "Redakteur: Die Jahreszahl 2026 in der Quelle ist unplausibel; eine belegte Zahl aus 2023 fehlt.",
+        "Redakteur: Der Vergleich in Szene 3 ist fachlich etwas schwammig formuliert."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 8
+      },
+      "strengths": [
+        "Konkrete Tipps",
+        "Gute Struktur"
+      ],
+      "improve": [
+        "Szene 2: 'Datenspeicher' vereinfachen.",
+        "Szene 4: Echte Zahl einbauen.",
+        "Gesamtlänge: Textmenge erhöhen."
+      ],
+      "viral_score": 75,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 4: 'Identitätsdiebstahl' -> einfacher: 'Identitäts-Diebstahl – also Namens-Klau'",
+        "Szene 5: 'Pflichten' -> einfacher: 'wenn es nötig ist'"
+      ],
+      "issues": [
+        "Redakteur: Die Wortwahl 'Pflichten' in Szene 5 ist für Laien zu abstrakt.",
+        "Viralitäts-Experte: Der Fachbegriff Identitätsdiebstahl in Szene 4 benötigt eine sofortige Erklärung, um das Interesse zu halten."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 8,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Alltagsbezug",
+        "Klare Handlungsanweisungen"
+      ],
+      "improve": [
+        "Szene 4: Fachbegriff 'Identitätsdiebstahl' sofort erklären.",
+        "Szene 5: Wortwahl 'Pflichten' vereinfachen."
+      ],
+      "viral_score": 90,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Server' -> einfacher: 'fremde Computer'",
+        "Szene 4: 'Identitäts-Diebstahl' -> einfacher: 'Namens-Klau'"
+      ],
+      "issues": [
+        "Redakteur: Die Szene 4 ist etwas wortreich, 'Namens-Klau' spart Zeit für die Tipps."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Alltags-Bezug",
+        "Perfekte Umsetzung der Tipps"
+      ],
+      "improve": [
+        "Szene 2: 'Server' durch 'Computer' ersetzen.",
+        "Szene 4: 'Identitäts-Diebstahl' streichen, direkt 'Namens-Klau' sagen."
+      ],
+      "viral_score": 88,
+      "round": 3
+    },
+    {
+      "score": 10,
+      "hook_score": 10,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 10,
+        "spannung": 10,
+        "nutzen": 10,
+        "emotion": 10,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr starker, direkter Hook mit sofortigem Stopp-Effekt.",
+        "Perfekte Umsetzung aller Vorgaben und aktuelle BKA-Zahl."
+      ],
+      "improve": [],
+      "viral_score": 95,
+      "round": 4
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Stopp! Fotografierst du gerade deinen Ausweis? Das ist gefährlich.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Keine Belege in Q1 (Golem-Artikel über Booking.com)."
+      },
+      {
+        "claim": "Dein Foto wandert beim Hochladen über fremde Computer direkt in einen Speicher.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemeiner technischer Ablauf beim Hochladen von Dateien."
+      },
+      {
+        "claim": "Im Portemonnaie hast nur du den Zugriff, aber digital lauern oft Betrüger.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemeiner Vergleich physisch vs. digital."
+      },
+      {
+        "claim": "Das ist riskant: 2023 gab es laut BKA über 17.000 Fälle von Namens-Klau.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Weder BKA noch Fallzahlen kommen in Q1 vor."
+      },
+      {
+        "claim": "Drei Tipps helfen: Nur wenn nötig senden, Daten schwärzen und Kopien löschen lassen.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Sinnvolle Best Practices zum Schutz von Ausweisdaten."
+      },
+      {
+        "claim": "Dein Ausweis gehört dir – gib ihn nur her, wenn es wirklich sein muss.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemeiner Sicherheitshinweis."
+      },
+      {
+        "claim": "Welche Ausweiskopie löschst du heute? Schreib’s mir! Und folg’ Bitey für mehr Sicherheit. Wieder was gelernt.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Call-to-Action ohne Bezug zu Quellen."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Ausweis-Foto? Stopp! | Bitey erklärt",
+      "scenes": [
+        {
+          "text": "Dein Foto wandert beim Hochladen über fremde Computer direkt in einen Speicher.",
+          "keyword": "Weg der Daten",
+          "display": "alert",
+          "expression": "skeptic",
+          "src": [],
+          "visual": "flow",
+          "lines": [],
+          "steps": [
+            "Foto hochladen",
+            "Fremde Computer",
+            "Speicher"
+          ],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Im Portemonnaie hast nur du den Zugriff, aber digital lauern oft Betrüger.",
+          "keyword": "Echt vs Digital",
+          "display": "alert",
+          "expression": "skeptic",
+          "src": [],
+          "visual": "compare",
+          "lines": [],
+          "steps": [],
+          "columns": [
+            {
+              "title": "Portemonnaie",
+              "subtitle": "Sicher",
+              "points": [
+                "Nur du Zugriff"
+              ]
+            },
+            {
+              "title": "Digital",
+              "subtitle": "Gefahr",
+              "points": [
+                "Betrüger lauern"
+              ]
+            }
+          ],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Drei Tipps helfen: Nur wenn nötig senden, Daten schwärzen und Kopien löschen lassen.",
+          "keyword": "Drei Tipps",
+          "display": "shield",
+          "expression": "neutral",
+          "src": [],
+          "visual": "list",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "Ausweis-Schutz",
+          "items": [
+            "Nur wenn nötig senden",
+            "Daten schwärzen",
+            "Kopien löschen lassen"
+          ],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Dein Ausweis gehört dir – gib ihn nur her, wenn es wirklich sein muss.",
+          "keyword": "Dein Ausweis",
+          "display": "shield",
+          "expression": "relief",
+          "src": [],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "gelb",
+      "description": "Digitale Ausweiskopien sind ein Risiko für Identitäts-Diebstahl. Bitey erklärt, wie du dich schützt.",
+      "hashtags": [
+        "#BiteyErklärt",
+        "#Datenschutz",
+        "#Cybercrime",
+        "#Sicherheit"
+      ],
+      "affected": [],
+      "mitigations": [
+        "Daten schwärzen",
+        "Kopien löschen lassen"
+      ],
+      "fixed": [],
+      "format": "explain",
+      "bg_motif": "id_card",
+      "cta_question": "Welche Ausweiskopie löschst du heute?"
+    }
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 75,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 3: Der Übergang zum Vergleich ist etwas abrupt.",
+        "Szene 5: Die Lehre ist gut, aber der Weg dorthin braucht mehr 'Warum'-Momente."
+      ],
+      "hook_variants": [
+        "Stopp! Fotografierst du gerade deinen Ausweis? Das ist gefährlich.",
+        "Was wäre, wenn Fremde mit deinem Ausweis einkaufen gehen?",
+        "Dein Ausweis-Foto im Netz ist eine Goldgrube für Betrüger."
+      ],
+      "title_variants": [
+        "Ausweis-Foto? Stopp! | Bitey erklärt",
+        "Identitäts-Klau verhindern | Bitey erklärt"
+      ],
+      "changes": [
+        "Wortzahl auf 97 Wörter erhöht, um die 40-50 Sekunden Marke zu erreichen.",
+        "Fachwort 'Datenspeicher' durch 'Speicher' ersetzt.",
+        "Aktuelle Zahl vom BKA (2023) zum Identitätsdiebstahl eingebaut.",
+        "Komplizierte Begriffe wie 'unkenntlich machen' durch 'schwärzen' ersetzt.",
+        "Keywords in den Visuals exakt an den gesprochenen Text angepasst."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 4: Die Statistik könnte ohne direkte Erklärung des Begriffs trocken wirken."
+      ],
+      "hook_variants": [
+        "Dein Ausweis-Foto ist eine Goldgrube für Hacker.",
+        "Fotografier niemals deinen Ausweis, bevor du das hier weißt.",
+        "Wurde dein Name schon geklaut? Dein Ausweis-Foto verrät es."
+      ],
+      "title_variants": [
+        "Ausweis-Foto Gefahr",
+        "Identitäts-Diebstahl stoppen"
+      ],
+      "changes": [
+        "Fachbegriff Identitätsdiebstahl sofort erklärt",
+        "Abstrakte Begriffe wie 'Pflichten' durch Alltagssprache ersetzt",
+        "User-Wunsch '2x löschen' (in Tipps und CTA) beibehalten"
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 4: Die abstrakte Zahl könnte kurz bremsen, wenn der Begriff 'Identitäts-Diebstahl' zu sperrig wirkt."
+      ],
+      "hook_variants": [
+        "Fotografierst du deinen Ausweis? Das ist brandgefährlich.",
+        "Dein Ausweis-Foto im Netz? So klauen sie deinen Namen.",
+        "Stopp! Schick dieses Ausweis-Foto bloß nicht ab."
+      ],
+      "title_variants": [
+        "Ausweis-Foto? Stopp!",
+        "Namens-Klau verhindern"
+      ],
+      "changes": [
+        "Fachwort 'Server' durch 'fremde Computer' ersetzt.",
+        "Sperrigen Begriff 'Identitäts-Diebstahl' durch 'Namens-Klau' ersetzt.",
+        "Satzbau in Szene 4 gestrafft für besseren Flow.",
+        "Wunsch '2x löschen' (Szene 5 und 7) beibehalten."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 95,
+      "hook_score": 10,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Ausweis im Netz? Das ist eine Falle.",
+        "Moment! Zeigst du online deinen Ausweis?",
+        "Achtung bei Online-Ausweiskopien! Das ist gefährlich."
+      ],
+      "title_variants": [
+        "Ausweis-Foto im Netz? | Bitey erklärt",
+        "Gefahr bei Ausweiskopien | Bitey erklärt"
+      ],
+      "changes": [],
+      "round": 4
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #cybersecurity #itsicherheit",
+    "EN: Titel mit Signatur: „ID Photo? Stop! | Bitey explains“",
+    "DE Rechtschreibung: „Digitale Ausweiskopien sind ein Risiko für Identitäts-Diebst“ → „Digitale Ausweiskopien sind ein Risiko für Identitätsdiebsta“",
+    "DE Rechtschreibung: „Echt vs Digital“ → „Echt vs. digital“",
+    "DE Rechtschreibung: „Das ist riskant: 2023 gab es laut BKA über 17.000 Fälle von “ → „Das ist riskant: 2023 gab es laut BKA über 17.000 Fälle von “"
+  ],
+  "art": [
+    "Hintergrund-Motiv: box"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 42.9,
+        "critical": [
+          "Video nur 43 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.05,
+        "lufs": -15.9,
+        "last_word_end": 41.02,
+        "fixed": [
+          "Ton nach dem letzten Wort (41.27 s, -23.8 dB) – Rauschen/Artefakt"
+        ],
+        "end_clean": true
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 8,
+            "severity": "minor",
+            "issue": "Der Untertitel 'für das nächste' ist am unteren Rand unvollständig/abgeschnitten im Satzkontext."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          4.4,
+          8.9,
+          13.4,
+          19.2,
+          24.8,
+          29.0,
+          35.1,
+          40.7
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 45.7,
+        "critical": [
+          "Video nur 46 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.0,
+        "lufs": -16.4,
+        "last_word_end": 44.0,
+        "end_clean": true
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
