@@ -1,0 +1,639 @@
+{
+  "de": {
+    "title": "Quishing: Warum du nicht jeden QR-Code scannen solltest | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Du willst schnell parken – doch der QR-Code leert dein Konto.",
+        "keyword": "QR-Code leert Konto",
+        "display": "question",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "parking meter payment"
+      },
+      {
+        "text": "Betrüger überkleben echte Park-Codes oder schicken gefälschte Briefe deiner Bank.",
+        "keyword": "Gefälschte QR-Codes",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "mail",
+          "mode": "phish",
+          "sender": "Gefälschte Bank",
+          "bait": "Gefälschter QR-Code",
+          "target": "Bankkunde"
+        }
+      },
+      {
+        "text": "Das nennt sich Quishing. Der Trick hat drei Schritte: Erstens, Code scannen. Zweitens, Fake-Seite öffnen. Drittens, Daten eintippen.",
+        "keyword": "Der Quishing-Trick",
+        "display": "shield",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Code scannen",
+          "Fake-Seite öffnen",
+          "Daten eintippen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein echter Code ist fest aufgedruckt, ein falscher Code ist oft nur ein Sticker.",
+        "keyword": "Echt oder Fake?",
+        "display": "ampel",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Echter Code",
+            "subtitle": "Aufgedruckt",
+            "points": [
+              "Fest im Design"
+            ]
+          },
+          {
+            "title": "Falscher Code",
+            "subtitle": "Sticker",
+            "points": [
+              "Drübergeklebt"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Verbraucherzentrale NRW meldete schon im August 2024 erste gefälschte Bank-Briefe mit QR-Codes.",
+        "keyword": "Briefe vom Betrüger",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Tu das: Sticker-Codes meiden, Internet-Adresse prüfen und Scanner-Apps mit Vorschau nutzen.",
+        "keyword": "Sicher scannen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Deine Checkliste",
+        "items": [
+          "Sticker-Codes meiden",
+          "Internet-Adresse prüfen",
+          "Scanner-Apps mit Vorschau"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein kurzer Blick auf den Aufkleber schützt dein Erspartes.",
+        "keyword": "Augen auf beim Scan",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "inspecting qr code"
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Bitey erklärt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Prüfst du QR-Codes, bevor du sie scannst? Schreib's in die Kommentare. Und folg Bitey für das nächste Thema.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Betrüger nutzen QR-Codes an Parkautomaten, Ladesäulen oder in Briefen, um dich auf gefälschte Webseiten zu locken. Erfahre, wie du 'Quishing' erkennst und dich schützt.\n\nQuellen:\n[Q1] https://www.verbraucherzentrale.nrw/quishing\n[Q2] https://www.netzwelt.de/news/261648-verbraucherzentrale-warnt-gefaelschte-bank-briefe-kommen-per-einschreiben-steckt-quishing-masche.html",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#quishing",
+      "#cybersecurity",
+      "#betrug",
+      "#phishing",
+      "#verbraucherschutz",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "shield",
+    "cta_question": "Prüfst du QR-Codes, bevor du sie scannst?"
+  },
+  "en": {
+    "title": "Quishing: Why you shouldn't scan every QR code | Bitey explains",
+    "scenes": [
+      {
+        "text": "Trying to pay for parking? That QR code might drain your bank account.",
+        "keyword": "QR code drains account",
+        "display": "question",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "parking meter payment"
+      },
+      {
+        "text": "Scammers overlay real parking codes or send fake bank letters.",
+        "keyword": "Fake QR codes",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "mail",
+          "mode": "phish",
+          "sender": "Fake Bank",
+          "bait": "Fake QR Code",
+          "target": "Bank Customer"
+        }
+      },
+      {
+        "text": "It’s called Quishing. The trick has 3 steps: Scan the code, open the fake site, and enter your data.",
+        "keyword": "The Quishing Trick",
+        "display": "shield",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Scan code",
+          "Open fake site",
+          "Enter data"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A real code is printed directly; a fake one is often just a sticker.",
+        "keyword": "Real or Fake?",
+        "display": "ampel",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Real Code",
+            "subtitle": "Printed",
+            "points": [
+              "Integrated design"
+            ]
+          },
+          {
+            "title": "Fake Code",
+            "subtitle": "Sticker",
+            "points": [
+              "Overlaid"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Consumer protection agencies reported fake bank letters with QR codes as early as August 2024.",
+        "keyword": "Scammer letters",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Do this: Avoid stickers, verify the URL, and use scanner apps with a preview feature.",
+        "keyword": "Scan safely",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Your Checklist",
+        "items": [
+          "Avoid sticker codes",
+          "Verify the URL",
+          "Use preview scanners"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A quick check of that sticker protects your savings.",
+        "keyword": "Eyes on the scan",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "inspecting qr code"
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Bitey explains",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Do you check QR codes before scanning them? Tell me in the comments. And follow Bitey for the next topic.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Scammers use QR codes on parking meters, charging stations, or in letters to lure you to fake websites. Learn how to spot 'Quishing' and protect yourself.\n\nSources:\n[Q1] https://www.verbraucherzentrale.nrw/quishing\n[Q2] https://www.netzwelt.de/news/261648-verbraucherzentrale-warnt-gefaelschte-bank-briefe-kommen-per-einschreiben-steckt-quishing-masche.html",
+    "hashtags": [
+      "#BiteyExplains",
+      "#quishing",
+      "#cybersecurity",
+      "#fraud",
+      "#phishing",
+      "#infosec",
+      "#itsecurity"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "shield",
+    "cta_question": "Do you check QR codes before scanning them?"
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 7,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Szene 1 Keyword ist kein Mini-Satz (Folge/Frage), sondern eine Nominalphrase.",
+        "Viralität: Hook in Szene 1 baut zu spät Spannung auf; die Bedrohung kommt erst in Szene 2."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 9,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekte Bild-Text-Deckung bei Flow-, Compare- und List-Szenen.",
+        "Solide, verifizierte Quelle der Verbraucherzentrale mit Monats- und Jahresangabe."
+      ],
+      "improve": [
+        "Szene 1: Keyword als Mini-Satz mit Folge/Frage formulieren statt 'Falle am Parkautomat'.",
+        "Szene 1: Bedrohung direkt im ersten Satz nennen, um Abbrüche zu verhindern."
+      ],
+      "viral_score": 79,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sofort greifbare Alltagssituation mit starkem Spannungsbogen",
+        "Perfekte visuelle Synchronität zwischen Text und Panels"
+      ],
+      "improve": [],
+      "viral_score": 88,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Beim Parken über QR-Codes kann das Konto geleert werden.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 berichtet über überklebte QR-Codes an Parkautomaten, womit Daten oder Geld gestohlen bzw. direkte Geldtransfers veranlasst werden."
+      },
+      {
+        "claim": "Betrüger überkleben echte Park-Codes oder schicken gefälschte Briefe von Banken.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "In Q1 und Q2 wird explizit über das Überkleben an Parkautomaten und gefälschte Bank-Briefe berichtet."
+      },
+      {
+        "claim": "Quishing läuft typischerweise über: 1. Code scannen, 2. Fake-Seite öffnen, 3. Daten eintippen.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 und Q2 beschreiben Quishing als Weiterleitung via QR-Code auf gefälschte Websites zur Dateneingabe."
+      },
+      {
+        "claim": "Echte Codes an Automaten sind fest aufgedruckt, manipulierte oft darüber geklebte Sticker.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 beschreibt das Überkleben von Codes an Parkscheinautomaten und Ladesäulen."
+      },
+      {
+        "claim": "Die Verbraucherzentrale NRW meldete bereits im August 2024 erste gefälschte Bank-Briefe mit QR-Codes.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 nennt Ende August 2024 für die erste Meldung eines solchen Briefs an das Phishing-Radar der VZ NRW."
+      },
+      {
+        "claim": "Empfehlungen: Sticker-Codes meiden, URL prüfen und Scanner-Apps mit Link-Vorschau nutzen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 empfiehlt die vorherige Prüfung des Ziel-Links und die Installation einer App, die erst den Link anzeigt, bevor die Seite geöffnet wird."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 79,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 1: Erste 1,5 s wirken wie eine belanglose Alltagserzählung ohne unmittelbare Gefahr."
+      ],
+      "hook_variants": [
+        "Scannst du QR-Codes beim Parken? Das leert dein Konto.",
+        "QR-Code am Parkautomaten? Vorsicht, Betrüger überkleben ihn.",
+        "Dieser QR-Code parkt nicht dein Auto – er stiehlt Geld."
+      ],
+      "title_variants": [
+        "Quishing: Warum QR-Codes dein Konto leeren können",
+        "Falsche QR-Codes: Die neue Parkplatz-Falle"
+      ],
+      "changes": [
+        "Szene 1 Hook geschärft mit sofortiger Konsequenz in den ersten 1,5 Sekunden.",
+        "Szene 1 Keyword als Mini-Satz mit Folge formuliert ('Dein Konto in Gefahr?').",
+        "Wortanzahl bei perfekten 90 Wörtern gehalten und Text-Bild-Abgleich präzisiert."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dieser Parkplatz-QR-Code räumt heimlich dein Konto leer.",
+        "Scannst du QR-Codes beim Parken? Das ist gefährlich.",
+        "Ehrlich gesagt: Nicht jeder QR-Code führt zur Park-App."
+      ],
+      "title_variants": [
+        "Quishing: Die QR-Code-Falle beim Parken",
+        "QR-Code gescannt, Konto leer: Vorsicht vor Quishing!"
+      ],
+      "changes": [],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Quishing: Warum du nicht jeden QR-Code scannen | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "DE Szene 1: „Dein Konto in Gefahr?“ → „QR-Code leert Konto“",
+    "EN Szene 1: „Account at risk?“ → „QR code drains account“",
+    "DE Rechtschreibung: „Quishing: Warum du nicht jeden QR-Code scannen | Bitey erklä“ → „Quishing: Warum du nicht jeden QR-Code scannen solltest | Bi“"
+  ],
+  "art": [
+    "Szene 2: mail (phish) – Die Mail-Analogie macht den gefälschten Bankbrief und den platzierten QR-Code sofort als klassischen Phishing-Köder verständlich.",
+    "Hintergrund-Motiv: shield"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.verbraucherzentrale.nrw/quishing",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.netzwelt.de/news/261648-verbraucherzentrale-warnt-gefaelschte-bank-briefe-kommen-per-einschreiben-steckt-quishing-masche.html",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 50.5,
+        "critical": [
+          "Video nur 50 s – Inhalt unvollständig?"
+        ],
+        "warnings": [
+          "Leichter Versatz Bild/Ton bis 0.35 s"
+        ],
+        "tail_db": -64.2,
+        "sync_max_s": 0.35,
+        "lufs": -17.0,
+        "last_word_end": 48.64,
+        "end_clean": true
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 9,
+            "severity": "minor",
+            "issue": "Das Maskottchen wird im unteren Bildbereich durch die Texteinblendung 'Thema.' teilweise verdeckt."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          4.0,
+          8.9,
+          18.9,
+          23.8,
+          30.0,
+          37.3,
+          40.4,
+          41.9,
+          48.3
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 39.7,
+        "critical": [
+          "Video nur 40 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -16.9,
+        "last_word_end": 38.04,
+        "end_clean": true
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
