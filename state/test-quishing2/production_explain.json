@@ -1,0 +1,18 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "created": "2026-12-21T23:40:09.002535+00:00",
+      "feedback": "",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-test-quishing2-v1",
+      "topic_id": "quishing-qr-code-betrug",
+      "improve": [
+        "Länge: 33 s · Ziel 40–50 s",
+        "Längster Satz: 18 Wörter · Ziel ≤ 16"
+      ],
+      "title_de": "Quishing: Warum du niemals blind QR-Codes scannen | Bitey erklärt",
+      "title_en": "Quishing: Why You Should Never Scan QR Codes Blindly | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}
