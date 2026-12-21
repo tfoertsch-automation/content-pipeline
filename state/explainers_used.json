@@ -3,5 +3,6 @@
  "tagesbezug",
  "cvss-epss-kev",
  "zero-day-lifecycle",
- "edge-devices"
+ "edge-devices",
+ "identity-verification-leaks"
 ]

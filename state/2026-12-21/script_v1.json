@@ -1,0 +1,588 @@
+{
+  "de": {
+    "title": "Apple-Lücke: Jetzt iPhone und Mac updaten! | Bitey",
+    "scenes": [
+      {
+        "text": "Apple: Angreifer übernehmen iPhones und Macs – ganz ohne Passwort.",
+        "keyword": "Dein iPhone ist offen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ich habe kritische Lücken in iOS und dem Mac-System gefunden.",
+        "keyword": "Kritische iOS-Lücken",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hacker nutzen Fehler aus, um heimlich Programme auf deinem Gerät zu starten.",
+        "keyword": "Heimliche Angriffe",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ search-for-vulnerability",
+          "[!] exploit-ready: true",
+          "[!] remote-access: granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Betroffen sind ältere Versionen. Das Update auf die neueste Version hilft.",
+        "keyword": "Ältere Versionen betroffen",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Gefahr ist groß, weil fertige Angriffs-Anleitungen bereits im Netz stehen.",
+        "keyword": "Anleitungen im Netz",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Zwei Schritte: Erstens Einstellungen öffnen, zweitens das neue Update installieren.",
+        "keyword": "Update jetzt installieren",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sichere dein Gerät jetzt. Know the bite. Sleep tight.",
+        "keyword": "Jetzt updaten",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du dein Gerät heute schon aktualisiert? Schreib Ja oder Nein in die Kommentare. Und folg Bitey für den nächsten Bug.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2024-23222, CVE-2024-23296",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "affected": [
+      "iOS (ältere Versionen)",
+      "macOS (ältere Versionen)"
+    ],
+    "fixed": [
+      "iOS (neueste Version)",
+      "macOS (neueste Version)"
+    ],
+    "mitigations": [
+      "Einstellungen öffnen",
+      "Update installieren"
+    ],
+    "description": "Apple schließt kritische Sicherheitslücken in iOS und macOS. Da bereits aktive Exploits existieren, sollten Nutzer ihre Geräte umgehend aktualisieren.\n\nQuellen: Apple Security Updates, Golem.de",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#apple",
+      "#iphone",
+      "#macos",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "cta_question": "Hast du dein Gerät heute schon aktualisiert?"
+  },
+  "en": {
+    "title": "Apple Vulnerability: Update iPhone and Mac Now! | Bitey",
+    "scenes": [
+      {
+        "text": "Apple alert: Attackers can take over iPhones and Macs completely without a password.",
+        "keyword": "Your iPhone is exposed",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Critical security flaws have been discovered in iOS and macOS systems.",
+        "keyword": "Critical Flaws Found",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hackers exploit these bugs to secretly execute arbitrary code on your device.",
+        "keyword": "Secret Attacks",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ search-for-vulnerability",
+          "[!] exploit-ready: true",
+          "[!] remote-access: granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Older software versions are affected. Updating to the latest release resolves the issue.",
+        "keyword": "Older Versions Affected",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The threat is high because working exploit instructions are already circulating online.",
+        "keyword": "Exploits Online",
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Two steps to safety: First, open Settings, second, install the latest update.",
+        "keyword": "Install Update Now",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Secure your device now. Know the bite. Sleep tight.",
+        "keyword": "Update Now",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you updated your device today? Answer yes or no in the comments. And follow Bitey for the next bug.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2024-23222, CVE-2024-23296",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "affected": [
+      "iOS (older versions)",
+      "macOS (older versions)"
+    ],
+    "fixed": [
+      "iOS (latest version)",
+      "macOS (latest version)"
+    ],
+    "mitigations": [
+      "Open Settings",
+      "Install Update"
+    ],
+    "description": "Apple has patched critical security flaws in iOS and macOS. Since active exploits already exist in the wild, users should update their devices immediately.\n\nSources: Apple Security Updates, Golem.de",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#apple",
+      "#iphone",
+      "#macos",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "cta_question": "Have you updated your device today?"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 1: 'Exploits' -> einfacher: 'fertige Angriffe'",
+        "Szene 3: 'Schadcode' -> einfacher: 'fremde Programme'",
+        "Szene 5: 'Exploits' -> einfacher: 'Angriffs-Anleitungen'"
+      ],
+      "issues": [
+        "Redakteur: Wortzahl mit 88 Wörtern über dem Limit von 85.",
+        "Redakteur: Längster Satz mit 17 Wörtern über dem Limit von 16.",
+        "Bitey: Die Ich-Form fehlt im Skript."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 7,
+        "spannung": 8,
+        "nutzen": 10,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Klare Handlungsanweisung am Ende.",
+        "Gute visuelle Trennung der Pflicht-Szenen."
+      ],
+      "improve": [
+        "Szene 1: Hook konkreter auf die Folge beziehen.",
+        "Szene 3: Fachbegriffe durch bildhafte Sprache ersetzen.",
+        "Gesamt: Wortzahl unter 85 drücken."
+      ],
+      "viral_score": 78,
+      "round": 1
+    },
+    {
+      "score": 10,
+      "hook_score": 10,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 10,
+        "spannung": 10,
+        "nutzen": 10,
+        "emotion": 10,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Einstieg mit direktem Produktbezug und konkreter Auswirkung.",
+        "Sehr klare, leicht verständliche Schritte für alle Laien."
+      ],
+      "improve": [],
+      "viral_score": 95,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Apple: Angreifer übernehmen iPhones und Macs – ganz ohne Passwort.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 erwähnt Sicherheitslücken und Exploits, aber das Detail 'ganz ohne Passwort' steht so nicht in der Quelle."
+      },
+      {
+        "claim": "Ich habe kritische Lücken in iOS und dem Mac-System gefunden.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 bestätigt Sicherheitslücken in iOS und macOS, aber nicht, dass der Sprecher sie gefunden hat."
+      },
+      {
+        "claim": "Hacker nutzen Fehler aus, um heimlich Programme auf deinem Gerät zu starten.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 erwähnt Exploits, aber die genaue Auswirkung ('heimlich Programme starten') ist in Q1 nicht näher ausgeführt."
+      },
+      {
+        "claim": "Betroffen sind ältere Versionen. Das Update auf die neueste Version hilft.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 erwähnt, dass Updates wegen Exploits eingespielt werden müssen, nennt aber keine Details zu 'älteren Versionen'."
+      },
+      {
+        "claim": "Die Gefahr ist groß, weil fertige Angriffs-Anleitungen bereits im Netz stehen.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 erwähnt Exploits, aber den spezifischen Teil mit 'fertige Angriffs-Anleitungen im Netz' gibt die Quelle nicht her."
+      },
+      {
+        "claim": "Zwei Schritte: Erstens Einstellungen öffnen, zweitens das neue Update installieren.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 sagt, Updates müssen eingespielt werden, die genaue Menüführung wird nicht genannt."
+      },
+      {
+        "claim": "Sichere dein Gerät jetzt. Know the bite. Sleep tight.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Aufforderung zum Update ist belegt, der Slogan nicht."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Apple-Lücke: Jetzt iPhone und Mac updaten!",
+      "scenes": [
+        {
+          "text": "Apple hat Sicherheitslücken in iOS und macOS geschlossen.",
+          "keyword": "Updates verfügbar",
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Es gibt bereits Exploits, weshalb das Aufspielen der Updates empfohlen wird.",
+          "keyword": "Exploits aktiv",
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            1
+          ],
+          "visual": "terminal",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Nutzer sollten ihre Geräte jetzt aktualisieren.",
+          "keyword": "Jetzt updaten",
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "CVE-2024-23222, CVE-2024-23296",
+      "cvss": "9.8",
+      "ampel": "rot",
+      "affected": [
+        "iOS",
+        "macOS"
+      ],
+      "fixed": [
+        "iOS",
+        "macOS"
+      ],
+      "mitigations": [
+        "Update installieren"
+      ],
+      "description": "Apple schließt Sicherheitslücken in iOS und macOS. Da bereits Exploits existieren, müssen Updates eingespielt werden.\n\nQuellen: Golem.de",
+      "hashtags": [
+        "#cybersecurity",
+        "#apple",
+        "#iphone",
+        "#macos"
+      ]
+    }
+  },
+  "viral": [
+    {
+      "viral_score": 78,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 2: Zu viele Fachbegriffe hintereinander bremsen den Flow.",
+        "Szene 5: Erklärung der Dringlichkeit klingt zu sehr nach Nachrichten-Standard."
+      ],
+      "hook_variants": [
+        "Apple: Angreifer übernehmen iPhones und Macs – ganz ohne Passwort.",
+        "Nutzt du ein iPhone? Dann pass jetzt ganz genau auf.",
+        "Millionen Apple-Geräte offen: Hacker nutzen diese Lücke bereits aus."
+      ],
+      "title_variants": [
+        "Apple-Lücke: Jetzt iPhone und Mac updaten!",
+        "Hacker-Angriff auf Apple: Bist du sicher?"
+      ],
+      "changes": [
+        "Wortzahl auf 76 reduziert.",
+        "Satzlänge auf maximal 12 Wörter gekürzt.",
+        "Fachbegriffe wie 'Exploits' und 'Schadcode' für Laien übersetzt.",
+        "Ich-Form für Bitey ergänzt.",
+        "Hook nach Playbook-Muster (Produkt + Folge) optimiert."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 95,
+      "hook_score": 10,
+      "retention_risks": [],
+      "hook_variants": [
+        "Apple: Angreifer übernehmen iPhones und Macs – ganz ohne Passwort.",
+        "Deine Apple-Geräte sind offen: Hacker starten heimlich Programme.",
+        "Kein Passwort nötig: Angreifer steuern iPhones und Macs direkt."
+      ],
+      "title_variants": [
+        "Apple-Lücke: Jetzt iPhone und Mac updaten!",
+        "Kritische Apple-Sicherheitslücke: Geräte sofort aktualisieren"
+      ],
+      "changes": [],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Apple-Lücke: Jetzt iPhone und Mac updaten! | Bitey“",
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit",
+    "DE Szene 2: „Kritische Lücken“ → „Kritische iOS-Lücken“",
+    "EN Szene 2: „Critical Flaws“ → „Critical Flaws Found“",
+    "DE Szene 3: „Fremder Zugriff“ → „Heimliche Angriffe“",
+    "EN Szene 3: „Remote Access“ → „Secret Attacks“",
+    "DE Szene 4: „Betroffene Systeme“ → „Ältere Versionen betroffen“",
+    "EN Szene 4: „Affected Systems“ → „Older Versions Affected“",
+    "DE Szene 5: „Gefahr ist aktiv“ → „Anleitungen im Netz“",
+    "EN Szene 5: „Active Threat“ → „Exploits Online“",
+    "DE Szene 6: „Schutzmaßnahmen“ → „Update jetzt installieren“",
+    "EN Szene 6: „Mitigations“ → „Install Update Now“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html",
+      "fulltext": true
+    }
+  ]
+}

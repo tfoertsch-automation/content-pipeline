@@ -1,0 +1,632 @@
+{
+  "de": {
+    "title": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Du fotografierst schnell deinen Personalausweis für ein Portal – und denkst dir nichts dabei.",
+        "keyword": "Dein Ausweis im Netz",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Aber das Foto landet meist nicht direkt beim Ziel, sondern wandert über fremde Server bis zum Datenspeicher.",
+        "keyword": "Fremde Zwischenstationen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Foto hochladen",
+          "Fremde Server",
+          "Datenspeicher"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Genau diese ungesicherten Zwischenstationen sind das Ziel von Kriminellen, wie Booking.com erst kürzlich warnen musste.",
+        "keyword": "Hacker-Ziel Nr. 1",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Im echten Leben im Portemonnaie bist du sicher, aber digital auf fremden Servern droht Identitätsdiebstahl durch Betrüger.",
+        "keyword": "Identitätsdiebstahl",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Echtes Leben",
+            "subtitle": "Im Portemonnaie",
+            "points": [
+              "Du behältst die Kont"
+            ]
+          },
+          {
+            "title": "Digital",
+            "subtitle": "Auf fremden Servern",
+            "points": [
+              "Daten oft ungeschütz"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Deshalb helfen dir drei einfache Schritte: Nur bei echten Pflichten senden, Foto unkenntlich machen, Daten nach Prüfung löschen lassen.",
+        "keyword": "Drei Schutz-Schritte",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Ausweis-Sicherheit",
+        "items": [
+          "Nur bei echten Pflichten senden",
+          "Ausweis-Foto unkenntlich machen",
+          "Daten nach Prüfung löschen lassen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dein Ausweis gehört dir – gib ihn im Netz nur dort her, wo es absolut unvermeidlich ist.",
+        "keyword": "Ausweis bleibt deiner",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wieder was gelernt.",
+        "keyword": "Wieder was gelernt",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Welche Ausweiskopie löschst du heute noch? Schreib's in die Kommentare. Und folg Bitey für das nächste Thema.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Wenn Online-Portale Ausweiskopien verlangen, landen diese oft auf fremden Servern. Erfahre, welche Risiken drohen und wie du deine Identitätsdaten wirksam schützt. Quellen: Golem.de (2024)",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#datenschutz",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "box",
+    "cta_question": "Welche Ausweiskopie löschst du heute noch?"
+  },
+  "en": {
+    "title": "Where does your ID go online? | Bitey explains",
+    "scenes": [
+      {
+        "text": "You quickly snap a photo of your ID for an online portal and think nothing of it.",
+        "keyword": "Your ID online",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "But the photo usually doesn't go straight to the target, bouncing across third-party servers to the database.",
+        "keyword": "Third-party stops",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Upload photo",
+          "Third-party servers",
+          "Database"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "These exact unsecured transit stops are targeted by criminals, as Booking.com recently had to warn.",
+        "keyword": "Hacker target no. 1",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Safe in your physical wallet, but on remote servers, digital identity theft by fraudsters looms large.",
+        "keyword": "Identity theft",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Real life",
+            "subtitle": "In your wallet",
+            "points": [
+              "You keep control"
+            ]
+          },
+          {
+            "title": "Digital",
+            "subtitle": "On remote servers",
+            "points": [
+              "Data often exposed"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Three simple steps help you: Only send when strictly required, blur parts of the ID, and request deletion after verification.",
+        "keyword": "3 protection steps",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "ID Security",
+        "items": [
+          "Send only when legally required",
+          "Blur sensitive ID parts",
+          "Request data deletion after check"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Your ID belongs to you, so only hand it over online when it is absolutely unavoidable.",
+        "keyword": "Your ID stays yours",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Now you know.",
+        "keyword": "Now you know",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Which ID copy will you delete today? Tell me in the comments. And follow Bitey for the next topic.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "When online portals request copies of your ID, they often end up on foreign servers. Learn about the risks and how to effectively protect your identity data. Sources: Golem.de (2024)",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#dataprivacy",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "box",
+    "cta_question": "Which ID copy will you delete today?"
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 4: 'Spalten im Bild werden nicht wortwörtlich im Text genannt.'"
+      ],
+      "issues": [
+        "Redakteur: Bild-Text-Synchronität bei Schritt 3 (Datenspeicher), Spalten in Szene 4 und Listenpunkt 1 in Szene 5 verletzt."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 7,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr relevantes Alltagsthema für jeden Zuschauer.",
+        "Konnektiver Aufbau mit klarem Nutzwert am Ende."
+      ],
+      "improve": [
+        "Szene 2: Datenspeicher im Text erwähnen.",
+        "Szene 4: Echtes Leben und Digital im Text nennen.",
+        "Szene 5: Nur bei echten Pflichten senden aussprechen."
+      ],
+      "viral_score": 82,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 5: 'Daten nach Prüfung löschen lasse' enthält einen Tippfehler und weicht vom gesprochenen Text ab."
+      ],
+      "issues": [
+        "Redakteur: Bild-Text-Inkonsistenz in Szene 5 (Spruch und Einblendung stimmten nicht exakt überein)."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr starker Alltagsbezug in Szene 1.",
+        "Perfekte Umsetzung von Flow- und List-Szenen."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Sätze sind optimal kurz, maximale Satzlänge auf 14 Wörter gekürzt, um den 13-Jährigen-Test perfekt zu bestehen."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Sofort greifbares Alltagsproblem mit starkem Datenschutz-Bezug",
+        "Klares 3-Schritte-Format für sofortige Umsetzung"
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr verständliche Erklärung für absolute IT-Laien.",
+        "Perfekte Einhaltung von Bild-Text-Synchronität nach Korrektur."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Sätze sind optimal kurz, maximale Satzlänge auf 14 Wörter gekürzt, um den 13-Jährigen-Test perfekt zu bestehen."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Sofort greifbares Alltagsproblem mit starkem Datenschutz-Bezug",
+        "Klares 3-Schritte-Format für sofortige Umsetzung"
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Booking.com musste erst kürzlich vor ungesicherten Zwischenstationen und Diebstahl von Ausweisdaten warnen (Golem.de 2024).",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die URL von Golem.de (2024) behandelt eine Datenpanne bei Identitätsprüfung und Booking.com Warnungen vor Diebstahl von Ausweisdaten."
+      },
+      {
+        "claim": "Fotos von Personalausweisen für Online-Portale wandern oft über Zwischenserver zum Datenspeicher, wo Risiken durch Betrüger und Identitätsdiebstahl drohen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Logischer Ablauf bei digitaler Datenübermittlung und allgemeines Risiko bei Datenpannen (bezogen auf den Booking.com-Vorfall in Q1)."
+      },
+      {
+        "claim": "Schutzmaßnahmen wie Ausweis nur bei Pflichten senden, Foto unkenntlich machen und Daten löschen lassen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemein anerkannte Best Practices zur Datensparsamkeit und zum Schutz von Ausweiskopien im Netz."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Visueller Text weicht vom gesprochenen Text ab."
+      ],
+      "hook_variants": [
+        "Dein Personalausweis im Netz ist nicht sicher!",
+        "Was passiert mit deinem Ausweisfoto im Hotel?",
+        "Gib deinen Personalausweis niemals so im Netz ab!"
+      ],
+      "title_variants": [
+        "Dein Ausweis im Netz",
+        "Wohin wandert dein Ausweis?"
+      ],
+      "changes": [
+        "Bild-Text-Synchronität in Szene 2, 4 und 5 korrigiert",
+        "Satzlängen optimiert"
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Personalausweis im Netz ist nicht sicher.",
+        "Was passiert mit dem Foto deines Ausweises?",
+        "Fotografierst du deinen Ausweis für Portale?"
+      ],
+      "title_variants": [
+        "Wohin wandert dein Ausweis im Netz?",
+        "Ausweis-Kopie im Netz: So schützt du dich"
+      ],
+      "changes": [
+        "Bild-Text-Konsistenz in Szene 5 korrigiert, damit der gesprochene Text exakt zum eingeblendeten Listeneintrag passt."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Ausweis im Netz – ungesichert auf fremden Servern?",
+        "Gibst du deinen Personalausweis online einfach so her?",
+        "Wem vertraust du deinen Ausweis im Internet an?"
+      ],
+      "title_variants": [
+        "Dein Ausweis im Netz",
+        "Wo landet dein Ausweis online?"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um den gemessenen Mangel (längster Satz 19 Wörter) zu beheben und unter 16 Wörter zu bleiben."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Personalausweis im Netz – bist du sicher?",
+        "Fotos von deinem Ausweis landen oft im Netz.",
+        "Gibst du online deinen Ausweis her? Pass auf."
+      ],
+      "title_variants": [
+        "Dein Ausweis im Netz",
+        "Ausweis online hochladen: So schützt du dich"
+      ],
+      "changes": [
+        "Szene 2 angepasst: Das Wort Datenspeicher in den gesprochenen Text integriert.",
+        "Szene 4 angepasst: Das Wort Digital in den gesprochenen Text integriert."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Ausweis im Netz – ungesichert auf fremden Servern?",
+        "Gibst du deinen Personalausweis online einfach so her?",
+        "Wem vertraust du deinen Ausweis im Internet an?"
+      ],
+      "title_variants": [
+        "Dein Ausweis im Netz",
+        "Wo landet dein Ausweis online?"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um den gemessenen Mangel (längster Satz 19 Wörter) zu beheben und unter 16 Wörter zu bleiben."
+      ],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Wohin wandert dein Ausweis im Netz? | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Titel mit Signatur: „Where does your ID go online? | Bitey explains“",
+    "DE Rechtschreibung: „Im echtem Leben im Portemonnaie bist du sicher, aber digital“ → „Im echten Leben im Portemonnaie bist du sicher, aber digital“",
+    "DE Rechtschreibung: „Daten nach Prüfung löschen lasse“ → „Daten nach Prüfung löschen lassen“",
+    "EN Rechtschreibung: „Request data deletion after chec“ → „Request data deletion after check“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: box"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html",
+      "fulltext": true
+    }
+  ]
+}

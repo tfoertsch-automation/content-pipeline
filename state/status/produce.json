@@ -1,41 +1,31 @@
 {
   "stage": "produce",
-  "day": "2026-12-20",
-  "started": "2026-12-20T12:55:11.110945+00:00",
+  "day": "2026-12-21",
+  "started": "2026-12-21T05:03:26.279752+00:00",
   "ok": true,
   "jobs": [
     {
+      "kind": "threat",
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "Apple-Lücke: Jetzt iPhone und Mac updaten! | Bitey",
+      "factcheck_ok": false,
+      "viral": 95
+    },
+    {
       "kind": "explain",
       "ok": true,
-      "version": 7,
-      "title": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-20-v7",
+      "version": 1,
+      "storyboard": true,
+      "title": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
       "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 92%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
-      },
-      "score": 9,
-      "viral": 89,
-      "qa": {
-        "de": false,
-        "en": true
-      }
+      "viral": 92
     }
   ],
-  "finished": "2026-12-20T13:02:43.450205+00:00",
-  "version": 7,
-  "title": "Warum deine Firewall Hacker einlädt | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-20-v7",
+  "finished": "2026-12-21T05:10:13.532518+00:00",
+  "version": 1,
+  "title": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
   "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 92%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
-  },
-  "score": 9,
-  "viral": 89,
-  "qa": {
-    "de": false,
-    "en": true
-  }
+  "viral": 92
 }
