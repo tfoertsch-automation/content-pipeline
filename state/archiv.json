@@ -17,12 +17,12 @@
       "youtube_de": {
         "id": "keLyjr1cxSE",
         "published": "2026-12-19T22:35:44Z",
-        "views": 68
+        "views": 71
       },
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 42
+        "views": 45
       }
     },
     {
@@ -40,12 +40,12 @@
       "youtube_de": {
         "id": "9vo74B6iM0Q",
         "published": "2026-12-19T22:57:06Z",
-        "views": 1
+        "views": 2
       },
       "youtube_en": {
         "id": "UagogHT6hT8",
         "published": "2026-12-19T22:56:00Z",
-        "views": 15
+        "views": 16
       }
     },
     {
@@ -93,7 +93,7 @@
       "youtube_en": {
         "id": "3iuVyC2jR00",
         "published": "2026-12-18T12:41:27Z",
-        "views": 10
+        "views": 11
       }
     },
     {
@@ -114,7 +114,7 @@
       "youtube_de": {
         "id": "rptwPYUK1Uo",
         "published": "2026-12-19T09:01:03Z",
-        "views": 64
+        "views": 65
       },
       "youtube_en": {
         "id": "clGU32JuL8U",
@@ -137,7 +137,7 @@
       "youtube_de": {
         "id": "ZlfXIWZ51rA",
         "published": "2026-12-19T19:05:55Z",
-        "views": 41
+        "views": 43
       },
       "youtube_en": {
         "id": "dmc7eRuq91I",
@@ -162,7 +162,7 @@
       "youtube_de": {
         "id": "CEhpjRIVKHA",
         "published": "2026-12-20T08:44:43Z",
-        "views": 11
+        "views": 13
       },
       "youtube_en": {
         "id": "PUr8is3fEjE",
@@ -185,12 +185,12 @@
       "youtube_de": {
         "id": "tFbVdTE2F-Q",
         "published": "2026-12-20T16:41:50Z",
-        "views": 23
+        "views": 32
       },
       "youtube_en": {
         "id": "7bypd5EVWGs",
         "published": "2026-12-20T16:44:12Z",
-        "views": 1
+        "views": 3
       }
     },
     {
@@ -204,8 +204,18 @@
       "topic_id": "",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-21-v2",
-      "handed_over": "2026-12-21T05:57:59.223575+00:00"
+      "handed_over": "2026-12-21T05:57:59.223575+00:00",
+      "youtube_de": {
+        "id": "bEBRYAaKy8I",
+        "published": "2026-12-21T06:02:06Z",
+        "views": 8
+      },
+      "youtube_en": {
+        "id": "w5JAaU4dktI",
+        "published": "2026-12-21T06:05:45Z",
+        "views": 2
+      }
     }
   ],
-  "youtube_sync": "2026-12-21T00:16:49.508218+00:00"
+  "youtube_sync": "2026-12-21T06:18:44.442995+00:00"
 }
