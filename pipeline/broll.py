@@ -100,19 +100,23 @@ def _search(q: str) -> str | None:
 
 def frames(q: str, seconds: float, fps: int, w: int, h: int) -> list[Path]:
     """Lädt (einmal je Suche) einen Hochkant-Clip und zerlegt ihn in abgedunkelte JPEG-Einzelbilder."""
+    import fcntl
     try:
         d = CACHE / hashlib.sha1(f"{q}|{seconds:.1f}".encode()).hexdigest()[:16]
-        if not d.exists():
+        CACHE.mkdir(parents=True, exist_ok=True)
+        lock = open(CACHE / (d.name + ".lock"), "w")
+        fcntl.flock(lock, fcntl.LOCK_EX)  # DE und EN rendern parallel – nur einer lädt, der andere wartet
+        if not d.exists() or not any(d.glob("f*.jpg")):
             link = _search(q)
             if not link:
                 return []
-            d.mkdir(parents=True)
+            d.mkdir(parents=True, exist_ok=True)
             src = d / "clip.mp4"
             req = urllib.request.Request(link, headers={"User-Agent": "bitey-pipeline"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 src.write_bytes(r.read())
             vf = (f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={fps},"
-                  "eq=brightness=-0.12:saturation=0.75")
+                  "eq=brightness=-0.04:saturation=0.9")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-t", f"{seconds + 0.6:.2f}",
                             "-vf", vf, "-q:v", "5", str(d / "f%04d.jpg")], check=True)
         return sorted(d.glob("f*.jpg"))
@@ -121,13 +125,13 @@ def frames(q: str, seconds: float, fps: int, w: int, h: int) -> list[Path]:
         return []
 
 
-def layer(fr: list[Path], age: float, rest: float, fps: int, w: int, h: int) -> str:
+def layer(fr: list[Path], age: float, rest: float, fps: int, w: int, h: int, first: float = 0.0) -> str:
     """SVG-Hintergrund aus dem passenden Einzelbild, sanft ein-/ausgeblendet, mit Abdunklung für Lesbarkeit."""
     if not fr:
         return ""
     img = fr[min(len(fr) - 1, max(0, int(age * fps)))]
-    a = max(0.0, min(1.0, age / 0.35, (rest + 0.1) / 0.35))
+    a = max(0.0, min(1.0, (age + first) / 0.35, (rest + 0.1) / 0.35))
     b64 = base64.b64encode(img.read_bytes()).decode()
     return (f'<g opacity="{a:.2f}"><image width="{w}" height="{h}" preserveAspectRatio="xMidYMid slice" '
             f'href="data:image/jpeg;base64,{b64}"/>'
-            f'<rect width="{w}" height="{h}" fill="#07111d" opacity="0.38"/></g>')
+            f'<rect width="{w}" height="{h}" fill="#07111d" opacity="0.22"/></g>')
