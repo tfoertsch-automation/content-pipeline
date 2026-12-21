@@ -1,0 +1,25 @@
+name: Design-Studie
+on:
+  schedule:
+    - cron: "23 2 1 * *"
+  push:
+    branches: [main]
+    paths: [".github/design-now"]
+permissions:
+  contents: write
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+        run: python3 -m pipeline.design
+      - if: always()
+        run: bash scripts/commit-state.sh "Design-Studie ${{ github.run_id }}"
