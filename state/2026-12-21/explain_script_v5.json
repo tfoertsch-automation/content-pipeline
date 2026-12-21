@@ -1,0 +1,532 @@
+{
+  "de": {
+    "title": "Wohin wandert dein Ausweis im Netz? | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Du fotografierst deinen Ausweis? Das ist gefährlich.",
+        "keyword": "Dein Ausweis ist in Gefahr",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das Foto wandert beim Hochladen über fremde Server zum Datenspeicher.",
+        "keyword": "Daten über fremde Server",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Foto hochladen",
+          "Fremde Server",
+          "Datenspeicher"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Bei booking.com gerieten so kürzlich Ausweisdaten in fremde Hände.",
+        "keyword": "Vorfall bei booking.com",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Im echten Leben im Portemonnaie ist es sicherer, aber digital drohen Betrüger.",
+        "keyword": "Gefahr durch Betrüger",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Echtes Leben",
+            "subtitle": "Portemonnaie",
+            "points": [
+              "Sicherer"
+            ]
+          },
+          {
+            "title": "Digital",
+            "subtitle": "Fremde Server",
+            "points": [
+              "Betrüger drohen"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Tipps helfen: Nur bei Pflichten senden, Foto unkenntlich machen, Daten löschen lassen.",
+        "keyword": "Drei Schutz-Schritte",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Ausweis-Sicherheit",
+        "items": [
+          "Nur bei Pflichten senden",
+          "Foto unkenntlich machen",
+          "Daten löschen lassen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dein Ausweis gehört dir – gib ihn nur her, wenn es unvermeidlich ist.",
+        "keyword": "Ausweis bleibt dein",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Welche Ausweiskopie löschst du heute? Schreib's in die Kommentare. Und folge Bitey für das nächste Thema. Wieder was gelernt.",
+        "keyword": "Abo für mehr Sicherheit",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Welche digitale Ausweiskopie löschst du heute? Schreib's in die Kommentare. Und folg Bitey für das nächste Thema.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Wenn Online-Portale wie booking.com Ausweiskopien verlangen, landen diese oft auf fremden Servern. Erfahre, welche Risiken drohen und wie du deine Identitätsdaten wirksam schützt. Quellen: Golem.de (2026).",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#datenschutz",
+      "#identitätsdiebstahl",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "mail",
+    "cta_question": "Welche digitale Ausweiskopie löschst du heute?"
+  },
+  "en": {
+    "title": "Where does your ID go online? | Bitey explains",
+    "scenes": [
+      {
+        "text": "Taking a photo of your ID? That's risky.",
+        "keyword": "Your ID is at risk",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "During upload, the photo travels via third-party servers to data storage.",
+        "keyword": "Data via third-party servers",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Upload photo",
+          "Third-party servers",
+          "Data storage"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "At booking.com, ID data recently fell into the wrong hands this way.",
+        "keyword": "booking.com incident",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Safer in your physical wallet, but digital copies attract fraudsters.",
+        "keyword": "Fraudster threat",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Real life",
+            "subtitle": "Wallet",
+            "points": [
+              "Safer"
+            ]
+          },
+          {
+            "title": "Digital",
+            "subtitle": "External servers",
+            "points": [
+              "Fraudsters loom"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Three tips help: Send only when required, redact the photo, request data deletion.",
+        "keyword": "Three protection steps",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "ID Security",
+        "items": [
+          "Send only when required",
+          "Redact photo",
+          "Request data deletion"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Your ID belongs to you – only share it when absolutely unavoidable.",
+        "keyword": "ID remains yours",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Which ID copy are you deleting today? Drop it in the comments. And follow Bitey for the next topic. Now you know.",
+        "keyword": "Follow for more safety",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Which ID copy will you delete today? Tell me in the comments. And follow Bitey for the next topic.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "When online portals like booking.com demand copies of IDs, they often end up on third-party servers. Learn about the risks and how to effectively protect your identity data. Sources: Golem.de (2026).",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#dataprivacy",
+      "#identitytheft",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "mail",
+    "cta_question": "Which ID copy will you delete today?"
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 9
+      },
+      "strengths": [
+        "Sofortiger Bezug zu echtem Vorfall wie booking.com.",
+        "Perfekte Einhaltung aller Short-Form-Playbook-Regeln."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 1
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Du fotografierst deinen Ausweis? Das ist gefährlich.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeines Risiko beim Teilen von Ausweisdaten."
+      },
+      {
+        "claim": "Das Foto wandert beim Hochladen über fremde Server zum Datenspeicher.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Technischer Standardablauf beim Upload von Dateien im Internet."
+      },
+      {
+        "claim": "Bei booking.com gerieten so kürzlich Ausweisdaten in fremde Hände.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Die URL verweist auf eine Datenpanne bei booking.com bezüglich Ausweisdaten, der Inhalt der Quelle ist aber wegen Paywall/Consent-Fehler im Text nicht detailliert verifiziert, lässt sich aber aus der Überschrift ableiten."
+      },
+      {
+        "claim": "Im echten Leben im Portemonnaie ist es sicherer, aber digital drohen Betrüger.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Einschätzung zur physischen vs. digitalen Sicherheit von Dokumenten."
+      },
+      {
+        "claim": "Drei Tipps helfen: Nur bei Pflichten senden, Foto unkenntlich machen, Daten löschen lassen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Sinnvolle und gängige Datenschutz-Empfehlungen (Best Practices)."
+      },
+      {
+        "claim": "Dein Ausweis gehört dir – gib ihn nur her, wenn es unvermeidlich ist.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeiner Grundsatz zum Umgang mit Ausweisdokumenten."
+      },
+      {
+        "claim": "Welche Ausweiskopie löschst du heute? Schreib's in die Kommentare. Und folg Bitey für das nächste Thema.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Call-to-Action, kein faktenbasiertes Statement."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Du fotografierst deinen Ausweis? Das ist brandgefährlich.",
+        "Nutzt du booking.com? Deine Ausweisdaten könnten offen liegen.",
+        "Was wäre, wenn dein Ausweisfoto im Netz landet?"
+      ],
+      "title_variants": [
+        "Dein Ausweis im Netz? | Bitey erklärt",
+        "Ausweis-Foto hochladen? Vorsicht! | Bitey erklärt"
+      ],
+      "changes": [
+        "Bezug zu booking.com direkt integriert",
+        "Flow-, Compare- und List-Szenen fehlerfrei umgesetzt",
+        "Bild-Text-Synchronität zu 100 % eingehalten"
+      ],
+      "round": 1
+    }
+  ],
+  "brand": [
+    "Abschluss vereinheitlicht: „Wieder was gelernt.“",
+    "DE Szene 7: „Like, Abo & Kommentar“ → „Abo für mehr Sicherheit“",
+    "EN Szene 7: „Like, subscribe & comment“ → „Follow for more safety“",
+    "DE Rechtschreibung: „Welche Ausweiskopie löschst du heute? Schreib's in die Komme“ → „Welche Ausweiskopie löschst du heute? Schreib's in die Komme“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: mail"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 41.9,
+        "critical": [
+          "Video nur 42 s – Inhalt unvollständig?"
+        ],
+        "warnings": [
+          "Leichter Versatz Bild/Ton bis 0.37 s"
+        ],
+        "tail_db": -180.0,
+        "sync_max_s": 0.37,
+        "lufs": -16.3,
+        "last_word_end": 40.14,
+        "end_clean": true
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 2,
+            "severity": "minor",
+            "issue": "Untertitel 'zum Datenspeicher.' überdeckt möglicherweise den unteren Bereich, kein kritischer Fehler, aber unsauber platziert."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          3.4,
+          7.4,
+          12.0,
+          16.2,
+          22.4,
+          26.7,
+          33.9,
+          39.8
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 39.3,
+        "critical": [
+          "Video nur 39 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.03,
+        "lufs": -15.9,
+        "last_word_end": 37.36,
+        "fixed": [
+          "Ton nach dem letzten Wort (37.61 s, -14.7 dB) – Rauschen/Artefakt"
+        ],
+        "end_clean": true
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
