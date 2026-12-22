@@ -2,12 +2,12 @@
  "2026-12-22:explain": {
   "version": 3,
   "stage": "video",
-  "step": "Skript übernehmen/überarbeiten",
-  "detail": "",
+  "step": "Fehler",
+  "detail": "Gemini fehlgeschlagen: gemini-omni-flash-preview: HTTP 429 (Tageskontingent) | gemini-omni-1.2-flash: HTTP 429 (Tageskon",
   "n": 1,
   "of": 6,
   "started": "2026-12-22T12:15:32.701426+00:00",
-  "updated": "2026-12-22T12:15:35.086272+00:00",
+  "updated": "2026-12-22T12:15:53.021999+00:00",
   "run": "51054722706"
  }
 }
