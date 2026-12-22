@@ -33,8 +33,14 @@
         "Länge: 28 s · Ziel 40–50 s"
       ],
       "title_de": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
-      "title_en": "Smart home in the cloud: blessing or risk? | Bitey explains"
+      "title_en": "Smart home in the cloud: blessing or risk? | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 3,
+    "received": "2026-12-22T13:44:33+00:00",
+    "note": "Freigegeben"
+  }
 }
