@@ -1,0 +1,780 @@
+[
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 82.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um root Rechte zu erlangen, um einen Denial of Service herbeizuführen oder einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852",
+        "published": "2026-12-21T12:50:48+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux-Kernel ausnutzen, um nicht näher spezifizierte Angriffe durchzuführen, die möglicherweise zu einer Denial-of-Service-Bedingung führen oder eine Speicherbeschädigung verursachen können.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0614",
+        "published": "2026-12-21T12:44:11+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service zu verursachen, Sicherheitsmaßnahmen zu umgehen, Informationen offenzulegen, weitere nicht spezifizierte Auswirkungen zu verursachen und potentiell Code auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0861",
+        "published": "2026-12-21T12:44:10+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux-Kernel ausnutzen, um nicht näher spezifizierte Angriffe durchzuführen, die möglicherweise zu einer Denial-of-Service- Bedingung führen oder eine Speicherbeschädigung verursachen können.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0421",
+        "published": "2026-12-21T12:44:08+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux-Kernel ausnutzen, um nicht näher spezifizierte Angriffe durchzuführen, die möglicherweise zu einer Denial-of-Service- Bedingung führen oder eine Speicherbeschädigung verursachen können.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0280",
+        "published": "2026-12-21T12:44:06+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen erm gliche",
+    "kind": "event",
+    "score": 64.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen oder um nicht spezifizierte Auswirkungen zu erzielen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0009",
+        "published": "2026-12-21T12:44:00+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1350",
+        "published": "2026-12-21T12:43:34+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux-Kernel ausnutzen, um einen Denial-of-Service-Zustand zu erzeugen und weitere nicht spezifizierte Angriffe zu starten.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0047",
+        "published": "2026-12-21T12:43:31+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service und unspezifischen Angriff",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux-Kernel ausnutzen, um einen Denial-of-Service-Zustand zu erzeugen oder einen unspezifischen Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1259",
+        "published": "2026-12-21T12:43:05+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder vertrauliche Informationen offenzulegen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2403",
+        "published": "2026-12-21T12:42:10+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch google chrome microsoft edge mehrere schwachstel",
+    "kind": "event",
+    "score": 57.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome / Microsoft Edge: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome / Microsoft Edge ausnutzen, um möglicherweise beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, die Browser-Sandbox zu umgehen, Spoofing-Angriffe durchzuführen, vertrauliche Informationen offenzulegen, Daten zu manipulieren, einen Denial-of-Service-Z",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5144",
+        "published": "2026-12-21T12:27:03+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome / Microsoft Edge: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome / Microsoft Edge ausnutzen, um möglicherweise beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, einen Denial-of-Service-Zustand auszulösen, Spoofing-Angriffe durchzuführen oder andere, nicht näher spezifiziert",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4303",
+        "published": "2026-12-21T12:25:04+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch google chrome und microsoft edge mehrere schwach",
+    "kind": "event",
+    "score": 55.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome und Microsoft Edge: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome und Microsoft Edge ausnutzen, um beliebigen Programmcode auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, einen Denial-of-Service-Zustand auszulösen, Spoofing-Angriffe durchzuführen oder andere, nicht näher spezifizierte Ang",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4636",
+        "published": "2026-12-21T12:25:51+00:00"
+      }
+    ]
+  },
+  {
+    "id": "shinyhunters suspect accused of plotting to kill former goog",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: 4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "Hacker News: Mixture-of-Loops Transformer",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+        "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a ",
+        "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+        "published": "2026-12-21T18:33:29+00:00"
+      }
+    ]
+  },
+  {
+    "id": "nearly 5 000 fake ai agent skills flood skills sh rankings t",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Upload your agent logs to accelerate open-source LLM research",
+      "Hacker News: 4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "Hacker News: Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "Hacker News: OpenAI halts AI experiment after agents begin pursuing own goals"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A cod",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "published": "2026-12-21T12:29:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "your post quantum migration needs five deadlines",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Don't cancel your subscriptions, open-source your traces",
+      "Hacker News: Upload your agent logs to accelerate open-source LLM research",
+      "Hacker News: Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "Hacker News: Cancel your Pro, Max, or Ultra subscription"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Your Post-Quantum Migration Needs Five Deadlines",
+        "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains co",
+        "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+        "published": "2026-12-21T11:30:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "recap wechat 0 click microsoft 365 spoofing redis hack ai pa",
+    "kind": "event",
+    "score": 51.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "Hacker News: Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "Hacker News: Denmark is the second country where nobody is buying gas cars anymore"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+        "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend reque",
+        "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+        "published": "2026-12-21T15:10:41+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel system security services daemon sssd schwachst",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: 3FS: High Performance Distributed Filesystem",
+      "Hacker News: Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "Hacker News: Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] System Security Services Daemon (SSSD): Schwachstelle ermöglicht Erlangen von Administratorrechten",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle in System Security Services Daemon (SSSD) und Red Hat Enterprise Linux ausnutzen, um Administratorrechte zu erlangen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5357",
+        "published": "2026-12-21T12:27:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch google cloud platform mehrere schwachstellen",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Working on Servo and improving the web platform for everyone",
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Cloud Platform: Mehrere Schwachstellen",
+        "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Google Cloud Platform ausnutzen, um Sicherheitsvorkehrungen zu umgehen und seine Privilegien zu erhöhen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5371",
+        "published": "2026-12-21T12:27:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 51.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen, vertrauliche Informationen offenlegen oder Root-Rechte erlangen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2970",
+        "published": "2026-12-21T12:55:54+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen oder einen nicht spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1927",
+        "published": "2026-12-21T12:43:08+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen oder einen unspezifischen Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-2173",
+        "published": "2026-12-21T12:43:07+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um nicht näher spezifizierte Angriffe durchzuführen, dazu können DoS-Angriffe, die Offenlegung von Informationen, die Beschädigung des Speichers oder die Umgehung von Sicherheitsmaßnahmen gehören.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2527",
+        "published": "2026-12-21T12:42:31+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand zu verursachen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1454",
+        "published": "2026-12-21T12:42:07+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ios und macos apple updates m ssen wegen exploits eingespiel",
+    "kind": "event",
+    "score": 51.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: A 17 year old macOS bug",
+      "Hacker News: Apple Container (2025)",
+      "Hacker News: macOS Golden Gate 27.3.1 Released"
+    ],
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "iOS und MacOS: Apple-Updates müssen wegen Exploits eingespielt werden",
+        "summary": "Apple hat zahlreiche Sicherheitslücken in iOS und MacOS geschlossen. Es gibt bereits Exploits, weshalb das Aufspielen Pflicht ist. ( Apple , iPhone )",
+        "url": "https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html",
+        "published": "2026-12-20T14:25:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "google project zero verk rzt offenlegungsfristen",
+    "kind": "event",
+    "score": 51.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine",
+      "Hacker News: Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "Hacker News: ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs"
+    ],
+    "news": [
+      {
+        "source": "Security-Insider",
+        "title": "Google Project Zero verkürzt Offenlegungsfristen",
+        "summary": "Google will Schwachstellen, die sein Team findet, künftig schneller öffentlich machen. Die Frist sinkt schrittweise von 90 auf 30 Tage. Damit steigt auch der Druck auf Unternehmen, verfügbare Sicherheitsupdates zeitnah einzuspielen.",
+        "url": "https://www.security-insider.de/google-project-zero-verkuerzt-frist-schwachstellen-offenlegung-a-edc3feebb2da45d6d54f22bfadf43b15/",
+        "published": "2026-12-21T15:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-145459",
+    "kind": "cve",
+    "score": 48.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Apple Container (2025)",
+      "Hacker News: Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "Hacker News: ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "published": "2026-12-22T02:39:40+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch google chrome mehrere schwachstellen",
+    "kind": "event",
+    "score": 47.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome ausnutzen, um beliebigen Programmcode auszuführen, Sicherheitsmaßnahmen zu umgehen, Informationen auszulesen oder seine Berechtigungen zu erweitern.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5305",
+        "published": "2026-12-21T12:27:26+00:00"
+      }
+    ]
+  },
+  {
+    "id": "smart home hersteller shelly cloud pausiert nach cyberangrif",
+    "kind": "event",
+    "score": 47.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "Hacker News: Free the Firmware",
+      "Hacker News: Sao Paulo gym offers workouts and dignity for homeless and recovering addicts"
+    ],
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Smart-Home-Hersteller: Shelly Cloud pausiert nach Cyberangriff Firmware-Updates",
+        "summary": "Wer Shelly Cloud für die Steuerung seiner Smart-Home-Geräte nutzt, sollte zügig sein Passwort ändern. Auch E-Mail- und IP-Adressen sind abgeflossen. ( Datenleck , API )",
+        "url": "https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html",
+        "published": "2026-12-21T09:37:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "researcher chains rcs attachment flaw to zero click code exe",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine",
+      "Hacker News: Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "Hacker News: ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+        "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Go",
+        "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+        "published": "2026-12-21T18:09:44+00:00"
+      }
+    ]
+  },
+  {
+    "id": "investment scam spreads android rooting and ios malware targ",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: IACR Board Statement on AI and the Future of Open Cryptographic Research"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+        "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-on",
+        "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+        "published": "2026-12-21T11:30:25+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ai pushes meta and microsoft to accelerate post quantum migr",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Upload your agent logs to accelerate open-source LLM research",
+      "Hacker News: Meta Spies on Muse Conversations",
+      "Hacker News: Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "Hacker News: Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+        "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+        "published": "2026-12-21T16:59:49+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ivanti takes cloud itsm offline after attackers use stolen c",
+    "kind": "event",
+    "score": 46.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Portugal's largest bank shuts website and app after cyberattack",
+      "Hacker News: OpenAI halts AI experiment after agents begin pursuing own goals",
+      "Hacker News: Rozz Games quits the game industry after someone used ChatGPT to clone his game"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm ",
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "published": "2026-12-21T18:53:31+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update kritisch microsoft developer tools mehrere schwachste",
+    "kind": "event",
+    "score": 45.7,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic's developer backlash has officially broken a GitHub record"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [kritisch] Microsoft Developer Tools: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in verschiedenen Microsoft Entwicklerwerkzeugen ausnutzen, Sicherheitsfunktionen zu umgehen, Berechtigungen zu eskalieren, vertrauliche Informationen offenzulegen, Denial-of-Service-Zustände herbeizuführen oder Code auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5090",
+        "published": "2026-12-21T12:27:03+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat openshift container platform mehrere s",
+    "kind": "event",
+    "score": 45.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Working on Servo and improving the web platform for everyone",
+      "Hacker News: Apple Container (2025)"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat OpenShift Container Platform: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat OpenShift Container Platform ausnutzen, um einen Denial of Service Angriff durchzuführen oder beliebigen Programmcode auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5273",
+        "published": "2026-12-21T12:27:25+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel schwachstelle erm glicht denial o",
+    "kind": "event",
+    "score": 45.3,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0194",
+        "published": "2026-12-21T12:44:04+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0184",
+        "published": "2026-12-21T12:44:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "attackers run malicious code in gemini cli and other builds ",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Not a great way for paying back what you learned from others",
+      "Hacker News: I got a live feed of everyone's Gemini chat titles",
+      "Hacker News: 4k malicious agent skills on skills.sh deliver a Windows infostealer"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+        "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could down",
+        "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+        "published": "2026-12-21T12:21:36+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux lodash schwachstelle er",
+    "kind": "event",
+    "score": 42.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (Lodash): Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0362",
+        "published": "2026-12-21T12:44:09+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux libreswan schwachstel",
+    "kind": "event",
+    "score": 42.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (Libreswan): Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle in Red Hat Enterprise Linux in Libreswan ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0950",
+        "published": "2026-12-21T12:43:06+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel util linux schwachstelle erm glicht denial of ",
+    "kind": "event",
+    "score": 42.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] util-linux: Schwachstelle ermöglicht Denial of Service und Offenlegung von Informationen",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle in util-linux ausnutzen, um einen Denial of Service Angriff durchzuführen oder Informationen offenzulegen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2121",
+        "published": "2026-12-21T12:42:30+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux nodejs nodemon mehrer",
+    "kind": "event",
+    "score": 42.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (nodejs-nodemon): Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4438",
+        "published": "2026-12-21T12:25:06+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux cockpit mehrere schwa",
+    "kind": "event",
+    "score": 42.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (cockpit): Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux (cockpit) ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4301",
+        "published": "2026-12-21T12:24:43+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel samsung android mehrere schwachstellen",
+    "kind": "event",
+    "score": 41.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Samsung Android: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Samsung Android ausnutzen, um beliebigen Code auszuführen, Sicherheitsvorkehrungen zu umgehen, Informationen offenzulegen, Daten zu manipulieren oder Systemfunktionen auszulösen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5070",
+        "published": "2026-12-21T12:27:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux insights core dnsmasq",
+    "kind": "event",
+    "score": 40.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "Hacker News: An Update from the GameMaker Team"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (insights-core, dnsmasq, HTTP::Date for Perl, perl-Text-CSV_XS): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Informationen offenzulegen oder um einen Denial-of-Service-Zustand zu verursachen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5004",
+        "published": "2026-12-21T12:26:40+00:00"
+      }
+    ]
+  },
+  {
+    "id": "single sign on system keycloak l cke erm glicht konto bernah",
+    "kind": "event",
+    "score": 39.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: EY study finds AI value is lost where work hasn’t been redesigned",
+      "Hacker News: Anthropic designed Rattle to prevent ML research",
+      "Hacker News: 3FS: High Performance Distributed Filesystem",
+      "Hacker News: Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]"
+    ],
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Single-Sign-on-System Keycloak: Lücke ermöglicht Kontoübernahme",
+        "summary": "In Keycloak klafft eine kritische Lücke, die Angreifern aus dem Netz die Übernahme von Konten ermöglicht. Ein Update ist verfügbar.",
+        "url": "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html",
+        "published": "2026-12-21T12:57:00+00:00"
+      }
+    ]
+  }
+]

@@ -1,0 +1,436 @@
+{
+  "token": "[BITEY-2026-12-22]",
+  "model": "gemini-3-flash-preview",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Apple Zero-Day: iPhone-Lücke wird aktiv ausgenutzt",
+      "title_en": "Apple Zero-Day: iPhone flaw under active attack",
+      "hook_de": "Apple warnt vor einem Zero-Day-Exploit auf deinem iPhone.",
+      "hook_en": "Apple warns of an active zero-day exploit on your iPhone.",
+      "summary_de": "Apple hat eine kritische Lücke in iOS und iPadOS geschlossen (CVE-2026-145459), die bereits für gezielte Angriffe genutzt wird. Betroffen ist die MobileBackup-Komponente beim Verarbeiten von SQLite-Datenbanken.",
+      "action_de": "Installiere sofort die neuesten Updates für iOS und iPadOS.",
+      "why": "Aktiv ausgenutzte Zero-Day-Lücke in einem extrem verbreiteten Endverbraucher-Produkt.",
+      "ampel": "rot",
+      "display": "cve",
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Milliarden iPhones und iPads weltweit im privaten und geschäftlichen Einsatz.",
+      "known_public": 10,
+      "known_it": 10,
+      "viral_score": 95,
+      "viral_why": "Jeder iPhone-Besitzer ist potenziell betroffen; 'Zero-Day' erzeugt hohe Dringlichkeit.",
+      "news_score": 10,
+      "viewer_impact": 10,
+      "story_score": 8,
+      "visual_score": 8,
+      "action_score": 10,
+      "strength_de": "Maximale Betroffenheit der Zuschauer.",
+      "weakness_de": "Apple-Updates sind häufige News; Fokus auf 'aktive Ausnutzung' legen.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 91
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Zero-Click-Gefahr: Google Messages unter Beschuss",
+      "title_en": "Zero-Click threat: Google Messages targeted",
+      "hook_de": "Hacker übernehmen dein Android-Handy durch eine einfache RCS-Nachricht.",
+      "hook_en": "Hackers take over your Android phone via a simple RCS message.",
+      "summary_de": "Ein Sicherheitsforscher hat demonstriert, wie über RCS-Anhänge Code auf Android-Geräten ausgeführt werden kann – ohne dass der Nutzer interagiert. Google hat bereits erste Änderungen am Dienst vorgenommen.",
+      "action_de": "Halte die Google Messages App und deine Android-Systemkomponenten aktuell.",
+      "why": "Zero-Click-Lücken sind die gefährlichste Art von Angriffen für Smartphone-Nutzer.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Standard-Messenger auf fast allen modernen Android-Smartphones.",
+      "known_public": 9,
+      "known_it": 9,
+      "viral_score": 92,
+      "viral_why": "Zero-Click-Angriffe wirken wie Magie und lösen starke Besorgnis aus.",
+      "news_score": 9,
+      "viewer_impact": 10,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 6,
+      "strength_de": "Hoher Gruselfaktor durch 'kein Klick nötig'.",
+      "weakness_de": "Keine spezifische CVE-Nummer im Text genannt.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 82
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Shelly Cloud: Cyberangriff auf Smart-Home-Riesen",
+      "title_en": "Shelly Cloud: Cyberattack on smart home giant",
+      "hook_de": "Dein Smart Home ist in Gefahr: Shelly Cloud meldet Cyberangriff.",
+      "hook_en": "Your smart home is at risk: Shelly Cloud reports cyberattack.",
+      "summary_de": "Der Hersteller Shelly musste seine Cloud-Dienste nach einem Angriff teilweise pausieren. E-Mail-Adressen und IP-Daten von Nutzern sind abgeflossen, was gezielte Phishing-Angriffe ermöglicht.",
+      "action_de": "Ändere sofort dein Passwort für die Shelly Cloud und aktiviere MFA.",
+      "why": "Direkte Betroffenheit von Privatnutzern im eigenen Zuhause.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Sehr verbreitete Smart-Home-Lösung bei Bastlern und im Massenmarkt.",
+      "known_public": 7,
+      "known_it": 8,
+      "viral_score": 85,
+      "viral_why": "Smart Home Sicherheit ist ein emotionales Thema für viele Zuschauer.",
+      "news_score": 9,
+      "viewer_impact": 8,
+      "story_score": 7,
+      "visual_score": 8,
+      "action_score": 10,
+      "strength_de": "Konkrete Handlungsaufforderung (Passwort ändern).",
+      "weakness_de": "Shelly ist weniger bekannt als Apple oder Google.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 78
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "KI-Malware: 5.000 Fake-Skills fluten Verzeichnis",
+      "title_en": "AI Malware: 5,000 fake skills flood directory",
+      "hook_de": "Fünftausend gefälschte KI-Agenten verbreiten gefährliche Malware auf Windows-Systemen.",
+      "hook_en": "Five thousand fake AI agents spread dangerous malware on Windows systems.",
+      "summary_de": "Das Verzeichnis skills.sh wurde mit tausenden bösartigen KI-Agenten-Skills geflutet. Diese installieren einen Infostealer auf Windows-Rechnern, um sensible Daten und Passwörter abzugreifen.",
+      "action_de": "Prüfe installierte KI-Agent-Erweiterungen kritisch und nutze nur verifizierte Quellen.",
+      "why": "Verbindung von KI-Hype mit Supply-Chain-Angriffen.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Relevant für Entwickler und Power-User, die KI-Tools nutzen.",
+      "known_public": 5,
+      "known_it": 9,
+      "viral_score": 80,
+      "viral_why": "KI ist das Trendthema schlechthin; die Gefahr ist neuartig.",
+      "news_score": 9,
+      "viewer_impact": 5,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 7,
+      "strength_de": "Aktualität und Trendbezug.",
+      "weakness_de": "Nischenthema für Leute, die KI-Agenten aktiv nutzen.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 65
+    },
+    {
+      "rank": 5,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Mordkomplott: ShinyHunters-Hacker vor Gericht",
+      "title_en": "Murder plot: ShinyHunters hacker in court",
+      "hook_de": "Hacker planten Mord an einem Google-Forscher nach Daten-Diebstahl.",
+      "hook_en": "Hackers planned to murder a Google researcher after data theft.",
+      "summary_de": "Ein mutmaßliches Mitglied der Gruppe ShinyHunters steht in Rotterdam vor Gericht. Ihm wird vorgeworfen, einen Auftragsmord an einem Google-Sicherheitsforscher und einem Ex-Mitglied geplant zu haben.",
+      "action_de": "Keine direkte Aktion nötig; ein Mahnmal für die Gefährlichkeit krimineller Banden.",
+      "why": "Extremer Story-Faktor; zeigt die Eskalation von Cyberkriminalität zu physischer Gewalt.",
+      "ampel": "gelb",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "ShinyHunters ist bekannt für massive Datenlecks (z.B. Ticketmaster, Santander).",
+      "known_public": 4,
+      "known_it": 8,
+      "viral_score": 88,
+      "viral_why": "True-Crime-Elemente funktionieren in Shorts extrem gut.",
+      "news_score": 9,
+      "viewer_impact": 2,
+      "story_score": 10,
+      "visual_score": 6,
+      "action_score": 1,
+      "strength_de": "Unglaubliche Story, die Zuschauer bis zum Ende hält.",
+      "weakness_de": "Kein Nutzwert für die eigene Sicherheit.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 55,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Ivanti: Cloud-ITSM nach Datenklau offline",
+      "title_en": "Ivanti: Cloud ITSM offline after data theft",
+      "hook_de": "Ivanti schaltet Cloud-Dienste nach Diebstahl von Kunden-Passwörtern ab.",
+      "hook_en": "Ivanti shuts down cloud services after customer password theft.",
+      "summary_de": "Angreifer haben Zugriff auf eine Ivanti-Datenbank mit Kunden-Credentials erlangt. Diese wurden bereits genutzt, um in Microsoft-365-Umgebungen von Kunden einzudringen. Der Dienst wurde vorerst deaktiviert.",
+      "action_de": "Ivanti-Kunden müssen alle geteilten Passwörter und API-Keys sofort rotieren.",
+      "why": "Schwerer Vorfall bei einem großen Security-Dienstleister.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Ivanti-Produkte sind in vielen großen Konzernen und Behörden im Einsatz.",
+      "known_public": 2,
+      "known_it": 9,
+      "viral_score": 72,
+      "viral_why": "Versagen eines Security-Anbieters sorgt immer für Diskussionen.",
+      "news_score": 9,
+      "viewer_impact": 3,
+      "story_score": 7,
+      "visual_score": 6,
+      "action_score": 8,
+      "strength_de": "Konkreter Vorfall mit hohem Schadenspotenzial.",
+      "weakness_de": "Markenname Ivanti ist außerhalb der IT unbekannt.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 55,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Keycloak-Lücke: Gefahr für Firmen-Accounts",
+      "title_en": "Keycloak flaw: Risk for corporate accounts",
+      "hook_de": "Kritische Lücke in Keycloak ermöglicht die Übernahme von Firmen-Accounts.",
+      "hook_en": "Critical Keycloak flaw allows takeover of corporate accounts.",
+      "summary_de": "In der weit verbreiteten Single-Sign-On-Lösung Keycloak wurde eine kritische Schwachstelle entdeckt. Angreifer können Konten übernehmen und so Zugriff auf interne Unternehmensressourcen erhalten.",
+      "action_de": "Admins sollten Keycloak-Instanzen umgehend auf die neueste Version patchen.",
+      "why": "Hohe Relevanz für die IT-Infrastruktur vieler Unternehmen.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Standard-Tool für Identitätsmanagement in tausenden Unternehmen.",
+      "known_public": 2,
+      "known_it": 9,
+      "viral_score": 65,
+      "viral_why": "Kritische Infrastruktur-Lücke, die IT-Profis brennend interessiert.",
+      "news_score": 8,
+      "viewer_impact": 4,
+      "story_score": 5,
+      "visual_score": 5,
+      "action_score": 9,
+      "strength_de": "Hohe Relevanz für die Zielgruppe IT-Security.",
+      "weakness_de": "Für Laien schwer zu verstehen; Abstraktion nötig.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 54,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "event",
+      "ot": true,
+      "title_de": "Linux-Kernel: Patch-Welle gegen Root-Angriffe",
+      "title_en": "Linux Kernel: Patch wave against root attacks",
+      "hook_de": "Der Linux-Kernel braucht heute dringend Updates gegen kritische Sicherheitslücken.",
+      "hook_en": "The Linux kernel urgently needs updates against critical security flaws today.",
+      "summary_de": "Zahlreiche Schwachstellen im Linux-Kernel ermöglichen Denial-of-Service-Angriffe und das Erlangen von Root-Rechten. Dies betrifft Server, Desktops und industrielle Steuerungen gleichermaßen.",
+      "action_de": "Spiele Kernel-Updates auf allen Linux-Systemen zeitnah ein.",
+      "why": "Grundlagen-Sicherheit für fast alle IT- und OT-Infrastrukturen.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0861"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Basis fast aller Server, Cloud-Instanzen und industriellen Gateways (OT).",
+      "known_public": 4,
+      "known_it": 10,
+      "viral_score": 60,
+      "viral_why": "Dauerbrenner-Thema für IT-Admins; hohe Relevanz für den Betrieb.",
+      "news_score": 7,
+      "viewer_impact": 4,
+      "story_score": 3,
+      "visual_score": 4,
+      "action_score": 9,
+      "strength_de": "Wichtig für die Systemstabilität.",
+      "weakness_de": "Sehr technisch und wenig 'sexy' für ein Kurzvideo.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 54,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Kritische Lage für Mobile-Nutzer: Apple patcht einen aktiv ausgenutzten Zero-Day, während Google Messages eine Zero-Click-Lücke aufweist. Zudem müssen Smart-Home-Nutzer von Shelly dringend ihre Passwörter ändern.",
+    "incidents": [
+      {
+        "company": "Shelly Cloud",
+        "what_de": "Cyberangriff auf Smart-Home-Plattform führte zum Abfluss von E-Mail- und IP-Adressen.",
+        "impact_de": "Nutzer müssen Passwörter ändern; Firmware-Updates wurden vorübergehend pausiert.",
+        "url": "https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Ivanti",
+        "what_de": "Cloud-ITSM offline nach Diebstahl einer Datenbank mit Kunden-Anmeldedaten für Microsoft 365.",
+        "impact_de": "Angreifer nutzten Zugangsdaten bereits für Angriffe auf Kundenumgebungen.",
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "ShinyHunters",
+        "what_de": "Mutmaßliches Mitglied der Hackergruppe wegen Mordkomplotts gegen einen Google-Forscher vor Gericht.",
+        "impact_de": "Zwei Personen standen auf der Zielliste der kriminellen Gruppe.",
+        "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+        "ampel": "gelb"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Chrome & Edge: Updates für kritische Lücken",
+        "note_de": "Mehrere Schwachstellen ermöglichen Code-Ausführung und Sandbox-Escape.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5144",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Post-Quantum-Deadline: NIST und Chrome ziehen Fristen vor",
+        "note_de": "Migration auf quantensichere Kryptografie muss bis März 2027 erfolgen.",
+        "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Google Project Zero verkürzt Offenlegungsfrist",
+        "note_de": "Frist für Schwachstellen sinkt von 90 auf 30 Tage; Druck auf Patch-Zyklen steigt.",
+        "url": "https://www.security-insider.de/google-project-zero-verkuerzt-frist-schwachstellen-offenlegung-a-edc3feebb2da45d6d54f22bfadf43b15/",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Gemini CLI: Code-Ausführung durch unmerged Pull Requests",
+        "note_de": "Angreifer nutzten Test-Jobs in Open-Source-Projekten zum Diebstahl von API-Keys.",
+        "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [],
+  "explainers": [
+    {
+      "id": "zero-click-rce",
+      "title_de": "Zero-Click: Wenn das Handy ohne Klick gehackt wird",
+      "title_en": "Zero-Click RCE: Getting hacked without clicking anything",
+      "angle": "Wir erklären, wie Angreifer Sicherheitslücken in Apps wie Google Messages nutzen, um Code auszuführen, ohne dass der Nutzer eine Nachricht öffnen muss. Warum diese Lücken die 'Königsdisziplin' für Spionage-Software sind.",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+      ],
+      "viral_score": 92,
+      "known_public": 8,
+      "viral_why": "Das Schreckensszenario für jeden: Gehackt werden, ohne einen Fehler gemacht zu haben.",
+      "origin": "neu",
+      "total_score": 87,
+      "letter": "A"
+    },
+    {
+      "id": "ai-supply-chain",
+      "title_de": "KI-Agenten: Die neue Gefahr in der Software-Lieferkette",
+      "title_en": "AI Agents: The new supply chain threat",
+      "angle": "Wie Hacker gefälschte 'Skills' für KI-Coding-Assistenten nutzen, um Malware in Entwickler-Rechner zu schleusen. Warum wir KI-generiertem Code und Tools nicht blind vertrauen dürfen.",
+      "sources": [
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      ],
+      "viral_score": 82,
+      "known_public": 6,
+      "viral_why": "AI ist das Trendthema; die Verbindung zu Malware ist neu und spannend.",
+      "origin": "neu",
+      "total_score": 73,
+      "letter": "B"
+    },
+    {
+      "id": "smart-home-cloud-security",
+      "title_de": "Smart Home in der Cloud: Fluch oder Segen?",
+      "title_en": "Smart home in the cloud: convenience vs risk",
+      "angle": "Wie smarte Schalter und Steckdosen bei Cybervorfällen zum Einfallstor ins Eigenheim werden können. Wir zeigen, warum lokale Verbindungen oft sicherer als reine Cloud-Lösungen sind.",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html"
+      ],
+      "viral_score": 78,
+      "known_public": 7,
+      "viral_why": "Betrifft die Privatsphäre und physische Sicherheit im eigenen Zuhause.",
+      "origin": "vortag",
+      "total_score": 70,
+      "letter": "C"
+    },
+    {
+      "id": "sso-security",
+      "title_de": "Single Sign-On: Ein Schlüssel für alle Türen",
+      "title_en": "Single Sign-On: One key for all doors",
+      "angle": "Wie Keycloak und Co. das Einloggen vereinfachen, aber bei einer Sicherheitslücke zum Generalschlüssel für Angreifer werden. Warum MFA bei SSO-Lösungen absolut unverzichtbar ist.",
+      "sources": [
+        "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html"
+      ],
+      "viral_score": 65,
+      "known_public": 5,
+      "viral_why": "Jeder nutzt 'Login mit...', aber kaum jemand versteht das Risiko dahinter.",
+      "origin": "neu",
+      "total_score": 59,
+      "letter": "D"
+    },
+    {
+      "id": "post-quantum-crypto",
+      "title_de": "Post-Quantum: Warum wir neue Verschlüsselung brauchen",
+      "title_en": "Post-Quantum: Why we need new encryption now",
+      "angle": "Erklärung, warum Quantencomputer heutige Verschlüsselung knacken könnten und warum Firmen wie Meta und Microsoft jetzt schon auf neue Standards umstellen. Das Prinzip 'Harvest Now, Decrypt Later'.",
+      "sources": [
+        "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+        "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
+      ],
+      "viral_score": 70,
+      "known_public": 4,
+      "viral_why": "Kombiniert Sci-Fi-Themen wie Quantencomputer mit aktueller IT-Strategie.",
+      "origin": "neu",
+      "total_score": 58,
+      "letter": "E"
+    }
+  ]
+}

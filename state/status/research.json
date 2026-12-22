@@ -1,26 +1,26 @@
 {
   "stage": "research",
-  "day": "2026-12-21",
-  "started": "2026-12-21T04:38:40.659734+00:00",
+  "day": "2026-12-22",
+  "started": "2026-12-22T03:40:49.867527+00:00",
   "ok": true,
   "kev": 0,
-  "items": 25,
-  "candidates": 25,
+  "items": 317,
+  "candidates": 256,
   "topics": [
-    "Apple schließt kritische Lücken in iOS und macOS",
-    "Shelly Cloud: Pflicht-Passwort-Reset nach Cybervorfall",
-    "Booking.com: Datenleck gefährdet Ausweisfotos von Nutzern",
-    "Hugendubel und ebook.de nach Cyberangriff erneut offline",
-    "Fake-Fixes auf GitHub: Malware zielt auf KI-Entwickler",
-    "Industriespionage: Neue Cyberwaffe attackiert US-Wasserwerke",
-    "Keycloak: Kritische Authentifizierungslücke aktiv ausgenutzt",
-    "Mitel MiCollab: CISA schlägt Alarm wegen 8 ausgenutzter Lücken"
+    "Apple Zero-Day: iPhone-Lücke wird aktiv ausgenutzt",
+    "Zero-Click-Gefahr: Google Messages unter Beschuss",
+    "Shelly Cloud: Cyberangriff auf Smart-Home-Riesen",
+    "KI-Malware: 5.000 Fake-Skills fluten Verzeichnis",
+    "Mordkomplott: ShinyHunters-Hacker vor Gericht",
+    "Ivanti: Cloud-ITSM nach Datenklau offline",
+    "Keycloak-Lücke: Gefahr für Firmen-Accounts",
+    "Linux-Kernel: Patch-Welle gegen Root-Angriffe"
   ],
-  "model": "gemini-flash-latest",
+  "model": "gemini-3-flash-preview",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-21T04:41:08.516115+00:00"
+  "finished": "2026-12-22T03:41:38.814330+00:00"
 }
