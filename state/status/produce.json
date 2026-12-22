@@ -1,7 +1,7 @@
 {
   "stage": "produce",
   "day": "2026-12-22",
-  "started": "2026-12-22T11:42:58.682949+00:00",
+  "started": "2026-12-22T11:46:54.719686+00:00",
   "ok": false,
   "jobs": [
     {
@@ -9,8 +9,14 @@
       "ok": false,
       "error": "KeyError: 'n'",
       "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 542, in main\n    status[\"jobs\"].append(run_job(job, day, local))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 389, in run_job\n    body, text = render_mail(date_h, token, version, topic, res, rel_url, job[\"feedback\"], explain=explain)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 156, in render_mail\n    srcs = \"<br>\".join(f'Q{s[\"n\"]}: <a href=\"{html.escape(s[\"url\"])}\" style=\"color:#1565c0\">{html.escape(s[\"url\"][:70])}</a>'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 156, in <genexpr>\n    srcs = \"<br>\".join(f'Q{s[\"n\"]}: <a href=\"{html.escape(s[\"url\"])}\" style=\"color:#1565c0\">{html.escape(s[\"url\"][:70])}</a>'\n                           ~^^^^^\nKeyError: 'n'\n"
+    },
+    {
+      "kind": "explain",
+      "ok": false,
+      "error": "KeyError: 'n'",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 542, in main\n    status[\"jobs\"].append(run_job(job, day, local))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 389, in run_job\n    body, text = render_mail(date_h, token, version, topic, res, rel_url, job[\"feedback\"], explain=explain)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 156, in render_mail\n    srcs = \"<br>\".join(f'Q{s[\"n\"]}: <a href=\"{html.escape(s[\"url\"])}\" style=\"color:#1565c0\">{html.escape(s[\"url\"][:70])}</a>'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 156, in <genexpr>\n    srcs = \"<br>\".join(f'Q{s[\"n\"]}: <a href=\"{html.escape(s[\"url\"])}\" style=\"color:#1565c0\">{html.escape(s[\"url\"][:70])}</a>'\n                           ~^^^^^\nKeyError: 'n'\n"
     }
   ],
-  "finished": "2026-12-22T11:46:10.399410+00:00",
+  "finished": "2026-12-22T11:55:00.690895+00:00",
   "error": "KeyError: 'n'"
 }
