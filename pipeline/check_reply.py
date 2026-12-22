@@ -564,7 +564,8 @@ def main() -> int:
 
     from .jobs import pending_jobs
     from .jobs import llm_cooldown
-    need = any(pending_jobs(x) for x in [day, *backfill_days()]) and not llm_cooldown()
+    pj = [j for x in [day, *backfill_days()] for j in pending_jobs(x)]
+    need = bool(pj) and (not llm_cooldown() or any(j.get("reuse_script") for j in pj))
     print("Produktion nötig:", need)
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:

@@ -539,8 +539,11 @@ def main() -> int:
     rc = 0
     from .jobs import llm_cooldown
     if jobs and llm_cooldown():
-        log("Gemini-Kontingent erschöpft – Pause, nächster Versuch automatisch in spätestens einer Stunde")
-        return 0
+        # Reine Ton-/Render-Aufträge (Skript bleibt) brauchen keine KI-Texte und laufen trotzdem
+        jobs = [(dy, j) for dy, j in jobs if j.get("reuse_script")]
+        if not jobs:
+            log("Gemini-Kontingent erschöpft – Pause, nächster Versuch automatisch in spätestens einer Stunde")
+            return 0
     names = {"threat": "Bug des Tages", "explain": "Erklärvideo"}
     for i, (day, job) in enumerate(jobs):  # heute zuerst (Bug des Tages, dann Erklärvideo), danach Nachhol-Tage
         d = STATE / day
