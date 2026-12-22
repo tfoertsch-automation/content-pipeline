@@ -48,8 +48,13 @@ def release(tag: str, title: str, files: list[Path], notes: str) -> str:
     repo = os.environ.get("GITHUB_REPOSITORY")
     if not repo or not os.environ.get("GH_TOKEN"):
         return ""
-    subprocess.run(["gh", "release", "create", tag, *map(str, files), "--title", title, "--notes", notes,
-                    "--repo", repo], check=True)
+    r = subprocess.run(["gh", "release", "create", tag, *map(str, files), "--title", title, "--notes", notes,
+                        "--repo", repo], capture_output=True, text=True)
+    if r.returncode != 0:
+        if "already exists" not in (r.stderr or ""):
+            raise subprocess.CalledProcessError(r.returncode, "gh release create", r.stdout, r.stderr)
+        # Release aus einem abgebrochenen Lauf: Dateien ersetzen statt scheitern
+        subprocess.run(["gh", "release", "upload", tag, *map(str, files), "--clobber", "--repo", repo], check=True)
     return f"https://github.com/{repo}/releases/tag/{tag}"
 
 
@@ -153,8 +158,8 @@ def render_mail(day_h: str, token: str, version: int, topic: dict, res: dict, re
         for c in res["factcheck"].get("claims", []))
     fc_ok = res["factcheck"].get("all_ok")
     rev = res["reviews"][-1] if res["reviews"] else {}
-    srcs = "<br>".join(f'Q{s["n"]}: <a href="{html.escape(s["url"])}" style="color:#1565c0">{html.escape(s["url"][:70])}</a>'
-                       f'{"" if s["fulltext"] else " (nur Kurztext)"}' for s in res["sources"])
+    srcs = "<br>".join(f'Q{s.get("n", i + 1)}: <a href="{html.escape(s["url"])}" style="color:#1565c0">{html.escape(s["url"][:70])}</a>'
+                       f'{"" if s.get("fulltext", True) else " (nur Kurztext)"}' for i, s in enumerate(res["sources"]))
     fb_html = (f'<div style="background:#fff8e1;padding:8px 10px;border-radius:6px;margin:10px 0">'
                f'Umgesetztes Feedback: <i>{html.escape(feedback)}</i></div>' if feedback else "")
     h2 = lambda t: (f'<div style="font-size:13px;letter-spacing:1px;color:#5f7891;font-weight:bold;margin:20px 0 8px;'  # noqa: E731

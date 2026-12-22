@@ -600,11 +600,15 @@
     },
     {
       "url": "https://www.smarthomeassistent.de/shelly-cloud-datenleck-passwort/",
-      "title": "Shelly Cloud Datenleck (smarthomeassistent.de)"
+      "title": "Shelly Cloud Datenleck (smarthomeassistent.de)",
+      "n": 2,
+      "fulltext": true
     },
     {
       "url": "https://www.deskmodder.de/blog/2026/12/20/shelly-unbefugter-zugriff-auf-cloud-infrastruktur-nutzer-muessen-passwort-aendern/",
-      "title": "Shelly: Unbefugter Zugriff (Deskmodder)"
+      "title": "Shelly: Unbefugter Zugriff (Deskmodder)",
+      "n": 3,
+      "fulltext": true
     }
   ],
   "qa": {

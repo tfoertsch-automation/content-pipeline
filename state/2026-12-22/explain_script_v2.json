@@ -495,7 +495,9 @@
   "sources": [
     {
       "url": "https://www.simon42.com/shelly-cloud-sicherheitsvorfall-passwort/",
-      "title": "Shelly Cloud Sicherheitsvorfall (simon42)"
+      "title": "Shelly Cloud Sicherheitsvorfall (simon42)",
+      "n": 1,
+      "fulltext": true
     }
   ],
   "qa": {
