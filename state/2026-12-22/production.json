@@ -22,8 +22,14 @@
         "Untertitel-Sync: max. 0.45 s Versatz"
       ],
       "title_de": "Shelly gehackt: Ändere jetzt dein Passwort | Bitey",
-      "title_en": "Shelly hacked: change your password now | Bitey"
+      "title_en": "Shelly hacked: change your password now | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 2,
+    "received": "2026-12-22T12:12:37+00:00",
+    "note": "Ok"
+  }
 }

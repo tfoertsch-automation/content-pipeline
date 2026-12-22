@@ -238,6 +238,19 @@
         "published": "2026-12-21T16:31:53Z",
         "views": 1
       }
+    },
+    {
+      "key": "2026-12-22:threat",
+      "day": "2026-12-22",
+      "kind": "threat",
+      "version": 2,
+      "title_de": "Shelly gehackt: Ändere jetzt dein Passwort | Bitey",
+      "title_en": "Shelly hacked: change your password now | Bitey",
+      "topic_title": "Shelly Cloud: Cyberangriff auf Smart-Home-Riesen",
+      "topic_id": "",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-22-v2",
+      "handed_over": "2026-12-22T12:13:59.303253+00:00"
     }
   ],
   "youtube_sync": "2026-12-22T10:55:51.389797+00:00"
