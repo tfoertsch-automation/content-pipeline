@@ -45,7 +45,7 @@
       "youtube_en": {
         "id": "UagogHT6hT8",
         "published": "2026-12-19T22:56:00Z",
-        "views": 17
+        "views": 19
       }
     },
     {
@@ -70,7 +70,7 @@
       "youtube_en": {
         "id": "jB57EoTprDE",
         "published": "2026-12-18T12:39:48Z",
-        "views": 26
+        "views": 27
       }
     },
     {
@@ -185,12 +185,12 @@
       "youtube_de": {
         "id": "tFbVdTE2F-Q",
         "published": "2026-12-20T16:41:50Z",
-        "views": 40
+        "views": 43
       },
       "youtube_en": {
         "id": "7bypd5EVWGs",
         "published": "2026-12-20T16:44:12Z",
-        "views": 10
+        "views": 16
       }
     },
     {
@@ -208,12 +208,12 @@
       "youtube_de": {
         "id": "bEBRYAaKy8I",
         "published": "2026-12-21T06:02:06Z",
-        "views": 56
+        "views": 59
       },
       "youtube_en": {
         "id": "w5JAaU4dktI",
         "published": "2026-12-21T06:05:45Z",
-        "views": 68
+        "views": 85
       }
     },
     {
@@ -231,7 +231,7 @@
       "youtube_de": {
         "id": "Iaw8dyNAGcU",
         "published": "2026-12-21T16:33:34Z",
-        "views": 90
+        "views": 92
       },
       "youtube_en": {
         "id": "8TzSQQ9drx4",
@@ -263,8 +263,18 @@
       "topic_id": "smart-home-cloud-security",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-22-v3",
-      "handed_over": "2026-12-22T13:46:01.809133+00:00"
+      "handed_over": "2026-12-22T13:46:01.809133+00:00",
+      "youtube_de": {
+        "id": "99JMlKQ857Q",
+        "published": "2026-12-22T14:00:37Z",
+        "views": 55
+      },
+      "youtube_en": {
+        "id": "YHwCpEb8C0A",
+        "published": "2026-12-22T14:02:36Z",
+        "views": 9
+      }
     }
   ],
-  "youtube_sync": "2026-12-22T10:55:51.389797+00:00"
+  "youtube_sync": "2026-12-22T14:55:39.461819+00:00"
 }
