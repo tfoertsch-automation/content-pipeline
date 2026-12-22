@@ -143,15 +143,31 @@ def clean(path: Path, video: bool = False, end_class: str | None = None, not_bef
     return res
 
 
-def soften_tail(path: Path, word_end: float, video: bool = True) -> None:
-    """Schleifen-Ende: die letzten ~0,2 s des letzten Worts weich ausblenden und ab Wortende stumm – nimmt den
-    Atem-/Hauchanteil, den die Stimme am offenen Satzende erzeugt (klingt sonst wie Rauschen)."""
-    st = max(0.0, word_end - 0.18)
-    af = (f"afade=t=out:st={st:.3f}:d=0.22,lowpass=f=4500:enable='gte(t,{st:.3f})',"
-          f"volume=enable='gte(t,{word_end + 0.05:.3f})':volume=0")
+def audio_end(path: Path, near: float) -> float:
+    """Tatsächliches Ende der Stimme rund um das laut Zeitplan letzte Wort (Zeitplan liegt oft 0,1–0,3 s zu früh):
+    letztes 20-ms-Fenster mit Sprachpegel (> -30 dB) zwischen near-0,3 s und near+0,6 s."""
+    a = _pcm(path)
+    hop = int(0.02 * SR)
+    end = near
+    for i in range(int(max(0.0, near - 0.3) * SR), min(len(a), int((near + 0.6) * SR)) - hop, hop):
+        seg = a[i:i + hop]
+        if 20 * np.log10(np.sqrt(np.mean(seg ** 2)) + 1e-12) > -30:
+            end = (i + hop) / SR
+    return end
+
+
+def soften_tail(path: Path, word_end: float, video: bool = True) -> float:
+    """Schleifen-Ende: erst wenn die Stimme wirklich zu Ende ist (gemessen, nicht nur Zeitplan), die letzten ~0,12 s
+    weich ausblenden und danach stumm – das Wort bleibt ganz hörbar, der Hauch/das Zischen danach verschwindet.
+    Gibt das verwendete Wortende zurück."""
+    we = max(word_end, audio_end(path, word_end))
+    st = max(0.0, we - 0.12)
+    af = (f"afade=t=out:st={st:.3f}:d=0.17,lowpass=f=6000:enable='gte(t,{st:.3f})',"
+          f"volume=enable='gte(t,{we + 0.05:.3f})':volume=0")
     out = path.with_name(path.stem + "_soft" + path.suffix)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(path)]
     cmd += (["-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart"]
             if video else ["-af", af])
     subprocess.run(cmd + [str(out)], check=True)
     out.replace(path)
+    return we

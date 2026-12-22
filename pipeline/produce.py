@@ -357,8 +357,8 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
             c = endnoise.find_cut(endnoise._pcm(full[lang]), ec)
             return c is None or (nb and c < nb + 0.1 and endnoise.find_cut(endnoise._pcm(full[lang])[int((nb + 0.1) * endnoise.SR):], ec) is None)
         if res[lang].get("loop") and nb:
-            endnoise.soften_tail(full[lang], nb)  # offenes Schleifen-Ende ohne Hauch/Rauschen
-            log(f"Rausch-Wächter {lang}: Schleifen-Ende weich ausgeblendet")
+            nb = endnoise.soften_tail(full[lang], nb)  # offenes Schleifen-Ende ohne Hauch/Rauschen, Wort bleibt ganz
+            log(f"Rausch-Wächter {lang}: Schleifen-Ende weich ausgeblendet (Stimme endet bei {nb:.2f} s)")
         for attempt in range(2):
             r = endnoise.clean(full[lang], video=True, end_class=ec, not_before=nb)
             if r["cut_at"] is not None:
