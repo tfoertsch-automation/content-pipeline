@@ -1,0 +1,18 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-22T09:55:45.920396+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "improve": [
+        "Längster Satz: 17 Wörter · Ziel ≤ 16"
+      ],
+      "title_de": "Shelly Cloud Hack: Deine Daten in Gefahr | Bitey",
+      "title_en": "Shelly Cloud Breach: Your Smart Home Data at Risk | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}
