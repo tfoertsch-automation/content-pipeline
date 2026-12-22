@@ -1,0 +1,684 @@
+{
+  "de": {
+    "title": "QR-Code-Falle am Parkplatz | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Sei vorsichtig beim Scannen von QR-Codes am Parkautomaten!",
+        "keyword": "Dein Konto ist in Gefahr",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Du willst nur schnell parken, doch landest auf einer Fake-Seite. Betrüger überkleben echte Codes einfach mit billigen Stickern.",
+        "keyword": "Gefälschte Sticker",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das läuft in drei Schritten ab: Code scannen, Daten eingeben und Konto leer räumen.",
+        "keyword": "Der Quishing-Trick",
+        "display": "ampel",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Code scannen",
+          "Daten eingeben",
+          "Konto leer"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Verbraucherzentrale NRW warnte 2024 sogar vor täuschend echten Briefen von Banken mit solchen Codes.",
+        "keyword": "Post vom Betrüger",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "opening mail envelope",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2023/05/06/161949-824623576_large.mp4",
+          "shade": 0.46,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Passt perfekt: Zeigt einen Briefumschlag, der sich öffnet.",
+          "motion": 7.9
+        }
+      },
+      {
+        "text": "Wusstest du das? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Merk dir zwei Tipps: Prüfe immer den Link und nutze lieber die offizielle App.",
+        "keyword": "Sicher scannen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutz vor Quishing",
+        "items": [
+          "Link prüfen",
+          "App nutzen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sei besonders bei Aufklebern an Ladesäulen vorsichtig. Das rettet dein Konto und schützt dich, denn …",
+        "keyword": "Aufkleber an Ladesäulen",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Betrüger nutzen gefälschte QR-Codes auf Parkautomaten und in Bank-Briefen, um deine Daten zu stehlen. Erfahre, wie du dich vor der Quishing-Masche schützt. Quellen: Verbraucherzentrale NRW 2024.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#quishing",
+      "#cybersecurity",
+      "#betrug",
+      "#finanzen",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock",
+    "cta_question": "Wusstest du das?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "parking meter street",
+        "ok": false
+      },
+      {
+        "scene": 4,
+        "query": "opening mail envelope",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Passt perfekt: Zeigt einen Briefumschlag, der sich öffnet."
+      }
+    ]
+  },
+  "en": {
+    "title": "QR Code Trap at Parking Meters | Bitey explains",
+    "scenes": [
+      {
+        "text": "Be careful when scanning QR codes at parking meters!",
+        "keyword": "Your account is at risk",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "You just want to park quickly, but end up on a fake site. Scammers simply cover real codes with cheap stickers.",
+        "keyword": "Fake stickers",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "It happens in three steps: scan the code, enter your details, and clear out your account.",
+        "keyword": "The quishing trick",
+        "display": "ampel",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Scan code",
+          "Enter details",
+          "Drain account"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Consumer protection agencies even warned in 2024 about deceptively real bank letters containing malicious codes.",
+        "keyword": "Scam mail",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "opening mail envelope",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2023/05/06/161949-824623576_large.mp4",
+          "shade": 0.46,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Passt perfekt: Zeigt einen Briefumschlag, der sich öffnet.",
+          "motion": 7.9
+        }
+      },
+      {
+        "text": "Did you know that? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Remember two tips: always check the link URL and stick to the official app.",
+        "keyword": "Scan safely",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Quishing protection",
+        "items": [
+          "Check link",
+          "Use official app"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Be especially cautious with stickers on EV chargers. It saves your account and keeps you safe, because...",
+        "keyword": "Stickers on chargers",
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Scammers use fake QR codes on parking meters and in bank letters to steal your data. Learn how to protect yourself against quishing scams. Sources: Consumer Advice Center NRW 2024.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#quishing",
+      "#cybersecurity",
+      "#scam",
+      "#finance",
+      "#itsecurity",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock",
+    "cta_question": "Did you know that?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "parking meter street",
+        "ok": false
+      },
+      {
+        "scene": 4,
+        "query": "opening mail envelope",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Passt perfekt: Zeigt einen Briefumschlag, der sich öffnet."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: Satz mit 17 Wörtern ist zu lang für den 13-Jährigen-Test.",
+        "Szene 6: 'Und genau deshalb gilt' ist eine schwache Überleitung für eine Endlosschleife."
+      ],
+      "issues": [
+        "Redakteur: Die Wortanzahl liegt mit ca. 79 Wörtern knapp unter dem Minimum von 82 Wörtern.",
+        "Redakteur: Ein Satz überschreitet das Limit von 16 Wörtern."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 8
+      },
+      "strengths": [
+        "Hohe Alltagsrelevanz",
+        "Klare Handlungsanweisungen"
+      ],
+      "improve": [
+        "Szene 2: Satzlänge unter 16 Wörter bringen.",
+        "Szene 6: Übergang zum Hook flüssiger gestalten."
+      ],
+      "viral_score": 82,
+      "round": 1
+    },
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 1: 'Du willst nur schnell parken...' -> kürzer: 'Scann nie einen QR-Code am Parkautomaten!'"
+      ],
+      "issues": [
+        "Redakteur: Hook mit 12 Wörtern zu lang (Limit: 10).",
+        "Redakteur: Wortzahl am unteren Limit.",
+        "Viralitäts-Experte: Loop-Übergang grammatikalisch unsauber ('...denn: Du willst...')."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 7
+      },
+      "strengths": [
+        "Guter Alltagsbezug",
+        "Klare Tipps"
+      ],
+      "improve": [
+        "Szene 1: Hook auf unter 10 Wörter kürzen.",
+        "Szene 6: Loop-Anschluss grammatikalisch glätten."
+      ],
+      "viral_score": 78,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekter Alltagsbezug mit sofortiger Betroffenheit für jeden Autofahrer.",
+        "Klare Struktur mit Flow-Szene und sofort nutzbaren Tipps."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 3
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Sei vorsichtig beim Scannen von QR-Codes am Parkautomaten!",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass QR-Codes an Parkautomaten von Kriminellen überklebt werden."
+      },
+      {
+        "claim": "Betrüger überkleben echte Codes einfach mit billigen Stickern.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 nennt das Überkleben von QR-Codes an Ladesäulen und Parkautomaten."
+      },
+      {
+        "claim": "Das läuft in drei Schritten ab: Code scannen, Daten eingeben und Konto leer räumen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 beschreibt das Scannen, das Eingeben von Daten auf gefälschten Seiten und direkte Geldtransfers/Datendiebstahl."
+      },
+      {
+        "claim": "Die Verbraucherzentrale NRW warnte 2024 sogar vor täuschend echten Briefen von Banken mit solchen Codes.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 erwähnt die Warnungen und Fälle ab August 2024 über Briefe (z.B. Commerzbank)."
+      },
+      {
+        "claim": "Merk dir zwei Tipps: Prüfe immer den Link und nutze lieber die offizielle App.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 empfiehlt die Echtheitsprüfung vor dem Scannen/Linkprüfung, Q2 empfiehlt die offizielle Banking-App zu nutzen."
+      },
+      {
+        "claim": "Sei besonders bei Aufklebern an Ladesäulen vorsichtig.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 nennt explizit Ladesäulen für E-Autos als Ort für gefälschte Codes."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Man sollte nie einen QR-Code am Parkautomaten scannen.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Quelle 1 rät nicht zu einem pauschalen Verbot, sondern empfiehlt, QR-Codes nur dann zu scannen, wenn man sich über deren Echtheit sicher ist und das Ziel vorher prüfen kann."
+      },
+      {
+        "claim": "Betrüger überkleben echte QR-Codes an Parkautomaten und Ladesäulen mit gefälschten Stickern, um Opfer auf Fake-Seiten zu locken.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass Kriminelle QR-Codes an Ladesäulen und Parkscheinautomaten überkleben, um auf gefälschte Internetseiten zu locken."
+      },
+      {
+        "claim": "Der Quishing-Ablauf besteht aus Code scannen, Daten auf Fake-Seite eingeben und Geld/Daten stehlen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 beschreibt genau dieses Vorgehen beim Erfassen von Zugangsdaten und Veranlassen von Geldtransfers."
+      },
+      {
+        "claim": "Die Verbraucherzentrale NRW warnte ab 2024 vor gefälschten Bankbriefen mit QR-Codes.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 gibt an, dass die ersten Betrugsversuche mit QR-Codes in Briefen (z. B. Commerzbank-Muster) im August 2024 gemeldet wurden."
+      },
+      {
+        "claim": "Schutzmaßnahmen: Ziel-Link vor dem Öffnen prüfen und bevorzugt offizielle Apps oder direkte Links nutzen.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 und Q2 empfehlen, die Adresse vor dem Aufruf zu prüfen (z. B. via App) oder direkt die offizielle Banking-App / Browser-Adresse zu verwenden."
+      },
+      {
+        "claim": "Besondere Vorsicht gilt bei Aufklebern an Ladesäulen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 nennt Ladesäulen für E-Autos explizit als einen der Einsatzorte gefälschter QR-Codes."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Die Erwähnung der Verbraucherzentrale bremst das Tempo etwas aus."
+      ],
+      "hook_variants": [
+        "Scannst du QR-Codes am Parkautomaten? Das wird teuer.",
+        "Vorsicht: Dieser QR-Code am Parkplatz klaut dein Geld.",
+        "Hacker überkleben Parkautomaten – bist du betroffen?"
+      ],
+      "title_variants": [
+        "QR-Code Falle am Parkplatz",
+        "Vorsicht vor Quishing"
+      ],
+      "changes": [
+        "Satzlängen auf maximal 16 Wörter reduziert.",
+        "Wortwahl konkretisiert (z. B. 'billige Sticker' statt nur 'eigene').",
+        "Wortanzahl auf 83 Wörter erhöht, um das Minimum zu erreichen.",
+        "Loop-Ende für einen nahtlosen Übergang optimiert."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 78,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 1: Zu langer Hook verliert Zuschauer in der ersten Sekunde."
+      ],
+      "hook_variants": [
+        "Scann nie diesen QR-Code!",
+        "Dein Parkticket klaut dein Geld.",
+        "Vorsicht vor Stickern am Parkautomaten!"
+      ],
+      "title_variants": [
+        "QR-Code Abzocke am Parkplatz",
+        "Vorsicht: Die Quishing-Falle"
+      ],
+      "changes": [
+        "Hook auf 6 Wörter gekürzt.",
+        "Wortzahl auf 82 Wörter erhöht für besseres Pacing.",
+        "Loop-Übergang am Ende für nahtlosen Neustart optimiert."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Scann nie diesen QR-Code am Parkautomaten!",
+        "Achtung am Parkautomat: Dieser Aufkleber räumt dein Konto leer.",
+        "Dein Parkticket kostet dich gerade dein gesamtes Konto."
+      ],
+      "title_variants": [
+        "QR-Code Falle am Parkplatz",
+        "Achtung vor Quishing am Parkautomaten"
+      ],
+      "changes": [],
+      "round": 3
+    }
+  ],
+  "brand": [
+    "Überschrift Szene 6: „Augen auf“ → „Augen“",
+    "Titel mit Signatur: „QR-Code Falle am Parkplatz | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Titel mit Signatur: „QR Code Trap at Parking Meters | Bitey explains“",
+    "EN: Pflicht-Hashtags ergänzt: #infosec",
+    "DE Szene 1: „Falle am Parkautomat“ → „Dein Konto ist in Gefahr“",
+    "EN Szene 1: „Parking meter trap“ → „Your account is at risk“",
+    "DE Szene 6: „Augen“ → „Aufkleber an Ladesäulen“",
+    "EN Szene 6: „Stay alert“ → „Stickers on chargers“",
+    "DE Rechtschreibung: „QR-Code Falle am Parkplatz | Bitey erklärt“ → „QR-Code-Falle am Parkplatz | Bitey erklärt“",
+    "DE Rechtschreibung: „Sei besonders bei Aufklebern an Ladesäulen vorsichtig. Das r“ → „Sei besonders bei Aufklebern an Ladesäulen vorsichtig. Das r“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.verbraucherzentrale.nrw/quishing",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.netzwelt.de/news/261648-verbraucherzentrale-warnt-gefaelschte-bank-briefe-kommen-per-einschreiben-steckt-quishing-masche.html",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 38.1,
+        "critical": [
+          "Video nur 38 s – Inhalt unvollständig?"
+        ],
+        "warnings": [
+          "Leichter Versatz Bild/Ton bis 0.31 s"
+        ],
+        "tail_db": -120.0,
+        "sync_max_s": 0.31,
+        "lufs": -16.6,
+        "last_word_end": 37.93,
+        "end_clean": true
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 6,
+            "severity": "minor",
+            "issue": "Untertitel 'die offizielle App.' ragt leicht über den unteren Bereich, kein kritischer Fehler."
+          },
+          {
+            "frame": 7,
+            "severity": "minor",
+            "issue": "Einzelnes Wort 'denn' als Untertitel wirkt unvollständig."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          4.1,
+          11.2,
+          16.6,
+          23.3,
+          26.7,
+          32.4,
+          37.6
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 36.6,
+        "critical": [
+          "Video nur 37 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -120.0,
+        "sync_max_s": 0.01,
+        "lufs": -17.0,
+        "last_word_end": 36.4,
+        "end_clean": true
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

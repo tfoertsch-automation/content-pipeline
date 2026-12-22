@@ -1,0 +1,17 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "created": "2026-12-22T06:58:25.392614+00:00",
+      "feedback": "",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-test-quishing3-v1",
+      "topic_id": "quishing-qr-code-betrug",
+      "improve": [
+        "Länge: 33 s · Ziel 40–50 s"
+      ],
+      "title_de": "QR-Code-Falle am Parkplatz | Bitey erklärt",
+      "title_en": "QR Code Trap at Parking Meters | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}
