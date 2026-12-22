@@ -6,12 +6,12 @@
  "2026-12-22:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (6 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Hintergrund-Motiv: wifi",
+  "n": 5,
   "of": 6,
   "started": "2026-12-22T09:55:50.768260+00:00",
-  "updated": "2026-12-22T09:56:23.836579+00:00",
+  "updated": "2026-12-22T09:56:51.115055+00:00",
   "run": "51026151860"
  }
 }
