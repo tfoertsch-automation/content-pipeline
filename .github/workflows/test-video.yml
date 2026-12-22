@@ -30,7 +30,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           GH_TOKEN: ${{ github.token }}
-          DAY: test-quishing2
+          DAY: test-quishing3
           ONLY_KIND: explain
           STORYBOARD: "0"
           MAIL_DRY_RUN: "1"
