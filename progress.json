@@ -2,13 +2,13 @@
  "2026-12-22:explain": {
   "version": 2,
   "stage": "video",
-  "step": "Fehler",
-  "detail": "'n'",
-  "n": 5,
+  "step": "Skript übernehmen/überarbeiten",
+  "detail": "",
+  "n": 1,
   "of": 6,
-  "started": "2026-12-22T11:51:28.977254+00:00",
-  "updated": "2026-12-22T11:54:58.067828+00:00",
-  "run": "51049159550"
+  "started": "2026-12-22T12:00:07.075505+00:00",
+  "updated": "2026-12-22T12:00:07.075521+00:00",
+  "run": "51051094206"
  },
  "_queue": {
   "items": [],
