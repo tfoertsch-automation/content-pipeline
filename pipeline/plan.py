@@ -97,8 +97,24 @@ def _new_state(day: str, kind: str, arch: dict) -> tuple[str, str]:
         c = json.loads(ch.read_text())
         if (kind == "threat" and c.get("skip")) or (kind == "explain" and not c.get("explainer")):
             return "–", "heute keins"
-        return "⏳", "in Produktion"
+        return "⏳", _chosen_title(day, kind, c) or "gewähltes Thema (in Produktion)"
     return "🕒", "nach Themenwahl im Briefing"
+
+
+def _chosen_title(day: str, kind: str, c: dict) -> str:
+    """Titel des im Briefing gewählten Themas (gleich nach der Auswahl, noch vor dem ersten Storyboard)."""
+    try:
+        t = json.loads((STATE / day / "topics.json").read_text())
+        if kind == "explain":
+            ex = [e for e in t.get("explainers") or [] if str(e.get("letter", "")).upper() == str(c.get("explainer", "")).upper()]
+            return (ex[0].get("title_de") or "") if ex else ""
+        ranks = c.get("ranks") or []
+        if ranks:
+            tp = (t.get("topics") or [])[int(ranks[0]) - 1]
+            return tp.get("title_de") or tp.get("title") or ""
+    except Exception:  # noqa: BLE001
+        pass
+    return ""
 
 
 def schedule(now: datetime | None = None) -> list[tuple[datetime, list[dict]]]:
