@@ -22,6 +22,18 @@
       ],
       "title_de": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
       "title_en": "Smart home in the cloud: blessing or risk? | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-22T12:32:02.618127+00:00",
+      "feedback": "Es gibt noch ein Rauschen am Ende",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-22-v3",
+      "topic_id": "smart-home-cloud-security",
+      "improve": [
+        "Länge: 28 s · Ziel 40–50 s"
+      ],
+      "title_de": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
+      "title_en": "Smart home in the cloud: blessing or risk? | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

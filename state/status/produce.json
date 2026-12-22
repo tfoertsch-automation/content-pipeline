@@ -1,16 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-22",
-  "started": "2026-12-22T12:15:32.699181+00:00",
-  "ok": false,
+  "started": "2026-12-22T12:28:54.827638+00:00",
+  "ok": true,
   "jobs": [
     {
       "kind": "explain",
-      "ok": false,
-      "error": "RuntimeError: Gemini fehlgeschlagen: gemini-omni-flash-preview: HTTP 429 (Tageskontingent) | gemini-omni-1.2-flash: HTTP 429 (Tageskontingent) | gemini-omni-1.1-flash: HTTP 429 (Tageskontingent) | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-3.8-flash: HTTP 429 (Tageskontingent)",
-      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 547, in main\n    status[\"jobs\"].append(run_job(job, day, local))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 292, in run_job\n    res = script_agent.produce_explainer(topic, cands, feedback=job[\"feedback\"], previous=previous, log=log)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/script_agent.py\", line 450, in produce_explainer\n    script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources, brief)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/script_agent.py\", line 437, in revise_explainer\n    data, _ = llm.generate_json(prompt)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/llm.py\", line 130, in generate_json\n    raise RuntimeError(\"Gemini fehlgeschlagen: \" + \" | \".join(errors[-6:]))\nRuntimeError: Gemini fehlgeschlagen: gemini-omni-flash-preview: HTTP 429 (Tageskontingent) | gemini-omni-1.2-flash: HTTP 429 (Tageskontingent) | gemini-omni-1.1-flash: HTTP 429 (Tageskontingent) | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-3.8-flash: HTTP 429 (Tageskontingent)\n"
+      "ok": true,
+      "version": 3,
+      "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-22-v3",
+      "factcheck_ok": true,
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 95%)"
+      },
+      "score": 9,
+      "viral": 90,
+      "qa": {
+        "de": false,
+        "en": false
+      }
     }
   ],
-  "finished": "2026-12-22T12:15:55.747137+00:00",
-  "error": "RuntimeError: Gemini fehlgeschlagen: gemini-omni-flash-preview: HTTP 429 (Tageskontingent) | gemini-omni-1.2-flash: HTTP 429 (Tageskontingent) | gemini-omni-1.1-flash: HTTP 429 (Tageskontingent) | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-3.8-flash: HTTP 429 (Tageskontingent)"
+  "finished": "2026-12-22T12:32:04.667588+00:00",
+  "version": 3,
+  "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-22-v3",
+  "factcheck_ok": true,
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 95%)"
+  },
+  "score": 9,
+  "viral": 90,
+  "qa": {
+    "de": false,
+    "en": false
+  }
 }

@@ -1,0 +1,558 @@
+{
+  "de": {
+    "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Schaltest du per App das Licht ein, läuft der Befehl oft über einen Server des Herstellers.",
+        "keyword": "Wer schaltet dein Licht?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Weg führt vom Handy in die Cloud und von dort zurück zur Lampe im Wohnzimmer.",
+        "keyword": "Der Weg des Befehls",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Handy",
+          "Cloud",
+          "Lampe"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das ist bequem: Du steuerst dein Zuhause auch unterwegs, und Alexa versteht dich sofort.",
+        "keyword": "Bequem von überall",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Haken: Wird der Hersteller gehackt, liegen dort deine Daten. Genau das ist gerade Shelly passiert.",
+        "keyword": "Der Haken",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "wifi router lights",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2018/03/09/14906-259623339_large.mp4",
+          "shade": 0.22,
+          "blur": 0,
+          "slow": 0,
+          "fit": 7,
+          "readable": 8,
+          "why": "Ähnlicher Server-Clip, sehr ruhig.",
+          "motion": 1.0
+        }
+      },
+      {
+        "text": "Steuerst du dein Smart Home über die Cloud? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "src": [],
+        "visual": "cta",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Viele Geräte lassen sich auch lokal im WLAN steuern. Nutze die Cloud nur bei Bedarf und mit starkem, eigenem Passwort.",
+        "keyword": "Lokal oder Cloud?",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Deine Wahl",
+        "items": [
+          "Lokal im WLAN steuern",
+          "Cloud nur bei Bedarf",
+          "Starkes, eigenes Passwort"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Cloud ist also Segen und Risiko zugleich. Und es fängt immer gleich an:",
+        "keyword": "Segen und Risiko",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Viele smarte Lampen und Steckdosen laufen über den Server des Herstellers. Das ist bequem – bis der Hersteller gehackt wird, wie gerade Shelly. Wann lokal steuern die bessere Wahl ist.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#smarthome",
+      "#cloud",
+      "#datenschutz",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "wifi",
+    "cta_question": "Steuerst du dein Smart Home über die Cloud?",
+    "loop": true
+  },
+  "en": {
+    "title": "Smart home in the cloud: blessing or risk? | Bitey explains",
+    "scenes": [
+      {
+        "text": "When you switch on a light with an app, the command often runs through the maker's server.",
+        "keyword": "Who switches your light?",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "It travels from your phone to the cloud and back to the lamp in your living room.",
+        "keyword": "The command's path",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Phone",
+          "Cloud",
+          "Lamp"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That's convenient: you control your home from anywhere, and Alexa understands you instantly.",
+        "keyword": "Convenient anywhere",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The catch: if the maker gets hacked, your data sits right there. That just happened to Shelly.",
+        "keyword": "The catch",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "wifi router lights",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2018/03/09/14906-259623339_large.mp4",
+          "shade": 0.22,
+          "blur": 0,
+          "slow": 0,
+          "fit": 7,
+          "readable": 8,
+          "why": "Ähnlicher Server-Clip, sehr ruhig.",
+          "motion": 1.0
+        }
+      },
+      {
+        "text": "Do you control your smart home through the cloud? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like, sub & comment",
+        "display": "shield",
+        "expression": "happy",
+        "src": [],
+        "visual": "cta",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Many devices also work locally over your Wi-Fi. Use the cloud only when needed and with a strong, unique password.",
+        "keyword": "Local or cloud?",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Your choice",
+        "items": [
+          "Control locally over Wi-Fi",
+          "Cloud only when needed",
+          "Strong, unique password"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So the cloud is a blessing and a risk at once. And it always starts the same way:",
+        "keyword": "Blessing and risk",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Many smart lamps and plugs run through the maker's server. Convenient – until the maker gets hacked, as just happened to Shelly. When local control is the better choice.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#smarthome",
+      "#cloud",
+      "#privacy",
+      "#cybersecurity"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "wifi",
+    "cta_question": "Do you control your smart home through the cloud?",
+    "loop": true
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 3: Schritte werden nicht exakt im gesprochenen Text genannt."
+      ],
+      "issues": [
+        "Bild-Text-Konsistenz verletzt: In Szene 3 und 4 stimmen eingeblendete Schritte nicht exakt mit dem gesprochenen Wort überein."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker, direkter Hook mit hoher Betroffenheit.",
+        "Sehr guter und einfacher Haustür-Vergleich."
+      ],
+      "improve": [
+        "Szene 3: Alle drei Schritte im Audio erwähnen.",
+        "Szene 4: Die Schritte 'Netzwerk offen' und 'Kontrolle weg' klar aussprechen."
+      ],
+      "viral_score": 88,
+      "round": 1
+    },
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 5: 'Vergleiche es mit einer Haustür' -> Fällt durch den 5-Punkte-Test (Vergleich im Original-Skript war grenzwertig)."
+      ],
+      "issues": [
+        "Redakteur: Länge mit 58 s zu lang für 40-50 s Ziel.",
+        "Redakteur: Ein Vergleich verstößt gegen die strengen Regeln (Haustür-Vergleich ist verboten bei Nicht-Erfüllung aller 5 Punkte oder zu lang)."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr starker, direkter Einstieg.",
+        "Sehr konkrete und sofort umsetzbare Tipps."
+      ],
+      "improve": [
+        "Szene 3: Straffen für schnelleren Flow.",
+        "Szene 5: Den Vergleich komplett durch ein echtes Beispiel ersetzen."
+      ],
+      "viral_score": 78,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr starker, direkter Hook mit sofortigem Alltagsbezug",
+        "Perfekte Schleife vom letzten zum ersten Satz"
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 3
+    }
+  ],
+  "factcheck": {
+    "all_ok": true,
+    "claims": [
+      {
+        "claim": "App-Befehle laufen oft über Hersteller-Server",
+        "status": "grundwissen"
+      },
+      {
+        "claim": "Shelly gehackt, Daten betroffen",
+        "status": "belegt"
+      },
+      {
+        "claim": "Viele Geräte lokal steuerbar",
+        "status": "grundwissen"
+      }
+    ],
+    "note": "Von Claude redaktionell geschrieben (Kontingent der Pipeline erschöpft)"
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 3: Leichter Hänger, wenn eingeblendeter Text vom Audio abweicht."
+      ],
+      "hook_variants": [
+        "Nutzt du Shelly? Deine Smart-Home-Daten liegen offen!",
+        "Achtung bei Shelly: Jeder kann deine Steckdose sehen!",
+        "Deine Smart-Home-Daten stehen gerade im Netz – auch deine?"
+      ],
+      "title_variants": [
+        "Smart Home: Warum deine Daten offen liegen",
+        "Shelly-Lücke: So übernehmen Fremde dein Heimnetz"
+      ],
+      "changes": [
+        "Sprechtext in Szene 3 und 4 angepasst, damit alle eingeblendeten Schritte exakt und in der gleichen Reihenfolge vorgelesen werden."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 78,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: Der Türvergleich zieht das Tempo unnötig nach unten."
+      ],
+      "hook_variants": [
+        "Nutzt du Shelly? Deine Smart-Home-Daten liegen offen.",
+        "Dein Smart-Home sendet deine Daten an Fremde.",
+        "Smart-Home-Geräte offen: Nutzt du Shelly?"
+      ],
+      "title_variants": [
+        "Smarthome-Daten offen: Schutz für dein WLAN",
+        "Sicheres Smart-Home: Lokale Steuerung statt Cloud"
+      ],
+      "changes": [
+        "Länge auf 42 Sekunden gekürzt, um im Zielkorridor von 40–50 s zu bleiben.",
+        "Verbotenen Haustür-Vergleich durch ein klares, alltägliches Beispiel ersetzt.",
+        "Szenenanzahl auf 6 gestrafft."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Nutzt du Shelly? Deine Smart-Home-Daten liegen offen",
+        "Smart-Home-Geräte senden deine Daten direkt an fremde Cloud-Server",
+        "Achtung bei Shelly: Darum sind Daten im Netz"
+      ],
+      "title_variants": [
+        "Smart-Home-Daten offen: Schutz für Shelly-Nutzer",
+        "Smarte Steckdosen: Warum Cloud-Zwang gefährlich ist"
+      ],
+      "changes": [],
+      "round": 3
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Smart-Home in der Cloud: Fluch oder Segen? | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Titel mit Signatur: „Cloud Smart Home: Blessing or Curse? | Bitey explains“",
+    "DE Rechtschreibung: „Smarthome-Daten offen“ → „Smart-Home-Daten offen“",
+    "EN Rechtschreibung: „Local control beats the cloud because your data stays at hom“ → „Local control beats the cloud because your data stays at hom“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: wifi"
+  ],
+  "sources": [
+    {
+      "url": "https://www.simon42.com/shelly-cloud-sicherheitsvorfall-passwort/",
+      "title": "Shelly Cloud Sicherheitsvorfall (simon42)",
+      "n": 1,
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 35.6,
+        "critical": [
+          "Video nur 36 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -120.0,
+        "sync_max_s": 0.01,
+        "lufs": -16.4,
+        "last_word_end": 35.38,
+        "end_clean": true
+      },
+      "vision": {
+        "ok": true,
+        "issues": [],
+        "brand_visible": true,
+        "model": "gemini-flash-latest",
+        "frames": [
+          5.0,
+          9.4,
+          14.0,
+          19.9,
+          24.5,
+          31.0,
+          35.0
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 36.1,
+        "critical": [
+          "Video nur 36 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.02,
+        "lufs": -15.8,
+        "last_word_end": 35.8,
+        "fixed": [
+          "Ton nach dem letzten Wort (36.05 s, -17.3 dB) – Rauschen/Artefakt"
+        ],
+        "end_clean": true
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
