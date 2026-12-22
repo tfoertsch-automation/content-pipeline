@@ -190,7 +190,7 @@
       "youtube_en": {
         "id": "7bypd5EVWGs",
         "published": "2026-12-20T16:44:12Z",
-        "views": 10
+        "views": 11
       }
     },
     {
@@ -213,7 +213,7 @@
       "youtube_en": {
         "id": "w5JAaU4dktI",
         "published": "2026-12-21T06:05:45Z",
-        "views": 68
+        "views": 63
       }
     },
     {
@@ -231,7 +231,7 @@
       "youtube_de": {
         "id": "Iaw8dyNAGcU",
         "published": "2026-12-21T16:33:34Z",
-        "views": 89
+        "views": 86
       },
       "youtube_en": {
         "id": "8TzSQQ9drx4",
@@ -240,5 +240,5 @@
       }
     }
   ],
-  "youtube_sync": "2026-12-22T08:30:33.227605+00:00"
+  "youtube_sync": "2026-12-22T08:32:34.703753+00:00"
 }

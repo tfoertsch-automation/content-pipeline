@@ -35,5 +35,6 @@
  },
  "pin_id": 600,
  "hash": "8f8a6ec7faa61cb4663bc308e8b6fbf7d21b5200a77fa2",
- "commands_set": true
+ "commands_set": true,
+ "reminded": {}
 }
