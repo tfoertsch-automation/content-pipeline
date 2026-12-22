@@ -635,7 +635,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
     else:
         label, outro, src_label = LABELS[lang]
         end_kw, accent = "Know the bite. Sleep tight.", G
-    tail = 1.6
+    tail = 0.04 if script.get("loop") else 1.6  # Schleife: kein Ausklang, letztes Bild führt direkt in den Hook
     total = meta["duration"] + tail
     n = int(total * FPS)
     talk = _rms_track(meta["audio"], n) if not stills else np.zeros(n)

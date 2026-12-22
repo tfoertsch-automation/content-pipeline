@@ -16,11 +16,31 @@ FALLBACK = {("threat", "de"): "Hast du deine Updates schon installiert?",
             ("explain", "en"): "Did you know that?"}
 
 
-def active() -> bool:
+# Modus "loop": Frage nach ca. 2/3 des Videos, Ende geht nahtlos in den Hook über (Endlosschleife)
+TAIL_LOOP = {("threat", "de"): "Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+             ("threat", "en"): "Answer yes or no in the comments – and follow Bitey.",
+             ("explain", "de"): "Schreib's in die Kommentare – und folg Bitey.",
+             ("explain", "en"): "Tell me in the comments – and follow Bitey."}
+LOOP_RULE = ("ENDE ALS ENDLOSSCHLEIFE (wichtig, gilt vor jeder anderen Anweisung zum Abschluss): KEIN Abschluss-Slogan, kein „Wieder was gelernt“, keine Verabschiedung, "
+             "keine Frage an die Zuschauer (die setzt das System selbst nach ca. 2/3 ein). Der LETZTE Satz bricht so ab, "
+             "dass der ERSTE Satz (Hook) ihn nahtlos fortsetzt – wer nach dem Ende weiterschaut, merkt den Neustart kaum. "
+             "Beispiel: letzter Satz „Und genau deshalb gilt:“ → Hook „Scann nie einen QR-Code am Parkautomaten …“. "
+             "Erste und letzte Szene zeigen Bitey groß mit gleicher Stimmung.")
+
+
+def mode() -> str:
     try:
-        return json.loads(FILE.read_text()).get("mode") == "frage"
+        return json.loads(FILE.read_text()).get("mode", "fest")
     except Exception:  # noqa: BLE001
-        return False
+        return "fest"
+
+
+def active() -> bool:
+    return mode() in ("frage", "loop")
+
+
+def loop() -> bool:
+    return mode() == "loop"
 
 
 def question(de: dict, en: dict, kind: str, log=print) -> dict:
@@ -43,4 +63,4 @@ Keine Fachbegriffe, keine Werbung, endet mit Fragezeichen."""
 
 
 def text(q: str, kind: str, lang: str) -> str:
-    return f"{q} {TAIL[(kind, lang)]}"
+    return f"{q} {(TAIL_LOOP if loop() else TAIL)[(kind, lang)]}"

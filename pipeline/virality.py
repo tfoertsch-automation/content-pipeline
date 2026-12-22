@@ -105,6 +105,10 @@ def review(script: dict, explain: bool, style: str, rules: str, keep: str = "", 
     """Redakteur + Viralitäts-Experte in EINEM Aufruf (spart Kontingent): bewertet und liefert bei Bedarf
     direkt die überarbeitete Fassung."""
     fmt = "Erklärvideo 'Bitey erklärt' (40–50 s, für Laien)" if explain else "News-Short 'Bug des Tages' (30–42 s, für Laien ohne IT-Vorwissen)"
+    from .cta import loop
+    loop_note = ("SCHLEIFEN-MODUS: ende = wie nahtlos der letzte Satz in den ersten (Hook) übergeht – kein Slogan, keine "
+                 "Verabschiedung, keine Zuschauerfrage am Ende (die kommt automatisch nach ca. 2/3). Ein fehlender "
+                 "Abschluss-Slogan ist hier KEIN Mangel.") if loop() else ""
     prompt = f"""Ihr seid zu dritt: eine LAIEN-PRÜFERIN (keine IT-Kenntnisse, prüft jeden Satz mit dem
 13-Jährigen-Test und jeden Vergleich mit dem Fünf-Punkte-Test: wirklich nötig, macht es leichter, kürzer als direkt,
 fachlich genau, klingt natürlich – Vergleiche aus Theater/Film/Sport/Krieg o. Ä. fallen immer durch), ein strenger Short-Form-REDAKTEUR (Klarheit, Aufbau, Pflicht-Szenen, Länge: {rules}) und der
@@ -127,6 +131,7 @@ SCORECARD (bewertet die EINGEREICHTE Fassung, nicht eure Überarbeitung): hook =
 verstaendlich = Laien verstehen alles; spannung = Spannungsbogen, kein Durchhänger bis zum Ende; nutzen = konkreter,
 machbarer Tipp für Zuschauer; emotion = Neugier/Betroffenheit ("betrifft mich das?"); bildsprache = Szenen lassen
 sich klar bebildern und Bild passt zum Text; ende = starker Schluss, idealerweise Rückbezug auf den Anfang.
+{loop_note}
 Mehr als EIN Vergleich/Bild im ganzen Skript (z. B. Rezeption + Schaufenster + Tresor) -> laien_score höchstens 6.
 Bewertet getrennt und überarbeitet bei Bedarf selbst. rewrite_needed = true, wenn laien_issues oder improve nicht leer sind,
 laien_score < {LAIEN_MIN}, hook_score < 8,

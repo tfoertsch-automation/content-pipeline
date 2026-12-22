@@ -691,7 +691,9 @@ def _style(explain: bool) -> str:
             "Clip-Agent legt danach höchstens 2 echte Stock-Clips hinter Bitey – nur in reinen Bitey-Szenen mit einem "
             "konkreten, filmbaren Alltagsbild (Handy, Brief, Parkautomat). Schreib solche Szenen bildhaft, damit er "
             "etwas Passendes findet; Grafik-Szenen bleiben ohne Clip.")
-    return "\n".join(x for x in [STYLE_EXPLAIN if explain else STYLE, HOOK_TYPES,
+    from . import cta
+    loop_rule = cta.LOOP_RULE if cta.loop() else ""
+    return "\n".join(x for x in [STYLE_EXPLAIN if explain else STYLE, HOOK_TYPES, loop_rule,
                                   ("LETZTE HOOKS (anderen Typ und andere Formulierung wählen): " + " | ".join(recent))
                                   if recent else "", vorbild.rules_text(), design.rules_text(), team] if x)
 

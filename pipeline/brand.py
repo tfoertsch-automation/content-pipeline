@@ -108,10 +108,20 @@ def add_cta(script: dict, kind: str, lang: str, question: str = "") -> None:
     if question:
         from .cta import text as cta_text
         script["cta_question"] = question
-    script.setdefault("scenes", []).append({
+    scene = {
         "text": cta_text(question, kind, lang) if question else CTA[(kind, lang)], "keyword": CTA_KEYWORD[lang], "display": "shield", "expression": "happy",
         "visual": "cta", "src": [], "lines": [], "steps": [], "columns": [], "list_title": "", "items": [],
-        "doors": {}, "analogy": None})
+        "doors": {}, "analogy": None}
+    from .cta import loop
+    scenes = script.setdefault("scenes", [])
+    if loop() and question and len(scenes) >= 4:
+        # Endlosschleife: Aufruf nach ca. 2/3, nie als erste oder letzte Szene; das Ende gehört dem Übergang zum Hook
+        at = max(2, min(len(scenes) - 1, round(len(scenes) * 2 / 3)))
+        scenes.insert(at, scene)
+        script["loop"] = True
+    else:
+        scenes.append(scene)
+        script.pop("loop", None)
 
 
 def enforce(script: dict, kind: str, lang: str) -> list[str]:
@@ -122,16 +132,29 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
     if not scenes:
         return fixes
     key = (kind, lang)
-    # 1) fester Abschluss
+    # 1) fester Abschluss (im Schleifen-Modus nicht: das Ende geht nahtlos in den Hook über)
     last = scenes[-1]
     want = SIGNOFF[key]
-    if not last["text"].rstrip().endswith(want):
+    from .cta import loop
+    if loop():
+        base = _strip_signoff(last["text"])
+        if base != last["text"]:
+            last["text"] = base
+            fixes.append("Schleifen-Ende: Abschluss-Slogan entfernt")
+        while len(scenes) > 1 and not scenes[-1]["text"].strip():
+            scenes.pop()  # Szene bestand nur aus dem Slogan
+        last = scenes[-1]
+        last["display"], last["expression"] = scenes[0].get("display", "shield"), scenes[0].get("expression", "alarm")
+        last["visual"] = "mascot"
+        want = None
+    if want and not last["text"].rstrip().endswith(want):
         base = _strip_signoff(last["text"])
         if base and not base.endswith((".", "!", "?")):
             base += "."
         last["text"] = f"{base} {want}".strip()
         fixes.append(f"Abschluss vereinheitlicht: „{want}“")
-    last["display"], last["expression"] = "shield", "relief"
+    if want:
+        last["display"], last["expression"] = "shield", "relief"
     # 2) Floskeln
     for sc in scenes:
         for pat in FLOSKELN[lang]:
