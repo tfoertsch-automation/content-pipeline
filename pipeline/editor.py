@@ -72,9 +72,37 @@ def learn(signal: str, source: str, log=print) -> None:
         log(f"Text-Redakteur: Lernen übersprungen: {llm.redact(str(e))[:100]}")
 
 
+def _score(v) -> int:
+    try:
+        x = float(v)
+    except Exception:  # noqa: BLE001
+        return 0
+    while x > 10:
+        x /= 10
+    return int(round(x))
+
+
 def polish(script: dict, explain: bool, topic_title: str, sources_text: str, loop: bool, log=print,
-           open_points: list | None = None) -> dict:
-    """Redigiert das Skript; gibt es unverändert zurück, wenn die Überarbeitung Struktur oder Inhalt verletzt."""
+           open_points: list | None = None, fact_notes: list | None = None, passes: int = 2) -> dict:
+    """Redigiert das Skript in bis zu 2 Durchgängen (zweiter nur, wenn er sich selbst unter 9/10 bewertet);
+    gibt es unverändert zurück, wenn eine Überarbeitung Struktur oder Inhalt verletzt."""
+    cur, first = script, None
+    for n in range(passes):
+        new = _pass(cur, explain, topic_title, sources_text, loop, log, open_points if n == 0 else None, fact_notes)
+        if new is cur:
+            break
+        first = first if first is not None else (new.get("editor") or {}).get("vorher")
+        cur = new
+        if _score((cur.get("editor") or {}).get("nachher")) >= 9:
+            break
+    if cur is not script and first is not None:
+        cur["editor"]["vorher"] = _score(first)
+        cur["editor"]["nachher"] = _score(cur["editor"].get("nachher"))
+    return cur
+
+
+def _pass(script: dict, explain: bool, topic_title: str, sources_text: str, loop: bool, log=print,
+          open_points: list | None = None, fact_notes: list | None = None) -> dict:
     scenes = script.get("scenes") or []
     if not scenes:
         return script
@@ -88,11 +116,14 @@ GEWÄHLTES THEMA: {topic_title}
 {"SCHLEIFEN-ENDE: der letzte Satz bricht so ab, dass der ERSTE Satz ihn grammatisch und inhaltlich fortsetzt – lies "
  "beide hintereinander laut; kein Slogan, keine Verabschiedung." if loop else ""}
 {"NOCH OFFENE PUNKTE DER REDAKTIONSRUNDEN (mit erledigen): " + "; ".join(open_points) if open_points else ""}
+{"FAKTENCHECK (nur belegte Aussagen behalten, Unbelegtes weglassen oder vorsichtig formulieren): " + "; ".join(fact_notes) if fact_notes else ""}
+NIE übertreiben: Folgen nur so groß darstellen, wie die Quellen sie belegen (geleakte E-Mail-Adressen ≠ „dein Zuhause ist offen“).
+Überschriften („keyword“, 1–4 Wörter) müssen zum Satz passen und dürfen nichts Falsches behaupten.
 QUELLEN (nur daraus belegen): {sources_text[:6000]}
 SKRIPT (Szenen mit Grafik-Typ; Grafik-Typen, Szenenzahl und Reihenfolge NICHT ändern):
 {json.dumps(view, ensure_ascii=False)}
 Redigiere jede Szene. Antworte als JSON:
-{{"vorher": 1-10, "nachher": 1-10, "scenes": [{{"i": 0, "text": "...", "keyword": "...", "items": [], "steps": [],
+{{"vorher": 1-10 (ganze Zahl), "nachher": 1-10 (ganze Zahl, streng: 9 nur bei wirklich redaktionsreifem Text), "scenes": [{{"i": 0, "text": "...", "keyword": "...", "items": [], "steps": [],
 "columns": [], "list_title": "", "lines": []}}], "changes": ["max. 5 wichtigste Änderungen, je max. 12 Wörter"],
 "title": "optional besserer Titel (max. 60 Zeichen) oder leer"}}
 Gib nur Felder zurück, die die Szene vorher hatte; Wortzahl gesamt ±10 % zum Original."""
@@ -118,8 +149,9 @@ Gib nur Felder zurück, die die Szene vorher hatte; Wortzahl gesamt ±10 % zum O
         if str(d.get("title", "")).strip() and len(d["title"]) <= 60:
             suffix = " | Bitey erklärt" if explain else " | Bitey"
             new["title"] = d["title"].split(" | ")[0].strip() + suffix
-        new["editor"] = {"vorher": d.get("vorher"), "nachher": d.get("nachher"), "changes": d.get("changes", [])[:5]}
-        log(f"Text-Redakteur: {d.get('vorher')}/10 → {d.get('nachher')}/10 · " + " · ".join(d.get("changes", [])[:3]))
+        new["editor"] = {"vorher": _score(d.get("vorher")), "nachher": _score(d.get("nachher")),
+                         "changes": d.get("changes", [])[:5]}
+        log(f"Text-Redakteur: {_score(d.get('vorher'))}/10 → {_score(d.get('nachher'))}/10 · " + " · ".join(d.get("changes", [])[:3]))
         return new
     except Exception as e:  # noqa: BLE001
         log(f"Text-Redakteur übersprungen: {llm.redact(str(e))[:120]}")

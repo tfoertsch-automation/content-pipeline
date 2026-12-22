@@ -14,7 +14,12 @@ def check(de: dict, en: dict, log=print) -> list[str]:
     rows = [{"i": i, "de_text": a.get("text"), "de_keyword": a.get("keyword"),
              "en_text": (se[i] if i < len(se) else {}).get("text"), "en_keyword": (se[i] if i < len(se) else {}).get("keyword")}
             for i, a in enumerate(sd)]
+    from .editor import lessons
+    les = lessons()
     prompt = f"""Du prüfst die Überschriften (Einblendung oben) eines Hochkant-Videos in Deutsch und Englisch.
+Der Text-Redakteur hat die Sätze bereits redigiert – Überschriften müssen exakt dazu passen, nichts übertreiben
+und nichts Falsches behaupten (z. B. nicht „Lokal ist sicher“, wenn der Satz „schwerer angreifbar“ sagt).
+{"Lektionen des Text-Redakteurs (gelten auch für Überschriften): " + " | ".join(les[:8]) if les else ""}
 Regeln für JEDE Überschrift:
 - vollständige Überschrift, die allein Sinn ergibt: Nomen-Phrase ("Lücke in Cisco-Firewalls") oder kurze vollständige
   Aussage ("Angreifer übernehmen Geräte"). NIE ein abgeschnittener Satzanfang ("Cisco-Firewalls im", "Volle Kontrolle

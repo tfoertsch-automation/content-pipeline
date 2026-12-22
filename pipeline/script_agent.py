@@ -449,13 +449,6 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     minimal = bool(feedback and previous)
     script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources, brief)
     script, reviews, viral = _review(script, True, minimal, log, feedback)
-    from . import cta, editor
-    if feedback:
-        editor.learn(feedback, "Feedback Erklärvideo", log=log)
-    open_pts = [p for r in reviews[-1:] for p in (r.get("improve") or [])] if reviews else []
-    script = editor.polish(script, True, topic.get("title_de") or topic.get("title", ""),
-                           "\n".join(s.get("text", "")[:1500] for s in sources), cta.loop(), log=log,
-                           open_points=open_pts)
     fc = fact_check(script, sources)
     if (not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes")
             and _accept_correction(script, _clean(fc["corrected"]), True)):
@@ -468,6 +461,7 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
         fc = {"claims": fc2.get("claims", []), "all_ok": fc2.get("all_ok"),
               "first_pass": fc.get("claims", []), "corrected": True}
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
+    script = _edit(script, True, topic, sources, reviews, fc, feedback, log)
     from . import art_director
     art = art_director.direct(script, topic, topic.get("_day", ""), log=log)
     brand_fixes = brand.enforce(script, "explain", "de")
@@ -771,6 +765,34 @@ def _viral(script: dict, explain: bool, minimal: bool, log) -> tuple[dict, list]
     return virality.negotiate(script, explain, style, schema, _clean, log=log, rounds=0 if minimal else 1)
 
 
+def _bad_claims(fc: dict) -> int:
+    return sum(1 for c in fc.get("claims") or [] if str(c.get("status", "")).lower() in ("unbelegt", "falsch"))
+
+
+def _edit(script: dict, explain: bool, topic: dict, sources: list, reviews: list, fc: dict, feedback: str, log) -> dict:
+    """Text-Redakteur NACH dem Faktencheck (seine Arbeit wird nicht mehr überschrieben); er kennt die geprüften
+    Aussagen und offenen Punkte. Danach Gegenprüfung: bringt die neue Fassung unbelegte Aussagen hinein, bleibt die alte."""
+    from . import cta, editor
+    if feedback:
+        editor.learn(feedback, "Feedback " + ("Erklärvideo" if explain else "Bug des Tages"), log=log)
+    open_pts = [p for r in reviews[-1:] for p in (r.get("improve") or [])] if reviews else []
+    notes = [f"{c.get('claim')}: {c.get('status')}" for c in fc.get("claims") or []][:12]
+    src = "\n".join(s.get("text", "")[:1500] for s in sources)
+    new = editor.polish(script, explain, topic.get("title_de") or topic.get("title", ""), src, cta.loop(), log=log,
+                        open_points=open_pts, fact_notes=notes)
+    if new is script:
+        return script
+    try:
+        fc2 = fact_check(new, sources)
+        if _bad_claims(fc2) > _bad_claims(fc):
+            log("Text-Redakteur: neue Fassung enthält unbelegte Aussagen – bleibt bei der geprüften Fassung")
+            return script
+    except Exception as e:  # noqa: BLE001
+        log(f"Text-Redakteur: Gegenprüfung übersprungen: {llm.redact(str(e))[:80]}")
+    new["format"] = script.get("format", new.get("format"))
+    return new
+
+
 def word_count(s: dict) -> int:
     return sum(len(sc["text"].split()) for sc in s.get("scenes", []))
 
@@ -783,13 +805,6 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     minimal = bool(feedback and previous)
     script = revise_minimal(previous, feedback, sources) if minimal else write_script(topic, sources, note)
     script, reviews, viral = _review(script, False, minimal, log, feedback)
-    from . import cta, editor
-    if feedback:
-        editor.learn(feedback, "Feedback Bug des Tages", log=log)
-    open_pts = [p for r in reviews[-1:] for p in (r.get("improve") or [])] if reviews else []
-    script = editor.polish(script, False, topic.get("title_de") or topic.get("title", ""),
-                           "\n".join(s.get("text", "")[:1500] for s in sources), cta.loop(), log=log,
-                           open_points=open_pts)
     fc = fact_check(script, sources)
     if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
         corr = _clean(fc["corrected"])
@@ -800,6 +815,7 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
         else:
             log("Korrektur des Faktenprüfers verworfen (hätte Pflicht-Szenen/Länge entfernt) – Hinweise bleiben in der Freigabe")
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
+    script = _edit(script, False, topic, sources, reviews, fc, feedback, log)
     brand_fixes = brand.enforce(script, "threat", "de")
     en = translate(script)
     brand_fixes += ["EN: " + x for x in brand.enforce(en, "threat", "en")]
