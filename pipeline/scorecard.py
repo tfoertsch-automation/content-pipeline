@@ -49,6 +49,9 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
     if v.get("ok") is not None:  # nur echte Bildfehler zählen, Kleinigkeiten ("minor") sind kein Nachbesserungspunkt
         major = [i for i in (v.get("issues") or []) if (i.get("severity") or "").lower() != "minor"]
         minor = len(v.get("issues") or []) - len(major)
+        ed = script.get("editor") or {}
+        if ed.get("nachher"):
+            out.append(("Text-Redakteur", f"{ed.get('vorher')}/10 → {ed.get('nachher')}/10", int(ed.get("nachher") or 0) >= 8))
         rep = script.get("clip_report") or []
         if rep:
             ok = [r for r in rep if r.get("ok")]

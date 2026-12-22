@@ -449,11 +449,21 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     minimal = bool(feedback and previous)
     script = revise_explainer(previous, feedback, sources) if minimal else write_explainer(topic, sources, brief)
     script, reviews, viral = _review(script, True, minimal, log, feedback)
+    from . import cta, editor
+    if feedback:
+        editor.learn(feedback, "Feedback Erklärvideo", log=log)
+    open_pts = [p for r in reviews[-1:] for p in (r.get("improve") or [])] if reviews else []
+    script = editor.polish(script, True, topic.get("title_de") or topic.get("title", ""),
+                           "\n".join(s.get("text", "")[:1500] for s in sources), cta.loop(), log=log,
+                           open_points=open_pts)
     fc = fact_check(script, sources)
     if (not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes")
             and _accept_correction(script, _clean(fc["corrected"]), True)):
+        ed = script.get("editor")
         script = _clean(fc["corrected"])
         script["format"] = "explain"
+        if ed:
+            script["editor"] = ed
         fc2 = fact_check(script, sources)
         fc = {"claims": fc2.get("claims", []), "all_ok": fc2.get("all_ok"),
               "first_pass": fc.get("claims", []), "corrected": True}
@@ -773,10 +783,18 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
     minimal = bool(feedback and previous)
     script = revise_minimal(previous, feedback, sources) if minimal else write_script(topic, sources, note)
     script, reviews, viral = _review(script, False, minimal, log, feedback)
+    from . import cta, editor
+    if feedback:
+        editor.learn(feedback, "Feedback Bug des Tages", log=log)
+    open_pts = [p for r in reviews[-1:] for p in (r.get("improve") or [])] if reviews else []
+    script = editor.polish(script, False, topic.get("title_de") or topic.get("title", ""),
+                           "\n".join(s.get("text", "")[:1500] for s in sources), cta.loop(), log=log,
+                           open_points=open_pts)
     fc = fact_check(script, sources)
     if not fc.get("all_ok") and isinstance(fc.get("corrected"), dict) and fc["corrected"].get("scenes"):
         corr = _clean(fc["corrected"])
         if _accept_correction(script, corr, False):
+            corr["editor"] = script.get("editor")
             script = corr  # korrigierte Fassung enthält nur Belegtes (spart zweiten Prüflauf)
             fc = {"claims": fc.get("claims", []), "all_ok": False, "corrected": True}
         else:
