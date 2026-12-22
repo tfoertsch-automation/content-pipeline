@@ -9,11 +9,11 @@
   "version": 1,
   "stage": "storyboard",
   "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Überschriften: DE Szene 2: „Angriff auf Shelly“ → „Daten bei Angriff erbeutet“; ",
+  "detail": "Clip-Agent prüft Szene 6: empty living room",
   "n": 5,
   "of": 6,
   "started": "2026-12-22T09:36:30.097806+00:00",
-  "updated": "2026-12-22T09:41:49.433741+00:00",
+  "updated": "2026-12-22T09:42:20.601853+00:00",
   "run": "51023811031"
  }
 }
