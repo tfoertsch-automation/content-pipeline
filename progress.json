@@ -6,12 +6,12 @@
  "2026-12-22:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 4: wifi router lights",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-22T09:55:50.768260+00:00",
-  "updated": "2026-12-22T09:57:10.062801+00:00",
+  "updated": "2026-12-22T09:57:22.539552+00:00",
   "run": "51026151860"
  }
 }
