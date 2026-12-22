@@ -6,12 +6,12 @@
  "2026-12-22:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: ok (8 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Szene 3: doors (bypass) – Die Haustür-Metapher zeigt Laien sofort, w",
+  "n": 5,
   "of": 6,
   "started": "2026-12-22T08:55:44.178402+00:00",
-  "updated": "2026-12-22T08:59:52.304594+00:00",
+  "updated": "2026-12-22T08:59:59.779790+00:00",
   "run": "51009090198"
  }
 }
