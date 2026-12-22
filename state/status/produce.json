@@ -1,41 +1,31 @@
 {
   "stage": "produce",
-  "day": "test-quishing3",
-  "started": "2026-12-22T06:46:44.766334+00:00",
+  "day": "2026-12-22",
+  "started": "2026-12-22T08:19:39.771929+00:00",
   "ok": true,
   "jobs": [
+    {
+      "kind": "threat",
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "Shelly Cloud: Datenleck nach Cyberangriff | Bitey",
+      "factcheck_ok": false,
+      "viral": 88
+    },
     {
       "kind": "explain",
       "ok": true,
       "version": 1,
-      "title": "QR-Code-Falle am Parkplatz | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-test-quishing3-v1",
+      "storyboard": true,
+      "title": "Shelly: Haus offen? | Bitey erklärt",
       "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
-      },
-      "score": 9,
-      "viral": 90,
-      "qa": {
-        "de": false,
-        "en": false
-      }
+      "viral": 92
     }
   ],
-  "finished": "2026-12-22T06:58:25.393107+00:00",
+  "finished": "2026-12-22T09:01:46.892249+00:00",
   "version": 1,
-  "title": "QR-Code-Falle am Parkplatz | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-test-quishing3-v1",
+  "title": "Shelly: Haus offen? | Bitey erklärt",
   "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 98%)"
-  },
-  "score": 9,
-  "viral": 90,
-  "qa": {
-    "de": false,
-    "en": false
-  }
+  "viral": 92
 }

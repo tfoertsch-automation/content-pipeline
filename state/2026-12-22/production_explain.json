@@ -1,0 +1,19 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-22T09:01:44.855226+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "smart-home-cloud-security",
+      "improve": [
+        "Szene 8: Übergang zum Hook natürlicher gestalten.",
+        "Szene 6: Kontrast zwischen Cloud und Lokal schärfen."
+      ],
+      "title_de": "Shelly: Haus offen? | Bitey erklärt",
+      "title_en": "Shelly Exposed? | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

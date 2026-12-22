@@ -1,0 +1,19 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-22T08:55:39.778696+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "improve": [
+        "Szene 6: Zahlen als Ziffern schreiben.",
+        "Szene 6: Schritte exakt wie gesprochenen Text formatieren."
+      ],
+      "title_de": "Shelly Cloud: Datenleck nach Cyberangriff | Bitey",
+      "title_en": "Shelly Cloud Data Breach: User Data Exposed | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}

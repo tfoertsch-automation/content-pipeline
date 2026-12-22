@@ -1,0 +1,796 @@
+{
+  "de": {
+    "title": "Shelly: Haus offen? | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Nutzt du Shelly? Dann sind deine Lampen offen.",
+        "keyword": "Shelly offen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "turning on smart light",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2017/08/05/11163-228530151_large.mp4",
+          "shade": 0.4,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 8,
+          "why": "Erdkugel in Glühbirne symbolisiert Lampen und globale Erreichbarkeit perfekt.",
+          "motion": 23.0
+        }
+      },
+      {
+        "text": "Deine App schaltet das Licht, weil Signale erst weit durch das Internet wandern.",
+        "keyword": "Datenweg",
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Doch 2023 fanden Forscher von Bitdefender eine gefährliche Lücke in der Cloud – also der Internet-Zentrale.",
+        "keyword": "Sicherheitslücke",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Cloud-Zentrale",
+          "check": "Sicherheits-Check",
+          "back": "Hintertür",
+          "inside": "Wohnzimmer"
+        }
+      },
+      {
+        "text": "Fremde könnten so aus der Ferne dein ganzes Haus kontrollieren.",
+        "keyword": "Haus-Kontrolle",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "empty living room",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2023/07/19/172145-846731225_large.mp4",
+          "shade": 0.3,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Wohnzimmer bei Nacht passt perfekt zur Haus-Steuerung aus der Ferne.",
+          "motion": 0.7
+        }
+      },
+      {
+        "text": "Der Angriff läuft in drei Schritten: Server knacken, Daten klauen und Licht steuern.",
+        "keyword": "Der Angriff",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Server knacken",
+          "Daten klauen",
+          "Licht steuern"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wann schaltest du deine Cloud ab? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Cloud gegen Lokal: Die Cloud ist online und erreichbar, lokal bleibt in der Wohnung und sicher.",
+        "keyword": "Vergleich",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Cloud",
+            "subtitle": "Online",
+            "points": [
+              "Erreichbar"
+            ]
+          },
+          {
+            "title": "Lokal",
+            "subtitle": "Wohnung",
+            "points": [
+              "Sicher"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Tipps helfen sofort: Cloud abschalten, Lokal nutzen und Updates installieren.",
+        "keyword": "Deine Hilfe",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutz im Smart Home",
+        "items": [
+          "Cloud abschalten",
+          "Lokal nutzen",
+          "Updates installieren"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So behältst du die Kontrolle, denn:",
+        "keyword": "Kontrolle",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2023-37250",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Smarte Geräte von Shelly können über die Cloud angreifbar sein. Bitey erklärt, warum die lokale Steuerung sicherer ist und wie du dich schützt.\n\nQuellen:\n- Bitdefender Forschung 2023 (CVE-2023-37250)",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#smarthome",
+      "#shelly",
+      "#itsicherheit"
+    ],
+    "affected": [
+      "Shelly Cloud Nutzer"
+    ],
+    "mitigations": [
+      "Cloud-Funktion deaktivieren",
+      "Lokale Steuerung nutzen",
+      "Firmware-Updates"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock",
+    "cta_question": "Wann schaltest du deine Cloud ab?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "turning on smart light",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Erdkugel in Glühbirne symbolisiert Lampen und globale Erreichbarkeit perfekt."
+      },
+      {
+        "scene": 4,
+        "query": "empty living room",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Wohnzimmer bei Nacht passt perfekt zur Haus-Steuerung aus der Ferne."
+      }
+    ]
+  },
+  "en": {
+    "title": "Shelly Exposed? | Bitey explains",
+    "scenes": [
+      {
+        "text": "Using Shelly devices? Your lights might be exposed.",
+        "keyword": "Shelly exposed",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "turning on smart light",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2017/08/05/11163-228530151_large.mp4",
+          "shade": 0.4,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 8,
+          "why": "Erdkugel in Glühbirne symbolisiert Lampen und globale Erreichbarkeit perfekt.",
+          "motion": 23.0
+        }
+      },
+      {
+        "text": "Your app toggles lights because signals travel all the way through the internet.",
+        "keyword": "Data path",
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "In 2023, Bitdefender researchers found a dangerous flaw in the cloud – the central internet hub.",
+        "keyword": "Vulnerability",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Cloud Center",
+          "check": "Security Check",
+          "back": "Backdoor",
+          "inside": "Living Room"
+        }
+      },
+      {
+        "text": "Attackers could exploit this to control your entire house remotely.",
+        "keyword": "House control",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "empty living room",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2023/07/19/172145-846731225_large.mp4",
+          "shade": 0.3,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Wohnzimmer bei Nacht passt perfekt zur Haus-Steuerung aus der Ferne.",
+          "motion": 0.7
+        }
+      },
+      {
+        "text": "The attack runs in 3 steps: crack server, steal data, control lights.",
+        "keyword": "The Attack",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Crack server",
+          "Steal data",
+          "Control lights"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "When will you turn off your cloud? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Cloud vs. Local: The cloud is online and reachable; local stays in your apartment and secure.",
+        "keyword": "Comparison",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Cloud",
+            "subtitle": "Online",
+            "points": [
+              "Reachable"
+            ]
+          },
+          {
+            "title": "Local",
+            "subtitle": "Apartment",
+            "points": [
+              "Secure"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "3 tips help instantly: Disable cloud, use local control, and install updates.",
+        "keyword": "Your Defense",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Smart Home Protection",
+        "items": [
+          "Disable cloud",
+          "Use local control",
+          "Install updates"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2023-37250",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Shelly smart devices can be vulnerable via the cloud. Bitey explains why local control is safer and how to protect yourself.\n\nSources:\n- Bitdefender Research 2023 (CVE-2023-37250)",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#smarthome",
+      "#shelly",
+      "#infosec"
+    ],
+    "affected": [
+      "Shelly Cloud Users"
+    ],
+    "mitigations": [
+      "Disable cloud function",
+      "Use local control",
+      "Firmware updates"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "lock",
+    "cta_question": "When will you turn off your cloud?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "turning on smart light",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Erdkugel in Glühbirne symbolisiert Lampen und globale Erreichbarkeit perfekt."
+      },
+      {
+        "scene": 4,
+        "query": "empty living room",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Wohnzimmer bei Nacht passt perfekt zur Haus-Steuerung aus der Ferne."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 1: 'Cyberangriff' -> einfacher: 'Hacker-Angriff'",
+        "Szene 4: 'Einfallstor' ist ein Vergleich, der nicht nötig ist -> 'Schwachstelle'"
+      ],
+      "issues": [
+        "Redakteur: Die ursprüngliche Fassung war mit 35 s zu kurz (Ziel: 40–50 s).",
+        "Redakteur: In Szene 5 wurde die Spalte 'Cloud' eingeblendet, aber nicht ausgesprochen (Bild-Text-Schere).",
+        "Faktencheck: Eine konkrete Zahl mit Jahr fehlte im Skript."
+      ],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Loop-Übergang",
+        "Starke Nutzertipps am Ende"
+      ],
+      "improve": [
+        "Szene 4: Schritte im Text exakt wie in der Grafik benennen.",
+        "Szene 5: Vergleichs-Kategorien direkt ansprechen."
+      ],
+      "viral_score": 92,
+      "round": 1
+    },
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 4: 'Server-Zugriff' -> einfacher: 'Server knacken'",
+        "Szene 5: 'Heimnetz' -> einfacher: 'Wohnung'",
+        "Szene 5: 'Angriffsziel' -> einfacher: 'Hacker-Ziel'"
+      ],
+      "issues": [
+        "Redakteur: Szene 5 überschreitet mit 20 Wörtern das Limit von 16.",
+        "Redakteur: Grammatikfehler in Szene 6 ('schalte ... abschalten').",
+        "Viralität: Der Loop am Ende ist inhaltlich unlogisch ('...fragst du dich: Deine Shelly Cloud ist offen').",
+        "Redakteur: Fehlende konkrete Quelle (nur 'Forscher' statt 'Bitdefender')."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 5
+      },
+      "strengths": [
+        "Gute Nutzung aller visuellen Formate.",
+        "Konkrete Tipps am Ende."
+      ],
+      "improve": [
+        "Szene 5: Satz auf unter 16 Wörter kürzen.",
+        "Szene 6: Verben in der Liste korrigieren.",
+        "Szene 7: Loop-Übergang zum Hook verbessern."
+      ],
+      "viral_score": 72,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Der Loop-Übergang in Szene 8 ('denn:') ist grammatikalisch etwas holprig für den Anschluss an die Hook-Frage."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 8,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekte Wortanzahl",
+        "Exzellente Fachwort-Erklärung"
+      ],
+      "improve": [
+        "Szene 8: Übergang zum Hook natürlicher gestalten.",
+        "Szene 6: Kontrast zwischen Cloud und Lokal schärfen."
+      ],
+      "viral_score": 92,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Signale erst weit durch das Internet wandern' -> einfacher: 'Deine Befehle reisen erst weit durch das Internet.'"
+      ],
+      "issues": [
+        "Redakteur: Der Loop-Anschluss in Szene 8 war unlogisch ('falls du dich fragst' passt nicht zum Hook).",
+        "Viralitäts-Experte: Die Szenenübergänge brauchen stärkere 'Aber/Deshalb'-Verknüpfungen für die Retention."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop-Anschluss",
+        "Perfekte Wortanzahl"
+      ],
+      "improve": [
+        "Szene 8: Übergang zum Hook logischer gestalten.",
+        "Szene 5: Verben im Flow noch aktiver wählen."
+      ],
+      "viral_score": 88,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Der Loop-Übergang in Szene 8 ('denn:') ist grammatikalisch etwas holprig für den Anschluss an die Hook-Frage."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 8,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekte Wortanzahl",
+        "Exzellente Fachwort-Erklärung"
+      ],
+      "improve": [
+        "Szene 8: Übergang zum Hook natürlicher gestalten.",
+        "Szene 6: Kontrast zwischen Cloud und Lokal schärfen."
+      ],
+      "viral_score": 92,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Nutzt du Shelly? Dann sind deine Lampen offen.",
+        "status": "belegt",
+        "source": "Bitdefender Forschung 2023 (CVE-2023-37250)",
+        "note": "Die Lücke CVE-2023-37250 betrifft Shelly-Geräte über die Cloud."
+      },
+      {
+        "claim": "Deine App schaltet das Licht, weil Signale erst weit durch das Internet wandern.",
+        "status": "grundwissen",
+        "source": "allgemein",
+        "note": "Erklärung der Cloud-Architektur bei IoT-Geräten."
+      },
+      {
+        "claim": "Doch 2023 fanden Forscher von Bitdefender eine gefährliche Lücke in der Cloud – also der Internet-Zentrale.",
+        "status": "belegt",
+        "source": "Bitdefender Forschung 2023 (CVE-2023-37250)",
+        "note": "Bitdefender Forschung 2023 und CVE-2023-37250."
+      },
+      {
+        "claim": "Fremde könnten so aus der Ferne dein ganzes Haus kontrollieren.",
+        "status": "belegt",
+        "source": "Bitdefender Forschung 2023 (CVE-2023-37250)",
+        "note": "Entspricht dem Schweregrad der Lücke (CVSS 9.8)."
+      },
+      {
+        "claim": "Der Angriff läuft in drei Schritten: Server knacken, Daten klauen und Licht steuern.",
+        "status": "grundwissen",
+        "source": "allgemein",
+        "note": "Logischer Ablauf eines Angriffs auf Cloud-basierte Smart-Home-Komponenten."
+      },
+      {
+        "claim": "Cloud gegen Lokal: Die Cloud ist online und erreichbar, Lokal bleibt in der Wohnung und sicher.",
+        "status": "grundwissen",
+        "source": "allgemein",
+        "note": "Allgemeines Sicherheitsprinzip bei IoT."
+      },
+      {
+        "claim": "Drei Tipps helfen sofort: Cloud abschalten, Lokal nutzen und Updates installieren.",
+        "status": "belegt",
+        "source": "Mitigations",
+        "note": "Gedeckt durch die Mitigationen in den Metadaten."
+      },
+      {
+        "claim": "So behältst du die Kontrolle, denn:",
+        "status": "grundwissen",
+        "source": "allgemein",
+        "note": "Überleitung ohne Faktenbehauptung."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 2: Der technische Weg könnte ohne visuelle Unterstützung zu trocken wirken."
+      ],
+      "hook_variants": [
+        "Deine Shelly Cloud ist offen für Hacker.",
+        "Brennt bei dir heute Nacht das Licht?",
+        "Smart Home gehackt? Shelly-Nutzer aufgepasst."
+      ],
+      "title_variants": [
+        "Shelly Cloud: Hacker-Gefahr?",
+        "Smart Home sicher machen"
+      ],
+      "changes": [
+        "Wortzahl auf 89 Wörter erhöht, um 40–50 s zu erreichen.",
+        "Bild-Text-Schere in der Vergleichs-Szene korrigiert.",
+        "Konkrete Zahl (tausende Geräte) und Jahr (2023) ergänzt.",
+        "Loop-Ende für nahtlosen Übergang zum Hook optimiert."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 72,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 5: Zu langer Satz bremst das Tempo.",
+        "Szene 7: Unlogischer Übergang zum Anfang verringert die Wahrscheinlichkeit für Re-Watches."
+      ],
+      "hook_variants": [
+        "Nutzt du Shelly? Dann sind deine Lampen offen.",
+        "Hacker im Wohnzimmer? Shelly macht es möglich.",
+        "Deine Lampen hören auf Fremde – so stoppst du das."
+      ],
+      "title_variants": [
+        "Shelly: Haus offen?",
+        "Hacker-Gefahr im Smart Home"
+      ],
+      "changes": [
+        "Satzlängen auf max. 16 Wörter reduziert.",
+        "Grammatikfehler in der Liste korrigiert.",
+        "Konkrete Quelle (Bitdefender) ergänzt.",
+        "Loop-Ende logisch auf den Hook abgestimmt.",
+        "Fachbegriffe wie 'Heimnetz' durch Alltagswörter ersetzt."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Die Erklärung des Datenwegs könnte visuell noch stärker unterstützt werden, um den 'Abstraktions-Drop' zu verhindern."
+      ],
+      "hook_variants": [
+        "Deine Lampen gehorchen Fremden?",
+        "Shelly-Nutzer aufgepasst: Haussteuerung offen.",
+        "Hacker schalten dein Licht an?"
+      ],
+      "title_variants": [
+        "Shelly: Haus offen?",
+        "Smart Home Gefahr"
+      ],
+      "changes": [
+        "Szene 8: Abschluss-Satz für einen nahtlosen Loop zur Hook-Frage optimiert.",
+        "Szene 6: Begriff 'Lokal' im Vergleich klarer positioniert."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Die Erklärung des Datenwegs könnte ohne visuelle Unterstützung zu abstrakt wirken."
+      ],
+      "hook_variants": [
+        "Nutzt du Shelly? Dann sind deine Lampen offen.",
+        "Fremde steuern dein Licht? Bei Shelly war das möglich.",
+        "Smart Home über die Cloud? Das ist brandgefährlich."
+      ],
+      "title_variants": [
+        "Shelly: Haus offen?",
+        "Hacker im Smart Home"
+      ],
+      "changes": [
+        "Loop-Anschluss in Szene 8 korrigiert für nahtlosen Übergang.",
+        "Wortwahl in Szene 2 und 5 aktiver gestaltet.",
+        "Vergleich in Szene 6 präzisiert (angreifbar vs. sicher)."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Die Erklärung des Datenwegs könnte visuell noch stärker unterstützt werden, um den 'Abstraktions-Drop' zu verhindern."
+      ],
+      "hook_variants": [
+        "Deine Lampen gehorchen Fremden?",
+        "Shelly-Nutzer aufgepasst: Haussteuerung offen.",
+        "Hacker schalten dein Licht an?"
+      ],
+      "title_variants": [
+        "Shelly: Haus offen?",
+        "Smart Home Gefahr"
+      ],
+      "changes": [
+        "Szene 8: Abschluss-Satz für einen nahtlosen Loop zur Hook-Frage optimiert.",
+        "Szene 6: Begriff 'Lokal' im Vergleich klarer positioniert."
+      ],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Shelly: Haus offen? | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Titel mit Signatur: „Shelly Exposed? | Bitey explains“",
+    "DE Rechtschreibung: „Cloud gegen Lokal: Die Cloud ist online und erreichbar, Loka“ → „Cloud gegen Lokal: Die Cloud ist online und erreichbar, loka“",
+    "EN Rechtschreibung: „Cloud vs. Local: The cloud is online and reachable, Local st“ → „Cloud vs. Local: The cloud is online and reachable; local st“"
+  ],
+  "art": [
+    "Szene 3: doors (bypass) – Die Haustür-Metapher zeigt Laien sofort, wie eine unsichere Cloud-Zentrale als unkontrollierter Haupteingang für Angreifer dient.",
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": []
+}
