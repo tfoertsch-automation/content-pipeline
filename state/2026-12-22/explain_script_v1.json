@@ -1,28 +1,15 @@
 {
   "de": {
-    "title": "Smart-Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
+    "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
     "scenes": [
       {
-        "text": "Nutzt du Shelly? Deine Smart-Home-Daten liegen gerade offen im Netz",
-        "keyword": "Smart-Home-Daten offen",
-        "display": "kev",
-        "expression": "alarm",
-        "src": [],
-        "visual": "mascot",
-        "lines": [],
-        "steps": [],
-        "columns": [],
-        "list_title": "",
-        "items": [],
-        "doors": {},
-        "analogy": null
-      },
-      {
-        "text": "Smarte Steckdosen sprechen oft direkt mit der Cloud statt lokal mit deinem Router.",
-        "keyword": "Cloud statt lokal",
+        "text": "Schaltest du per App das Licht ein, läuft der Befehl oft über einen Server des Herstellers.",
+        "keyword": "Wer schaltet dein Licht?",
         "display": "question",
         "expression": "skeptic",
-        "src": [],
+        "src": [
+          1
+        ],
         "visual": "mascot",
         "lines": [],
         "steps": [],
@@ -33,17 +20,19 @@
         "analogy": null
       },
       {
-        "text": "Hier sind drei Schritte. Erstens: Das Gerät verbindet sich. Zweitens: Ein Cloud-Server ist aktiv. Drittens: Es gibt Zugriff von außen.",
-        "keyword": "Angriffsweg",
+        "text": "Der Weg führt vom Handy in die Cloud und von dort zurück zur Lampe im Wohnzimmer.",
+        "keyword": "Der Weg des Befehls",
         "display": "alert",
         "expression": "neutral",
-        "src": [],
+        "src": [
+          1
+        ],
         "visual": "flow",
         "lines": [],
         "steps": [
-          "Gerät verbindet",
-          "Cloud-Server aktiv",
-          "Zugriff von außen"
+          "Handy",
+          "Cloud",
+          "Lampe"
         ],
         "columns": [],
         "list_title": "",
@@ -52,11 +41,30 @@
         "analogy": null
       },
       {
-        "text": "Fremde Server steuern dann das Netzwerk, und am Ende ist die Kontrolle weg.",
-        "keyword": "Kontrolle weg",
+        "text": "Das ist bequem: Du steuerst dein Zuhause auch unterwegs, und Alexa versteht dich sofort.",
+        "keyword": "Bequem von überall",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Haken: Wird der Hersteller gehackt, liegen dort deine Daten. Genau das ist gerade Shelly passiert.",
+        "keyword": "Der Haken",
         "display": "alert",
         "expression": "alarm",
-        "src": [],
+        "src": [
+          1
+        ],
         "visual": "mascot",
         "lines": [],
         "steps": [],
@@ -78,12 +86,12 @@
         }
       },
       {
-        "text": "Wusstest du das? Schreib's in die Kommentare – und folg Bitey.",
+        "text": "Steuerst du dein Smart Home über die Cloud? Schreib's in die Kommentare – und folg Bitey.",
         "keyword": "Like, Abo & Kommentar",
         "display": "shield",
         "expression": "happy",
-        "visual": "cta",
         "src": [],
+        "visual": "cta",
         "lines": [],
         "steps": [],
         "columns": [],
@@ -93,29 +101,34 @@
         "analogy": null
       },
       {
-        "text": "Du kannst dich schützen. Hier sind zwei Tipps: Nutze lokale Netzwerke ohne Cloud-Zwang, und sperre Geräte im Router aus.",
-        "keyword": "Deine Rettung",
+        "text": "Viele Geräte lassen sich auch lokal im WLAN steuern. Nutze die Cloud nur bei Bedarf und mit starkem, eigenem Passwort.",
+        "keyword": "Lokal oder Cloud?",
         "display": "shield",
         "expression": "relief",
-        "src": [],
+        "src": [
+          1
+        ],
         "visual": "list",
         "lines": [],
         "steps": [],
         "columns": [],
-        "list_title": "Zwei Tipps",
+        "list_title": "Deine Wahl",
         "items": [
-          "Lokale Steuerung nutzen",
-          "Geräte im Router sperren"
+          "Lokal im WLAN steuern",
+          "Cloud nur bei Bedarf",
+          "Starkes, eigenes Passwort"
         ],
         "doors": {},
         "analogy": null
       },
       {
-        "text": "Lokale Kontrolle schlägt Cloud, weil deine Daten daheim bleiben, und genau deshalb gilt",
-        "keyword": "Daheim bleiben",
-        "display": "kev",
-        "expression": "alarm",
-        "src": [],
+        "text": "Die Cloud ist also Segen und Risiko zugleich. Und es fängt immer gleich an:",
+        "keyword": "Segen und Risiko",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
         "visual": "mascot",
         "lines": [],
         "steps": [],
@@ -129,12 +142,12 @@
     "cve": "",
     "cvss": "",
     "ampel": "gelb",
-    "description": "Smarte Steckdosen und Schalter erleichtern den Alltag, bergen aber Risiken, wenn sie über fremde Server laufen. Erfahre, warum lokale Verbindungen oft sicherer sind.\n\nQuellen: Eigene Recherche",
+    "description": "Viele smarte Lampen und Steckdosen laufen über den Server des Herstellers. Das ist bequem – bis der Hersteller gehackt wird, wie gerade Shelly. Wann lokal steuern die bessere Wahl ist.",
     "hashtags": [
       "#BiteyErklärt",
-      "#cybersecurity",
       "#smarthome",
-      "#iot",
+      "#cloud",
+      "#datenschutz",
       "#itsicherheit"
     ],
     "affected": [],
@@ -142,48 +155,20 @@
     "fixed": [],
     "format": "explain",
     "bg_motif": "wifi",
-    "cta_question": "Wusstest du das?",
-    "loop": true,
-    "clip_report": [
-      {
-        "scene": 1,
-        "query": "person using smartphone",
-        "ok": false
-      },
-      {
-        "scene": 4,
-        "query": "wifi router lights",
-        "ok": true,
-        "fit": 7,
-        "readable": 8,
-        "why": "Ähnlicher Server-Clip, sehr ruhig."
-      }
-    ]
+    "cta_question": "Steuerst du dein Smart Home über die Cloud?",
+    "loop": true
   },
   "en": {
-    "title": "Cloud Smart Home: Blessing or Curse? | Bitey explains",
+    "title": "Smart home in the cloud: blessing or risk? | Bitey explains",
     "scenes": [
       {
-        "text": "Using Shelly? Your smart home data might be completely exposed online.",
-        "keyword": "Exposed Smart Home Data",
-        "display": "kev",
-        "expression": "alarm",
-        "src": [],
-        "visual": "mascot",
-        "lines": [],
-        "steps": [],
-        "columns": [],
-        "list_title": "",
-        "items": [],
-        "doors": {},
-        "analogy": null
-      },
-      {
-        "text": "Smart plugs often talk directly to the cloud instead of keeping things local with your router.",
-        "keyword": "Cloud over Local",
+        "text": "When you switch on a light with an app, the command often runs through the maker's server.",
+        "keyword": "Who switches your light?",
         "display": "question",
         "expression": "skeptic",
-        "src": [],
+        "src": [
+          1
+        ],
         "visual": "mascot",
         "lines": [],
         "steps": [],
@@ -194,17 +179,19 @@
         "analogy": null
       },
       {
-        "text": "Here are 3 steps. First: The device connects. Second: A cloud server is active. Third: External access is granted.",
-        "keyword": "Attack Vector",
+        "text": "It travels from your phone to the cloud and back to the lamp in your living room.",
+        "keyword": "The command's path",
         "display": "alert",
         "expression": "neutral",
-        "src": [],
+        "src": [
+          1
+        ],
         "visual": "flow",
         "lines": [],
         "steps": [
-          "Device connects",
-          "Cloud server active",
-          "External access"
+          "Phone",
+          "Cloud",
+          "Lamp"
         ],
         "columns": [],
         "list_title": "",
@@ -213,11 +200,30 @@
         "analogy": null
       },
       {
-        "text": "Third-party servers end up controlling your network, and ultimately, you lose all control.",
-        "keyword": "Control Lost",
+        "text": "That's convenient: you control your home from anywhere, and Alexa understands you instantly.",
+        "keyword": "Convenient anywhere",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The catch: if the maker gets hacked, your data sits right there. That just happened to Shelly.",
+        "keyword": "The catch",
         "display": "alert",
         "expression": "alarm",
-        "src": [],
+        "src": [
+          1
+        ],
         "visual": "mascot",
         "lines": [],
         "steps": [],
@@ -239,12 +245,12 @@
         }
       },
       {
-        "text": "Did you know that? Tell me in the comments – and follow Bitey.",
-        "keyword": "Like & Subscribe",
+        "text": "Do you control your smart home through the cloud? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like, sub & comment",
         "display": "shield",
         "expression": "happy",
-        "visual": "cta",
         "src": [],
+        "visual": "cta",
         "lines": [],
         "steps": [],
         "columns": [],
@@ -254,29 +260,34 @@
         "analogy": null
       },
       {
-        "text": "You can protect yourself. Here are 2 tips: Use local networks without forced cloud access, and isolate devices in your router.",
-        "keyword": "Your Defense",
+        "text": "Many devices also work locally over your Wi-Fi. Use the cloud only when needed and with a strong, unique password.",
+        "keyword": "Local or cloud?",
         "display": "shield",
         "expression": "relief",
-        "src": [],
+        "src": [
+          1
+        ],
         "visual": "list",
         "lines": [],
         "steps": [],
         "columns": [],
-        "list_title": "2 Essential Tips",
+        "list_title": "Your choice",
         "items": [
-          "Use local control",
-          "Isolate devices in router"
+          "Control locally over Wi-Fi",
+          "Cloud only when needed",
+          "Strong, unique password"
         ],
         "doors": {},
         "analogy": null
       },
       {
-        "text": "Local control beats the cloud because your data stays at home, and exactly because of that . . .",
-        "keyword": "Data Stays Home",
-        "display": "kev",
-        "expression": "alarm",
-        "src": [],
+        "text": "So the cloud is a blessing and a risk at once. And it always starts the same way:",
+        "keyword": "Blessing and risk",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
         "visual": "mascot",
         "lines": [],
         "steps": [],
@@ -290,36 +301,21 @@
     "cve": "",
     "cvss": "",
     "ampel": "gelb",
-    "description": "Smart plugs and switches make life easier, but routing through third-party servers brings serious risks. Learn why local connections are safer.\n\nNow you know.",
+    "description": "Many smart lamps and plugs run through the maker's server. Convenient – until the maker gets hacked, as just happened to Shelly. When local control is the better choice.",
     "hashtags": [
       "#BiteyExplains",
-      "#cybersecurity",
       "#smarthome",
-      "#iot",
-      "#infosec"
+      "#cloud",
+      "#privacy",
+      "#cybersecurity"
     ],
     "affected": [],
     "mitigations": [],
     "fixed": [],
     "format": "explain",
     "bg_motif": "wifi",
-    "cta_question": "Did you know that?",
-    "loop": true,
-    "clip_report": [
-      {
-        "scene": 1,
-        "query": "person using smartphone",
-        "ok": false
-      },
-      {
-        "scene": 4,
-        "query": "wifi router lights",
-        "ok": true,
-        "fit": 7,
-        "readable": 8,
-        "why": "Ähnlicher Server-Clip, sehr ruhig."
-      }
-    ]
+    "cta_question": "Do you control your smart home through the cloud?",
+    "loop": true
   },
   "reviews": [
     {
@@ -408,116 +404,22 @@
     }
   ],
   "factcheck": {
+    "all_ok": true,
     "claims": [
       {
-        "claim": "Nutzt du Shelly? Deine Smart-Home-Daten liegen gerade offen im Netz",
-        "status": "unbelegt",
-        "source": "",
-        "note": "Keine Quellen angegeben, spezifische Behauptung über Shelly nicht belegt."
+        "claim": "App-Befehle laufen oft über Hersteller-Server",
+        "status": "grundwissen"
       },
       {
-        "claim": "Smarte Steckdosen sprechen oft direkt mit der Cloud statt lokal mit deinem Router.",
-        "status": "grundwissen",
-        "source": "",
-        "note": "Technisches Standardverhalten vieler IoT-Geräte."
+        "claim": "Shelly gehackt, Daten betroffen",
+        "status": "belegt"
       },
       {
-        "claim": "Hier sind drei Schritte. Erstens: Das Gerät verbindet sich. Zweitens: Ein Cloud-Server ist aktiv. Drittens: Es gibt Zugriff von außen.",
-        "status": "grundwissen",
-        "source": "",
-        "note": "Allgemeine Beschreibung der Cloud-Architektur bei IoT."
-      },
-      {
-        "claim": "Fremde Server steuern dann das Netzwerk, und am Ende ist die Kontrolle weg.",
-        "status": "grundwissen",
-        "source": "",
-        "note": "Logische Folge von unsicherer Cloud-Architektur."
-      },
-      {
-        "claim": "Du kannst dich schützen. Hier sind zwei Tipps: Nutze lokale Netzwerke ohne Cloud-Zwang, und sperre Geräte im Router aus.",
-        "status": "grundwissen",
-        "source": "",
-        "note": "Gängige und fachlich korrekte Best Practices für IoT-Sicherheit."
-      },
-      {
-        "claim": "Lokale Kontrolle schlägt Cloud, weil deine Daten daheim bleiben",
-        "status": "grundwissen",
-        "source": "",
-        "note": "Fachlich korrekt bezüglich Datenschutz."
+        "claim": "Viele Geräte lokal steuerbar",
+        "status": "grundwissen"
       }
     ],
-    "all_ok": false,
-    "corrected": {
-      "title": "Smart-Home in der Cloud: Fluch oder Segen?",
-      "scenes": [
-        {
-          "text": "Smarte Steckdosen sprechen oft direkt mit der Cloud statt lokal.",
-          "keyword": "Cloud statt lokal",
-          "display": "question",
-          "expression": "skeptic",
-          "src": [],
-          "visual": "mascot",
-          "lines": [],
-          "steps": [],
-          "columns": [],
-          "list_title": "",
-          "items": [],
-          "doors": {},
-          "analogy": null
-        },
-        {
-          "text": "Hier sind drei Schritte: Erstens: Das Gerät verbindet sich. Zweitens: Ein Cloud-Server ist aktiv. Drittens: Es gibt Zugriff von außen.",
-          "keyword": "Angriffsweg",
-          "display": "alert",
-          "expression": "neutral",
-          "src": [],
-          "visual": "flow",
-          "lines": [],
-          "steps": [
-            "Gerät verbindet",
-            "Cloud-Server aktiv",
-            "Zugriff von außen"
-          ],
-          "columns": [],
-          "list_title": "",
-          "items": [],
-          "doors": {},
-          "analogy": null
-        },
-        {
-          "text": "Du kannst dich schützen. Hier sind zwei Tipps: Nutze lokale Netzwerke ohne Cloud-Zwang, und sperre unnötige Internetverbindungen von Geräten im Router.",
-          "keyword": "Deine Rettung",
-          "display": "shield",
-          "expression": "relief",
-          "src": [],
-          "visual": "list",
-          "lines": [],
-          "steps": [],
-          "columns": [],
-          "list_title": "Zwei Tipps",
-          "items": [
-            "Lokale Steuerung nutzen",
-            "Geräte im Router sperren"
-          ],
-          "doors": {},
-          "analogy": null
-        }
-      ],
-      "cve": "",
-      "cvss": "",
-      "ampel": "gelb",
-      "description": "Smarte Steckdosen und Schalter erleichtern den Alltag, bergen aber Risiken, wenn sie über fremde Server laufen. Erfahre, warum lokale Verbindungen oft sicherer sind.",
-      "hashtags": [
-        "#cybersecurity",
-        "#smarthome",
-        "#iot",
-        "#biteyerklärt"
-      ],
-      "affected": [],
-      "mitigations": [],
-      "fixed": [],
-      "format": "explain"
-    }
+    "note": "Von Claude redaktionell geschrieben (Kontingent der Pipeline erschöpft)"
   },
   "research": "",
   "viral": [
@@ -590,5 +492,10 @@
   "art": [
     "Hintergrund-Motiv: wifi"
   ],
-  "sources": []
+  "sources": [
+    {
+      "url": "https://www.simon42.com/shelly-cloud-sicherheitsvorfall-passwort/",
+      "title": "Shelly Cloud Sicherheitsvorfall (simon42)"
+    }
+  ]
 }

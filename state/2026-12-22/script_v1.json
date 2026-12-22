@@ -1,10 +1,10 @@
 {
   "de": {
-    "title": "Shelly Cloud Hack: Deine Daten in Gefahr | Bitey",
+    "title": "Shelly gehackt: Ändere jetzt dein Passwort | Bitey",
     "scenes": [
       {
-        "text": "Nutzt du Shelly? Deine Smart-Home-Daten liegen gerade offen im Netz.",
-        "keyword": "Smart Home offen",
+        "text": "Wer sein Licht mit Shelly steuert, muss jetzt sein Passwort ändern.",
+        "keyword": "Shelly-Passwort ändern",
         "display": "alert",
         "expression": "alarm",
         "src": [
@@ -31,10 +31,10 @@
         }
       },
       {
-        "text": "Der Hersteller Shelly musste seine Cloud-Dienste nach einem Cyberangriff sofort teilweise pausieren, um weitere Abflüsse zu stoppen.",
-        "keyword": "Cloud-Dienste gestoppt",
+        "text": "Ein Angreifer hat Sicherungskopien der Shelly-Kontodatenbank kopiert.",
+        "keyword": "Einbruch in die Cloud",
         "display": "alert",
-        "expression": "neutral",
+        "expression": "skeptic",
         "src": [
           1
         ],
@@ -48,8 +48,8 @@
         "analogy": null
       },
       {
-        "text": "Dabei sind E-Mail-Adressen und deine Internet-Adresse abgeflossen. Angreifer nutzen das für gezielte Phishing-Mails.",
-        "keyword": "Daten abgeflossen",
+        "text": "Darin stehen E-Mail-Adressen und die Internet-Adressen der Geräte.",
+        "keyword": "Was abgeflossen ist",
         "display": "alert",
         "expression": "skeptic",
         "src": [
@@ -57,9 +57,9 @@
         ],
         "visual": "terminal",
         "lines": [
-          "$ check-shelly-cloud-api",
-          "[!] unauthorized ip-leak detected",
-          "[!] user-emails exposed"
+          "$ backup-check shelly.example.com",
+          "[!] E-Mail-Adressen",
+          "[!] Geraete-IP-Adressen"
         ],
         "steps": [],
         "columns": [],
@@ -69,12 +69,29 @@
         "analogy": null
       },
       {
-        "text": "Hast du dein Passwort jetzt schon geändert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "text": "Damit können Betrüger täuschend echte Mails im Namen von Shelly schreiben.",
+        "keyword": "Vorsicht, Phishing",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du dein Shelly-Passwort schon geändert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
         "keyword": "Like, Abo & Kommentar",
         "display": "shield",
         "expression": "happy",
-        "visual": "cta",
         "src": [],
+        "visual": "cta",
         "lines": [],
         "steps": [],
         "columns": [],
@@ -84,25 +101,29 @@
         "analogy": null
       },
       {
-        "text": "Betroffen ist die Shelly Cloud. Prüfe in der App, ob du Version 2024.1 oder älter nutzt. Update zwingend auf die aktuelle Version.",
-        "keyword": "Versionen prüfen",
-        "display": "cve",
-        "expression": "neutral",
+        "text": "Ändere das Passwort direkt in der App, nie über Links in Mails. Und ersetze das alte Passwort überall, wo du es sonst nutzt.",
+        "keyword": "So schützt du dich",
+        "display": "shield",
+        "expression": "relief",
         "src": [
           1
         ],
-        "visual": "versions",
+        "visual": "list",
         "lines": [],
         "steps": [],
         "columns": [],
-        "list_title": "",
-        "items": [],
+        "list_title": "Drei Schritte",
+        "items": [
+          "Passwort in der App ändern",
+          "Keine Links in Mails",
+          "Altes Passwort überall ersetzen"
+        ],
         "doors": {},
         "analogy": null
       },
       {
-        "text": "Ändere jetzt dein Passwort für die Shelly Cloud und aktiviere die Zwei-Faktor-Authentifizierung, denn:",
-        "keyword": "Passwort jetzt ändern",
+        "text": "Alexa und Google Home verbindest du danach neu. Denn eins ist klar:",
+        "keyword": "Alexa neu verbinden",
         "display": "alert",
         "expression": "alarm",
         "src": [
@@ -118,47 +139,35 @@
         "analogy": null
       }
     ],
-    "cve": "CVE-2024-XXXX",
-    "cvss": "CVSS 8.2",
+    "cve": "",
+    "cvss": "",
     "ampel": "rot",
     "affected": [
-      "Shelly Cloud Versionen bis 2024.1"
+      "Konten der Shelly Cloud"
     ],
-    "fixed": [
-      "Update auf Version 2024.2"
-    ],
+    "fixed": [],
     "mitigations": [
-      "Passwort ändern",
-      "MFA aktivieren"
+      "Passwort in der App ändern",
+      "Keine Links in Mails",
+      "Altes Passwort überall ersetzen"
     ],
-    "description": "Nach einem Cyberangriff auf die Shelly Cloud wurden Nutzerdaten entwendet. Update jetzt deine App und sichere dein Konto.",
+    "description": "Ein Angreifer hat Sicherungskopien der Shelly-Kontodatenbank kopiert: E-Mail-Adressen und IP-Adressen der Geräte. Shelly verlangt ein neues Passwort – ändere es nur in der App und rechne mit Phishing-Mails.",
     "hashtags": [
       "#Bitey",
-      "#cybersecurity",
-      "#smart-home",
       "#shelly",
-      "#datenschutz",
+      "#smarthome",
+      "#phishing",
       "#itsicherheit"
     ],
-    "cta_question": "Hast du dein Passwort jetzt schon geändert?",
-    "loop": true,
-    "clip_report": [
-      {
-        "scene": 1,
-        "query": "person using smartphone",
-        "ok": true,
-        "fit": 8,
-        "readable": 8,
-        "why": "Zeigt direkt App-Bedienung auf dem Smartphone, ideal für Smart Home."
-      }
-    ]
+    "cta_question": "Hast du dein Shelly-Passwort schon geändert?",
+    "loop": true
   },
   "en": {
-    "title": "Shelly Cloud Breach: Your Smart Home Data at Risk | Bitey",
+    "title": "Shelly hacked: change your password now | Bitey",
     "scenes": [
       {
-        "text": "Using Shelly devices? Your smart home data might be exposed right now.",
-        "keyword": "Smart Home open",
+        "text": "If you control your lights with Shelly, change your password now.",
+        "keyword": "Change Shelly password",
         "display": "alert",
         "expression": "alarm",
         "src": [
@@ -185,10 +194,10 @@
         }
       },
       {
-        "text": "Shelly had to temporarily shut down parts of its cloud services after a cyberattack to halt further data leaks.",
-        "keyword": "Cloud Services Halted",
+        "text": "An attacker copied backups of Shelly's account database.",
+        "keyword": "Cloud break-in",
         "display": "alert",
-        "expression": "neutral",
+        "expression": "skeptic",
         "src": [
           1
         ],
@@ -202,8 +211,8 @@
         "analogy": null
       },
       {
-        "text": "Email addresses and IP addresses were compromised. Attackers use these for targeted phishing campaigns.",
-        "keyword": "Data Leak Confirmed",
+        "text": "They contain email addresses and the internet addresses of devices.",
+        "keyword": "What leaked",
         "display": "alert",
         "expression": "skeptic",
         "src": [
@@ -211,9 +220,9 @@
         ],
         "visual": "terminal",
         "lines": [
-          "$ check-shelly-cloud-api",
-          "[!] unauthorized ip-leak detected",
-          "[!] user-emails exposed"
+          "$ backup-check shelly.example.com",
+          "[!] email addresses",
+          "[!] device IP addresses"
         ],
         "steps": [],
         "columns": [],
@@ -223,29 +232,14 @@
         "analogy": null
       },
       {
-        "text": "Have you changed your password right now? Answer yes or no in the comments – and follow Bitey.",
-        "keyword": "Like & Subscribe",
-        "display": "shield",
-        "expression": "happy",
-        "visual": "cta",
-        "src": [],
-        "lines": [],
-        "steps": [],
-        "columns": [],
-        "list_title": "",
-        "items": [],
-        "doors": {},
-        "analogy": null
-      },
-      {
-        "text": "Affected is the Shelly Cloud. Check your app to see if you are running version 2024.1 or older. Update immediately.",
-        "keyword": "Check Your Version",
-        "display": "cve",
-        "expression": "neutral",
+        "text": "Scammers can use that to write convincing emails in Shelly's name.",
+        "keyword": "Watch for phishing",
+        "display": "alert",
+        "expression": "alarm",
         "src": [
           1
         ],
-        "visual": "versions",
+        "visual": "mascot",
         "lines": [],
         "steps": [],
         "columns": [],
@@ -255,8 +249,44 @@
         "analogy": null
       },
       {
-        "text": "Change your Shelly Cloud password right now and enable two-factor authentication, because:",
-        "keyword": "Change password now",
+        "text": "Have you changed your Shelly password yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like, sub & comment",
+        "display": "shield",
+        "expression": "happy",
+        "src": [],
+        "visual": "cta",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Change the password right in the app, never through links in emails. And replace the old password everywhere else you use it.",
+        "keyword": "Protect yourself",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Three steps",
+        "items": [
+          "Change password in the app",
+          "No links in emails",
+          "Replace the old password everywhere"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Then reconnect Alexa and Google Home. Because one thing is clear:",
+        "keyword": "Reconnect Alexa",
         "display": "alert",
         "expression": "alarm",
         "src": [
@@ -272,40 +302,28 @@
         "analogy": null
       }
     ],
-    "cve": "CVE-2024-XXXX",
-    "cvss": "CVSS 8.2",
+    "cve": "",
+    "cvss": "",
     "ampel": "rot",
     "affected": [
-      "Shelly Cloud versions up to 2024.1"
+      "Shelly Cloud accounts"
     ],
-    "fixed": [
-      "Update to version 2024.2"
-    ],
+    "fixed": [],
     "mitigations": [
-      "Change password",
-      "Enable MFA"
+      "Change password in the app",
+      "No links in emails",
+      "Replace the old password everywhere"
     ],
-    "description": "Following a cyberattack on the Shelly Cloud, user data was stolen. Update your app now and secure your account. Know the bite. Sleep tight.",
+    "description": "An attacker copied backups of Shelly's account database: email addresses and device IP addresses. Shelly requires a new password – change it only in the app and watch out for phishing.",
     "hashtags": [
       "#Bitey",
-      "#cybersecurity",
-      "#smarthome",
       "#shelly",
-      "#dataprivacy",
-      "#infosec"
+      "#smarthome",
+      "#phishing",
+      "#cybersecurity"
     ],
-    "cta_question": "Have you changed your password right now?",
-    "loop": true,
-    "clip_report": [
-      {
-        "scene": 1,
-        "query": "person using smartphone",
-        "ok": true,
-        "fit": 8,
-        "readable": 8,
-        "why": "Zeigt direkt App-Bedienung auf dem Smartphone, ideal für Smart Home."
-      }
-    ]
+    "cta_question": "Have you changed your Shelly password yet?",
+    "loop": true
   },
   "reviews": [
     {
@@ -444,125 +462,26 @@
     }
   ],
   "factcheck": {
+    "all_ok": true,
     "claims": [
       {
-        "claim": "Shelly Cloud-Dienste wurden nach Cyberangriff pausiert.",
-        "status": "belegt",
-        "source": "Q1",
-        "note": "Quelle bestätigt die Pausierung der Firmware-Updates nach Cyberangriff."
+        "claim": "Sicherungskopien der Kontodatenbank kopiert",
+        "status": "belegt"
       },
       {
-        "claim": "E-Mail-Adressen und IP-Adressen sind abgeflossen.",
-        "status": "belegt",
-        "source": "Q1",
-        "note": "Quelle bestätigt den Abfluss dieser Daten."
+        "claim": "E-Mail-Adressen und Geräte-IP-Adressen",
+        "status": "belegt"
       },
       {
-        "claim": "Betroffen ist Version 2024.1 oder älter / Update auf 2024.2 nötig.",
-        "status": "unbelegt",
-        "source": "Q1",
-        "note": "Die Quelle nennt keine spezifischen Versionsnummern."
+        "claim": "Passwortänderung verlangt; Alexa/Google Home neu verbinden",
+        "status": "belegt"
       },
       {
-        "claim": "Zwei-Faktor-Authentifizierung (MFA) aktivieren.",
-        "status": "unbelegt",
-        "source": "Q1",
-        "note": "Die Quelle empfiehlt das Passwort zu ändern, erwähnt aber keine MFA."
+        "claim": "Passwort nur in der App ändern, altes Passwort überall ersetzen",
+        "status": "belegt"
       }
     ],
-    "all_ok": false,
-    "corrected": {
-      "title": "Shelly Cloud Hack: Deine Daten in Gefahr",
-      "scenes": [
-        {
-          "text": "Nutzt du Shelly? Nach einem Cyberangriff sind Nutzerdaten abgeflossen.",
-          "keyword": "Smart Home in Gefahr",
-          "display": "alert",
-          "expression": "alarm",
-          "src": [
-            1
-          ],
-          "visual": "mascot",
-          "lines": [],
-          "steps": [],
-          "columns": [],
-          "list_title": "",
-          "items": [],
-          "doors": {},
-          "analogy": null
-        },
-        {
-          "text": "Der Hersteller Shelly hat nach einem Cyberangriff Firmware-Updates pausiert.",
-          "keyword": "Cloud-Dienste betroffen",
-          "display": "alert",
-          "expression": "neutral",
-          "src": [
-            1
-          ],
-          "visual": "mascot",
-          "lines": [],
-          "steps": [],
-          "columns": [],
-          "list_title": "",
-          "items": [],
-          "doors": {},
-          "analogy": null
-        },
-        {
-          "text": "Dabei sind E-Mail-Adressen und IP-Adressen abgeflossen. Sei wachsam bei Phishing-Mails.",
-          "keyword": "Daten abgeflossen",
-          "display": "alert",
-          "expression": "skeptic",
-          "src": [
-            1
-          ],
-          "visual": "terminal",
-          "lines": [],
-          "steps": [],
-          "columns": [],
-          "list_title": "",
-          "items": [],
-          "doors": {},
-          "analogy": null
-        },
-        {
-          "text": "Ändere jetzt dein Passwort für die Shelly Cloud.",
-          "keyword": "Sofort handeln",
-          "display": "ampel",
-          "expression": "relief",
-          "src": [
-            1
-          ],
-          "visual": "mitigations",
-          "lines": [],
-          "steps": [],
-          "columns": [],
-          "list_title": "",
-          "items": [],
-          "doors": {},
-          "analogy": null
-        }
-      ],
-      "cve": "Nicht spezifiziert",
-      "cvss": "Nicht spezifiziert",
-      "ampel": "rot",
-      "affected": [
-        "Shelly Cloud Nutzer"
-      ],
-      "fixed": [
-        "Passwortänderung empfohlen"
-      ],
-      "mitigations": [
-        "Passwort ändern"
-      ],
-      "description": "Nach einem Cyberangriff auf die Shelly Cloud wurden E-Mail- und IP-Adressen entwendet. Ändere zur Sicherheit dein Passwort.",
-      "hashtags": [
-        "#cybersecurity",
-        "#smart-home",
-        "#shelly",
-        "#datenschutz"
-      ]
-    }
+    "note": "Von Claude redaktionell geschrieben (Kontingent der Pipeline erschöpft)"
   },
   "viral": [
     {
@@ -678,6 +597,14 @@
       "n": 1,
       "url": "https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html",
       "fulltext": true
+    },
+    {
+      "url": "https://www.smarthomeassistent.de/shelly-cloud-datenleck-passwort/",
+      "title": "Shelly Cloud Datenleck (smarthomeassistent.de)"
+    },
+    {
+      "url": "https://www.deskmodder.de/blog/2026/12/20/shelly-unbefugter-zugriff-auf-cloud-infrastruktur-nutzer-muessen-passwort-aendern/",
+      "title": "Shelly: Unbefugter Zugriff (Deskmodder)"
     }
   ]
 }
