@@ -345,16 +345,21 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         from . import endnoise
         ec = (endnoise.end_class(kind, lang, res[lang]["scenes"][-1].get("text", ""))
               if res[lang]["scenes"][-1].get("visual") == "cta" else None)
+        words_ = [w for w in metas[lang].get("words") or [] if any(c.isalnum() for c in w.get("text", ""))]
+        nb = float(words_[-1]["end"]) if words_ else 0.0
+
+        def _clean_now() -> bool:
+            c = endnoise.find_cut(endnoise._pcm(full[lang]), ec)
+            return c is None or (nb and c < nb + 0.1 and endnoise.find_cut(endnoise._pcm(full[lang])[int((nb + 0.1) * endnoise.SR):], ec) is None)
         for attempt in range(2):
-            r = endnoise.clean(full[lang], video=True, end_class=ec)
+            r = endnoise.clean(full[lang], video=True, end_class=ec, not_before=nb)
             if r["cut_at"] is not None:
                 log(f"Rausch-Wächter {lang}: Rauschen am Ende ab {r['cut_at']} s entfernt ({r['removed_db']} dB)")
-            if r["ok"] and endnoise.find_cut(endnoise._pcm(full[lang]), ec) is None:
+            if r["ok"] and _clean_now():
                 break
         else:
             log(f"Rausch-Wächter {lang}: Ende nach 2 Versuchen nicht sauber")
-        res["qa"].setdefault(lang, {}).setdefault("audio", {})["end_clean"] = bool(
-            endnoise.find_cut(endnoise._pcm(full[lang]), ec) is None)
+        res["qa"].setdefault(lang, {}).setdefault("audio", {})["end_clean"] = bool(_clean_now())
     fl["script"](version).write_text(json.dumps(res, ensure_ascii=False, indent=2))  # inkl. Prüfer-Ergebnis
     files, previews, audio_files = [], [], []
     import shutil

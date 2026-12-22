@@ -117,10 +117,14 @@ def find_cut(a: np.ndarray, end_class: str | None = None) -> float | None:
     return end * HOP / SR + 0.02
 
 
-def clean(path: Path, video: bool = False, end_class: str | None = None) -> dict:
-    """Schneidet ein Rauschen am Ende stumm (mit 40 ms Ausblendung) und prüft das Ergebnis nach."""
+def clean(path: Path, video: bool = False, end_class: str | None = None, not_before: float = 0.0) -> dict:
+    """Schneidet ein Rauschen am Ende stumm (mit 40 ms Ausblendung) und prüft das Ergebnis nach.
+    not_before: Ende des letzten gesprochenen Worts laut Zeitplan – davor wird nie geschnitten (schützt leise
+    Wortenden wie „denn“ am Schleifen-Ende)."""
     a = _pcm(path)
     cut = find_cut(a, end_class)
+    if cut is not None and not_before and cut < not_before + 0.06:
+        cut = not_before + 0.06 if len(a) / SR > not_before + 0.12 else None
     res = {"cut_at": None, "ok": True}
     if cut is None:
         return res
