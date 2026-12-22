@@ -253,3 +253,40 @@ def mark(plat: str, c: str) -> str:
         msg = f"✅ {ICON[plat]} für {c} abgehakt."
     save(st)
     return msg
+
+
+def tick() -> None:
+    """Upload-Plan-Agent (läuft zu jeder Upload-Zeit und nach Mitternacht, angestoßen vom Relay):
+    YouTube abgleichen, Plan neu rechnen, und an anstehende/überfällige Uploads erinnern – je Termin nur einmal."""
+    try:
+        from . import archiv
+        archiv.sync_youtube(force=True)  # hochgeladene YouTube-Videos automatisch abhaken
+    except Exception as e:  # noqa: BLE001
+        print("Upload-Plan: YouTube-Abgleich:", e)
+    now = datetime.now(BERLIN)
+    st = load()
+    sent = st.setdefault("reminded", {})
+    due = []
+    for day, rows in schedule(now):
+        if day.date() != now.date():
+            continue
+        for r in rows:
+            slot = f"{r['key']}|{r['plat']}|{r['at'].strftime('%H:%M')}"
+            if r["done"] or r["sym"] != "📦" or slot in sent:
+                continue
+            if r["at"] - timedelta(minutes=10) <= now:  # in 10 Minuten fällig oder schon überfällig
+                due.append(r)
+                sent[slot] = now.isoformat()
+    # Erinnerungen älter als 3 Tage vergessen
+    cutoff = (now - timedelta(days=3)).isoformat()
+    st["reminded"] = {k: v for k, v in sent.items() if v >= cutoff}
+    save(st)
+    if due and telegram.enabled():
+        lines = ["⏰ <b>Jetzt hochladen</b>"]
+        for r in due:
+            c = code(r["key"])
+            tag = st["tags"].get(r["key"]) or f"#V{c}"
+            lines.append(f"• {r['at'].strftime('%H:%M')} {ICON[r['plat']]} · {html.escape(r['title'][:60])}\n"
+                         f"   {tag} (Video &amp; Texte)  ·  danach /{r['plat']}_{c}")
+        telegram.send("\n".join(lines))
+    refresh()

@@ -1,8 +1,10 @@
-name: Upload-Plan anheften
+name: Upload-Plan-Agent
 on:
   push:
     branches: [main]
     paths: [".github/plan-now"]
+  repository_dispatch:
+    types: [plan]
 permissions:
   contents: write
 concurrency:
@@ -17,6 +19,7 @@ jobs:
       - env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
-        run: python3 -c "from pipeline import archiv, plan; archiv.sync_youtube(force=True); plan.refresh(force_new=True)"
+          EV: ${{ github.event_name }}
+        run: python3 -c "import os; from pipeline import plan; plan.refresh(force_new=True) if os.environ.get('EV') == 'push' else plan.tick()"
       - if: always()
         run: bash scripts/commit-state.sh "Upload-Plan ${{ github.run_id }}"
