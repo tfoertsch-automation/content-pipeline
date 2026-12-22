@@ -384,7 +384,15 @@ def _synth_edge(scenes: list[dict], lang: str, workdir: Path) -> dict:
             "engine": "edge-tts", "voice": used}
 
 
+def _speakable(scenes: list[dict]) -> list[dict]:
+    """Schleifen-Ende endet mit „:“ – für die Stimme als Punkt, sonst haucht die TTS am Ende nach (hörbares Rauschen)."""
+    if scenes and scenes[-1].get("text", "").rstrip().endswith((":", "…", "-", "–")):
+        scenes = [*scenes[:-1], {**scenes[-1], "text": scenes[-1]["text"].rstrip().rstrip(":…-–").rstrip() + "."}]
+    return scenes
+
+
 def synthesize(scenes: list[dict], lang: str, workdir: Path, max_speech: float = MAX_SPEECH) -> dict:
+    scenes = _speakable(scenes)
     workdir.mkdir(parents=True, exist_ok=True)
     meta, reason = None, ""
     if os.environ.get("TTS_ENGINE", "gemini") == "gemini":

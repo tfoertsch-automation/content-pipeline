@@ -141,3 +141,17 @@ def clean(path: Path, video: bool = False, end_class: str | None = None, not_bef
     res.update(cut_at=round(cut, 2), removed_db=round(tail_db, 1),
                ok=not len(rest) or float(np.abs(rest).max()) < 10 ** (-50 / 20))
     return res
+
+
+def soften_tail(path: Path, word_end: float, video: bool = True) -> None:
+    """Schleifen-Ende: die letzten ~0,2 s des letzten Worts weich ausblenden und ab Wortende stumm – nimmt den
+    Atem-/Hauchanteil, den die Stimme am offenen Satzende erzeugt (klingt sonst wie Rauschen)."""
+    st = max(0.0, word_end - 0.18)
+    af = (f"afade=t=out:st={st:.3f}:d=0.22,lowpass=f=4500:enable='gte(t,{st:.3f})',"
+          f"volume=enable='gte(t,{word_end + 0.05:.3f})':volume=0")
+    out = path.with_name(path.stem + "_soft" + path.suffix)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(path)]
+    cmd += (["-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart"]
+            if video else ["-af", af])
+    subprocess.run(cmd + [str(out)], check=True)
+    out.replace(path)

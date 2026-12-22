@@ -193,7 +193,8 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
             notify.send(f"{name}: maximal 8 Versionen erreicht",
                         "Für heute sind 8 Versionen erreicht. Tippe bei der letzten auf ✅ Freigeben.", "Max. 5 Versionen.")
             return
-        voice_only = (re.search(r"stimme|sprecher|klang|voice|aussprache|robot", text, re.I) is not None
+        voice_only = (re.search(r"stimme|sprecher|klang|voice|aussprache|robot|rausch|knack|knister|zisch|geräusch|"
+                                r"noise|hiss|ton am ende|nachhall", text, re.I) is not None
                       and re.search(r"hook|skript|text|szene|titel|quelle|version|cve|terminal|panel|bild|farbe",
                                     re.sub(r"stimme\w*", "", text, flags=re.I), re.I) is None)
         auto = mode == "approve_after"

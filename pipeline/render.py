@@ -1,6 +1,8 @@
 """Rendert das KEV-Short (1080x1920, 30 fps) aus Szenen, Wortzeiten und Stimme."""
 from __future__ import annotations
 
+import os
+
 import math
 import re
 import subprocess
@@ -775,7 +777,9 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
     if ff.wait() != 0:
         raise RuntimeError("Video-Encoding fehlgeschlagen")
     # Übergangsgeräusche: bei Szenenwechseln, nie in den letzten 2 s (Rausch-Wächter/Ende bleiben sauber)
-    sfx_times = [sc_["start"] for sc_ in scenes[1:] if sc_["start"] < meta["duration"] - 2.0]
+    # aus: Nutzer reagiert empfindlich auf jedes Rauschen – Whoosh-Geräusche nur mit SFX=1
+    sfx_times = ([sc_["start"] for sc_ in scenes[1:] if sc_["start"] < meta["duration"] - 6.0]
+                 if os.environ.get("SFX") == "1" else [])
     sfx = _sfx_track(sfx_times, total, out_path.with_suffix(".sfx.wav"))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent_video), "-i", meta["audio"], "-i", str(sfx),
                     "-filter_complex", f"[1:a]apad=pad_dur={tail}[v];[v][2:a]amix=inputs=2:duration=first:normalize=0[a]",
