@@ -10,6 +10,19 @@
       "improve": [],
       "title_de": "Shelly gehackt: Ändere jetzt dein Passwort | Bitey",
       "title_en": "Shelly hacked: change your password now | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-22T12:00:01.490717+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-22-v2",
+      "topic_id": null,
+      "improve": [
+        "Länge: 26 s · Ziel 30–42 s",
+        "Untertitel-Sync: max. 0.45 s Versatz"
+      ],
+      "title_de": "Shelly gehackt: Ändere jetzt dein Passwort | Bitey",
+      "title_en": "Shelly hacked: change your password now | Bitey"
     }
   ],
   "status": "awaiting_approval"

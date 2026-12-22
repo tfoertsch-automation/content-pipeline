@@ -504,59 +504,48 @@
     "de": {
       "ok": false,
       "audio": {
-        "duration": 38.7,
+        "duration": 35.6,
         "critical": [
-          "Video nur 39 s – Inhalt unvollständig?"
+          "Video nur 36 s – Inhalt unvollständig?"
         ],
         "warnings": [],
-        "tail_db": -180.0,
-        "sync_max_s": 0.01,
-        "lufs": -15.6,
-        "last_word_end": 38.32,
-        "fixed": [
-          "Ton nach dem letzten Wort (38.57 s, -13.4 dB) – Rauschen/Artefakt"
-        ],
+        "tail_db": -120.0,
+        "sync_max_s": 0.0,
+        "lufs": -16.4,
+        "last_word_end": 35.38,
         "end_clean": true
       },
       "vision": {
         "ok": true,
-        "issues": [
-          {
-            "frame": 1,
-            "severity": "minor",
-            "issue": "Zusätzlicher Untertitel 'des Herstellers.' und Fragewort auf dem Display ('?'), obwohl laut Plan nur die Einblendung 'Wer schaltet dein Licht?' gefordert war."
-          },
-          {
-            "frame": 7,
-            "severity": "minor",
-            "issue": "Untertitel 'immer gleich an:' passt nicht zur Überschrift 'Segen und Risiko'."
-          }
-        ],
+        "issues": [],
         "brand_visible": true,
-        "model": "gemini-flash-lite-latest",
+        "model": "gemini-3-flash-preview",
         "frames": [
-          4.9,
-          9.8,
-          14.8,
-          21.4,
-          26.9,
-          33.7,
-          38.0
+          5.0,
+          9.4,
+          14.0,
+          19.9,
+          24.5,
+          31.0,
+          35.0
         ]
       }
     },
     "en": {
       "ok": false,
       "audio": {
-        "duration": 36.8,
+        "duration": 36.1,
         "critical": [
-          "Video nur 37 s – Inhalt unvollständig?"
+          "Video nur 36 s – Inhalt unvollständig?"
         ],
         "warnings": [],
-        "tail_db": -57.4,
-        "sync_max_s": 0.0,
-        "lufs": -16.2,
-        "last_word_end": 36.5,
+        "tail_db": -180.0,
+        "sync_max_s": 0.02,
+        "lufs": -15.8,
+        "last_word_end": 35.8,
+        "fixed": [
+          "Ton nach dem letzten Wort (36.05 s, -17.3 dB) – Rauschen/Artefakt"
+        ],
         "end_clean": true
       },
       "vision": {
