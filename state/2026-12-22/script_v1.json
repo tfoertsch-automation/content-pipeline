@@ -1,0 +1,653 @@
+{
+  "de": {
+    "title": "Shelly Cloud: Cyberangriff auf Smart-Home-Riesen | Bitey",
+    "scenes": [
+      {
+        "text": "Dein Zuhause ist offen, weil Hacker jetzt die Cloud von Shelly angreifen.",
+        "keyword": "Dein Zuhause ist offen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Angreifer erbeuten bei diesem Angriff auf Shelly deine E-Mail-Adressen und IP-Daten.",
+        "keyword": "Daten bei Angriff erbeutet",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Weil diese Daten abgeflossen sind, drohen dir nun sehr gezielte Phishing-Mails.",
+        "keyword": "Gezielte Phishing-Mails drohen",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ fetch cloud-db.example.com",
+          "[!] access: granted",
+          "[!] export: user_emails.csv",
+          "[!] export: user_ips.csv"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Und das betrifft alle Cloud-Nutzer, weshalb der Hersteller Updates erst einmal stoppt.",
+        "keyword": "Hersteller stoppt Updates",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du dein Passwort jetzt schon geändert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Genau deshalb entsteht ein hohes Risiko für dein gesamtes privates Heimnetzwerk.",
+        "keyword": "Risiko im Heimnetzwerk",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "empty living room",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2023/07/19/172145-846731225_large.mp4",
+          "shade": 0.3,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Ruhiges Wohnzimmer passt perfekt zum Heimnetzwerk.",
+          "motion": 0.7
+        }
+      },
+      {
+        "text": "Ändere dein Passwort, aktiviere die Zwei-Faktor-Authentifizierung und nutze Phishing-Schutz.",
+        "keyword": "Jetzt Passwort ändern",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Shelly Cloud (alle Nutzer)"
+    ],
+    "fixed": [
+      "Passwort-Reset / MFA"
+    ],
+    "mitigations": [
+      "Passwort ändern",
+      "MFA aktivieren",
+      "Phishing-Schutz"
+    ],
+    "description": "Shelly Cloud meldet einen Cyberangriff, bei dem Nutzerdaten wie E-Mail-Adressen und IP-Adressen abgeflossen sind. Nutzer sollten umgehend ihre Zugangsdaten sichern. Quellen: https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#shelly",
+      "#smarthome",
+      "#infosec",
+      "#dataleak",
+      "#itsicherheit"
+    ],
+    "editor": {
+      "vorher": 7,
+      "nachher": 7,
+      "changes": [
+        "Hook als vollständigen Satz mit konkretem Bild formuliert.",
+        "Schleife passend zum ersten Satz geschlossen.",
+        "Nominalstil entfernt und durch aktive Verben ersetzt.",
+        "Aufzählungswörter wörtlich in Szene 5 übernommen."
+      ]
+    },
+    "cta_question": "Hast du dein Passwort jetzt schon geändert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "wifi router lights",
+        "ok": false
+      },
+      {
+        "scene": 6,
+        "query": "empty living room",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Ruhiges Wohnzimmer passt perfekt zum Heimnetzwerk."
+      }
+    ]
+  },
+  "en": {
+    "title": "Shelly Cloud: Cyberattack on Smart Home Giant | Bitey",
+    "scenes": [
+      {
+        "text": "Your smart home might be exposed as hackers target the Shelly Cloud.",
+        "keyword": "Home exposed",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers accessed sensitive user data, leaking emails and IP addresses.",
+        "keyword": "User data stolen",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "With this exposed data, you are now facing highly targeted phishing attacks.",
+        "keyword": "Targeted phishing attacks",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ fetch cloud-db.example.com",
+          "[!] access: granted",
+          "[!] export: user_emails.csv",
+          "[!] export: user_ips.csv"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "All cloud users are affected, prompting the manufacturer to halt firmware updates.",
+        "keyword": "Manufacturer halts updates",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you already changed your password now? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This creates a serious security risk for your entire private home network.",
+        "keyword": "Risk for home network",
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "empty living room",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2023/07/19/172145-846731225_large.mp4",
+          "shade": 0.3,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Ruhiges Wohnzimmer passt perfekt zum Heimnetzwerk.",
+          "motion": 0.7
+        }
+      },
+      {
+        "text": "Change your password, enable two-factor authentication, and use anti-phishing protection.",
+        "keyword": "Change password now",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Shelly Cloud (all users)"
+    ],
+    "fixed": [
+      "Password reset / MFA"
+    ],
+    "mitigations": [
+      "Change password",
+      "Enable MFA",
+      "Phishing protection"
+    ],
+    "description": "Shelly Cloud reports a cyberattack resulting in a leak of user data including email and IP addresses. Users should immediately secure their accounts. Know the bite. Sleep tight. Sources: https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#shelly",
+      "#smarthome",
+      "#infosec",
+      "#dataleak",
+      "#itsafety"
+    ],
+    "editor": {
+      "vorher": 7,
+      "nachher": 7,
+      "changes": [
+        "Translated and adapted script for international IT audience.",
+        "Ensured technical terminology remains accurate.",
+        "Maintained exact scene count and display parameters."
+      ]
+    },
+    "cta_question": "Have you already changed your password now?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "wifi router lights",
+        "ok": false
+      },
+      {
+        "scene": 6,
+        "query": "empty living room",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Ruhiges Wohnzimmer passt perfekt zum Heimnetzwerk."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Gegenmaßnahme Phishing-Schutz in Szene 6 muss laut Bild-ist-Text-Regel im Sprechtext vorkommen."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr verständliche Erklärung ohne Fachchinesisch.",
+        "Perfekte Einhaltung aller Pflicht-Szenen und Display-Regeln."
+      ],
+      "improve": [
+        "Szene 6: Sprechtext muss 'Phishing-Schutz' explizit erwähnen."
+      ],
+      "viral_score": 90,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr klarer und sofort verständlicher Einstieg für Laien.",
+        "Perfekter Loop-Übergang am Ende ohne abrupte Stopps."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Hacker greifen die Cloud von Shelly an / Cyberangriff auf Shelly Cloud",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Golem meldet 'Cyberangriff' auf 'Shelly Cloud'."
+      },
+      {
+        "claim": "Angreifer erbeuten E-Mail-Adressen und IP-Daten",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Golem meldet: 'Auch E-Mail- und IP-Adressen sind abgeflossen.'"
+      },
+      {
+        "claim": "Drohende gezielte Phishing-Mails wegen abgeflossener Daten",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Phishing wird in der Quelle nicht explizit erwähnt, ist aber eine logische Konsequenz (ggf. teilweise/grundwissen, aber strikt nach Quelle unbelegt)."
+      },
+      {
+        "claim": "Hersteller stoppt Updates / Shelly Cloud pausiert Firmware-Updates",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Golem Titel: 'Shelly Cloud pausiert nach Cyberangriff Firmware-Updates'."
+      },
+      {
+        "claim": "Hohes Risiko für das gesamte private Heimnetzwerk",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Wird in der Quelle so direkt nicht quantifiziert."
+      },
+      {
+        "claim": "Ändere dein Passwort",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Golem Text: 'sollte zügig sein Passwort ändern'."
+      },
+      {
+        "claim": "Aktiviere die Zwei-Faktor-Authentifizierung und nutze Phishing-Schutz",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Wird in der kurzen Q1-Fassung nicht erwähnt."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Shelly Cloud: Cyberangriff auf Smart-Home-Riesen | Bitey",
+      "scenes": [
+        {
+          "text": "Die Shelly Cloud wurde Ziel eines Cyberangriffs.",
+          "keyword": "Cyberangriff",
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Bei dem Angriff sind E-Mail- und IP-Adressen abgeflossen.",
+          "keyword": "Daten abgeflossen",
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Der Hersteller hat nach dem Angriff erst einmal die Firmware-Updates pausiert.",
+          "keyword": "Updates pausiert",
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "versions",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Wer Shelly Cloud nutzt, sollte jetzt zügig sein Passwort ändern.",
+          "keyword": "Passwort ändern",
+          "display": "ampel",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "mitigations",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Know the bite. Sleep tight. Nutzt du Shelly-Geräte?",
+          "keyword": "Sicher schlafen",
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "rot",
+      "affected": [
+        "Shelly Cloud"
+      ],
+      "fixed": [
+        "Passwort-Änderung"
+      ],
+      "mitigations": [
+        "Passwort ändern"
+      ],
+      "description": "Shelly Cloud meldet einen Cyberangriff, bei dem Nutzerdaten wie E-Mail-Adressen und IP-Adressen abgeflossen sind. Firmware-Updates wurden pausiert. Quellen: https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html",
+      "hashtags": [
+        "#cybersecurity",
+        "#shelly",
+        "#smarthome",
+        "#infosec",
+        "#dataleak"
+      ],
+      "editor": {
+        "vorher": 7,
+        "nachher": 5,
+        "changes": [
+          "Unbelegte Behauptungen zu Phishing, Heimnetz-Risiko und MFA entfernt.",
+          "Aussagen exakt an die Golem-Quelle angepasst."
+        ]
+      }
+    }
+  },
+  "viral": [
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Nutzt du Shelly-Geräte? Dann lies jetzt das.",
+        "Was wäre, wenn deine Smart-Home-Daten im Netz stehen?",
+        "Smart-Home-Nutzer aufgepasst: Shelly-Cloud wurde gehackt."
+      ],
+      "title_variants": [
+        "Shelly Cloud gehackt: Smart-Home-Nutzer in Gefahr",
+        "Smart-Home-Alarm: Shelly Cloud nach Angriff gestoppt"
+      ],
+      "changes": [
+        "Sprechtext in Szene 6 um den Begriff Phishing-Schutz ergänzt, um die Bild-ist-Text-Regel zu erfüllen."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Nutzt du Shelly? Dann wurden deine Daten gerade gestohlen.",
+        "Shelly-Cloud gehackt: Deine E-Mail-Adresse ist jetzt öffentlich.",
+        "Smart-Home-Nutzer in Gefahr: Angreifer plündern Shelly-Server."
+      ],
+      "title_variants": [
+        "Shelly Cloud gehackt: Smart-Home-Nutzer müssen jetzt handeln",
+        "Cyberangriff auf Shelly: Das musst du jetzt tun"
+      ],
+      "changes": [],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Abschluss-Slogan entfernt",
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit",
+    "DE Szene 2: „Angriff auf Shelly“ → „Daten bei Angriff erbeutet“",
+    "EN Szene 2: „Shelly breach“ → „User data stolen“",
+    "DE Szene 3: „Daten abgeflossen“ → „Gezielte Phishing-Mails drohen“",
+    "EN Szene 3: „Data leaked“ → „Targeted phishing attacks“",
+    "DE Szene 4: „Alle Cloud-Nutzer“ → „Hersteller stoppt Updates“",
+    "EN Szene 4: „All cloud users“ → „Manufacturer halts updates“",
+    "DE Szene 5: „Hohes Risiko“ → „Risiko im Heimnetzwerk“",
+    "EN Szene 5: „High risk“ → „Risk for home network“",
+    "DE Szene 6: „Jetzt handeln“ → „Jetzt Passwort ändern“",
+    "EN Szene 6: „Take action“ → „Change password now“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html",
+      "fulltext": true
+    }
+  ]
+}

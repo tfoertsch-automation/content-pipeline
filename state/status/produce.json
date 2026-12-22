@@ -1,7 +1,7 @@
 {
   "stage": "produce",
   "day": "2026-12-22",
-  "started": "2026-12-22T08:19:39.771929+00:00",
+  "started": "2026-12-22T09:36:27.914390+00:00",
   "ok": true,
   "jobs": [
     {
@@ -9,23 +9,23 @@
       "ok": true,
       "version": 1,
       "storyboard": true,
-      "title": "Shelly Cloud: Datenleck nach Cyberangriff | Bitey",
+      "title": "Shelly Cloud: Cyberangriff auf Smart-Home-Riesen | Bitey",
       "factcheck_ok": false,
-      "viral": 88
+      "viral": 90
     },
     {
       "kind": "explain",
       "ok": true,
       "version": 1,
       "storyboard": true,
-      "title": "Shelly: Haus offen? | Bitey erklärt",
+      "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
       "factcheck_ok": true,
-      "viral": 92
+      "viral": 90
     }
   ],
-  "finished": "2026-12-22T09:01:46.892249+00:00",
+  "finished": "2026-12-22T09:46:22.070867+00:00",
   "version": 1,
-  "title": "Shelly: Haus offen? | Bitey erklärt",
+  "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
   "factcheck_ok": true,
-  "viral": 92
+  "viral": 90
 }
