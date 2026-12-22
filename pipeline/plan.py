@@ -184,6 +184,7 @@ def render(now: datetime | None = None) -> str:
         lines.append("")
     lines += ["📦 bereit · ⏳ in Arbeit · 🕒 Thema offen · ✅ hochgeladen",
               "#… antippen = Video &amp; Texte · /ig_… oder /yt_… antippen = als hochgeladen abhaken",
+              "Beides auf einmal: /beide_MMTTb bzw. …e (z. B. /beide_1222b) – oder einfach „ig 1222b“ schreiben.",
               "YouTube wird auch automatisch erkannt (alle paar Stunden)."]
     return "\n".join(lines)
 
@@ -239,13 +240,13 @@ def refresh(force_new: bool = False) -> None:
             print("Befehle setzen:", e)
 
 
-def mark(plat: str, c: str) -> str:
+def mark(plat: str, c: str, only_set: bool = False) -> str:
     key = key_of(c)
     if not key:
         return "Unbekannter Code."
     st = load()
     bucket = "ig_done" if plat == "ig" else "yt_done"
-    if st[bucket].get(key):
+    if st[bucket].get(key) and not only_set:
         del st[bucket][key]
         msg = f"↩️ {ICON[plat]} für {c} wieder offen."
     else:

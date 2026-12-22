@@ -314,10 +314,13 @@ def telegram_events(day: str, d: Path) -> list[dict]:
             from . import plan
             plan.refresh(force_new=True)
             continue
-        mp = re.fullmatch(r"/(ig|yt)_(\d{4}[be])(@\w+)?", txt.strip().lower())
+        mp = re.fullmatch(r"/?(ig|yt|insta|youtube|beide|hochgeladen)[_ ]+(\d{4}[be])(@\w+)?", txt.strip().lower())
         if mp:
             from . import plan
-            telegram.send(plan.mark(mp.group(1), mp.group(2)))
+            plats = {"ig": ["ig"], "insta": ["ig"], "yt": ["yt"], "youtube": ["yt"]}.get(mp.group(1), ["yt", "ig"])
+            msgs = [plan.mark(p_, mp.group(2), only_set=len(plats) > 1) for p_ in plats]
+            plan.refresh()
+            telegram.send("\n".join(msgs) + "\n📅 Upload-Plan oben aktualisiert (/plan schickt ihn neu).")
             continue
         if txt.lower().startswith("/status"):
             telegram.send(status_text(day))
