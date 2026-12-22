@@ -12,6 +12,7 @@ API = "https://generativelanguage.googleapis.com/v1beta"
 PREFERRED = ["gemini-3-flash", "gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"]
 AVAILABLE: list[str] = []
 _MODELS: list[str] = []     # Modellliste nur einmal pro Lauf abfragen
+USED: dict[str, int] = {}     # welche Modelle in diesem Lauf tatsächlich geantwortet haben (für die Bewertung)
 _EXHAUSTED: set[str] = set()  # Modelle mit aufgebrauchtem Tageskontingent / nicht verfügbar: im Lauf nicht mehr versuchen
 
 
@@ -120,7 +121,9 @@ def generate_json(prompt: str, retries: int = 3, images: list[bytes] | None = No
                 continue
             try:
                 text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-                return json.loads(text), model
+                out = json.loads(text)
+                USED[model] = USED.get(model, 0) + 1
+                return out, model
             except (KeyError, IndexError, ValueError) as e:
                 errors.append(f"{model}: Antwort nicht lesbar ({e})")
                 time.sleep(2)
@@ -150,3 +153,8 @@ def generate_grounded(prompt: str) -> tuple[str, list[dict], str]:
         except (KeyError, IndexError, ValueError) as e:
             errors.append(f"{model}: {e}")
     raise RuntimeError("Recherche mit Google-Suche fehlgeschlagen: " + " | ".join(errors[-4:]))
+
+
+def weak_models_used() -> list[str]:
+    """Schwächere Ausweich-Modelle (lite/ältere), die in diesem Lauf Texte geschrieben haben."""
+    return sorted(m for m in USED if "lite" in m or m.startswith("gemini-2.0") or m.startswith("gemma"))
