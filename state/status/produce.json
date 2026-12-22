@@ -1,7 +1,7 @@
 {
   "stage": "produce",
   "day": "2026-12-22",
-  "started": "2026-12-22T09:48:23.639083+00:00",
+  "started": "2026-12-22T11:23:40.184993+00:00",
   "ok": true,
   "jobs": [
     {
@@ -9,8 +9,8 @@
       "ok": true,
       "version": 1,
       "storyboard": true,
-      "title": "Shelly Cloud Hack: Deine Daten in Gefahr | Bitey",
-      "factcheck_ok": false,
+      "title": "Shelly gehackt: Ändere jetzt dein Passwort | Bitey",
+      "factcheck_ok": true,
       "viral": 90
     },
     {
@@ -18,14 +18,14 @@
       "ok": true,
       "version": 1,
       "storyboard": true,
-      "title": "Smart-Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
-      "factcheck_ok": false,
+      "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
+      "factcheck_ok": true,
       "viral": 90
     }
   ],
-  "finished": "2026-12-22T09:57:30.743255+00:00",
+  "finished": "2026-12-22T11:24:21.146623+00:00",
   "version": 1,
-  "title": "Smart-Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
-  "factcheck_ok": false,
+  "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
+  "factcheck_ok": true,
   "viral": 90
 }
