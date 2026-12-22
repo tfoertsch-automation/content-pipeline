@@ -31,7 +31,7 @@ def _grab(url: str, d: Path) -> list[np.ndarray]:
     """6 Bilder (0,5 s Abstand) im späteren Hochkant-Zuschnitt."""
     vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=2"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-t", "3.2", "-i", url, "-vf", vf, "-frames:v", "6",
-                    str(d / "g%02d.png")], check=True, timeout=90)
+                    str(d / "g%02d.png")], check=True, timeout=45)
     from PIL import Image
     return [np.asarray(Image.open(p).convert("RGB")) for p in sorted(d.glob("g*.png"))]
 
@@ -109,11 +109,16 @@ def check(de: dict, en: dict, title: str, log=print) -> list[dict]:
             continue
         q = s["broll"]
         pick = None
+        try:
+            from . import progress
+            progress.step("Szenenbild, Marke, Überschriften & Rechtschreibung", detail=f"Clip-Agent prüft Szene {i + 1}: {q}")
+        except Exception:  # noqa: BLE001
+            pass
         if i in allowed:
             try:
                 cands = []
                 with tempfile.TemporaryDirectory() as tmp:
-                    for n, url in enumerate(broll.candidates(q, 4)):
+                    for n, url in enumerate(broll.candidates(q, 3)):
                         d = Path(tmp) / str(n)
                         d.mkdir()
                         try:
