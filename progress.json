@@ -2,13 +2,13 @@
  "2026-12-22:threat": {
   "version": 2,
   "stage": "video",
-  "step": "Fehler",
-  "detail": "'n'",
-  "n": 5,
+  "step": "Skript übernehmen/überarbeiten",
+  "detail": "",
+  "n": 1,
   "of": 6,
-  "started": "2026-12-22T11:46:57.340524+00:00",
-  "updated": "2026-12-22T11:51:22.779271+00:00",
-  "run": "51049159550"
+  "started": "2026-12-22T11:56:27.042628+00:00",
+  "updated": "2026-12-22T11:56:27.042661+00:00",
+  "run": "51051094206"
  },
  "2026-12-22:explain": {
   "version": 2,
