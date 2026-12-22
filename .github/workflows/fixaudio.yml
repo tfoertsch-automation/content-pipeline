@@ -1,0 +1,23 @@
+name: Ton nachbessern (freigegebenes Video)
+on:
+  push:
+    branches: [main]
+    paths: [".github/fixaudio-now"]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - run: pip install -q numpy
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -a; . ./.github/fixaudio-now; set +a
+          python3 -m pipeline.fixaudio
+      - if: always()
+        run: bash scripts/commit-state.sh "Ton nachgebessert ${{ github.run_id }}"
