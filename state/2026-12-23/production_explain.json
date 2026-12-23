@@ -80,8 +80,14 @@
         "Bildprüfung: 1 Fehler: Die im Skript geforderten Listenpunkte ('Automatische Update"
       ],
       "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
-      "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
+      "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 6,
+    "received": "2026-12-23T11:41:20+00:00",
+    "note": "Ok"
+  }
 }

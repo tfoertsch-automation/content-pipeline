@@ -299,6 +299,19 @@
       ],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-23-v5",
       "handed_over": "2026-12-23T10:15:01.169526+00:00"
+    },
+    {
+      "key": "2026-12-23:explain",
+      "day": "2026-12-23",
+      "kind": "explain",
+      "version": 6,
+      "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+      "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains",
+      "topic_title": "Zero-Day: Wenn Angreifer schneller sind als der Hersteller",
+      "topic_id": "zero-day-exploit",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v6",
+      "handed_over": "2026-12-23T11:42:06.698302+00:00"
     }
   ],
   "youtube_sync": "2026-12-23T10:55:37.928284+00:00"
