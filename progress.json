@@ -8,12 +8,12 @@
  "2026-12-23:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (7 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 1: „Lücke im Backup“ → „Dein iPhone ist offen“; EN Szene",
+  "n": 5,
   "of": 6,
   "started": "2026-12-23T06:16:28.750868+00:00",
-  "updated": "2026-12-23T06:19:38.269731+00:00",
+  "updated": "2026-12-23T06:20:21.016704+00:00",
   "run": "51263979058"
  }
 }
