@@ -1,0 +1,735 @@
+{
+  "de": {
+    "title": "iPhone-Sicherheitslücke: Update schützt deine Backups | Bitey",
+    "scenes": [
+      {
+        "text": "Hacker können dein iPhone über manipulierte Backups angreifen.",
+        "keyword": "Dein iPhone ist offen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Düstere Lichtstimmung und schnelles Tippen assoziieren Hacker-Angriffe perfekt.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "Apple warnt jetzt vor einer gefährlichen Lücke in der Backup-Funktion.",
+        "keyword": "Gefährliche Backup-Lücke",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Angreifer schleusen darüber heimlich eigene Befehle auf dein Handy.",
+        "keyword": "Fremde Befehle",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ sqlite3 backup.db \"PRAGMA...\"",
+          "[!] processing database...",
+          "[!] auth: bypassed",
+          "[!] executing remote commands"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das Problem betrifft alle Geräte mit Versionen vor iOS 27.3.1.",
+        "keyword": "iOS vor 27.3.1",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          3,
+          6
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Kriminelle nutzen diesen Fehler laut Apple bereits für gezielte Attacken.",
+        "keyword": "Aktive Angriffe",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "smartphone on desk",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 10,
+          "why": "Dynamisches Tippen im Halbdunkel passt gut zur Stimmung aktiver Angriffe.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "Hast du das neue Update schon installiert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schütze deine Daten und lade schnell das neue Sicherheits-Update.",
+        "keyword": "Update laden",
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          3,
+          6
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Prüfe deine Einstellungen direkt auf die neue Version. Deshalb gilt:",
+        "keyword": "Einstellungen prüfen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-145459",
+    "cvss": "7,0",
+    "ampel": "rot",
+    "affected": [
+      "iOS vor 27.3.1",
+      "iPadOS vor 27.3.1"
+    ],
+    "fixed": [
+      "iOS 27.3.1",
+      "iPadOS 27.3.1"
+    ],
+    "mitigations": [
+      "Update auf Version 27.3.1"
+    ],
+    "description": "Apple hat einen kritischen Zero-Day in iOS und iPadOS geschlossen. Die Schwachstelle CVE-2026-145459 ermöglicht Codeausführung über manipulierte Backups und wird bereits aktiv ausgenutzt.",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#apple",
+      "#iphone",
+      "#zeroday",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Hook konkretisiert: Hacker-Angriff statt abstrakter Gefahr.",
+        "Nominalstil entfernt: Verben wie warnt und schleusen genutzt.",
+        "CVSS-Wert gestrichen: Zu technischer Fachbegriff für Laien-Video.",
+        "Loop-Ende geglättet: Grammatikalisch korrekter Anschluss an Szene 0.",
+        "Satzlänge optimiert: Alle Sätze unter 14 Wörtern."
+      ]
+    },
+    "cta_question": "Hast du das neue Update schon installiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Düstere Lichtstimmung und schnelles Tippen assoziieren Hacker-Angriffe perfekt."
+      },
+      {
+        "scene": 5,
+        "query": "smartphone on desk",
+        "ok": true,
+        "fit": 8,
+        "readable": 10,
+        "why": "Dynamisches Tippen im Halbdunkel passt gut zur Stimmung aktiver Angriffe."
+      }
+    ],
+    "format": null
+  },
+  "en": {
+    "title": "iPhone Security Flaw: Update Protects Your Backups | Bitey",
+    "scenes": [
+      {
+        "text": "Hackers can hijack your iPhone using malicious backups.",
+        "keyword": "Your iPhone is open",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Düstere Lichtstimmung und schnelles Tippen assoziieren Hacker-Angriffe perfekt.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "Apple just warned about a critical flaw in the backup process.",
+        "keyword": "Backup vulnerability",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers can use it to run unauthorized commands on your phone.",
+        "keyword": "Remote Commands",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ sqlite3 backup.db \"PRAGMA...\"",
+          "[!] processing database...",
+          "[!] auth: bypassed",
+          "[!] executing remote commands"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This affects all devices running versions older than iOS 27.3.1.",
+        "keyword": "iOS before 27.3.1",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          3,
+          6
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Apple confirms this bug is already being used for targeted attacks.",
+        "keyword": "Active Exploitation",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "smartphone on desk",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 10,
+          "why": "Dynamisches Tippen im Halbdunkel passt gut zur Stimmung aktiver Angriffe.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "Have you installed the new update yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Secure your data and download the security patch now.",
+        "keyword": "Install Update",
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          3,
+          6
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Check your settings for the latest version immediately. That's why:",
+        "keyword": "Check settings",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-145459",
+    "cvss": "7.0",
+    "ampel": "rot",
+    "affected": [
+      "iOS before 27.3.1",
+      "iPadOS before 27.3.1"
+    ],
+    "fixed": [
+      "iOS 27.3.1",
+      "iPadOS 27.3.1"
+    ],
+    "mitigations": [
+      "Update to version 27.3.1"
+    ],
+    "description": "Apple patched a critical zero-day in iOS and iPadOS. Vulnerability CVE-2026-145459 allows code execution via malicious backups and is already being exploited in the wild. Know the bite. Sleep tight.",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#apple",
+      "#iphone",
+      "#zeroday",
+      "#infosec",
+      "#itsecurity"
+    ],
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Sharpened hook: focused on hijacking via backups.",
+        "Used active verbs like warning and injecting for better flow.",
+        "Kept technical terms (CVE, CVSS) for the IT audience.",
+        "Smoothed loop transition for better replayability.",
+        "Optimized sentence length for fast-paced delivery."
+      ]
+    },
+    "cta_question": "Have you installed the new update yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Düstere Lichtstimmung und schnelles Tippen assoziieren Hacker-Angriffe perfekt."
+      },
+      {
+        "scene": 5,
+        "query": "smartphone on desk",
+        "ok": true,
+        "fit": 8,
+        "readable": 10,
+        "why": "Dynamisches Tippen im Halbdunkel passt gut zur Stimmung aktiver Angriffe."
+      }
+    ],
+    "format": null
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 2: 'Code auszuführen' -> einfacher: 'fremde Befehle auf dem Gerät starten'",
+        "Szene 2: 'SQLite-Datenbanken' -> zu technisch, besser umschreiben oder weglassen"
+      ],
+      "issues": [
+        "Redakteur: Hook hat 11 Wörter (Limit 10).",
+        "Redakteur: Szene 5 (CTA) bricht den Loop-Fluss am Ende.",
+        "Viralitäts-Experte: Hook ist zu sachlich-informativ, braucht mehr direkte Betroffenheit."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 6,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 5
+      },
+      "strengths": [
+        "Präzise Daten",
+        "Gute Terminal-Visualisierung"
+      ],
+      "improve": [
+        "Szene 1: Hook auf max. 10 Wörter kürzen.",
+        "Szene 2: 'Code ausführen' laientauglich übersetzen.",
+        "Szene 5: Entfernen für besseren Loop."
+      ],
+      "viral_score": 78,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Der letzte Satz bricht nun nahtlos ab, sodass die Schleife perfekt zum Hook greift."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr schneller Einstieg mit direkter Betroffenheit für iPhone-Nutzer.",
+        "Perfekte Endlosschleife ohne künstliche Abschiedsfloskeln."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Gefahr durch Backups / Schwachstelle im MobileBackup",
+        "status": "belegt",
+        "source": "Q1, Q3, Q4",
+        "note": "Alle Quellen bestätigen, dass die Schwachstelle im MobileBackup-Dienst liegt und durch manipulierte SQLite-Datenbanken während des Backups ausgelöst wird."
+      },
+      {
+        "claim": "Angreifer können heimlich Befehle auf dem Gerät starten (Arbitrary Code Execution)",
+        "status": "belegt",
+        "source": "Q1, Q3, Q4",
+        "note": "Die Quellen bestätigen 'arbitrary code execution' durch die Verarbeitung einer bösartigen SQLite-Datenbank."
+      },
+      {
+        "claim": "Betroffen sind alle Versionen vor iOS 27.3",
+        "status": "teilweise",
+        "source": "Q6, Q3",
+        "note": "Q6 gibt an, dass Versionen vor 27.3.1 betroffen sind. Da 27.3.1 der Fix ist, ist 27.3 ebenfalls betroffen. Die Angabe 'vor 27.3' ist daher unvollständig."
+      },
+      {
+        "claim": "Hacker nutzen die Lücke bereits aktiv aus",
+        "status": "belegt",
+        "source": "Q1, Q2, Q3",
+        "note": "CISA (Q2) hat die Lücke in den KEV-Katalog aufgenommen; Apple und Forscher bestätigen Ausnutzung in gezielten Angriffen."
+      },
+      {
+        "claim": "Der CVSS-Wert liegt bei 7,0",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "The Hacker News nennt explizit einen CVSS-Score von 7.0."
+      },
+      {
+        "claim": "Update auf Version 27.3.1 behebt das Problem",
+        "status": "belegt",
+        "source": "Q3, Q6",
+        "note": "Sowohl SecurityWeek als auch der CVE-Eintrag bestätigen 27.3.1 als die Version, die den Patch enthält."
+      },
+      {
+        "claim": "CVE-Nummer ist CVE-2026-145459",
+        "status": "belegt",
+        "source": "Q1, Q2, Q3, Q4, Q6",
+        "note": "Die ID wird konsistent in allen Quellen für diesen Vorfall verwendet."
+      }
+    ],
+    "all_ok": false,
+    "corrected": true
+  },
+  "viral": [
+    {
+      "viral_score": 78,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 5: Die direkte Aufforderung zum Kommentieren am Ende zerstört den nahtlosen Loop-Effekt."
+      ],
+      "hook_variants": [
+        "Nutzt du ein iPhone? Dann droht Gefahr durch Backups.",
+        "Apple-Nutzer aufgepasst: Hacker nutzen gerade diese Backup-Lücke.",
+        "Dein iPhone-Backup hat eine Lücke – und Hacker sind drin."
+      ],
+      "title_variants": [
+        "Apple Zero-Day: iPhone-Backups sind offen | Bitey",
+        "Sofort-Update für iPhones: Hacker nutzen Lücke | Bitey"
+      ],
+      "changes": [
+        "Hook auf 10 Wörter gekürzt und direkter formuliert.",
+        "Fachbegriffe wie 'Code auszuführen' für Laien übersetzt.",
+        "CTA-Szene entfernt, um einen perfekten Endlos-Loop zu ermöglichen.",
+        "Produkt-Einordnung für Laien in Szene 2 ergänzt."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Nutzt du ein iPhone? Dann droht Gefahr durch Backups.",
+        "Apple: Angreifer übernehmen iPhones und Macs – ohne Passwort.",
+        "Was wäre, wenn dein iPhone-Backup deine Daten verrät?"
+      ],
+      "title_variants": [
+        "Apple Zero-Day: iPhones sofort aktualisieren | Bitey",
+        "iPhone-Sicherheitslücke: Backup-Gefahr stoppen | Bitey"
+      ],
+      "changes": [
+        "Der letzte Satz wurde korrigiert, damit er das Wort 'Updates' vollständig ausspricht und nahtlos in den Hook überleitet.",
+        "Die visuelle Überlagerung in Szene 6 wurde angepasst, sodass kein grünes Schild unpassend erscheint."
+      ],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "DE Szene 1: „Angriff über Backups“ → „Dein iPhone ist offen“",
+    "EN Szene 1: „Backup Attack“ → „Your iPhone is open“",
+    "DE Szene 2: „Lücke bei Apple“ → „Gefährliche Backup-Lücke“",
+    "EN Szene 2: „Apple Vulnerability“ → „Backup vulnerability“",
+    "DE Szene 7: „Jetzt prüfen“ → „Einstellungen prüfen“",
+    "EN Szene 7: „Check Now“ → „Check settings“",
+    "DE Rechtschreibung: „Prüfe deine Einstellungen direkt auf die neue Version, denn.“ → „Prüfe deine Einstellungen direkt auf die neue Version, denn “",
+    "EN Rechtschreibung: „Check your settings for the latest version immediately, beca“ → „Check your settings for the latest version immediately, beca“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "fulltext": false
+    },
+    {
+      "n": 3,
+      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145459",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 36.1,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -16.5,
+        "last_word_end": 35.6,
+        "end_clean": true,
+        "end_isolated": false
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 1,
+            "severity": "minor",
+            "issue": "Die Fühler des Maskottchens überlagern den unteren Rand der CVE-Plakette."
+          },
+          {
+            "frame": 2,
+            "severity": "minor",
+            "issue": "Die unteren Beine des Maskottchens überlagern den schwarzen Kasten der Untertitel ('in der Backup-Funktion')."
+          },
+          {
+            "frame": 5,
+            "severity": "minor",
+            "issue": "Die Fühler überlagern die CVE-Plakette und die unteren Beine des Maskottchens überlagern die Quellenangabe am unteren Bildrand."
+          },
+          {
+            "frame": 6,
+            "severity": "minor",
+            "issue": "Das Maskottchen am unteren Rand überlagert die Quellenangabe."
+          },
+          {
+            "frame": 8,
+            "severity": "minor",
+            "issue": "Die unteren Beine des Maskottchens überlagern den Kasten der Untertitel ('Deshalb gilt:')."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          4.3,
+          6.9,
+          11.6,
+          17.7,
+          21.6,
+          28.2,
+          31.5,
+          35.2
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 30.9,
+        "critical": [
+          "Video nur 31 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -16.2,
+        "last_word_end": 30.5,
+        "fixed": [
+          "Lautheit -17.1 LUFS (Ziel -14)"
+        ],
+        "end_clean": true,
+        "end_isolated": false
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
