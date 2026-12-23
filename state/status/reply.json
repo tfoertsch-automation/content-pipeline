@@ -1,13 +1,9 @@
 {
-  "time": "2026-12-23T07:44:37.480606+00:00",
+  "time": "2026-12-23T08:58:36.918079+00:00",
   "replies": [
     {
       "kind": "threat",
-      "first_line": "Ok"
-    },
-    {
-      "kind": "explain",
-      "first_line": "Ok"
+      "first_line": "Bei Sekunde 26 überlagert der cvs Score ein grünes Schild. Am Ende ist Updates a"
     }
   ],
   "token": "[BITEY-2026-12-23]"
