@@ -2,5 +2,16 @@
  "_queue": {
   "items": [],
   "updated": "2026-12-23T07:48:52.627919+00:00"
+ },
+ "2026-12-23:explain": {
+  "version": 2,
+  "stage": "video",
+  "step": "Skript übernehmen/überarbeiten",
+  "detail": "",
+  "n": 1,
+  "of": 6,
+  "started": "2026-12-23T07:48:55.047490+00:00",
+  "updated": "2026-12-23T07:48:55.047508+00:00",
+  "run": "51278955354"
  }
 }
