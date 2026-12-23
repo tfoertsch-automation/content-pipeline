@@ -2,12 +2,12 @@
  "2026-12-23:threat": {
   "version": 5,
   "stage": "video",
-  "step": "Stimme DE & EN",
-  "detail": "",
-  "n": 2,
+  "step": "Rendern DE & EN",
+  "detail": "beide Sprachen parallel, dauert ca. 5–10 Min.",
+  "n": 3,
   "of": 6,
   "started": "2026-12-23T09:48:29.477751+00:00",
-  "updated": "2026-12-23T09:48:36.743197+00:00",
+  "updated": "2026-12-23T09:48:39.463438+00:00",
   "run": "51301658223"
  }
 }
