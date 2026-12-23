@@ -16,6 +16,14 @@ QUEUE = STATE / "redaktion_queue.json"
 FALLBACK_MIN = 100
 
 
+def active() -> bool:
+    """Erst aktiv, wenn die geplante Claude-Aufgabe eingerichtet ist (state/redaktion.json)."""
+    try:
+        return bool(json.loads((STATE / "redaktion.json").read_text()).get("aktiv"))
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def _load() -> list[dict]:
     try:
         return json.loads(QUEUE.read_text())

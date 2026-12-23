@@ -204,6 +204,15 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
               "from_storyboard": auto and bool(last.get("storyboard"))}
         # Gleiche Bearbeitung wie im Claude-Chat: Claude-Redaktion übernimmt (Ursache beheben + neue Version)
         from . import redaktion
+        if not redaktion.active():
+            fl["fb"].write_text(json.dumps(fb, ensure_ascii=False))
+            if auto:
+                notify.send(f"🔄✅ {name}: Änderung wird umgesetzt, danach direkt freigegeben",
+                            f"Dein Feedback: <i>{_esc(text)}</i>", f"{token} Feedback + Freigabe: {text}")
+            else:
+                notify.send(f"🔄 {name}: Änderung übernommen – v{version + 1} kommt",
+                            f"Dein Feedback: <i>{_esc(text)}</i>", f"{token} Feedback: {text}")
+            return
         redaktion.enqueue(day, kind, version, text, cats, fb)
         notify.send(f"🧑‍💻 {name}: Claude-Redaktion übernimmt",
                     f"Dein Feedback: <i>{_esc(text)}</i>\nClaude behebt die Ursache (nicht nur dieses Video) und "
