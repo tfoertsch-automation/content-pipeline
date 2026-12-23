@@ -9,11 +9,11 @@
   "version": 1,
   "stage": "storyboard",
   "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Überschriften: DE Szene 1: „Lücke im Backup“ → „Dein iPhone ist offen“; EN Szene",
+  "detail": "Clip-Agent prüft Szene 7: tapping phone screen",
   "n": 5,
   "of": 6,
   "started": "2026-12-23T06:16:28.750868+00:00",
-  "updated": "2026-12-23T06:20:21.016704+00:00",
+  "updated": "2026-12-23T06:20:44.399065+00:00",
   "run": "51263979058"
  }
 }
