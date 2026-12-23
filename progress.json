@@ -2,12 +2,12 @@
  "2026-12-23:explain": {
   "version": 6,
   "stage": "video",
-  "step": "Stimme DE & EN",
-  "detail": "",
-  "n": 2,
+  "step": "Rendern DE & EN",
+  "detail": "beide Sprachen parallel, dauert ca. 5–10 Min.",
+  "n": 3,
   "of": 6,
   "started": "2026-12-23T10:32:10.145986+00:00",
-  "updated": "2026-12-23T10:32:17.787081+00:00",
+  "updated": "2026-12-23T10:32:20.634776+00:00",
   "run": "51310079921"
  }
 }
