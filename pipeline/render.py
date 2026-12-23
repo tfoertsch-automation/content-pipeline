@@ -317,33 +317,34 @@ def _explain_panel(kind: str, sc: dict, lang: str, age: float, p: float, accent:
                            f'stroke-linecap="round" opacity="{shown[i+1]:.2f}"/>')
             y += bh + gap
     elif kind == "compare":
+        # Lesbarkeit (Nutzer-Reklamation 23.12.): jeder Punkt eigene Zeile, große Schrift, Zeile wächst mit
         cols = sc.get("columns") or []
-        x0, w, y, rh, gap = 70, 940, 640, 124, 18
+        x0, w, y, gap = 70, 940, 560, 22
         for i, c in enumerate(cols):
+            pts = [str(x) for x in (c.get("points") or [])[:3]]
+            rh = 96 + 56 * max(1, len(pts))
             k = k_of(i)
             if k <= 0:
                 y += rh + gap
                 continue
             title, sub = c.get("title", ""), c.get("subtitle", "")
-            pts = " · ".join(c.get("points", [])[:2])
-            tsize = 54
-            while _text_w(title, tsize) > 230 and tsize > 30:
+            tsize = 50
+            while _text_w(title, tsize) > w - 420 and tsize > 32:
                 tsize -= 2
             ssize = 34
-            while _text_w(sub, ssize) > w - 320 and ssize > 22:
+            while _text_w(sub, ssize) > 360 and ssize > 24:
                 ssize -= 2
-            psize = 36
-            while _text_w(pts, psize) > w - 320 and psize > 22:
+            psize = 44
+            while any(_text_w("• " + p_, psize) > w - 80 for p_ in pts) and psize > 30:
                 psize -= 2
+            body = "".join(f'<text x="{x0+40}" y="{y+150+56*j}" font-family="{FONT}" font-weight="700" '
+                           f'font-size="{psize}" fill="#ffffff">• {escape(p_)}</text>' for j, p_ in enumerate(pts))
             out.append(f'<g opacity="{k:.2f}"><rect x="{x0}" y="{y}" width="{w}" height="{rh}" rx="22" fill="#0a1522" '
                        f'stroke="{accent}" stroke-width="4"/>'
-                       f'<text x="{x0+30}" y="{y+rh/2+tsize*0.36:.0f}" font-family="{FONT}" font-weight="800" '
+                       f'<text x="{x0+40}" y="{y+70}" font-family="{FONT}" font-weight="800" '
                        f'font-size="{tsize}" fill="{accent}">{escape(title)}</text>'
-                       f'<rect x="{x0+272}" y="{y+22}" width="3" height="{rh-44}" fill="{accent}" opacity="0.45"/>'
-                       f'<text x="{x0+300}" y="{y+52}" font-family="{FONT}" font-weight="600" font-size="{ssize}" '
-                       f'fill="#9fb3c8">{escape(sub)}</text>'
-                       f'<text x="{x0+300}" y="{y+100}" font-family="{FONT}" font-weight="700" font-size="{psize}" '
-                       f'fill="#ffffff">{escape(pts)}</text></g>')
+                       f'<text x="{x0+w-40}" y="{y+66}" text-anchor="end" font-family="{FONT}" font-weight="600" '
+                       f'font-size="{ssize}" fill="#9fb3c8">{escape(sub)}</text>{body}</g>')
             y += rh + gap
     elif kind == "list":
         items = sc.get("items") or []

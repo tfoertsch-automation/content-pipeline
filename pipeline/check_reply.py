@@ -199,9 +199,17 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
         cats = reklamation.remember(text, kind, day)
         voice_only = "text" not in cats
         auto = mode == "approve_after"
-        fl["fb"].write_text(json.dumps({"text": APPROVE_ANY.sub("", text).strip(" .,;!"), "received": received,
-                                        "reuse_script": voice_only, "auto_approve": auto,
-                                        "from_storyboard": auto and bool(last.get("storyboard"))}, ensure_ascii=False))
+        fb = {"text": APPROVE_ANY.sub("", text).strip(" .,;!"), "received": received,
+              "reuse_script": voice_only, "auto_approve": auto,
+              "from_storyboard": auto and bool(last.get("storyboard"))}
+        # Gleiche Bearbeitung wie im Claude-Chat: Claude-Redaktion übernimmt (Ursache beheben + neue Version)
+        from . import redaktion
+        redaktion.enqueue(day, kind, version, text, cats, fb)
+        notify.send(f"🧑‍💻 {name}: Claude-Redaktion übernimmt",
+                    f"Dein Feedback: <i>{_esc(text)}</i>\nClaude behebt die Ursache (nicht nur dieses Video) und "
+                    "schickt dir die neue Version – meist innerhalb von 60–90 Minuten.",
+                    f"{token} Feedback an Claude: {text}")
+        return
         if auto:
             notify.send(f"🔄✅ {name}: Änderung wird umgesetzt, danach direkt freigegeben",
                         f"Dein Feedback: <i>{_esc(text)}</i>\nEs kommt kein weiteres Storyboard: Das fertige Video wird "
@@ -538,6 +546,11 @@ def main() -> int:
                 if len(parts) == 2 and parts[0] == day and parts[1] in ("threat", "explain"):
                     tg.append({"kind": parts[1], "day": day, "id": 0,
                                "when": datetime.now(timezone.utc).isoformat(), "text": "ok"})
+        try:
+            from . import redaktion
+            redaktion.fallback()
+        except Exception as e:  # noqa: BLE001
+            print("Redaktion-Fallback:", e)
         if tfile.exists():
             handle_topics(d, {**data, "_tg": tg}, log)
             handle_video(d, day, log, "threat", tg)
