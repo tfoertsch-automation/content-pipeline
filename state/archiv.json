@@ -284,6 +284,21 @@
         "published": "2026-12-22T14:02:36Z",
         "views": 40
       }
+    },
+    {
+      "key": "2026-12-23:threat",
+      "day": "2026-12-23",
+      "kind": "threat",
+      "version": 5,
+      "title_de": "iPhone-Sicherheitslücke: Update schützt deine Backups | Bitey",
+      "title_en": "iPhone Security Flaw: Update Protects Your Backups | Bitey",
+      "topic_title": "Apple patcht aktiv ausgenutzten iPhone Zero-Day",
+      "topic_id": "",
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-23-v5",
+      "handed_over": "2026-12-23T10:15:01.169526+00:00"
     }
   ],
   "youtube_sync": "2026-12-23T06:55:37.506205+00:00"
