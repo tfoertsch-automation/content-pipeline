@@ -1,41 +1,31 @@
 {
   "stage": "produce",
-  "day": "2026-12-22",
-  "started": "2026-12-22T12:28:54.827638+00:00",
+  "day": "2026-12-23",
+  "started": "2026-12-23T06:16:26.617382+00:00",
   "ok": true,
   "jobs": [
     {
+      "kind": "threat",
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "Apple Zero-Day: iPhones und iPads sofort aktualisieren | Bitey",
+      "factcheck_ok": false,
+      "viral": 90
+    },
+    {
       "kind": "explain",
       "ok": true,
-      "version": 3,
-      "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-22-v3",
+      "version": 1,
+      "storyboard": true,
+      "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
       "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 95%)"
-      },
-      "score": 9,
-      "viral": 90,
-      "qa": {
-        "de": false,
-        "en": false
-      }
+      "viral": 92
     }
   ],
-  "finished": "2026-12-22T12:32:04.667588+00:00",
-  "version": 3,
-  "title": "Smart Home in der Cloud: Fluch oder Segen? | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-22-v3",
+  "finished": "2026-12-23T06:23:58.248092+00:00",
+  "version": 1,
+  "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
   "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 95%)"
-  },
-  "score": 9,
-  "viral": 90,
-  "qa": {
-    "de": false,
-    "en": false
-  }
+  "viral": 92
 }

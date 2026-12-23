@@ -1,0 +1,589 @@
+{
+  "de": {
+    "title": "Apple Zero-Day: iPhones und iPads sofort aktualisieren | Bitey",
+    "scenes": [
+      {
+        "text": "Apple schließt eine kritische Lücke im MobileBackup für iPhones und iPads.",
+        "keyword": "Dein iPhone ist offen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Fokus auf Tippen am Smartphone passt gut zum Thema.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "Angreifer können manipulierte SQLite-Datenbanken nutzen, um Code auszuführen.",
+        "keyword": "Fremde Befehle",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ sqlite3 backup.db \"PRAGMA...\"",
+          "[!] processing database...",
+          "[!] auth: bypassed",
+          "[!] executing remote commands"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Betroffen sind Versionen vor iOS 27.3. Das Update auf 27.3.1 behebt das Problem.",
+        "keyword": "Update auf 27.3.1",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          3,
+          6
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Lücke wird bereits aktiv für Angriffe genutzt. CVSS-Score: 7,0.",
+        "keyword": "Aktive Angriffe",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du dein Handy schon aktualisiert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das Update auf Version 27.3.1 schließt diese Schwachstelle.",
+        "keyword": "iOS 27.3.1 installieren",
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          3,
+          6
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Prüfe am besten direkt deine Einstellungen auf verfügbare Updates.",
+        "keyword": "Updates in Einstellungen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "tapping phone screen",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_large.mp4",
+          "shade": 0.43,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 9,
+          "why": "Zeigt Handbedienung eines Smartphones mit Greenscreen, passt gut.",
+          "motion": 26.1
+        }
+      }
+    ],
+    "cve": "CVE-2026-145459",
+    "cvss": "7,0",
+    "ampel": "rot",
+    "affected": [
+      "iOS vor 27.3",
+      "iPadOS vor 27.3"
+    ],
+    "fixed": [
+      "iOS 27.3.1",
+      "iPadOS 27.3.1"
+    ],
+    "mitigations": [
+      "Update auf Version 27.3.1"
+    ],
+    "description": "Apple hat einen kritischen Zero-Day in iOS und iPadOS geschlossen. Die Schwachstelle CVE-2026-145459 ermöglicht Codeausführung über manipulierte Backups und wird bereits aktiv ausgenutzt.",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#apple",
+      "#iphone",
+      "#zeroday",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "editor": null,
+    "cta_question": "Hast du dein Handy schon aktualisiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Fokus auf Tippen am Smartphone passt gut zum Thema."
+      },
+      {
+        "scene": 7,
+        "query": "tapping phone screen",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Zeigt Handbedienung eines Smartphones mit Greenscreen, passt gut."
+      }
+    ]
+  },
+  "en": {
+    "title": "Apple Zero-Day: Update iPhones and iPads immediately | Bitey",
+    "scenes": [
+      {
+        "text": "Apple has patched a critical vulnerability in MobileBackup for iPhones and iPads.",
+        "keyword": "Your iPhone is open",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Fokus auf Tippen am Smartphone passt gut zum Thema.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "Attackers can exploit malicious SQLite databases to execute arbitrary code.",
+        "keyword": "Remote Code",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ sqlite3 backup.db \"PRAGMA...\"",
+          "[!] processing database...",
+          "[!] auth: bypassed",
+          "[!] executing remote commands"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Versions before iOS 27.3 are affected. Updating to 27.3.1 resolves the issue.",
+        "keyword": "Update to 27.3.1",
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          3,
+          6
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This flaw is already being actively exploited in the wild. CVSS score: 7.0.",
+        "keyword": "Active Exploits",
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          2,
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you updated your phone yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Updating to version 27.3.1 completely fixes this security gap.",
+        "keyword": "Install iOS 27.3.1",
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          3,
+          6
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Check your device settings right now for available updates.",
+        "keyword": "Check for updates",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          3
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "tapping phone screen",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2021/09/15/88686-607824521_large.mp4",
+          "shade": 0.43,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 9,
+          "why": "Zeigt Handbedienung eines Smartphones mit Greenscreen, passt gut.",
+          "motion": 26.1
+        }
+      }
+    ],
+    "cve": "CVE-2026-145459",
+    "cvss": "7.0",
+    "ampel": "rot",
+    "affected": [
+      "iOS prior to 27.3",
+      "iPadOS prior to 27.3"
+    ],
+    "fixed": [
+      "iOS 27.3.1",
+      "iPadOS 27.3.1"
+    ],
+    "mitigations": [
+      "Update to version 27.3.1"
+    ],
+    "description": "Apple has patched a critical zero-day in iOS and iPadOS. The vulnerability CVE-2026-145459 allows code execution via manipulated backups and is already being actively exploited. Know the bite. Sleep tight.",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#apple",
+      "#iphone",
+      "#zeroday",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "editor": null,
+    "cta_question": "Have you updated your phone yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Fokus auf Tippen am Smartphone passt gut zum Thema."
+      },
+      {
+        "scene": 7,
+        "query": "tapping phone screen",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Zeigt Handbedienung eines Smartphones mit Greenscreen, passt gut."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 3: 'Code-Ausführung' -> einfacher: 'fremde Befehle starten'",
+        "Szene 5: 'KEV-Katalog' wird nicht erklärt, Fokus auf 'aktive Angriffe' reicht."
+      ],
+      "issues": [
+        "Redakteur: Der Loop-Abschluss ist gut vorbereitet, aber die Fachbegriffe in Szene 3 bremsen den Flow für Laien.",
+        "Viralität: Der Hook 'riskiert gerade fremden Code' ist etwas zu abstrakt für die breite Masse."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 7,
+        "spannung": 8,
+        "nutzen": 10,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Loop-Übergang",
+        "Präzise Versionsangaben"
+      ],
+      "improve": [
+        "Szene 3: Wirkung der Lücke bildhafter beschreiben.",
+        "Szene 5: Fokus stärker auf die reale Gefahr legen."
+      ],
+      "viral_score": 82,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Präziser Hook mit konkreter Folge und ohne Füllwörter.",
+        "Exakte Einhaltung aller Pflichtszenen und Display-Regeln."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Wer iPhones nutzt, riskiert gerade eine feindliche Übernahme.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Quellen sprechen von Codeausführung (Arbitrary Code Execution) durch gezielte Angriffe, nicht direkt von einer \"feindlichen Übernahme\" im allgemeinen Sinne."
+      },
+      {
+        "claim": "Apple schließt eine Lücke im MobileBackup – dem Dienst für Datensicherungen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass die Schwachstelle das MobileBackup betrifft."
+      },
+      {
+        "claim": "Angreifer nutzen manipulierte Datenbanken, um heimlich fremde Befehle zu starten.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1: \"arbitrary code execution when processing a maliciously crafted SQLite database\"."
+      },
+      {
+        "claim": "Betroffen sind iPhones vor Version 27.3.1 – installiere also genau dieses Update.",
+        "status": "teilweise",
+        "source": "Q3",
+        "note": "Q3 sagt, dass laut Apple iOS vor iOS 27.3 betroffen ist und der Patch in 27.3.1 enthalten ist. \"Vor Version 27.3.1\" ist leicht ungenau laut Apple-Advisory (vor 27.3), aber 27.3.1 behebt es."
+      },
+      {
+        "claim": "Die Lücke wird bereits aktiv für Angriffe genutzt. CVSS 7,0.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt CVSS 7.0 und Nutzung in Angriffen (\"may have been exploited in sophisticated attacks\")."
+      },
+      {
+        "claim": "Das Update auf Version 27.3.1 schließt dieses gefährliche Einfallstor sofort.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 bestätigt, dass iOS 27.3.1 und iPadOS 27.3.1 den Patch enthalten."
+      },
+      {
+        "claim": "Prüfe am besten direkt deine Einstellungen",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Sicherheitsempfehlung zur Aktualisierung."
+      }
+    ],
+    "all_ok": false,
+    "corrected": true
+  },
+  "viral": [
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 3: Fachbegriff 'Code-Ausführung' könnte zum Abspringen führen.",
+        "Szene 5: Nennung von Behörden-Katalogen (CISA) wirkt trocken."
+      ],
+      "hook_variants": [
+        "Wer iPhones nutzt, riskiert gerade eine feindliche Übernahme.",
+        "Dein iPhone-Backup ist gerade ein Sicherheitsrisiko.",
+        "Was wäre, wenn dein iPhone-Backup dich verrät?"
+      ],
+      "title_variants": [
+        "iPhone-Gefahr: Apple schließt Zero-Day",
+        "Apple-Update: Hacker nutzen Backup-Lücke"
+      ],
+      "changes": [
+        "Fachbegriff 'Code-Ausführung' durch 'fremde Befehle starten' ersetzt.",
+        "Hook konkretisiert auf 'feindliche Übernahme' für mehr Impact.",
+        "Erklärung von MobileBackup für Laien geglättet.",
+        "Satzbau in Szene 5 für besseren Rhythmus gestrafft."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer iPhones nutzt, riskiert gerade eine feindliche Übernahme.",
+        "Nutzt ihr iPhones? Dann droht euch jetzt Datenklau.",
+        "Achtung bei Backups: iPhones werden gerade übernommen."
+      ],
+      "title_variants": [
+        "Apple Zero-Day: iPhones sofort aktualisieren",
+        "iPhone-Sicherheitslücke: Jetzt Backup prüfen"
+      ],
+      "changes": [],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „Apple Zero-Day: iPhones und iPads sofort aktualisieren | Bitey“",
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit",
+    "DE Szene 1: „Lücke im Backup“ → „Dein iPhone ist offen“",
+    "EN Szene 1: „Backup Flaw“ → „Your iPhone is open“",
+    "DE Szene 5: „Jetzt updaten“ → „iOS 27.3.1 installieren“",
+    "EN Szene 5: „Update Now“ → „Install iOS 27.3.1“",
+    "DE Szene 6: „Einstellungen prüfen“ → „Updates in Einstellungen“",
+    "EN Szene 6: „Check Settings“ → „Check for updates“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "fulltext": false
+    },
+    {
+      "n": 3,
+      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145459",
+      "fulltext": true
+    }
+  ]
+}

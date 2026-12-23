@@ -1,0 +1,18 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-23T06:23:56.635474+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "zero-day-exploit",
+      "improve": [
+        "Länge: 37 s (geschätzt) · Ziel 40–50 s"
+      ],
+      "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+      "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}
