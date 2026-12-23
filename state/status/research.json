@@ -1,26 +1,26 @@
 {
   "stage": "research",
-  "day": "2026-12-22",
-  "started": "2026-12-22T03:40:49.867527+00:00",
+  "day": "2026-12-23",
+  "started": "2026-12-23T03:40:53.720854+00:00",
   "ok": true,
-  "kev": 0,
-  "items": 317,
-  "candidates": 256,
+  "kev": 2,
+  "items": 351,
+  "candidates": 281,
   "topics": [
-    "Apple Zero-Day: iPhone-Lücke wird aktiv ausgenutzt",
-    "Zero-Click-Gefahr: Google Messages unter Beschuss",
-    "Shelly Cloud: Cyberangriff auf Smart-Home-Riesen",
-    "KI-Malware: 5.000 Fake-Skills fluten Verzeichnis",
-    "Mordkomplott: ShinyHunters-Hacker vor Gericht",
-    "Ivanti: Cloud-ITSM nach Datenklau offline",
-    "Keycloak-Lücke: Gefahr für Firmen-Accounts",
-    "Linux-Kernel: Patch-Welle gegen Root-Angriffe"
+    "Apple patcht aktiv ausgenutzten iPhone Zero-Day",
+    "Google Chrome & Microsoft Edge: Kritische Browser-Lücken",
+    "ServiceNow AI Platform: Kritische Lücke im KEV-Katalog",
+    "9.000 Fake-Skills: KI-Agenten verteilen Windows-Malware",
+    "Zero-Day-Exploits: Wie die digitale Wunderwaffe funktioniert",
+    "Linux Kernel: BSI meldet mehrere schwere Schwachstellen",
+    "Post-Quantum-Ära: Chrome setzt harte Fristen",
+    "Industrie-IT im Visier: Warum OT-Sicherheit anders tickt"
   ],
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-22T03:41:38.814330+00:00"
+  "finished": "2026-12-23T03:41:29.913910+00:00"
 }

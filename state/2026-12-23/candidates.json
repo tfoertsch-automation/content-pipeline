@@ -1,0 +1,845 @@
+[
+  {
+    "id": "CVE-2026-145459",
+    "kind": "cve",
+    "score": 120.1,
+    "kev": {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    "epss": {
+      "CVE-2026-145459": 0.00355
+    },
+    "cvss": {
+      "CVE-2026-145459": {
+        "score": 7.0,
+        "severity": "HIGH",
+        "version": "3.1"
+      }
+    },
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "Hacker News: Apple Container (2025)",
+      "Hacker News: AI is worse for the climate than previously known"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cybe",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-22T12:00:00+00:00"
+      },
+      {
+        "source": "The Hacker News",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "published": "2026-12-22T02:39:40+00:00"
+      },
+      {
+        "source": "SecurityWeek",
+        "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+        "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+        "published": "2026-12-22T07:06:58+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-138442",
+    "kind": "cve",
+    "score": 101.7,
+    "kev": {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    "epss": {
+      "CVE-2026-138442": 0.01582
+    },
+    "cvss": {
+      "CVE-2026-138442": {
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "Hacker News: AI is worse for the climate than previously known",
+      "Hacker News: Chinese espionage op. has compromised The Intercept's confidential tip platform"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cybe",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-22T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 93.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "published": "2026-12-22T13:30:47+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um root Rechte zu erlangen, um einen Denial of Service herbeizuführen oder einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852",
+        "published": "2026-12-22T12:55:53+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Ausführung von beliebigem Code, die Ausweitung von Berechtigungen, die Offenlegung von Informationen, die Manipulation von Daten oder Denial-of-Service-Zustände.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3042",
+        "published": "2026-12-22T12:36:04+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Ausführung von beliebigem Code, die Ausweitung von Berechtigungen, die Offenlegung von Informationen, die Manipulation von Daten oder Denial-of-Service-Zustände.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2730",
+        "published": "2026-12-22T12:36:03+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Daten oder den Systemzustand zu manipulieren, Denial-of-Service-Zustände herbeizuführen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3321",
+        "published": "2026-12-22T12:35:53+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 83.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um den Speicher zu beschädigen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2536",
+        "published": "2026-12-22T12:40:59+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um nicht näher spezifizierte Angriffe durchzuführen, dazu können DoS-Angriffe, die Offenlegung von Informationen, die Beschädigung des Speichers oder die Umgehung von Sicherheitsmaßnahmen gehören.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2527",
+        "published": "2026-12-22T12:40:59+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Offenlegung oder Manipulation von Daten oder Denial-of-Service-Zustände.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2832",
+        "published": "2026-12-22T12:36:03+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen, vertrauliche Informationen offenlegen oder Root-Rechte erlangen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2970",
+        "published": "2026-12-22T12:35:52+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service zu verursachen oder eine nicht näher spezifizierte Auswirkung zu erzielen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3438",
+        "published": "2026-12-22T12:30:53+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen erm gliche",
+    "kind": "event",
+    "score": 76.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder vertrauliche Informationen offenzulegen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2403",
+        "published": "2026-12-22T12:45:47+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4873",
+        "published": "2026-12-22T12:31:14+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4573",
+        "published": "2026-12-22T12:31:11+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Zustand herbeizuführen oder Daten zu manipulieren.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2031",
+        "published": "2026-12-22T11:15:57+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4224",
+        "published": "2026-12-22T11:01:04+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen erm glichen ",
+    "kind": "event",
+    "score": 64.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
+        "published": "2026-12-22T12:31:17+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
+        "published": "2026-12-22T12:30:55+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen oder nicht näher spezifizierte Auswirkungen zu erzielen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1465",
+        "published": "2026-12-22T11:15:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch google chrome microsoft edge mehrere schwachstel",
+    "kind": "event",
+    "score": 61.8,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: Google got Gemini back to the frontier",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine",
+      "Hacker News: Making AI represent knowledge more accurately using less space"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome / Microsoft Edge: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome / Microsoft Edge ausnutzen, um möglicherweise beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, die Browser-Sandbox zu umgehen, Spoofing-Angriffe durchzuführen, vertrauliche Informationen offenzulegen, Daten zu manipulieren, einen Denial-of-Service-Z",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5144",
+        "published": "2026-12-22T10:30:28+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome / Microsoft Edge: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome / Microsoft Edge ausnutzen, um möglicherweise beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, einen Denial-of-Service-Zustand auszulösen, Spoofing-Angriffe durchzuführen oder andere, nicht näher spezifiziert",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4303",
+        "published": "2026-12-22T10:29:03+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ios 27 3 1 macos 27 3 1 weitere updates verf gbar apple warn",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: Apple Container (2025)"
+    ],
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "iOS 27.3.1, macOS 27.3.1 & weitere Updates verfügbar: Apple warnt vor Exploit",
+        "summary": "Apple hat in der Nacht zum Dienstag alle Betriebssysteme aktualisiert – inklusive älteren Versionen. Es gibt mindestens einen Bericht zu Angriffen.",
+        "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html",
+        "published": "2026-12-22T08:26:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel schwachstelle erm glicht nicht spez",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4342",
+        "published": "2026-12-22T12:31:09+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch google chrome und microsoft edge mehrere schwach",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: Google got Gemini back to the frontier",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine",
+      "Hacker News: Making AI represent knowledge more accurately using less space"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome und Microsoft Edge: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome und Microsoft Edge ausnutzen, um beliebigen Programmcode auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, einen Denial-of-Service-Zustand auszulösen, Spoofing-Angriffe durchzuführen oder andere, nicht näher spezifizierte Ang",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4636",
+        "published": "2026-12-22T10:29:33+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux libxi libxrender ansibl",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: ICE is building a surveillance system to track US drivers in real time",
+      "Hacker News: Radiance Sweeping – Building Real-Time Global Illumination"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (libXi, libXrender, ansible-collection-redhat-leapp) und Red Hat Build of Apache Camel for Quarkus: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux und Red Hat Build of Apache Camel for Quarkus ausnutzen, um einen Denial of Service Angriff durchzuführen, Sicherheitsmaßnahmen zu umgehen, beliebigen Code auszuführen sowie Daten offenzulegen oder zu manipulieren.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4187",
+        "published": "2026-12-22T10:28:40+00:00"
+      }
+    ]
+  },
+  {
+    "id": "apple patches mobilebackup zero day flaw exploited in attack",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: Apple Container (2025)"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+        "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+        "published": "2026-12-22T10:05:05+00:00"
+      }
+    ]
+  },
+  {
+    "id": "shinyhunters suspect accused of plotting to kill former goog",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: 4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "Hacker News: Google got Gemini back to the frontier",
+      "Hacker News: Sitting Congress members have ties to Anthropic"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+        "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a ",
+        "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+        "published": "2026-12-21T18:33:29+00:00"
+      }
+    ]
+  },
+  {
+    "id": "over 9 000 fake ai agent skills flood skills sh rankings to ",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Mistral Discovery: Frontier AI in the hands of scientists",
+      "Hacker News: DeepSeek prices may be causing Anthropic to influence government regulations",
+      "Hacker News: Upload your agent logs to accelerate open-source LLM research",
+      "Hacker News: I do not consent to be governed by AI corporations"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A cod",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "published": "2026-12-21T12:29:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "your post quantum migration needs five deadlines",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Upload your agent logs to accelerate open-source LLM research",
+      "Hacker News: Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "Hacker News: Don't cancel your subscriptions, open-source your traces",
+      "Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Your Post-Quantum Migration Needs Five Deadlines",
+        "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains co",
+        "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+        "published": "2026-12-21T11:30:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat quay und enterprise linux pypdf urllib",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Quay und Enterprise Linux (pypdf, urllib3, URI): Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Quay und Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4024",
+        "published": "2026-12-22T11:55:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux fast uri mehrere schw",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (fast-uri): Mehrere Schwachstellen ermöglichen Manipulation von Dateien",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Server-Side Request Forgery (SSRF) durchzuführen, Sicherheitsmaßnahmen zu umgehen, Open-Redirect- und HTTP-Response-Splitting-Angriffe zu starten, Caches zu manipulieren, Sitzungen zu kapern, Netzwerkverkehr umzuleiten oder möglicherweise vertra",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5113",
+        "published": "2026-12-22T10:30:27+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux crun xfsprogs glib netw",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (crun, xfsprogs, glib-networking): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen, Dateien zu manipulieren, Berechtigungen zu erweitern oder beliebigen Code auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4549",
+        "published": "2026-12-22T10:29:30+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux python jwcrypto sos hic",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib) ausnutzen, um einen Denial of Service Angriff durchzuführen, beliebigen Code auszuführen, Berechtigungen zu erhöhen, Sicherheitsmaßnahmen zu umgehen oder Dateien zu manipulieren.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4472",
+        "published": "2026-12-22T10:29:09+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux dhcp server schwachst",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (dhcp-server): Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Red Hat Enterprise Linux im dhcp-server ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4456",
+        "published": "2026-12-22T10:29:09+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux nodejs nodemon mehrer",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (nodejs-nodemon): Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4438",
+        "published": "2026-12-22T10:29:05+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux dpdk raptor2 dnspython ",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (dpdk, raptor2, dnspython): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um den Speicher zu beschädigen, Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand auszulösen, beliebigen Code auszuführen, Daten zu manipulieren oder offenzulegen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4305",
+        "published": "2026-12-22T10:29:04+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux python tornado resteasy",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (python-tornado, resteasy-core, bubblewrap, pgvector): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Sicherheitsvorkehrungen zu umgehen, beliebigen Code auszuführen, Daten zu manipulieren und offenzulegen oder einen Denial-of-Service-Angriff auszulösen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4029",
+        "published": "2026-12-22T10:28:16+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux gawk mehrere schwachs",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (gawk): Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen, Speicherbeschädigungen zu verursachen und möglicherweise beliebigen Code auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3649",
+        "published": "2026-12-22T10:27:45+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux golang org x text sch",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (golang.org/x/text): Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3481",
+        "published": "2026-12-22T10:27:43+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch google chrome mehrere schwachstellen",
+    "kind": "event",
+    "score": 53.8,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Google Antigravity on Android and iOS",
+      "Hacker News: Google got Gemini back to the frontier",
+      "Hacker News: GNM – Google's new open-source 3D digital human head engine",
+      "Hacker News: Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome ausnutzen, um beliebigen beliebigen Programmcode auszuführen, Sicherheitsmaßnahmen zu umgehen, Informationen zu erlangen und zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5399",
+        "published": "2026-12-22T10:31:14+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome ausnutzen, um beliebigen Programmcode auszuführen, Sicherheitsmaßnahmen zu umgehen, Informationen auszulesen oder seine Berechtigungen zu erweitern.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5305",
+        "published": "2026-12-22T10:30:51+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu mittel linux kernel mehrere schwachstellen erm glichen d",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Zustand herbeizuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5490",
+        "published": "2026-12-22T12:05:46+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch apple ios ipados macos und safari mehrere schwac",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: Apple Container (2025)"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Apple iOS, iPadOS, macOS und Safari: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Apple iOS, Apple iPadOS, Apple macOS und Apple Safari ausnutzen, um Root-Rechte zu erlangen, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand auszulösen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5271",
+        "published": "2026-12-22T12:00:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update niedrig linux kernel schwachstelle erm glicht codeaus",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [niedrig] Linux Kernel: Schwachstelle ermöglicht Codeausführung",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle in Linux Kernel ausnutzen, um einen Denial of Service Zustand herbeizuführen und potenziell beliebigen Programmcode auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1914",
+        "published": "2026-12-22T10:41:42+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu hoch apple safari macos ios und ipados mehrere schwachst",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: Apple Container (2025)"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [hoch] Apple Safari, macOS, iOS und iPadOS: Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Apple Safari, macOS, iOS und iPadOS ausnutzen, um beliebigen Programmcode auszuführen, Netzwerkverkehr abzufangen oder die IP-Adresse des Benutzers offenzulegen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5474",
+        "published": "2026-12-22T10:40:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux insights core dnsmasq",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: An update on OpenAI's approach to safety cases",
+      "Hacker News: An Update from the GameMaker Team"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (insights-core, dnsmasq, HTTP::Date for Perl, perl-Text-CSV_XS): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Informationen offenzulegen oder um einen Denial-of-Service-Zustand zu verursachen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5004",
+        "published": "2026-12-22T10:30:04+00:00"
+      }
+    ]
+  },
+  {
+    "id": "apple warnt aktiv ausgenutzte ios l cke gef hrdet iphones",
+    "kind": "event",
+    "score": 51.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux on Apple Silicon M1-M6",
+      "Hacker News: Apple Container (2025)"
+    ],
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Apple warnt: Aktiv ausgenutzte iOS-Lücke gefährdet iPhones",
+        "summary": "Eine gefährliche Sicherheitslücke in iOS wird bereits aktiv ausgenutzt. Apple verteilt schützende Updates, aber nicht nur für das iPhone. ( Sicherheitslücke , Apple )",
+        "url": "https://www.golem.de/news/apple-warnt-aktiv-ausgenutzte-ios-luecke-gefaehrdet-iphones-2612-216633.html",
+        "published": "2026-12-22T07:37:01+00:00"
+      }
+    ]
+  }
+]

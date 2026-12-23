@@ -1,0 +1,467 @@
+{
+  "token": "[BITEY-2026-12-23]",
+  "model": "gemini-flash-lite-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Apple patcht aktiv ausgenutzten iPhone Zero-Day",
+      "title_en": "Apple patches actively exploited iPhone zero-day",
+      "hook_de": "Sofort iPhones aktualisieren, denn diese iOS-Lücke wird bereits aktiv ausgenutzt.",
+      "hook_en": "Update iPhones immediately because this iOS flaw is actively exploited.",
+      "summary_de": "Apple hat iOS und iPadOS aktualisiert, um eine kritische SQL-Injection-Schwachstelle im MobileBackup zu beheben. Die Lücke (CVE-2026-145459) ermöglicht bei manipulierten SQLite-Datenbanken Codeausführung und wurde in gezielten Angriffen eingesetzt.",
+      "action_de": "Installieren Sie umgehend das neueste iOS- und iPadOS-Update.",
+      "why": "Ein aktiv ausgenutzter Zero-Day bei Apple betrifft Millionen Nutzer direkt.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Steckt in Millionen iPhones und iPads weltweit.",
+      "known_public": 10,
+      "known_it": 9,
+      "viral_score": 95,
+      "viral_why": "Betrifft massenhaft private Handys und ist ein klassischer Zero-Day.",
+      "news_score": 10,
+      "viewer_impact": 10,
+      "story_score": 9,
+      "visual_score": 8,
+      "action_score": 10,
+      "strength_de": "Hohe Betroffenheit bei Privatleuten und IT-Profis gleichermaßen.",
+      "weakness_de": "Thema ist schnell erzählt, braucht klare Update-Aufforderung.",
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 97
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Google Chrome & Microsoft Edge: Kritische Browser-Lücken",
+      "title_en": "Google Chrome & Microsoft Edge: Critical browser flaws",
+      "hook_de": "Browser-Update sofort einspielen, um frische Sicherheitslücken in Chrome und Edge zu schließen.",
+      "hook_en": "Install browser updates immediately to patch fresh flaws in Chrome and Edge.",
+      "summary_de": "Das BSI warnt vor mehreren Sicherheitslücken in Google Chrome und Microsoft Edge. Angreifer können unter Umständen die Sandbox umgehen, Code ausführen oder Daten manipulieren.",
+      "action_de": "Aktualisieren Sie Ihren Browser auf die neueste Version.",
+      "why": "Browser sind das Haupteinfallstor für Angriffe im Alltag.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5144",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5399"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Nahezu jeder Internetnutzer weltweit.",
+      "known_public": 9,
+      "known_it": 8,
+      "viral_score": 62,
+      "viral_why": "Jeder nutzt Chrome oder Edge, aber Browser-Updates sind Standardkost.",
+      "news_score": 6,
+      "viewer_impact": 9,
+      "story_score": 4,
+      "visual_score": 5,
+      "action_score": 9,
+      "strength_de": "Betrifft fast jeden Rechner.",
+      "weakness_de": "Sehr alltägliche Meldung ohne großen Spannungsbogen.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 71
+    },
+    {
+      "rank": 3,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "ServiceNow AI Platform: Kritische Lücke im KEV-Katalog",
+      "title_en": "ServiceNow AI Platform: Critical flaw added to KEV catalog",
+      "hook_de": "Enterprise-KI im Visier, denn diese ServiceNow-Lücke wird bereits attackiert.",
+      "hook_en": "Enterprise AI targeted as this ServiceNow flaw is actively attacked.",
+      "summary_de": "Die ServiceNow AI Platform enthält eine Unsafe-Reflection-Schwachstelle (CVE-2026-138442). Ein unauthentifizierter Angreifer kann Skript-Sandboxes umgehen und beliebigen Code auf betroffenen Instanzen ausführen.",
+      "action_de": "Setzen Sie die vom Hersteller empfohlenen Patches und Mitigations sofort um.",
+      "why": "Von CISA als aktiv ausgenutzt eingestuft und extrem kritisch für Firmennetze.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Weit verbreitet in großen Unternehmens-Infrastrukturen.",
+      "known_public": 2,
+      "known_it": 9,
+      "viral_score": 80,
+      "viral_why": "Trifft das Herz von Firmen-IT und Cloud-Plattformen.",
+      "news_score": 9,
+      "viewer_impact": 4,
+      "story_score": 8,
+      "visual_score": 7,
+      "action_score": 9,
+      "strength_de": "Hohe technische Relevanz für Unternehmens-Admins.",
+      "weakness_de": "Produkt ist für Endverbraucher völlig unbekannt.",
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 67
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "9.000 Fake-Skills: KI-Agenten verteilen Windows-Malware",
+      "title_en": "9,000 fake skills: AI agents distribute Windows malware",
+      "hook_de": "Achtung bei KI-Coding-Tools, denn Tausende Fake-Skills schleusen Infostealer ein.",
+      "hook_en": "Watch out for AI coding tools as thousands of fake skills plant infostealers.",
+      "summary_de": "Auf der Plattform skills.sh wurden Tausende gefälschte Skills für KI-Coding-Agenten entdeckt. Die künstlich hochgepowerten Rankings verteilen gezielt Info-Stealer an Windows-Entwickler.",
+      "action_de": "Überprüfen Sie installierte AI-Agent-Skills und laden Sie nur verifizierten Code.",
+      "why": "Zeigt die neue Angriffsfront über manipulierte KI-Ökosysteme.",
+      "ampel": "gelb",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Entwickler und Tech-Enthusiasten weltweit, die KI-Tools nutzen.",
+      "known_public": 4,
+      "known_it": 8,
+      "viral_score": 78,
+      "viral_why": "Verbindet den Megatrend KI mit heimtückischer Supply-Chain-Malware.",
+      "news_score": 9,
+      "viewer_impact": 6,
+      "story_score": 8,
+      "visual_score": 8,
+      "action_score": 7,
+      "strength_de": "Sehr hohes Story-Potenzial durch den KI-Faktor.",
+      "weakness_de": "Betrifft primär Entwickler, nicht den klassischen Endverbraucher.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 66
+    },
+    {
+      "rank": 5,
+      "kind": "basics",
+      "ot": false,
+      "title_de": "Zero-Day-Exploits: Wie die digitale Wunderwaffe funktioniert",
+      "title_en": "Zero-Day exploits: How the digital weapon works",
+      "hook_de": "Wie finden Hacker eigentlich Lücken, die noch niemand auf dem Schirm hat?",
+      "hook_en": "How do hackers actually find flaws nobody has on their radar yet?",
+      "summary_de": "Ein Zero-Day ist eine unbekannte Sicherheitslücke, für die es noch keinen Patch gibt. Angreifer nutzen diesen blinden Fleck aus, um unbemerkt in Systeme einzudringen, bis der Hersteller das Leck stopft.",
+      "action_de": "Schützen Sie sich durch Defense-in-Depth und schnelles Einspielen von Notfall-Patches.",
+      "why": "Erklärt das grundlegende Phänomen hinter den heutigen Apple-Schlagzeilen.",
+      "ampel": "gelb",
+      "display": "question",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Alle IT-Interessierten und sicherheitsbewussten Anwender.",
+      "known_public": 6,
+      "known_it": 6,
+      "viral_score": 58,
+      "viral_why": "Grundlegendes Verständniswissen zu aktuellen Schlagzeilen.",
+      "news_score": 5,
+      "viewer_impact": 7,
+      "story_score": 6,
+      "visual_score": 7,
+      "action_score": 6,
+      "strength_de": "Perfekt als Ergänzung zu aktuellen Zero-Day-Meldungen.",
+      "weakness_de": "Kein tagesaktuelles neues Event, sondern Grundlagenwissen.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 61,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Linux Kernel: BSI meldet mehrere schwere Schwachstellen",
+      "title_en": "Linux Kernel: BSI reports multiple severe vulnerabilities",
+      "hook_de": "Server-Admin aufgepasst, denn das BSI warnt vor neuen Linux-Kernel-Lücken.",
+      "hook_en": "Server admins beware as the BSI warns of new Linux kernel flaws.",
+      "summary_de": "Das BSI und CERT-Bund haben zahlreiche Updates für den Linux Kernel veröffentlicht. Angreifer können Schwachstellen ausnutzen, um Denial-of-Service-Zustände auszulösen, Root-Rechte zu erlangen oder Code auszuführen.",
+      "action_de": "Spielen Sie die aktuellen Linux-Kernel-Updates zeitnah ein.",
+      "why": "Betrifft die Basis zahlloser Server und Appliances.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Kernbestandteil fast aller Cloud- und Server-Infrastrukturen.",
+      "known_public": 2,
+      "known_it": 10,
+      "viral_score": 68,
+      "viral_why": "Linux geht jeden Admin an, ist aber technisch trocken.",
+      "news_score": 7,
+      "viewer_impact": 3,
+      "story_score": 5,
+      "visual_score": 6,
+      "action_score": 9,
+      "strength_de": "Fundamentales Infrastruktur-Thema.",
+      "weakness_de": "Keine konkrete Einzeltat, sondern Sammelmeldung.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 53,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Post-Quantum-Ära: Chrome setzt harte Fristen",
+      "title_en": "Post-Quantum era: Chrome sets hard migration deadlines",
+      "hook_de": "Die Uhr tickt für unsere Verschlüsselung, denn Google setzt erste Quantum-Fristen.",
+      "hook_en": "The clock is ticking for our encryption as Google sets quantum deadlines.",
+      "summary_de": "Google Chrome hat einen festen Termin für den Wechsel auf post-quantum-resistente Standards gesetzt. Nach theoretischen Angriffen auf KEM- und DSA-Verfahren drängen NIST und Browser-Hersteller auf beschleunigte Migrationen.",
+      "action_de": "Bereiten Sie Ihre Systeme auf kommende post-quantum Krypto-Standards vor.",
+      "why": "Zukunftsweisender Standardwechsel mit konkreten Fristen für Admins.",
+      "ampel": "gruen",
+      "display": "shield",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Alle IT-Verantwortlichen und Web-Entwickler.",
+      "known_public": 3,
+      "known_it": 7,
+      "viral_score": 65,
+      "viral_why": "Quantencomputer und Weltuntergangs-Krypto faszinieren das Publikum.",
+      "news_score": 7,
+      "viewer_impact": 4,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 5,
+      "strength_de": "Spannender Ausblick auf die Zukunft der IT-Sicherheit.",
+      "weakness_de": "Kein akuter Vorfall zum sofort patchen.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 53,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "basics",
+      "ot": true,
+      "title_de": "Industrie-IT im Visier: Warum OT-Sicherheit anders tickt",
+      "title_en": "OT security in the crosshairs: Why industrial IT is different",
+      "hook_de": "Wenn Maschinen stillstehen, hilft kein normaler Neustart – darum ist OT-Security anders.",
+      "hook_en": "When machines grind to a halt, a normal reboot won't help – that's why OT security differs.",
+      "summary_de": "Operational Technology (OT) steuert Fabriken, Kraftwerke und kritische Infrastrukturen. Anders als in der klassischen IT stehen hier Anlagenverfügbarkeit und physische Sicherheit an oberster Stelle.",
+      "action_de": "Trennen Sie IT- und OT-Netzwerke konsequent und überwachen Sie Schnittstellen.",
+      "why": "Erfüllt die Anforderung für Industrie- und OT-Themen mit grundlegendem Fokus.",
+      "ampel": "gelb",
+      "display": "shield",
+      "cves": [],
+      "sources": [],
+      "confidence": "hoch",
+      "reach_de": "Ingenieure, KRITIS-Betreiber und Industrie-ITler.",
+      "known_public": 2,
+      "known_it": 8,
+      "viral_score": 50,
+      "viral_why": "Wichtiges Nischenthema für KRITIS und Industrie.",
+      "news_score": 4,
+      "viewer_impact": 3,
+      "story_score": 5,
+      "visual_score": 6,
+      "action_score": 7,
+      "strength_de": "Deckt den geforderten OT/Industrie-Bereich ab.",
+      "weakness_de": "Kein akuter tagesaktueller Vorfall in den Kandidaten.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 45,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Ein aktiv ausgenutzter Zero-Day in Apple iOS (MobileBackup) zwingt zu sofortigem Handeln. Gleichzeitig warnt CISA vor einer kritischen Reflektions-Lücke in der ServiceNow AI Platform. Massive Wellen gefälschter KI-Agenten-Skills verbreiten Windows-Infostealer.",
+    "incidents": [
+      {
+        "company": "Apple",
+        "what_de": "Aktiv ausgenutzter Zero-Day in iOS und iPadOS entdeckt.",
+        "impact_de": "iPhone- und iPad-Nutzer weltweit durch MobileBackup-Schwachstelle gefährdet.",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "ServiceNow",
+        "what_de": "Kritische Unsafe-Reflection-Lücke in AI Platform aktiv ausgenutzt.",
+        "impact_de": "Unauthentifizierte Angreifer können Code ausführen.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "ampel": "rot"
+      },
+      {
+        "company": "skills.sh (Vercel)",
+        "what_de": "Über 9.000 gefälschte KI-Coding-Agent-Skills hochgeladen.",
+        "impact_de": "Windows-Entwickler riskieren Infostealer-Infektionen.",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "ampel": "gelb"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Linux Kernel Updates",
+        "note_de": "Mehrere hoch- und mittelstufige Schwachstellen vom BSI gemeldet.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Google Chrome & Edge",
+        "note_de": "BSI meldet diverse neue Sicherheitslücken in Browsern.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5144",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "ShinyHunters-Verdächtiger",
+        "note_de": "Niederländische Justiz klagt Hacker wegen Mordkomplotts an.",
+        "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+        "ampel": "gruen"
+      },
+      {
+        "title_de": "Post-Quantum Migration",
+        "note_de": "NIST und Google setzen konkrete Fristen für neue Krypto.",
+        "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+        "ampel": "gruen"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    }
+  ],
+  "explainers": [
+    {
+      "id": "zero-day-exploit",
+      "title_de": "Zero-Day: Wenn Angreifer schneller sind als der Hersteller",
+      "title_en": "Zero-Day: When attackers are faster than the vendor",
+      "angle": "Wir erklären, was eine Zero-Day-Lücke ist und warum sie besonders gefährlich ist, da es beim Entdecken noch keinen Patch gibt. Wie Sicherheitsforscher und Hersteller im Wettlauf gegen die Zeit stehen.",
+      "sources": [
+        "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      ],
+      "viral_score": 88,
+      "known_public": 7,
+      "viral_why": "Jeder nutzt Smartphones, die Angst vor ungepatchten Sicherheitslücken zieht immer.",
+      "origin": "neu",
+      "total_score": 81,
+      "letter": "A"
+    },
+    {
+      "id": "supply-chain",
+      "scholar_query": "software supply chain attack",
+      "kev_cwes": [
+        "CWE-506",
+        "CWE-829"
+      ],
+      "title_de": "Supply-Chain-Angriffe: Wenn das Update der Angriff ist",
+      "title_en": "Supply-chain attacks: when the update is the attack",
+      "angle": "Verseuchte Pakete (npm/PyPI), kompromittierte Build-Systeme und Updates; warum ein Paket tausende Firmen trifft; Gegenmaßnahmen: Pinning, SBOM, Signaturen.",
+      "sources": [
+        "https://attack.mitre.org/techniques/T1195/",
+        "https://slsa.dev/spec/v1.0/about",
+        "https://www.cisa.gov/sbom"
+      ],
+      "viral_score": 82,
+      "known_public": 6,
+      "viral_why": "AI-Coding-Agenten sind gerade in aller Munde.",
+      "origin": "backlog",
+      "total_score": 73,
+      "letter": "B"
+    },
+    {
+      "id": "sql-injection-backup",
+      "title_de": "SQL-Injection in Backups: Wie Datenrettung zum Einfallstor wird",
+      "title_en": "SQL Injection in Backups: How data recovery becomes an entry point",
+      "angle": "Erklärung, wie manipulierte Datenbanken in Backup-Prozessen ausgenutzt werden können, um Code auszuführen. Warum selbst vertrauenswürdige Funktionen wie Gerätesicherungen validiert werden müssen.",
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+      ],
+      "viral_score": 72,
+      "known_public": 5,
+      "viral_why": "Verknüpft das bekannte Thema Backups mit technischer Schwachstellen-Magie.",
+      "origin": "neu",
+      "total_score": 63,
+      "letter": "C"
+    },
+    {
+      "id": "post-quantum-crypto",
+      "title_de": "Post-Quantum: Warum wir neue Verschlüsselung brauchen",
+      "title_en": "Post-Quantum: Why we need new encryption now",
+      "angle": "Erklärung, warum Quantencomputer heutige Verschlüsselung knacken könnten und warum Firmen wie Meta und Microsoft jetzt schon auf neue Standards umstellen. Das Prinzip 'Harvest Now, Decrypt Later'.",
+      "sources": [
+        "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+        "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
+      ],
+      "viral_score": 70,
+      "known_public": 5,
+      "viral_why": "Zukunftsangst und Quantencomputing triggern neugierige Klicks.",
+      "origin": "vortag",
+      "total_score": 57,
+      "letter": "D"
+    },
+    {
+      "id": "unsafe-reflection",
+      "title_de": "Unsafe Reflection: Wenn Software fremden Code ausführt",
+      "title_en": "Unsafe Reflection: When software executes foreign code",
+      "angle": "Wie Angreifer über ungeprüfte Eingaben Klassen und Code manipulieren, um Sicherheits-Sandboxes zu umgehen. Ein Blick unter die Haube von Enterprise-KI-Plattformen.",
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+      ],
+      "viral_score": 60,
+      "known_public": 3,
+      "viral_why": "Erklärt ein hochaktuelles Enterprise-Schwachstellenmuster verständlich.",
+      "origin": "neu",
+      "total_score": 48,
+      "letter": "E"
+    }
+  ]
+}
