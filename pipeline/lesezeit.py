@@ -25,12 +25,14 @@ def needed(sc: dict) -> float:
     return BASE + PER_WORD * _panel_words(sc)
 
 
-def apply(meta: dict, log=print) -> dict:
+def apply(meta: dict, log=print, script: dict | None = None) -> dict:
     """Fügt Pausen in Stimme + Zeitplan ein. Gibt meta zurück (Audio-Datei wird ersetzt)."""
     pads = []
     for i, sc in enumerate(meta.get("scenes") or []):
         if sc.get("visual") not in PANELS:
             continue
+        if sc.get("visual") == "versions" and script:  # Versionsliste steht im Skript, nicht in der Szene
+            sc = {**sc, "items": list(script.get("affected") or [])[:4] + list(script.get("fixed") or [])[:6]}
         have = sc["end"] - sc["start"]
         want = needed(sc)
         if want > have + 0.2:

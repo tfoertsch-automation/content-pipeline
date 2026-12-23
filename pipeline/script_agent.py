@@ -144,6 +144,11 @@ PFLICHT-SZENEN (visual):
   KEINE funktionsfähigen Exploits, keine echten Payloads, nur Platzhalter-Hosts (*.example.com). Max. 34 Zeichen pro Zeile.
 - genau eine Szene mit "visual": "versions": nennt im Text die betroffenen Versionen UND auf welche Version
   aktualisiert werden muss (laut Quellen, Feld "fixed").
+  FIX-VERSIONEN VOLLSTÄNDIG: "fixed" listet ALLE Versionen, die laut Quellen den Fix enthalten – auch Updates für
+  ältere Versionszweige/Geräte (z. B. "iOS/iPadOS 27.3.1", "iPadOS 26.7.5", "iOS/iPadOS 18.7.13", "iPadOS 17.7.12";
+  bei Firmen-Produkten jede gepatchte Hauptversion wie "7.6.9", "7.4.12", "7.2.15"). Gesprochen wird mindestens:
+  „Ältere Geräte/Versionen bekommen ein eigenes Update auf …“, wenn es solche gibt. Nichts erfinden: nur, was in
+  den Quellen steht. Auch die YouTube-Beschreibung nennt alle Fix-Versionen.
 - genau eine Szene mit "visual": "mitigations": nennt im Text die wichtigsten Gegenmaßnahmen (Patch-Version, Workaround).
 - alle anderen Szenen: "visual": "mascot".
 DISPLAY-REGELN: "shield" NUR bei Lösung/Entwarnung/Schluss; "alert" bei Angriff/Gefahr; "cve" wenn die CVE gezeigt wird;
@@ -174,7 +179,7 @@ SCHEMA = """{
  ],
  "cve": "CVE-… oder leer", "cvss": "z. B. 9.8 oder leer", "ampel": "rot|gelb|gruen",
  "affected": ["betroffene Produkte/Versionen laut Quellen, max. 4 Einträge à 30 Zeichen, z. B. 'FortiManager 7.6.0–7.6.2'"],
- "fixed": ["Zielversionen fürs Update laut Hersteller, max. 3 Einträge à 30 Zeichen, z. B. 'FortiManager 7.6.9+'"],
+ "fixed": ["ALLE Versionen mit Fix laut Hersteller inkl. älterer Zweige, max. 6 Einträge à 30 Zeichen, z. B. 'FortiManager 7.6.9+', 'FortiManager 7.4.12+'"],
  "mitigations": ["Gegenmaßnahmen, max. 4 Einträge à 30 Zeichen, z. B. 'Update auf 7.6.9 / 8.0.3', 'Admin-GUI nicht ins Internet'"],
  "description": "YouTube-Beschreibung, 2–3 Sätze + Hinweis 'Quellen:'",
  "hashtags": ["#cybersecurity", "..."]
@@ -639,7 +644,7 @@ def _clean(s: dict) -> dict:
     s["scenes"] = scenes
     s["affected"] = [str(x)[:34] for x in (s.get("affected") or [])][:4]
     s["mitigations"] = [str(x)[:34] for x in (s.get("mitigations") or [])][:4]
-    s["fixed"] = [str(x)[:34] for x in (s.get("fixed") or [])][:3]
+    s["fixed"] = [str(x)[:34] for x in (s.get("fixed") or [])][:6]  # alle Fix-Versionen (auch ältere Zweige)
     if s.get("ampel") not in ("rot", "gelb", "gruen"):
         s["ampel"] = "gelb"
     return s

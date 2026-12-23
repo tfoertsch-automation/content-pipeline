@@ -7,6 +7,7 @@
 - Kein Satz, keine Frage doppelt; der CTA-Satz kommt genau einmal.
 - Derselbe Clip nie zweimal; bis zu 3 passende Clips für mehr Bildwechsel.
 - Erklärvideo: ein echter Vorfall mit Jahr. Bug des Tages: mind. 2 konkrete Schutzmaßnahmen, sichtbar und gesprochen.
+- Bug des Tages: ALLE Fix-Versionen inkl. älterer Zweige/Geräte (z. B. iPadOS 26.x, 18.x, 17.x) in Grafik, Text und Beschreibung.
 
 ## Bild
 - Erster Frame: vollständige Überschrift (keine Halbsätze), Spannung in unter 1,5 s.

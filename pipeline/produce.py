@@ -344,7 +344,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
             voices[lang] += f' [Ersatz, weil: {meta["fallback_reason"][:120]}]'
         log("Stimme:", voices[lang])
         from . import lesezeit
-        meta = lesezeit.apply(meta, log=lambda m, _l=lang: log(f"{m} [{_l}]"))  # Grafiken lange genug stehen lassen
+        meta = lesezeit.apply(meta, log=lambda m, _l=lang: log(f"{m} [{_l}]"), script=res.get(lang) if isinstance(res, dict) else None)  # Grafiken lange genug stehen lassen
         metas[lang] = meta
     # beide Sprachen parallel rendern (spart Laufzeit = GitHub-Minuten)
     from concurrent.futures import ProcessPoolExecutor

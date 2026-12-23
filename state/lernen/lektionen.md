@@ -7,3 +7,4 @@
 - 2026-12-23 (Review): Schleifen-Ende ersetzte die Tipps-Liste durch das Maskottchen → Grafik der letzten Szene bleibt.
 - 2026-12-23 (Review): Derselbe Clip zweimal im Bug des Tages → Clips im Video immer verschieden.
 - 2026-12-23 (Review): Häufigste Rückläufer waren doppelte Frage, fehlender realer Vorfall, zu wenige Maßnahmen → feste Abnahme-Punkte in den Überarbeitungsrunden VOR dem Storyboard.
+- 2026-12-23: Zuschauer-Kommentar „Was ist mit iPads, die die 27 nie bekommen haben?“ → bei Sicherheitslücken IMMER alle Versionen mit Fix nennen, auch Updates für ältere Versionszweige/Geräte (Grafik, Sprechtext, Beschreibung).

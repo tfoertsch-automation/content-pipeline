@@ -554,11 +554,14 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
     if p <= 0.01:
         return ""
     x0, y0, w, h = 70, 640, 940, 500
-    fixed = (script.get("fixed") or [])[:3] if kind == "versions" else []
-    n_items = len((script.get("affected") or [])[:4]) if kind == "versions" else 0
+    fixed = (script.get("fixed") or [])[:6] if kind == "versions" else []
+    many = len(fixed) > 3  # viele Fix-Versionen: betroffene Zeilen kürzen, Update-Liste enger
+    n_aff = 2 if many else 4
+    fl_h = 46 if many else 52
+    n_items = len((script.get("affected") or [])[:n_aff]) if kind == "versions" else 0
     if fixed:
         # Höhe so, dass Liste + Update-Box untereinander passen
-        h = 170 + max(0, n_items - 1) * 62 + 40 + 62 + 52 * len(fixed) + 40
+        h = 170 + max(0, n_items - 1) * 62 + 40 + 62 + fl_h * len(fixed) + 40
     dy = (1 - p) * 40
     title = PANEL_TITLES[lang][kind]
     out = [f'<g opacity="{p:.2f}" transform="translate(0,{dy:.1f})">']
@@ -596,7 +599,7 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
                    f'letter-spacing="3">{escape(title)}</text>'
                    f'<rect x="{x0+40}" y="{y0+92}" width="{w-80}" height="3" fill="{col}" opacity="0.5"/>')
         y = y0 + 170
-        for i, it in enumerate(items[:4]):
+        for i, it in enumerate(items[:(n_aff if fixed else 4)]):
             rv = sc.get("_reveal") or []
             k = min(1.0, max(0.0, (age - (rv[i] if i < len(rv) else 0.2 + i * 0.3)) / 0.25))
             if k <= 0:
@@ -610,18 +613,18 @@ def _panel(kind: str, sc: dict, script: dict, lang: str, age: float, dur: float,
             y += 82 if not fixed else 62
         if fixed:
             k = min(1.0, max(0.0, (age - sc.get("_fix_reveal", dur * 0.6)) / 0.25))
-            fy = y0 + 170 + 62 * len(items[:4]) + 48  # fester Platz unter ALLEN Zeilen – schiebt nichts mehr
+            fy = y0 + 170 + 62 * len(items[:n_aff]) + 48  # fester Platz unter ALLEN Zeilen – schiebt nichts mehr
             bw = w - 60
-            out.append(f'<g opacity="{k:.2f}"><rect x="{x0+30}" y="{fy-62}" width="{bw}" height="{52*len(fixed)+50}" '
+            out.append(f'<g opacity="{k:.2f}"><rect x="{x0+30}" y="{fy-62}" width="{bw}" height="{fl_h*len(fixed)+50}" '
                        f'rx="16" fill="#06140c" stroke="{G}" stroke-width="3"/>'
                        f'<text x="{x0+56}" y="{fy-22}" font-family="{FONT}" font-weight="800" font-size="30" fill="{G}" '
                        f'letter-spacing="2">{FIX_LABEL[lang]}</text>')
             for j, fx in enumerate(fixed):
-                size = 40
+                size = 36 if many else 40
                 while _text_w(fx, size) > bw - 110 and size > 26:
                     size -= 2
-                out.append(f'<text x="{x0+56}" y="{fy+24+52*j}" font-family="{FONT}" font-weight="800" font-size="40" '
-                           f'fill="{G}">✓</text><text x="{x0+110}" y="{fy+24+52*j}" font-family="{FONT}" '
+                out.append(f'<text x="{x0+56}" y="{fy+24+fl_h*j}" font-family="{FONT}" font-weight="800" font-size="{size}" '
+                           f'fill="{G}">✓</text><text x="{x0+110}" y="{fy+24+fl_h*j}" font-family="{FONT}" '
                            f'font-weight="700" font-size="{size}" fill="#ffffff">{escape(fx)}</text>')
             out.append("</g>")
     out.append("</g>")
