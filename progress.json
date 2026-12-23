@@ -2,12 +2,12 @@
  "2026-12-23:threat": {
   "version": 3,
   "stage": "video",
-  "step": "Skript übernehmen/überarbeiten",
-  "detail": "",
-  "n": 1,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Clip-Agent prüft Szene 1: person using smartphone",
+  "n": null,
   "of": 6,
   "started": "2026-12-23T09:00:00.942722+00:00",
-  "updated": "2026-12-23T09:00:05.698899+00:00",
+  "updated": "2026-12-23T09:23:26.208766+00:00",
   "run": "51292294460"
  }
 }
