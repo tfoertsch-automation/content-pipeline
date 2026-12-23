@@ -319,10 +319,10 @@ def _explain_panel(kind: str, sc: dict, lang: str, age: float, p: float, accent:
     elif kind == "compare":
         # Lesbarkeit (Nutzer-Reklamation 23.12.): jeder Punkt eigene Zeile, große Schrift, Zeile wächst mit
         cols = sc.get("columns") or []
-        x0, w, y, gap = 70, 940, 560, 22
+        x0, w, y, gap = 70, 940, 540, 20
         for i, c in enumerate(cols):
             pts = [str(x) for x in (c.get("points") or [])[:3]]
-            rh = 96 + 56 * max(1, len(pts))
+            rh = 128 + 56 * max(1, len(pts))
             k = k_of(i)
             if k <= 0:
                 y += rh + gap
