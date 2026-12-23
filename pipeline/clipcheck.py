@@ -103,7 +103,7 @@ def check(de: dict, en: dict, title: str, log=print) -> list[dict]:
     from . import broll
     sc_de, sc_en = de.get("scenes") or [], en.get("scenes") or []
     allowed = set(_limit(sc_de))
-    report = []
+    report, used_urls = [], set()
     for i, s in enumerate(sc_de):
         if not s.get("broll"):
             continue
@@ -118,7 +118,7 @@ def check(de: dict, en: dict, title: str, log=print) -> list[dict]:
             try:
                 cands = []
                 with tempfile.TemporaryDirectory() as tmp:
-                    for n, url in enumerate(broll.candidates(q, 3)):
+                    for n, url in enumerate(u for u in broll.candidates(q, 4) if u not in used_urls):
                         d = Path(tmp) / str(n)
                         d.mkdir()
                         try:
@@ -159,6 +159,8 @@ def check(de: dict, en: dict, title: str, log=print) -> list[dict]:
                                         "why": str(r.get("warum", ""))[:80], "motion": c["m"]["motion"]}
             except Exception as e:  # noqa: BLE001
                 log(f"Clip-Agent: Szene {i + 1}: {llm.redact(str(e))[:120]}")
+        if pick:
+            used_urls.add(pick["url"])  # nie denselben Clip zweimal im Video (Review 23.12.)
         for sc in (s, sc_en[i] if i < len(sc_en) else {}):
             if pick:
                 sc["broll_pick"] = pick

@@ -152,8 +152,12 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
         elif not last["text"].rstrip().endswith(":"):
             last["text"] = t + ":"  # offenes Ende immer als Überleitung (Stimme spricht es als Satzende)
             fixes.append("Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt")
-        last["display"], last["expression"] = scenes[0].get("display", "shield"), scenes[0].get("expression", "alarm")
-        last["visual"] = "mascot"
+        # Grafik der letzten Szene (z. B. Tipps-Liste) bleibt sichtbar – nur reine Maskottchen-Szenen übernehmen den Hook-Look
+        if last.get("visual", "mascot") in ("mascot", "", None):
+            last["display"], last["expression"] = scenes[0].get("display", "shield"), scenes[0].get("expression", "alarm")
+            last["visual"] = "mascot"
+        else:
+            last["display"], last["expression"] = "shield", "relief"
         want = None
     if want and not last["text"].rstrip().endswith(want):
         base = _strip_signoff(last["text"])

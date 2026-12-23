@@ -34,12 +34,13 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
     out = [("Länge", f"{est:.0f} s{' (geschätzt)' if not dur else ''} · Ziel {lo}–{hi} s", lo - 3 <= est <= hi + 3),
            ("Längster Satz", f"{longest} Wörter · Ziel ≤ 16", longest <= 16),
            ("Szenen", f"{len(texts)} · je ~{est / max(len(texts), 1):.0f} s", 3 <= est / max(len(texts), 1) <= 9)]
+    out.extend(_abnahme(script, explain))
     from . import bildtext
     bt = bildtext.check(script)
     out.append(("Bild = Text", "alles Eingeblendete wird gesprochen" if not bt else "; ".join(bt[:4]), not bt))
     if a:
         if a.get("lufs") is not None:
-            out.append(("Lautheit", f"{a['lufs']} LUFS · Ziel −16 bis −12", -17 <= float(a["lufs"]) <= -11))
+            out.append(("Lautheit", f"{a['lufs']} LUFS · Ziel −14", -15.2 <= float(a["lufs"]) <= -12.5))
         if a.get("end_clean") is not None:
             out.append(("Ende ohne Rauschen", "geprüft und sauber" if a["end_clean"] else "Rauschen nach dem letzten Wort",
                         bool(a["end_clean"])))
@@ -109,3 +110,51 @@ def html_block(res: dict, explain: bool, qa: dict | None = None) -> str:
     t = telegram_text(res, explain, qa)
     return ('<div style="font-family:Arial,sans-serif;font-size:14px;line-height:1.5;background:#f6f8fa;'
             'border-radius:8px;padding:10px 12px;margin:10px 0">' + t.replace("\n", "<br>") + "</div>")
+
+
+def _norm(t: str) -> str:
+    return re.sub(r"[^a-zäöüß0-9 ]", "", t.lower()).strip()
+
+
+def _abnahme(script: dict, explain: bool) -> list[tuple[str, str, bool]]:
+    """Feste Abnahme-Punkte aus allen bisherigen Reklamationen (Review 23.12.) – gehen als offene Punkte
+    in die Überarbeitungsrunden, damit sie VOR dem Storyboard behoben sind statt erst nach deinem Feedback."""
+    from difflib import SequenceMatcher
+    from . import lesezeit
+    scenes = script.get("scenes") or []
+    out = []
+    # 1) Wiederholungen (z. B. doppelte Frage am Ende, 21.12.)
+    sents = [(_norm(x), i) for i, sc in enumerate(scenes) if sc.get("visual") != "cta" for x in re.split(r"(?<=[.!?:])\s+", sc.get("text", "")) if len(x.split()) >= 4]
+    q = _norm(script.get("cta_question") or "")
+    if q:
+        sents.append((q, -1))
+    dup = []
+    for a in range(len(sents)):
+        for b in range(a + 1, len(sents)):
+            if sents[a][1] != sents[b][1] and SequenceMatcher(None, sents[a][0], sents[b][0]).ratio() > 0.8:
+                dup.append(sents[b][0][:40])
+    out.append(("Keine Wiederholung", "ok" if not dup else "doppelt: „" + dup[0] + "…“", not dup))
+    # 2) Lesezeit: Grafik braucht nicht mehr Zeit, als Sprechen + Pause hergeben (23.12.)
+    slow = []
+    for i, sc in enumerate(scenes, 1):
+        if sc.get("visual") in lesezeit.PANELS:
+            need = lesezeit.needed(sc)
+            spoken = len(sc.get("text", "").split()) / WPS
+            if need > spoken + lesezeit.MAX_PAD:
+                slow.append(f"Szene {i} braucht {need:.0f} s Lesezeit, gesprochen nur {spoken:.0f} s")
+    out.append(("Grafik lesbar", "ok" if not slow else slow[0] + " – Text in der Grafik kürzen oder ausführlicher sprechen", not slow))
+    # 3) Pflichtinhalte
+    txt = " ".join(sc.get("text", "") for sc in scenes)
+    if explain:
+        ok = bool(re.search(r"\b(19|20)\d\d\b", txt))
+        out.append(("Echtes Beispiel", "realer Fall mit Jahr genannt" if ok else
+                    "kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)", ok))
+    else:
+        mit = script.get("mitigations") or []
+        ok = any(sc.get("visual") in ("mitigations", "list") for sc in scenes) and len(mit) >= 2
+        out.append(("Schutzmaßnahmen", f"{len(mit)} konkrete Maßnahmen" if ok else
+                    f"nur {len(mit)} Maßnahme(n) – mind. 2 konkrete Schritte (Update + Sofortmaßnahme)", ok))
+    clips = [sc["broll_pick"]["url"] for sc in scenes if isinstance(sc.get("broll_pick"), dict)]
+    if len(clips) != len(set(clips)):
+        out.append(("Clips verschieden", "derselbe Clip kommt mehrfach vor", False))
+    return out

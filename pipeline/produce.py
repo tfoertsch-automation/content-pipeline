@@ -371,6 +371,11 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         def _clean_now() -> bool:
             c = endnoise.find_cut(endnoise._pcm(full[lang]), ec)
             return c is None or (nb and c < nb + 0.1 and endnoise.find_cut(endnoise._pcm(full[lang])[int((nb + 0.1) * endnoise.SR):], ec) is None)
+        try:
+            from .qa import loudness_gain
+            loudness_gain(full[lang], log=lambda m, _l=lang: log(f"{m} [{_l}]"))
+        except Exception as e:  # noqa: BLE001
+            log(f"Lautheit {lang}: nicht angepasst ({e})")
         if nb:  # IMMER: alles nach dem gemessenen Sprechende entfernen (Hauch, Zischen, Rauschen, „t“-Nachklang)
             nb = endnoise.soften_tail(full[lang], nb)
             log(f"Rausch-Wächter {lang}: nach dem Sprechende ({nb:.2f} s) alles stumm, weich ausgeblendet")

@@ -16,7 +16,7 @@ from pathlib import Path
 from . import llm
 
 CACHE = Path(tempfile.gettempdir()) / "bitey_broll"
-MAX_SCENES = 2
+MAX_SCENES = 3  # mehr Bildwechsel (Review 23.12.: zu wenig Abwechslung)
 
 
 def plan(de: dict, en: dict, log=print) -> None:

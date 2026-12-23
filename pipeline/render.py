@@ -290,8 +290,8 @@ def _explain_panel(kind: str, sc: dict, lang: str, age: float, p: float, accent:
     if kind == "flow":
         steps = sc.get("steps") or []
         n = max(1, len(steps))
-        bh, gap, x0, bw = 88, 30, 70, 700
-        y = 650
+        bh, gap, x0, bw = 112, 30, 70, 940  # groß und volle Breite (Lesbarkeit auf dem Handy)
+        y = 600
         shown = [k_of(i) for i in range(len(steps))]
         active = max((i for i, k in enumerate(shown) if k > 0.5), default=-1)
         for i, st in enumerate(steps):
@@ -299,16 +299,16 @@ def _explain_panel(kind: str, sc: dict, lang: str, age: float, p: float, accent:
             if k <= 0:
                 break
             fill = "#0f2f45" if i == active else "#0a1522"
-            size = 40
-            while _text_w(st, size) > bw - 150 and size > 26:
+            size = 52
+            while _text_w(st, size) > bw - 150 and size > 32:
                 size -= 2
             out.append(f'<g opacity="{k:.2f}">'
                        f'<rect x="{x0}" y="{y}" width="{bw}" height="{bh}" rx="20" fill="{fill}" stroke="{accent}" '
                        f'stroke-width="{5 if i == active else 3}"/>'
-                       f'<circle cx="{x0+52}" cy="{y+bh/2}" r="28" fill="{accent}"/>'
+                       f'<circle cx="{x0+56}" cy="{y+bh/2}" r="34" fill="{accent}"/>'
                        f'<text x="{x0+52}" y="{y+bh/2+12}" text-anchor="middle" font-family="{FONT}" font-weight="800" '
                        f'font-size="34" fill="#0a1522">{i+1}</text>'
-                       f'<text x="{x0+104}" y="{y+bh/2+14}" font-family="{FONT}" font-weight="700" font-size="{size}" '
+                       f'<text x="{x0+112}" y="{y+bh/2+size*0.36:.0f}" font-family="{FONT}" font-weight="700" font-size="{size}" '
                        f'fill="#ffffff">{escape(st)}</text></g>')
             if i < len(steps) - 1 and i + 1 < len(shown) and shown[i + 1] > 0:
                 ax = x0 + 52
@@ -349,7 +349,7 @@ def _explain_panel(kind: str, sc: dict, lang: str, age: float, p: float, accent:
     elif kind == "list":
         items = sc.get("items") or []
         x0, y0, w = 70, 640, 940
-        h = 130 + 82 * max(1, len(items))
+        h = 130 + 90 * max(1, len(items))
         out.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="22" fill="#0a1522" stroke="{accent}" stroke-width="4"/>'
                    f'<text x="{x0+40}" y="{y0+72}" font-family="{FONT}" font-weight="800" font-size="40" fill="{accent}" '
                    f'letter-spacing="2">{escape((sc.get("list_title") or "").upper())}</text>'
@@ -359,13 +359,13 @@ def _explain_panel(kind: str, sc: dict, lang: str, age: float, p: float, accent:
             k = k_of(i)
             if k <= 0:
                 break
-            size = 44
-            while _text_w(it, size) > w - 170 and size > 28:
+            size = 52
+            while _text_w(it, size) > w - 170 and size > 32:
                 size -= 2
             out.append(f'<g opacity="{k:.2f}"><text x="{x0+44}" y="{y}" font-family="{FONT}" font-weight="800" '
-                       f'font-size="44" fill="{accent}">{i+1}.</text><text x="{x0+110}" y="{y}" font-family="{FONT}" '
+                       f'font-size="52" fill="{accent}">{i+1}.</text><text x="{x0+110}" y="{y}" font-family="{FONT}" '
                        f'font-weight="700" font-size="{size}" fill="#ffffff">{escape(it)}</text></g>')
-            y += 82
+            y += 90
     out.append("</g>")
     return "".join(out)
 

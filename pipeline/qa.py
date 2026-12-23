@@ -194,3 +194,27 @@ def check(mp4: Path, meta: dict, script: dict, kind: str, lang: str, log=print) 
     log(f"Prüfer {lang}: {'ok' if ok else 'Probleme'} – Sync {a['sync_max_s']} s, {a.get('lufs')} LUFS, "
         f"Bild: {len(v.get('issues', []))} Hinweise")
     return {"ok": ok, "audio": a, "vision": v}
+
+
+def loudness_gain(path, target: float = -14.0, log=print, _round: int = 0) -> float | None:
+    """Lautheit exakt auf das Shorts-Ziel bringen (lineare Verstärkung + Limiter, Video wird kopiert).
+    Review 23.12.: alle bisherigen Videos lagen bei −16 bis −17 LUFS, also hörbar leiser als andere Shorts."""
+    import subprocess, shutil
+    from pathlib import Path
+    path = Path(path)
+    r = subprocess.run(["ffmpeg", "-i", str(path), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True)
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+    if not m:
+        return None
+    lufs = float(m[-1])
+    gain = round(target - lufs, 2)
+    if abs(gain) < 0.4:
+        return lufs
+    tmp = path.with_suffix(".lufs.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-c:v", "copy", "-af",
+                    f"volume={gain}dB,alimiter=limit=0.89:level=disabled", "-c:a", "aac", "-b:a", "192k", str(tmp)], check=True)
+    shutil.move(str(tmp), str(path))
+    log(f"Lautheit: {lufs:.1f} → {target:.0f} LUFS ({gain:+.1f} dB)")
+    if _round < 2:  # Limiter nimmt etwas weg -> nachmessen und nachregeln
+        return loudness_gain(path, target, log, _round + 1)
+    return target
