@@ -6,12 +6,12 @@
  "2026-12-23:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: ok (5 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Szene 2: doors (bypass) – Die Türen-Analogie veranschaulicht bildlic",
+  "n": 5,
   "of": 6,
   "started": "2026-12-23T06:21:07.357981+00:00",
-  "updated": "2026-12-23T06:21:48.744065+00:00",
+  "updated": "2026-12-23T06:23:08.692635+00:00",
   "run": "51263979058"
  }
 }
