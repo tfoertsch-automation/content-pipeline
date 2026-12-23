@@ -213,7 +213,7 @@
       "youtube_en": {
         "id": "w5JAaU4dktI",
         "published": "2026-12-21T06:05:45Z",
-        "views": 100
+        "views": 97
       }
     },
     {
@@ -231,7 +231,7 @@
       "youtube_de": {
         "id": "Iaw8dyNAGcU",
         "published": "2026-12-21T16:33:34Z",
-        "views": 91
+        "views": 92
       },
       "youtube_en": {
         "id": "8TzSQQ9drx4",
@@ -286,5 +286,5 @@
       }
     }
   ],
-  "youtube_sync": "2026-12-23T06:25:37.776205+00:00"
+  "youtube_sync": "2026-12-23T06:55:37.506205+00:00"
 }
