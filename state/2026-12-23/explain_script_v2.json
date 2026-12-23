@@ -1,0 +1,726 @@
+{
+  "de": {
+    "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Was wäre, wenn Angreifer eine Schwachstelle nutzen, von der niemand auf der Welt etwas weiß,",
+        "keyword": "Zero-Day-Lücke",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+          "shade": 0.28,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Person mit Smartphone passt gut, wirkt aber sehr fröhlich statt bedrohlich.",
+          "motion": 14.1
+        }
+      },
+      {
+        "text": "Und genau deshalb heißt das Zero-Day-Lücke, weil Entwickler null Tage Zeit hatten, sie zu schließen?",
+        "keyword": "Kein Schutz",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Haupteingang",
+          "check": "Null Tage Zeit",
+          "back": "Zero-Day-Lücke",
+          "inside": "Fremde Systeme"
+        }
+      },
+      {
+        "text": "Ein Angreifer findet den Fehler zuerst und baut einen digitalen Schlüssel, um in fremde Systeme einzudringen,",
+        "keyword": "Angriff läuft",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Fehler finden",
+          "Schlüssel bauen",
+          "System kapern"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wann spielst du das nächste Update ein? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "aber Hersteller erfahren das oft erst spät, weshalb der Angreifer im Vorteil bleibt,",
+        "keyword": "Wettlauf gegen Zeit",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Angreifer",
+            "subtitle": "Im Vorteil",
+            "points": [
+              "Nutzt Lücke sofort",
+              "Niemand ahnt etwas"
+            ]
+          },
+          {
+            "title": "Hersteller",
+            "subtitle": "Im Rückstand",
+            "points": [
+              "Such den Fehler",
+              "Schreibt den Patch"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "und sobald ein Patch verfügbar ist, musst du diesen sofort installieren, um die Lücke zu schließen.",
+        "keyword": "Updates schützen",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Eine Zero-Day-Lücke trifft dich unvorbereitet, weil es beim Entdecken noch keinen Patch gibt. Wir zeigen, wie Angreifer und Hersteller im Wettlauf stehen.\n\nQuellen: Allgemeine Sicherheitsforschung",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#zeroday",
+      "#hacker",
+      "#itsecurity",
+      "#bitey",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Sätze enger verknüpft für perfekten Schleifen-Übergang",
+        "Aktivverben gestärkt und Nominalstil entfernt",
+        "Exakte Übereinstimmung mit vorgegebenen Steps und Columns"
+      ]
+    },
+    "bg_motif": "lock",
+    "cta_question": "Wann spielst du das nächste Update ein?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Person mit Smartphone passt gut, wirkt aber sehr fröhlich statt bedrohlich."
+      }
+    ]
+  },
+  "en": {
+    "title": "Zero-Day: When Attackers Are Faster | Bitey explains",
+    "scenes": [
+      {
+        "text": "What if attackers exploit a vulnerability that absolutely no one in the world knows about yet.",
+        "keyword": "Zero-Day Exploit",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+          "shade": 0.28,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Person mit Smartphone passt gut, wirkt aber sehr fröhlich statt bedrohlich.",
+          "motion": 14.1
+        }
+      },
+      {
+        "text": "and that is exactly why it is called a zero-day, because developers had zero days to fix it?",
+        "keyword": "No Protection",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Main entrance",
+          "check": "Zero days time",
+          "back": "Zero-day vulnerability",
+          "inside": "Foreign systems"
+        }
+      },
+      {
+        "text": "An attacker finds the bug first and crafts a digital key to breach foreign systems,",
+        "keyword": "Attack Active",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find bug",
+          "Craft key",
+          "Hijack system"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "When will you install the next update? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "while vendors often learn about it too late, leaving the attacker with a massive advantage,",
+        "keyword": "Race Against Time",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Attacker",
+            "subtitle": "Has advantage",
+            "points": [
+              "Exploits gap instant",
+              "Nobody suspects a th"
+            ]
+          },
+          {
+            "title": "Vendor",
+            "subtitle": "Falls behind",
+            "points": [
+              "Searches for the bug",
+              "Writes the patch"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "and as soon as a patch drops, you must install it immediately to close the gap.",
+        "keyword": "Updates Protect",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "A zero-day vulnerability hits you unprepared because no patch exists when it is discovered. We break down the race between attackers and vendors.\n\nSources: General Security Research",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#zeroday",
+      "#hacker",
+      "#itsecurity",
+      "#bitey",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Translated and optimized for international IT audience",
+        "Added 'Now you know.' to final scene",
+        "Strict schema and type adherence"
+      ]
+    },
+    "bg_motif": "lock",
+    "cta_question": "When will you install the next update?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Person mit Smartphone passt gut, wirkt aber sehr fröhlich statt bedrohlich."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Gemessene Mängel aus vorheriger Schleife (Satzlänge, Bild-Text-Synchronisation in Spalten und Listen) wurden im überarbeiteten Skript vollständig behoben."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekte Synchronisation von Bild und gesprochenem Text.",
+        "Sehr verständliche Erklärung ohne schwere Fachbegriffe."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 4: Spaltenbegriffe 'Angreifer' und 'Hersteller' wurden im Text nicht explizit genannt.",
+        "Szene 5: Die konkreten Listenelemente wurden im gesprochenen Text unvollständig eingebunden."
+      ],
+      "issues": [
+        "Redakteur: Bild-Text-Konsistenz in Szene 4 und 5 verletzt, da eingeblendete Elemente im gesprochenen Text fehlten."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Klarer Spannungsbogen von der Definition bis zur Handlung.",
+        "Starke visuelle Struktur durch Flow- und Vergleichsszenen."
+      ],
+      "improve": [
+        "Szene 4: Spaltenbezeichnungen im gesprochenen Text erwähnen.",
+        "Szene 5: Listenelemente exakt im Sprechtext wiederholen."
+      ],
+      "viral_score": 88,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 9
+      },
+      "strengths": [
+        "Klarer roter Faden mit fließenden Open Loops.",
+        "Perfekte Einhaltung aller Short-Form-Regeln."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr schneller Einstieg mit echter Relevanz.",
+        "Perfekter Loop-Übergang am Ende zum Start."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 9
+      },
+      "strengths": [
+        "Klarer roter Faden mit fließenden Open Loops.",
+        "Perfekte Einhaltung aller Short-Form-Regeln."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Eine Zero-Day-Lücke ist eine Schwachstelle, von der niemand auf der Welt etwas weiß.",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Standarddefinition einer Zero-Day-Schwachstelle."
+      },
+      {
+        "claim": "Sie heißt so, weil Entwickler null Tage Zeit hatten, sie zu schließen.",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Korrektes etymologisches Grundwissen zum Begriff Zero-Day."
+      },
+      {
+        "claim": "Ein Angreifer findet zuerst den Fehler und baut einen digitalen Schlüssel, um in fremde Systeme einzudringen.",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Allgemeine Beschreibung des Ablaufs von Exploits."
+      },
+      {
+        "claim": "Hersteller erfahren das oft erst spät, während der Angreifer im Vorteil ist und der Hersteller im Rückstand bleibt.",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Beschreibt logisch korrekt die Natur von Zero-Day-Angriffen."
+      },
+      {
+        "claim": "Sobald ein Patch verfügbar ist, gilt es, diesen sofort zu installieren, um die Lücke zu schließen.",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Standard-Best-Practice zur Schadensbegrenzung nach Patch-Veröffentlichung."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Was wäre, wenn Angreifer eine Schwachstelle nutzen, von der niemand auf der Welt etwas weiß?",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Definition einer Zero-Day-Schwachstelle."
+      },
+      {
+        "claim": "Sie heißt so, weil Entwickler null Tage Zeit hatten, sie zu schließen.",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Erklärung des Begriffs Zero-Day."
+      },
+      {
+        "claim": "Ein Angreifer findet zuerst den Fehler und baut sofort einen digitalen Schlüssel, um in fremde Systeme einzudringen.",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Allgemeiner Ablauf eines Zero-Day-Exploits."
+      },
+      {
+        "claim": "Hersteller erfahren das oft erst spät, während der Angreifer im Vorteil ist und der Hersteller im Rückstand bleibt.",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Typische Dynamik bei Zero-Day-Schwachstellen."
+      },
+      {
+        "claim": "Weil du den Fehler nicht siehst, helfen dir diese zwei Tipps: automatische Updates aktivieren und alte Geräte zeitnah ersetzen.",
+        "status": "falsch",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Gegen eine unbekannte Zero-Day-Lücke helfen automatische Updates und neue Geräte unmittelbar im Moment des Angriffs logisch nicht, da es noch keinen Patch gibt."
+      },
+      {
+        "claim": "Denn wer seine Software sofort aktualisiert, schließt das Einfallstor wieder",
+        "status": "grundwissen",
+        "source": "Allgemeine Sicherheitsforschung",
+        "note": "Allgemeine Wirkung von Updates nach Veröffentlichung des Patches."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Was wäre, wenn niemand von dieser Sicherheitslücke weiß?",
+        "Hacker nutzen Lücken, bevor Entwickler sie überhaupt kennen.",
+        "Null Tage Zeit: Warum diese Lücke so gefährlich ist."
+      ],
+      "title_variants": [
+        "Zero-Day: Wenn Angreifer schneller sind",
+        "Was ist eine Zero-Day-Lücke?"
+      ],
+      "changes": [
+        "Satzlängen auf maximal 16 Wörter gekürzt",
+        "Spalteninhalte der Vergleichsszene exakt im Sprechtext genannt",
+        "Listenelemente der Schutzmaßnahmen exakt im Sprechtext genannt"
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Abweichung zwischen eingeblendeter Vergleichstabelle und gesprochenem Text."
+      ],
+      "hook_variants": [
+        "Was wäre, wenn Kriminelle einen Softwarefehler vor dir kennen?",
+        "Kein Patch schützt, wenn Angreifer schneller sind als du.",
+        "Was tun, wenn Entwickler den Fehler erst zu spät sehen?"
+      ],
+      "title_variants": [
+        "Zero-Day-Lücken verstehen",
+        "Wenn Angreifer schneller sind"
+      ],
+      "changes": [
+        "Sprechtext in Szene 4 angepasst, um die Spalten 'Angreifer' und 'Hersteller' exakt zu nennen.",
+        "Sprechtext in Szene 5 ergänzt, sodass 'Automatische Updates aktivieren' und 'Alte Geräte zeitnah ersetzen' exakt genannt werden."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Was wäre, wenn Kriminelle einen Trick kennen, den niemand stoppt?",
+        "Dein Handy hat eine Lücke – und niemand kennt sie.",
+        "Hacker nutzen Schwachstellen, bevor Hersteller sie überhaupt sehen."
+      ],
+      "title_variants": [
+        "Zero-Day: Wenn Angreifer schneller sind",
+        "Was ist eine Zero-Day-Lücke?"
+      ],
+      "changes": [],
+      "round": 3
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Was wäre, wenn Angreifer deinen Router übernehmen?",
+        "Nutzt du Windows? Dann pass jetzt ganz genau auf.",
+        "Die meisten Sicherheitstipps sind nutzlos. Dieser nicht."
+      ],
+      "title_variants": [
+        "Zero-Day: Wenn Angreifer schneller sind",
+        "Was ist eine Zero-Day-Lücke?"
+      ],
+      "changes": [],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Was wäre, wenn Kriminelle einen Trick kennen, den niemand stoppt?",
+        "Dein Handy hat eine Lücke – und niemand kennt sie.",
+        "Hacker nutzen Schwachstellen, bevor Hersteller sie überhaupt sehen."
+      ],
+      "title_variants": [
+        "Zero-Day: Wenn Angreifer schneller sind",
+        "Was ist eine Zero-Day-Lücke?"
+      ],
+      "changes": [],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Titel mit Signatur: „Zero-Day: When Attackers Are Faster | Bitey explains“",
+    "EN: Pflicht-Hashtags ergänzt: #infosec",
+    "DE Rechtschreibung: „und genau deshalb heißt das Zero-Day-Lücke, weil Entwickler “ → „Und genau deshalb heißt das Zero-Day-Lücke, weil Entwickler “",
+    "DE Rechtschreibung: „und sobald ein Patch verfügbar ist, musst du diesen sofort i“ → „und sobald ein Patch verfügbar ist, musst du diesen sofort i“",
+    "EN Rechtschreibung: „What if attackers exploit a vulnerability that absolutely no“ → „What if attackers exploit a vulnerability that absolutely no“"
+  ],
+  "art": [
+    "Szene 2: doors (bypass) – Die Türen-Analogie veranschaulicht bildlich das Umgehen der Kontrolle, da Entwickler null Tage Zeit hatten, einen Schutz einzubauen.",
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 32.4,
+        "critical": [
+          "Video nur 32 s – Inhalt unvollständig?",
+          "Bild/Ton versetzt: Szenenwechsel bis 0.62 s neben dem Stimmeinsatz"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.62,
+        "lufs": -16.2,
+        "last_word_end": 32.1,
+        "fixed": [
+          "Ton nach dem letzten Wort (32.35 s, -13.4 dB) – Rauschen/Artefakt",
+          "Lautheit -17.4 LUFS (Ziel -14)"
+        ],
+        "end_clean": true
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 5,
+            "severity": "minor",
+            "issue": "Der Untertitel 'im Vorteil bleibt,' überdeckt die unteren Beine des Maskottchens."
+          },
+          {
+            "frame": 6,
+            "severity": "minor",
+            "issue": "Der Untertitel 'zu schließen.' überdeckt die unteren Beine des Maskottchens."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          5.6,
+          12.0,
+          18.4,
+          23.2,
+          27.2,
+          31.8
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 33.0,
+        "critical": [
+          "Video nur 33 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -15.4,
+        "last_word_end": 32.64,
+        "fixed": [
+          "Ton nach dem letzten Wort (32.89 s, -22.8 dB) – Rauschen/Artefakt"
+        ],
+        "end_clean": true
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

@@ -12,6 +12,19 @@
       ],
       "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
       "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-23T07:52:48.865737+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v2",
+      "topic_id": "zero-day-exploit",
+      "improve": [
+        "Länge: 25 s · Ziel 40–50 s",
+        "Untertitel-Sync: max. 0.62 s Versatz"
+      ],
+      "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+      "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
