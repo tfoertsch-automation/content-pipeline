@@ -171,3 +171,27 @@ def soften_tail(path: Path, word_end: float, video: bool = True) -> float:
     subprocess.run(cmd + [str(out)], check=True)
     out.replace(path)
     return we
+
+
+def end_report(path: Path) -> dict:
+    """Abnahme des Endes: abruptes Abreißen (Klick/„Kleckern“) und einzeln abgesetztes letztes Wort erkennen."""
+    a = _pcm(path)
+    hop = int(0.02 * SR)
+    lv = [20 * np.log10(np.sqrt(np.mean(a[i:i + hop] ** 2)) + 1e-12) for i in range(0, len(a) - hop, hop)]
+    voiced = [i for i, v in enumerate(lv) if v > -40]
+    if not voiced:
+        return {"abrupt": False, "isolated": False}
+    last = voiced[-1]
+    nxt = lv[last + 1] if last + 1 < len(lv) else -120
+    abrupt = lv[last] > -36 and nxt < -70          # von Sprachpegel direkt in Stille
+    # einzelnes kurzes Wort nach langer Pause (z. B. „… Version, — denn.“)
+    run_start = last
+    while run_start > 0 and lv[run_start - 1] > -40:
+        run_start -= 1
+    gap = 0
+    j = run_start - 1
+    while j > 0 and lv[j] <= -40:
+        gap += 1
+        j -= 1
+    isolated = (last - run_start + 1) * 0.02 < 0.4 and gap * 0.02 > 0.35
+    return {"abrupt": bool(abrupt), "isolated": bool(isolated), "end": round((last + 1) * 0.02, 2)}

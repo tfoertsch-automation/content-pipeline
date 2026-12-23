@@ -43,6 +43,8 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
         if a.get("end_clean") is not None:
             out.append(("Ende ohne Rauschen", "geprüft und sauber" if a["end_clean"] else "Rauschen nach dem letzten Wort",
                         bool(a["end_clean"])))
+        if a.get("end_isolated"):
+            out.append(("Schleifen-Übergang", "letztes Wort steht abgesetzt nach einer Pause", False))
         if a.get("sync_max_s") is not None:
             out.append(("Untertitel-Sync", f"max. {a['sync_max_s']} s Versatz", float(a["sync_max_s"]) <= 0.4))
     v = ((qa or {}).get("de") or {}).get("vision") or {}

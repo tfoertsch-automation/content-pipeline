@@ -637,7 +637,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
     else:
         label, outro, src_label = LABELS[lang]
         end_kw, accent = "Know the bite. Sleep tight.", G
-    tail = 0.04 if script.get("loop") else 1.6  # Schleife: kein Ausklang, letztes Bild führt direkt in den Hook
+    tail = 0.3 if script.get("loop") else 1.6  # Schleife: kein Ausklang, letztes Bild führt direkt in den Hook
     total = meta["duration"] + tail
     n = int(total * FPS)
     talk = _rms_track(meta["audio"], n) if not stills else np.zeros(n)
@@ -747,8 +747,8 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             if z != 1.0:
                 tf = f'transform="translate(540 960) scale({z:.4f}) translate(-540 -960)"'
                 parts = [f'<g {tf}>{"".join(parts[:3])}</g>', *parts[3:-1], f'<g {tf}>{parts[-1]}</g>']
-        if not in_tail and not explain:
-            parts.append(_cve_chip(cve, cvss, ampel))
+        if not in_tail and not explain and vis not in ("cta", "mitigations", "list", "compare"):
+            parts.append(_cve_chip(cve, cvss, ampel))  # nicht über Aufruf/Tipps legen (Handle, Schilder)
         if in_tail:
             k = min(1.0, (t - meta["duration"]) / 0.3)
             parts.append(_keyword(end_kw, t - meta["duration"], False, accent))

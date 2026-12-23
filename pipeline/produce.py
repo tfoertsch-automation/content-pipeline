@@ -280,9 +280,23 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     progress.start(day, kind, version, "storyboard" if sb_stage else "video")
     if not sb_stage:
         progress.step("Skript übernehmen/überarbeiten", force=True)
+    new_voice = False
     if job.get("reuse_script") and prod["versions"]:
         log("Nur neu vertonen/rendern – Skript bleibt unverändert")
         res = json.loads(fl["script"](version - 1).read_text())
+        # aktuelle Markenregeln (z. B. Schleifen-Ende) auch auf übernommene Skripte anwenden;
+        # ändert sich dabei gesprochener Text, wird die Stimme neu erzeugt statt wiederverwendet
+        from . import brand
+        for lang_ in ("de", "en"):
+            if res.get(lang_):
+                before = [x.get("text") for x in res[lang_].get("scenes", [])]
+                had_cta = any(x.get("visual") == "cta" for x in res[lang_].get("scenes", []))
+                fx = brand.enforce(res[lang_], kind, lang_)
+                if had_cta:
+                    brand.add_cta(res[lang_], kind, lang_, res[lang_].get("cta_question", ""))
+                if [x.get("text") for x in res[lang_].get("scenes", [])] != before:
+                    new_voice = True
+                    log(f"Markenregeln {lang_}: " + "; ".join(fx))
     elif fl["script"](version).exists() and json.loads(fl["script"](version).read_text()).get("en"):
         # Lauf wurde abgebrochen (z. B. Zeitlimit) -> fertiges Skript weiterverwenden, spart KI-Aufrufe
         log("Fertiges Skript aus abgebrochenem Lauf wird weiterverwendet")
@@ -311,7 +325,7 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     date_h = local.strftime("%d.%m.%Y")
     src_line = _domains([s["url"] for s in res["sources"]])
     prev_audio = work / "prev_audio"
-    if job.get("reuse_script") and prod["versions"]:
+    if job.get("reuse_script") and prod["versions"] and not new_voice:
         try:  # Stimme der Vorversion wiederverwenden (gleicher Klang, schont das Gemini-Kontingent)
             subprocess.run(["gh", "release", "download", os.environ.get("REUSE_TAG") or f"{tag_base}-v{version-1}", "-p", "voice_*", "-p",
                             "timing_*", "-D", str(prev_audio), "--repo", os.environ.get("GITHUB_REPOSITORY", "")],
@@ -367,7 +381,15 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
                 break
         else:
             log(f"Rausch-Wächter {lang}: Ende nach 2 Versuchen nicht sauber")
-        res["qa"].setdefault(lang, {}).setdefault("audio", {})["end_clean"] = bool(_clean_now())
+        rep = endnoise.end_report(full[lang])  # Abnahme: kein Abreißen, kein abgesetztes Einzelwort
+        if rep["abrupt"]:
+            endnoise.soften_tail(full[lang], max(nb, rep["end"] - 0.05))
+            rep = endnoise.end_report(full[lang])
+            log(f"Abnahme {lang}: Ende riss ab – weich nachgeblendet")
+        if rep["isolated"]:
+            log(f"Abnahme {lang}: letztes Wort steht einzeln nach einer Pause (klingt abgehackt)")
+        res["qa"].setdefault(lang, {}).setdefault("audio", {})["end_clean"] = bool(_clean_now()) and not rep["abrupt"]
+        res["qa"][lang]["audio"]["end_isolated"] = rep["isolated"]
     fl["script"](version).write_text(json.dumps(res, ensure_ascii=False, indent=2))  # inkl. Prüfer-Ergebnis
     files, previews, audio_files = [], [], []
     import shutil

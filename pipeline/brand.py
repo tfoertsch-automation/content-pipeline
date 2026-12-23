@@ -144,6 +144,14 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
         while len(scenes) > 1 and not scenes[-1]["text"].strip():
             scenes.pop()  # Szene bestand nur aus dem Slogan
         last = scenes[-1]
+        t = re.sub(r"[\s.…:]+$", "", last["text"])
+        m = re.search(r"[,;–-]?\s*\b(denn|weil|und|aber|also|dass|sodass|because|and|but|so|since)\s*[:…]?$", t, re.I)
+        if m:
+            bridge = {"de": "Deshalb gilt:", "en": "That's why:"}["en" if key[1] == "en" else "de"]
+            last["text"] = t[:m.start()].rstrip(" ,;–-") + ". " + bridge
+        elif not last["text"].rstrip().endswith(":"):
+            last["text"] = t + ":"  # offenes Ende immer als Überleitung (Stimme spricht es als Satzende)
+            fixes.append("Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt")
         last["display"], last["expression"] = scenes[0].get("display", "shield"), scenes[0].get("expression", "alarm")
         last["visual"] = "mascot"
         want = None

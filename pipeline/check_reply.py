@@ -193,10 +193,11 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
             notify.send(f"{name}: maximal 8 Versionen erreicht",
                         "Für heute sind 8 Versionen erreicht. Tippe bei der letzten auf ✅ Freigeben.", "Max. 5 Versionen.")
             return
-        voice_only = (re.search(r"stimme|sprecher|klang|voice|aussprache|robot|rausch|knack|knister|zisch|geräusch|"
-                                r"noise|hiss|ton am ende|nachhall", text, re.I) is not None
-                      and re.search(r"hook|skript|text|szene|titel|quelle|version|cve|terminal|panel|bild|farbe",
-                                    re.sub(r"stimme\w*", "", text, flags=re.I), re.I) is None)
+        # Reklamation einordnen und merken: Ton-/Layout-Mängel → nur neu rendern (ohne KI-Neuschreiben),
+        # Endprüfung und Text-Redakteur prüfen künftig gezielt auf genau diese Fehler
+        from . import reklamation
+        cats = reklamation.remember(text, kind, day)
+        voice_only = "text" not in cats
         auto = mode == "approve_after"
         fl["fb"].write_text(json.dumps({"text": APPROVE_ANY.sub("", text).strip(" .,;!"), "received": received,
                                         "reuse_script": voice_only, "auto_approve": auto,

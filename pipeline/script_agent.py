@@ -773,7 +773,8 @@ def _edit(script: dict, explain: bool, topic: dict, sources: list, reviews: list
     """Text-Redakteur NACH dem Faktencheck (seine Arbeit wird nicht mehr überschrieben); er kennt die geprüften
     Aussagen und offenen Punkte. Danach Gegenprüfung: bringt die neue Fassung unbelegte Aussagen hinein, bleibt die alte."""
     from . import cta, editor
-    if feedback:
+    from . import reklamation
+    if feedback and "text" in reklamation.classify(feedback):
         editor.learn(feedback, "Feedback " + ("Erklärvideo" if explain else "Bug des Tages"), log=log)
     open_pts = [p for r in reviews[-1:] for p in (r.get("improve") or [])] if reviews else []
     notes = [f"{c.get('claim')}: {c.get('status')}" for c in fc.get("claims") or []][:12]

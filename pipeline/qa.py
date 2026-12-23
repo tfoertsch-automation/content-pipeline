@@ -127,6 +127,14 @@ def _frames(mp4: Path, times: list[float]) -> list[bytes]:
     return imgs
 
 
+def _complaints() -> list[str]:
+    try:
+        from .reklamation import checklist
+        return checklist("layout", 8)
+    except Exception:  # noqa: BLE001
+        return []
+
+
 def vision_check(mp4: Path, meta: dict, script: dict, kind: str, lang: str) -> dict:
     scenes = meta.get("scenes") or []
     times, expect = [], []
@@ -154,6 +162,9 @@ Prüfe NUR, was du siehst:
 - Zahlen/Versionen/CVE im Bild weichen vom Skript ab? Versionen als Ziffern?
 - Tippfehler, falsche Sprache, leere Kästen?
 - Maskottchen und Kopfzeile "BITEY" erkennbar?
+- Überdeckt irgendein Element ein anderes (Schild/CVE-Kennung, Überschrift, Kanalname, Like/Abo/Kommentar, Grafik,
+  Untertitel, Maskottchen)? Jede Überdeckung ist ein echter Mangel.
+{chr(10).join("- Vom Nutzer schon einmal reklamiert, gezielt prüfen: " + x for x in _complaints())}
 - Bei Bildern mit Stock-Clip im Hintergrund: Überschrift und Untertitel trotzdem klar lesbar? Wirkt das Bild unruhig
   oder überladen (Clip + Grafik + Text gleichzeitig)? Passt der Clip zum Inhalt? Nur deutliche Probleme melden.
 Kleinigkeiten (Geschmack) sind KEIN Fehler. Antworte als JSON:
