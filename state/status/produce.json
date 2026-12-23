@@ -1,41 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-23",
-  "started": "2026-12-23T09:28:32.125639+00:00",
+  "started": "2026-12-23T09:38:24.489690+00:00",
   "ok": true,
   "jobs": [
     {
-      "kind": "explain",
+      "kind": "threat",
       "ok": true,
-      "version": 3,
-      "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v3",
-      "factcheck_ok": true,
+      "version": 4,
+      "title": "iPhone-Sicherheitslücke: Update schützt deine Backups | Bitey",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-23-v4",
+      "factcheck_ok": false,
       "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 95%)"
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
       },
       "score": 9,
       "viral": 90,
       "qa": {
-        "de": false,
+        "de": true,
         "en": false
       }
     }
   ],
-  "finished": "2026-12-23T09:36:35.544089+00:00",
-  "version": 3,
-  "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v3",
-  "factcheck_ok": true,
+  "finished": "2026-12-23T09:42:14.199965+00:00",
+  "version": 4,
+  "title": "iPhone-Sicherheitslücke: Update schützt deine Backups | Bitey",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-23-v4",
+  "factcheck_ok": false,
   "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 95%)"
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
   },
   "score": 9,
   "viral": 90,
   "qa": {
-    "de": false,
+    "de": true,
     "en": false
   }
 }

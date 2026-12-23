@@ -35,6 +35,18 @@
       ],
       "title_de": "iPhone-Sicherheitslücke: Update schützt deine Backups | Bitey",
       "title_en": "iPhone Security Flaw: Update Protects Your Backups | Bitey"
+    },
+    {
+      "version": 4,
+      "created": "2026-12-23T09:42:12.163742+00:00",
+      "feedback": "Layout/Ton: CVE-Schild überdeckt Kanalnamen beim Aufruf; Ende kleckert (abgesetztes „denn.“)",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-23-v4",
+      "topic_id": null,
+      "improve": [
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
+      ],
+      "title_de": "iPhone-Sicherheitslücke: Update schützt deine Backups | Bitey",
+      "title_en": "iPhone Security Flaw: Update Protects Your Backups | Bitey"
     }
   ],
   "status": "awaiting_approval"
