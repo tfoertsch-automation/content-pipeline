@@ -67,6 +67,20 @@
       ],
       "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
       "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
+    },
+    {
+      "version": 6,
+      "created": "2026-12-23T10:34:49.513041+00:00",
+      "feedback": "Vergleich: Abstand unten in den Kästen",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v6",
+      "topic_id": "zero-day-exploit",
+      "improve": [
+        "Länge: 26 s · Ziel 40–50 s",
+        "Bild = Text: Szene 6: „Zwei Tipps“ angekündigt, aber keine passende Liste/Schritte eingeblendet – als Liste oder Schritte zeigen und alle nennen",
+        "Bildprüfung: 1 Fehler: Die im Skript geforderten Listenpunkte ('Automatische Update"
+      ],
+      "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+      "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
