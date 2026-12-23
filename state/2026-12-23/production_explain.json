@@ -41,6 +41,18 @@
       ],
       "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
       "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
+    },
+    {
+      "version": 4,
+      "created": "2026-12-23T10:20:46.852864+00:00",
+      "feedback": "Vergleich Vorteil/Nachteil länger stehen lassen und ausführlicher; Schleifen-Ende sauber; neue Pipeline-Regeln",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v4",
+      "topic_id": "zero-day-exploit",
+      "improve": [
+        "Länge: 26 s · Ziel 40–50 s"
+      ],
+      "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+      "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

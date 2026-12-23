@@ -1,41 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-23",
-  "started": "2026-12-23T09:48:29.477139+00:00",
+  "started": "2026-12-23T10:17:13.028043+00:00",
   "ok": true,
   "jobs": [
     {
-      "kind": "threat",
+      "kind": "explain",
       "ok": true,
-      "version": 5,
-      "title": "iPhone-Sicherheitslücke: Update schützt deine Backups | Bitey",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-23-v5",
-      "factcheck_ok": false,
+      "version": 4,
+      "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v4",
+      "factcheck_ok": true,
       "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
         "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
       },
       "score": 9,
       "viral": 90,
       "qa": {
-        "de": true,
+        "de": false,
         "en": false
       }
     }
   ],
-  "finished": "2026-12-23T09:51:59.320505+00:00",
-  "version": 5,
-  "title": "iPhone-Sicherheitslücke: Update schützt deine Backups | Bitey",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-23-v5",
-  "factcheck_ok": false,
+  "finished": "2026-12-23T10:20:48.794921+00:00",
+  "version": 4,
+  "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v4",
+  "factcheck_ok": true,
   "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 85%)",
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
     "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
   },
   "score": 9,
   "viral": 90,
   "qa": {
-    "de": true,
+    "de": false,
     "en": false
   }
 }

@@ -643,5 +643,73 @@
   "art": [
     "Hintergrund-Motiv: lock"
   ],
-  "sources": []
+  "sources": [],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 32.4,
+        "critical": [
+          "Video nur 32 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -16.4,
+        "last_word_end": 31.7,
+        "fixed": [
+          "Ton nach dem letzten Wort (31.95 s, -12.8 dB) – Rauschen/Artefakt",
+          "Lautheit -17.4 LUFS (Ziel -14)"
+        ],
+        "end_clean": true,
+        "end_isolated": false
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 3,
+            "severity": "minor",
+            "issue": "Die Flow-Grafik ist stark linkslastig ausgerichtet, wodurch die rechte Bildhälfte leer und unbalanciert wirkt."
+          },
+          {
+            "frame": 6,
+            "severity": "minor",
+            "issue": "Redundante Textanzeige: Der Titel 'Zwei Tipps' erscheint doppelt (einmal als Hauptüberschrift und einmal als Header innerhalb der Infobox)."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          2.0,
+          6.7,
+          11.7,
+          15.9,
+          25.1,
+          31.4
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 32.9,
+        "critical": [
+          "Video nur 33 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.0,
+        "lufs": -16.4,
+        "last_word_end": 32.49,
+        "end_clean": true,
+        "end_isolated": false
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
 }
