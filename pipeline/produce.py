@@ -364,15 +364,14 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         from . import endnoise
         ec = (endnoise.end_class(kind, lang, res[lang]["scenes"][-1].get("text", ""))
               if res[lang]["scenes"][-1].get("visual") == "cta" else None)
-        words_ = [w for w in metas[lang].get("words") or [] if any(c.isalnum() for c in w.get("text", ""))]
-        nb = float(words_[-1]["end"]) if words_ else 0.0
+        nb = endnoise.voice_end(full[lang]) or 0.0  # gemessenes Sprechende (Zeitplan schließt Geräusche oft ein)
 
         def _clean_now() -> bool:
             c = endnoise.find_cut(endnoise._pcm(full[lang]), ec)
             return c is None or (nb and c < nb + 0.1 and endnoise.find_cut(endnoise._pcm(full[lang])[int((nb + 0.1) * endnoise.SR):], ec) is None)
-        if res[lang].get("loop") and nb:
-            nb = endnoise.soften_tail(full[lang], nb)  # offenes Schleifen-Ende ohne Hauch/Rauschen, Wort bleibt ganz
-            log(f"Rausch-Wächter {lang}: Schleifen-Ende weich ausgeblendet (Stimme endet bei {nb:.2f} s)")
+        if nb:  # IMMER: alles nach dem gemessenen Sprechende entfernen (Hauch, Zischen, Rauschen, „t“-Nachklang)
+            nb = endnoise.soften_tail(full[lang], nb)
+            log(f"Rausch-Wächter {lang}: nach dem Sprechende ({nb:.2f} s) alles stumm, weich ausgeblendet")
         for attempt in range(2):
             r = endnoise.clean(full[lang], video=True, end_class=ec, not_before=nb)
             if r["cut_at"] is not None:

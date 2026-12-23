@@ -143,27 +143,37 @@ def clean(path: Path, video: bool = False, end_class: str | None = None, not_bef
     return res
 
 
-def audio_end(path: Path, near: float) -> float:
-    """Tatsächliches Ende der Stimme rund um das laut Zeitplan letzte Wort (Zeitplan liegt oft 0,1–0,3 s zu früh):
-    letztes 20-ms-Fenster mit Sprachpegel (> -30 dB) zwischen near-0,3 s und near+0,6 s."""
+def voice_end(path: Path) -> float | None:
+    """Echtes Sprechende: Ende des letzten STIMMHAFTEN Lauts (Tonhöhe) plus höchstens 60 ms direkt anschließender
+    Endkonsonant ohne Pause. Alles danach – Hauch, Zischen, Rauschen, abgesetzte Geräusche – zählt nie als Sprache.
+    (Der Zeitplan der Spracherkennung schließt solche Geräusche oft ins letzte Wort ein und taugt dafür nicht.)"""
     a = _pcm(path)
-    hop = int(0.02 * SR)
-    end = near
-    for i in range(int(max(0.0, near - 0.3) * SR), min(len(a), int((near + 0.6) * SR)) - hop, hop):
-        seg = a[i:i + hop]
-        if 20 * np.log10(np.sqrt(np.mean(seg ** 2)) + 1e-12) > -30:
-            end = (i + hop) / SR
-    return end
+    db, voiced = _frames(a)
+    run = [k for k in range(2, len(voiced)) if voiced[k] and voiced[k - 1] and voiced[k - 2]]
+    if not run:
+        return None
+    k = run[-1]
+    extra = 0
+    while k + 1 < len(db) and db[k + 1] > -40 and extra < 6:  # max. 60 ms Endkonsonant, ohne Lücke
+        k += 1
+        extra += 1
+    return round((k * HOP + WIN) / SR, 3)
+
+
+def audio_end(path: Path, near: float) -> float:
+    """Kompatibilität: Sprechende aus dem Ton (nicht aus dem Zeitplan)."""
+    v = voice_end(path)
+    return v if v is not None else near
 
 
 def soften_tail(path: Path, word_end: float, video: bool = True) -> float:
     """Schleifen-Ende: erst wenn die Stimme wirklich zu Ende ist (gemessen, nicht nur Zeitplan), die letzten ~0,12 s
     weich ausblenden und danach stumm – das Wort bleibt ganz hörbar, der Hauch/das Zischen danach verschwindet.
     Gibt das verwendete Wortende zurück."""
-    we = max(word_end, audio_end(path, word_end))
-    st = max(0.0, we - 0.12)
-    af = (f"afade=t=out:st={st:.3f}:d=0.17,lowpass=f=6000:enable='gte(t,{st:.3f})',"
-          f"volume=enable='gte(t,{we + 0.05:.3f})':volume=0")
+    we = voice_end(path) or word_end  # gemessenes Sprechende – Geräusche danach werden immer entfernt
+    st = max(0.0, we - 0.08)
+    af = (f"afade=t=out:st={st:.3f}:d=0.10,lowpass=f=6000:enable='gte(t,{st:.3f})',"
+          f"volume=enable='gte(t,{we + 0.02:.3f})':volume=0")
     out = path.with_name(path.stem + "_soft" + path.suffix)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(path)]
     cmd += (["-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart"]

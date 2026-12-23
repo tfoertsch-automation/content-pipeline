@@ -25,7 +25,7 @@ LOOP_RULE = ("ENDE ALS ENDLOSSCHLEIFE (wichtig, gilt vor jeder anderen Anweisung
              "keine Frage an die Zuschauer (die setzt das System selbst nach ca. 2/3 ein). Der LETZTE Satz bricht so ab, "
              "dass der ERSTE Satz (Hook) ihn nahtlos fortsetzt – wer nach dem Ende weiterschaut, merkt den Neustart kaum. "
              "Beispiel: letzter Satz „Und genau deshalb gilt:“ → Hook „Scann nie einen QR-Code am Parkautomaten …“. "
-             "Der letzte Satz endet IMMER mit einer vollständigen Überleitung + Doppelpunkt („Deshalb gilt:“, „Merk dir:“), "
+             "Der letzte Satz endet IMMER mit einer vollständigen Überleitung + Doppelpunkt („Und deshalb nochmal:“, „Also nochmal:“ – auf einen klingenden Laut enden, nicht auf t/s/ch), "
              "NIE mit einem einzelnen Bindewort („…, denn:“, „… und:“) – das klingt gesprochen abgehackt. "
              "Erste und letzte Szene zeigen Bitey groß mit gleicher Stimmung.")
 

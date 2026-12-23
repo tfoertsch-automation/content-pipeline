@@ -147,7 +147,7 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
         t = re.sub(r"[\s.…:]+$", "", last["text"])
         m = re.search(r"[,;–-]?\s*\b(denn|weil|und|aber|also|dass|sodass|because|and|but|so|since)\s*[:…]?$", t, re.I)
         if m:
-            bridge = {"de": "Deshalb gilt:", "en": "That's why:"}["en" if key[1] == "en" else "de"]
+            bridge = {"de": "Und deshalb nochmal:", "en": "That's why:"}["en" if key[1] == "en" else "de"]
             last["text"] = t[:m.start()].rstrip(" ,;–-") + ". " + bridge
         elif not last["text"].rstrip().endswith(":"):
             last["text"] = t + ":"  # offenes Ende immer als Überleitung (Stimme spricht es als Satzende)
