@@ -259,7 +259,7 @@
       "youtube_en": {
         "id": "QYnFjzUNVVY",
         "published": "2026-12-22T16:27:10Z",
-        "views": 57
+        "views": 59
       }
     },
     {
@@ -277,12 +277,12 @@
       "youtube_de": {
         "id": "99JMlKQ857Q",
         "published": "2026-12-22T14:00:37Z",
-        "views": 98
+        "views": 101
       },
       "youtube_en": {
         "id": "YHwCpEb8C0A",
         "published": "2026-12-22T14:02:36Z",
-        "views": 46
+        "views": 48
       }
     },
     {
@@ -298,7 +298,17 @@
         "CVE-2026-145459"
       ],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-23-v5",
-      "handed_over": "2026-12-23T10:15:01.169526+00:00"
+      "handed_over": "2026-12-23T10:15:01.169526+00:00",
+      "youtube_de": {
+        "id": "D7bE3dGOVQ8",
+        "published": "2026-12-23T11:45:59Z",
+        "views": 72
+      },
+      "youtube_en": {
+        "id": "yZJne62gtPc",
+        "published": "2026-12-23T11:48:04Z",
+        "views": 21
+      }
     },
     {
       "key": "2026-12-23:explain",
@@ -314,5 +324,5 @@
       "handed_over": "2026-12-23T11:42:06.698302+00:00"
     }
   ],
-  "youtube_sync": "2026-12-23T10:55:37.928284+00:00"
+  "youtube_sync": "2026-12-23T14:55:40.557367+00:00"
 }
