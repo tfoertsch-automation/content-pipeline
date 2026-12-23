@@ -22,6 +22,19 @@
       ],
       "title_de": "Apple Zero-Day: iPhones und iPads sofort aktualisieren | Bitey",
       "title_en": "Apple Zero-Day: Update iPhones and iPads immediately | Bitey"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-23T09:27:48.010580+00:00",
+      "feedback": "Bei Sekunde 26 überlagert der cvs Score ein grünes Schild. Am Ende ist Updates abgeschnitten",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-23-v3",
+      "topic_id": null,
+      "improve": [
+        "Länge: 26 s · Ziel 30–42 s",
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
+      ],
+      "title_de": "iPhone-Sicherheitslücke: Update schützt deine Backups | Bitey",
+      "title_en": "iPhone Security Flaw: Update Protects Your Backups | Bitey"
     }
   ],
   "status": "awaiting_approval"

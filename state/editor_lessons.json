@@ -1,12 +1,55 @@
 {
- "updated": "2026-12-22T09:40:00+00:00",
+ "updated": "2026-12-23T09:14:08.276233+00:00",
  "lessons": [
-  {"text": "Hook als vollständigen, konkreten Satz mit Bild und Folge schreiben – keine kryptischen Kurzsätze wie „Dann sind deine Lampen offen“.", "since": "2026-12-22", "source": "Nutzer: Texte vom 22.12. nicht gut"},
-  {"text": "Keine Behörden- und Nominalsprache („Als Reaktion“, „im Fokus“, „vorerst“, „weshalb“) – aktive Verben, wer tut was.", "since": "2026-12-22", "source": "Nutzer: Texte vom 22.12. nicht gut"},
-  {"text": "Keine leeren Appelle („handle jetzt“, „sichere dein Gerät“) – immer die konkrete Handlung in wenigen Wörtern nennen.", "since": "2026-12-22", "source": "Nutzer: Texte vom 22.12. nicht gut"},
-  {"text": "Erklärvideo bleibt beim gewählten Oberthema; ein Produkt- oder Fallbeispiel illustriert nur und ersetzt das Thema nicht.", "since": "2026-12-22", "source": "Nutzer: Texte vom 22.12. nicht gut"},
-  {"text": "Keine Pauschalurteile („lokal ist sicher“) – vorsichtig und richtig formulieren („schwerer angreifbar“).", "since": "2026-12-22", "source": "Nutzer: Texte vom 22.12. nicht gut"},
-  {"text": "Jahreszahlen, Firmen und Zahlen nur nennen, wenn sie in den Quellen stehen.", "since": "2026-12-22", "source": "Nutzer: Texte vom 22.12. nicht gut"},
-  {"text": "Schleifen-Ende und Hook laut hintereinander lesen: sie müssen einen natürlichen Satz ergeben.", "since": "2026-12-22", "source": "Nutzer: Texte vom 22.12. nicht gut"}
+  {
+   "text": "Hook als vollständigen, konkreten Satz mit Bild und Folge schreiben – keine kryptischen Kurzsätze.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Jeder Satz trägt genau eine Information; max. 14 Wörter; Verben statt Substantive.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Keine Behörden- und Nominalsprache („im Fokus“, „vorerst“) – aktive Verben nutzen: Wer tut was womit?",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Keine leeren Appelle („handle jetzt“) – immer die konkrete Handlung in wenigen Wörtern nennen.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Keine Pauschalurteile („lokal ist sicher“) – vorsichtig und präzise formulieren („schwerer angreifbar“).",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Zahlen, Firmen und Fakten nur nennen, wenn sie explizit in den Quellen belegt sind.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Letzte Sätze kurz halten und Puffer einplanen, damit wichtige Begriffe am Ende nicht abgeschnitten werden.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Text und Grafiken synchronisieren: Fachbegriffe so platzieren, dass sie exakt zur visuellen Einblendung passen.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Schleifen-Ende und Hook laut hintereinander lesen: Sie müssen einen natürlichen Satz ergeben.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Erklärvideo bleibt beim Oberthema; Beispiele illustrieren nur, statt das Thema zu ersetzen.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  }
  ]
 }
