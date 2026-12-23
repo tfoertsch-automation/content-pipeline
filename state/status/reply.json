@@ -1,10 +1,19 @@
 {
-  "time": "2026-12-22T13:45:38.815729+00:00",
+  "time": "2026-12-23T06:15:42.296997+00:00",
   "replies": [
     {
-      "kind": "explain",
-      "first_line": "Freigegeben"
+      "kind": "topic",
+      "first_line": "1 A",
+      "parsed": {
+        "skip": false,
+        "ranks": [
+          1
+        ],
+        "note": "",
+        "explainer": "A",
+        "received": "Wed, 23 Dec 2026 06:59:25 +0100"
+      }
     }
   ],
-  "token": "[BITEY-2026-12-22]"
+  "token": "[BITEY-2026-12-23]"
 }
