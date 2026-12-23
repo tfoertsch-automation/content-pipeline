@@ -1,15 +1,15 @@
 {
   "stage": "produce",
   "day": "2026-12-23",
-  "started": "2026-12-23T10:17:13.028043+00:00",
+  "started": "2026-12-23T10:24:23.586720+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 4,
+      "version": 5,
       "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v4",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v5",
       "factcheck_ok": true,
       "voices": {
         "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
@@ -23,10 +23,10 @@
       }
     }
   ],
-  "finished": "2026-12-23T10:20:48.794921+00:00",
-  "version": 4,
+  "finished": "2026-12-23T10:29:26.397356+00:00",
+  "version": 5,
   "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v4",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v5",
   "factcheck_ok": true,
   "voices": {
     "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
