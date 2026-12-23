@@ -8,12 +8,12 @@
  "2026-12-23:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 7: tapping phone screen",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-23T06:16:28.750868+00:00",
-  "updated": "2026-12-23T06:20:44.399065+00:00",
+  "updated": "2026-12-23T06:20:56.483989+00:00",
   "run": "51263979058"
  }
 }
