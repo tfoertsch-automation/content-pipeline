@@ -25,6 +25,22 @@
       ],
       "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
       "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-23T09:36:33.411540+00:00",
+      "feedback": "Die Infos mit Vorteil und Nachteil werden deutlich zu kurz angezeigt und zu schnell weiter gesprochen",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v3",
+      "topic_id": "zero-day-exploit",
+      "improve": [
+        "Länge: 23 s · Ziel 40–50 s",
+        "Längster Satz: 18 Wörter · Ziel ≤ 16",
+        "Bild = Text: Szene 6: „Zwei Tipps“ angekündigt, aber keine passende Liste/Schritte eingeblendet – als Liste oder Schritte zeigen und alle nennen",
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)",
+        "Bildprüfung: 1 Fehler: Inhalt weicht vom Skript ab: Gefordert waren Items ['Auto-Up (1 Kleinigkeit(en))"
+      ],
+      "title_de": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+      "title_en": "Zero-Day: When Attackers Are Faster | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

@@ -1,0 +1,731 @@
+{
+  "de": {
+    "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Hacker kennen ein Geheimnis an deinem Handy,",
+        "keyword": "Handy ist offen",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+          "shade": 0.28,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Person mit Handy passt perfekt zum Satz, aber leicht unruhige Kopfbewegungen.",
+          "motion": 14.1
+        }
+      },
+      {
+        "text": "von dem nicht mal der Hersteller etwas weiß. Das ist eine Zero-Day-Lücke.",
+        "keyword": "Zero-Day-Lücke",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Erst müssen sie eine Lücke finden, dann einen Zugang bauen und schließlich Daten stehlen.",
+        "keyword": "Daten werden gestohlen",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücke finden",
+          "Zugang bauen",
+          "Daten stehlen"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wann machst du das Update? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Es ist ein unfairer Wettlauf: Der Angreifer nutzt die Lücke sofort, der Hersteller muss den Fehler erst suchen.",
+        "keyword": "Wettlauf",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Angreifer",
+            "subtitle": "Sofort-Start",
+            "points": [
+              "Nutzt Lücke"
+            ]
+          },
+          {
+            "title": "Hersteller",
+            "subtitle": "Muss suchen",
+            "points": [
+              "Baut Schutz"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Zwei Tipps helfen: Aktiviere automatische Updates und lösche alte Apps. Denn oft ist die Gefahr schon da und...",
+        "keyword": "Updates aktivieren",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Deine Sicherheit",
+        "items": [
+          "Auto-Updates an",
+          "Alte Apps löschen"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Eine Zero-Day-Lücke ist gefährlich, weil es noch keinen Patch gibt. Wir zeigen, wie der Wettlauf zwischen Hackern und Herstellern abläuft.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#zeroday",
+      "#hacker",
+      "#itsecurity",
+      "#handy",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Automatische Updates aktivieren",
+      "Unnötige Apps löschen"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Sätze strikt auf unter 14 Wörter gekürzt.",
+        "Nominalstil entfernt und durch aktive Verben ersetzt.",
+        "Schleifen-Ende für nahtlosen Übergang zum Hook angepasst.",
+        "Fakten präzise an die vorgegebenen Quellen gehalten."
+      ]
+    },
+    "bg_motif": "lock",
+    "cta_question": "Wann machst du das Update?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Person mit Handy passt perfekt zum Satz, aber leicht unruhige Kopfbewegungen."
+      }
+    ]
+  },
+  "en": {
+    "title": "Zero-Day: When Attackers Are Faster | Bitey explains",
+    "scenes": [
+      {
+        "text": "Hackers know a secret about your phone,",
+        "keyword": "Phone is open,",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+          "shade": 0.28,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Person mit Handy passt perfekt zum Satz, aber leicht unruhige Kopfbewegungen.",
+          "motion": 14.1
+        }
+      },
+      {
+        "text": "even the manufacturer doesn't know yet. That is a zero-day vulnerability.",
+        "keyword": "Zero-Day Vulnerability",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "First they find a bug, then they build access, and finally they steal data.",
+        "keyword": "Data is stolen",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find bug",
+          "Build access",
+          "Steal data"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "When will you update? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "It is an unfair race: The attacker exploits the bug instantly, the vendor must first find the error.",
+        "keyword": "The Race",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Attacker",
+            "subtitle": "Instant start",
+            "points": [
+              "Exploits bug"
+            ]
+          },
+          {
+            "title": "Vendor",
+            "subtitle": "Must search",
+            "points": [
+              "Builds patch"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Two tips help: Enable auto-updates and delete old apps. Because danger is already lurking,",
+        "keyword": "Enable updates",
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Your Security",
+        "items": [
+          "Enable auto-updates",
+          "Delete old apps"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "A zero-day vulnerability is dangerous because no patch exists yet. We show how the race between hackers and vendors works.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#zeroday",
+      "#hacker",
+      "#itsecurity",
+      "#smartphone",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Enable automatic updates",
+      "Delete unnecessary apps"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Translated and localized for international IT audience.",
+        "Kept exact scene count and structure.",
+        "Ensured natural English phrasing."
+      ]
+    },
+    "bg_motif": "lock",
+    "cta_question": "When will you update?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Person mit Handy passt perfekt zum Satz, aber leicht unruhige Kopfbewegungen."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 6,
+      "hook_score": 5,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 1: 'Was wäre, wenn Angreifer eine Schwachstelle nutzen...' -> einfacher: 'Hacker kennen ein Geheimnis an deinem Handy.'",
+        "Szene 3: 'digitalen Schlüssel' -> Ein Vergleich ist hier nicht nötig, 'Zugang' reicht.",
+        "Szene 5: 'Hersteller im Rückstand' -> einfacher: 'Hersteller müssen den Fehler erst suchen.'"
+      ],
+      "issues": [
+        "Redakteur: Hook ist mit 15 Wörtern deutlich zu lang (max. 10).",
+        "Redakteur: Es fehlt eine belegte Zahl mit Jahreszahl aus den Quellen.",
+        "Viralitäts-Experte: Die Szene 4 mit dem CTA unterbricht den Flow und zerstört die Loop-Vorgabe.",
+        "Redakteur: Der Loop-Abschluss fehlt völlig; das Video endet mit einem Standard-Satz."
+      ],
+      "scorecard": {
+        "hook": 5,
+        "verstaendlich": 8,
+        "spannung": 6,
+        "nutzen": 7,
+        "emotion": 6,
+        "bildsprache": 8,
+        "ende": 2
+      },
+      "strengths": [
+        "Gute visuelle Struktur",
+        "Fachbegriff sofort erklärt"
+      ],
+      "improve": [
+        "Szene 1: Hook drastisch kürzen.",
+        "Szene 4: CTA löschen für Loop.",
+        "Szene 5: Aktuelle Zahl einbauen."
+      ],
+      "viral_score": 55,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr guter, greifbarer Einstieg für Laien ohne Vorwissen.",
+        "Klare Struktur mit Flow- und List-Szenen."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 3: 'Der Angriff hat drei Schritte: Lücke finden, Zugang bauen und Daten stehlen.' -> Fachbegriffe zu eng aneinander, aber ok durch Nennung."
+      ],
+      "issues": [
+        "Redakteur: Bild-Text-Synchronität in Szene 3 verletzt (Schritte wurden nicht im exakten Wortlaut im Sprechtext genannt)."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 8
+      },
+      "strengths": [
+        "Kompakter, schneller Einstieg mit sofortigem Spannungsbogen.",
+        "Klare visuelle Struktur durch Flow- und List-Szenen."
+      ],
+      "improve": [
+        "Szene 3: Schritte im Text explizit beim Vorlesen erwähnen."
+      ],
+      "viral_score": 85,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr guter Flow und klare Erklärungen.",
+        "Starker Übergang am Ende für die Schleife."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr guter Flow und klare Erklärungen.",
+        "Starker Übergang am Ende für die Schleife."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Hacker kennen ein Geheimnis an deinem Handy, von dem nicht mal der Hersteller etwas weiß. Das ist eine Zero-Day-Lücke.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemein anerkannte Definition einer Zero-Day-Schwachstelle."
+      },
+      {
+        "claim": "Erst müssen sie eine Lücke finden, dann einen Zugang bauen und schließlich Daten stehlen.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Typischer, logischer Ablauf eines Angriffs."
+      },
+      {
+        "claim": "Es ist ein unfairer Wettlauf: Der Angreifer nutzt die Lücke sofort, der Hersteller muss den Fehler erst suchen.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemein anerkannte Beschreibung des Zeitvorsprungs bei Zero-Day-Exploits."
+      },
+      {
+        "claim": "Zwei Tipps helfen: Aktiviere automatische Updates und lösche alte Apps.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemeine Best Practices zur Gerätesicherheit."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Hacker kennen ein Geheimnis an deinem Handy, von dem nicht mal der Hersteller etwas weiß.",
+        "status": "grundwissen",
+        "source": "Definition Zero-Day",
+        "note": "Definition einer Zero-Day-Lücke, allgemein anerkannt."
+      },
+      {
+        "claim": "Das ist eine Zero-Day-Lücke.",
+        "status": "grundwissen",
+        "source": "Definition Zero-Day",
+        "note": "Begriffsdefinition ist korrekt."
+      },
+      {
+        "claim": "Erst müssen sie eine Lücke finden, dann einen Zugang bauen und schließlich Daten stehlen.",
+        "status": "grundwissen",
+        "source": "Allgemeiner Angriffsablauf",
+        "note": "Typischer grober Ablauf von Exploitation."
+      },
+      {
+        "claim": "Laut Google wurden 2023 genau 97 solcher Lücken aktiv ausgenutzt.",
+        "status": "unbelegt",
+        "source": "Google Threat Analysis Group 2023",
+        "note": "Keine Quellenangaben/Texte in den Quellen übergeben, daher nicht verifizierbar."
+      },
+      {
+        "claim": "Es ist ein unfairer Wettlauf: Der Angreifer nutzt die Lücke sofort, der Hersteller muss den Fehler erst suchen.",
+        "status": "grundwissen",
+        "source": "Allgemeines Konzept",
+        "note": "Beschreibt das typische Dilemma von Zero-Days."
+      },
+      {
+        "claim": "Zwei Tipps helfen: Aktiviere automatische Updates und lösche alte Apps.",
+        "status": "grundwissen",
+        "source": "Allgemeine IT-Sicherheit",
+        "note": "Sinnvolle allgemeine Hygienemaßnahmen."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 55,
+      "hook_score": 5,
+      "retention_risks": [
+        "Szene 1: Der Hook ist zu abstrakt und langatmig.",
+        "Szene 4: Die Aufforderung zum Kommentieren mitten im Video lässt Zuschauer abspringen."
+      ],
+      "hook_variants": [
+        "Hacker kennen ein Geheimnis an deinem Handy.",
+        "Dein Handy hat eine Lücke, die niemand kennt.",
+        "97 Mal wurden diese geheimen Lücken 2023 genutzt."
+      ],
+      "title_variants": [
+        "Geheime Handy-Lücken | Bitey erklärt",
+        "Null Tage Zeit: Zero-Day-Gefahr"
+      ],
+      "changes": [
+        "Hook auf 8 Wörter gekürzt für mehr Impact.",
+        "Konkrete Zahl (97 Lücken, 2023, Google-Studie) eingefügt.",
+        "CTA entfernt und durch echten Loop-Abschluss ersetzt.",
+        "Szenen-Struktur gestrafft, um unter 100 Wörtern zu bleiben."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Hacker kennen ein Geheimnis an deinem Handy,",
+        "Was wäre, wenn Angreifer dein Handy ohne Passwort übernehmen?",
+        "Nutzt du ein Smartphone? Dann lies das."
+      ],
+      "title_variants": [
+        "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+        "Was ist eine Zero-Day-Lücke? | Bitey erklärt"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um den Grenzwert von maximal 16 Wörtern pro Satz einzuhalten.",
+        "Bild-Text-Konsistenz in Szene 3 korrigiert: Die Schritte 'Lücke finden', 'Zugang bauen' und 'Daten stehlen' werden nun explizit im Sprechtext genannt."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 85,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 3: Wenn die eingeblendeten Schritte nicht parallel im Text vorkommen, entsteht kognitive Dissonanz."
+      ],
+      "hook_variants": [
+        "Hacker kennen ein Geheimnis an deinem Handy.",
+        "Nutzt dein Handy eine Lücke, die niemand kennt?",
+        "Warum Hacker dein Handy ohne Schutz angreifen."
+      ],
+      "title_variants": [
+        "Zero-Day: Wenn Hacker schneller sind | Bitey erklärt",
+        "Die unsichtbare Handy-Lücke | Bitey erklärt"
+      ],
+      "changes": [
+        "Sprechtext in Szene 3 exakt an die eingeblendeten Schritte angepasst (Lücke finden, Zugang bauen, Daten stehlen)."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Hacker kennen ein geheimes Tor an deinem Handy,",
+        "Was wäre, wenn Hacker dein Handy ohne Passwort steuern?",
+        "Dein Handy hat eine Lücke – und niemand weiß davon."
+      ],
+      "title_variants": [
+        "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+        "Handy gehackt? Die Wahrheit über Zero-Day | Bitey erklärt"
+      ],
+      "changes": [],
+      "round": 4
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Hacker kennen ein geheimes Tor an deinem Handy,",
+        "Was wäre, wenn Hacker dein Handy ohne Passwort steuern?",
+        "Dein Handy hat eine Lücke – und niemand weiß davon."
+      ],
+      "title_variants": [
+        "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
+        "Handy gehackt? Die Wahrheit über Zero-Day | Bitey erklärt"
+      ],
+      "changes": [],
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Titel mit Signatur: „Zero-Day: When Attackers Are Faster | Bitey explains“",
+    "DE Szene 1: „Geheime Lücke“ → „Handy ist offen“",
+    "EN Szene 1: „Secret Flaw“ → „Phone is open“",
+    "DE Szene 3: „Null Tage Schutz“ → „Daten werden gestohlen“",
+    "EN Szene 3: „Zero Days Protection“ → „Data is stolen“",
+    "DE Szene 5: „Deine Sicherheit“ → „Updates aktivieren“",
+    "EN Szene 5: „Your Security“ → „Enable updates“",
+    "EN Rechtschreibung: „Phone is open“ → „Phone is open,“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 28.9,
+        "critical": [
+          "Video nur 29 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -15.8,
+        "last_word_end": 28.55,
+        "fixed": [
+          "Ton nach dem letzten Wort (28.80 s, -20.9 dB) – Rauschen/Artefakt"
+        ],
+        "end_clean": true
+      },
+      "vision": {
+        "ok": false,
+        "issues": [
+          {
+            "frame": 3,
+            "severity": "minor",
+            "issue": "Kleine Roboter-Grafik oben rechts verdeckt teilweise den Hintergrund/Randbereich."
+          },
+          {
+            "frame": 6,
+            "severity": "critical",
+            "issue": "Inhalt weicht vom Skript ab: Gefordert waren Items ['Auto-Updates an', 'Alte Apps löschen'], stattdessen steht unten nur der Untertitel 'die Gefahr schon'."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          3.4,
+          7.8,
+          12.6,
+          16.5,
+          22.0,
+          28.2
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 28.6,
+        "critical": [
+          "Video nur 29 s – Inhalt unvollständig?"
+        ],
+        "warnings": [],
+        "tail_db": -120.0,
+        "sync_max_s": 0.02,
+        "lufs": -16.3,
+        "last_word_end": 28.4,
+        "fixed": [
+          "Lautheit -17.2 LUFS (Ziel -14)"
+        ],
+        "end_clean": true
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

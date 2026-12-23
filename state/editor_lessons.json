@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:14:08.276233+00:00",
+ "updated": "2026-12-23T09:33:29.596853+00:00",
  "lessons": [
   {
    "text": "Hook als vollständigen, konkreten Satz mit Bild und Folge schreiben – keine kryptischen Kurzsätze.",
@@ -50,6 +50,11 @@
    "text": "Erklärvideo bleibt beim Oberthema; Beispiele illustrieren nur, statt das Thema zu ersetzen.",
    "since": "2026-12-23",
    "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Vor- und Nachteile langsamer präsentieren und mit spürbaren Sprechpausen versehen, damit das Auge mitkommt.",
+   "since": "2026-12-23",
+   "source": "Feedback Erklärvideo"
   }
  ]
 }
