@@ -6,12 +6,12 @@
  "2026-12-24:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: ok (5 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Szene 3: mail (phish) – Die Mail-Analogie zeigt für Laien verständli",
+  "n": 5,
   "of": 6,
   "started": "2026-12-24T05:53:19.228411+00:00",
-  "updated": "2026-12-24T05:53:49.454959+00:00",
+  "updated": "2026-12-24T05:54:04.061072+00:00",
   "run": "51519707822"
  }
 }
