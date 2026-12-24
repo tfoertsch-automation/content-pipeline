@@ -10,6 +10,18 @@
       "improve": [],
       "title_de": "iPhone-Spionage: News-Seiten gekapert | Bitey",
       "title_en": "iPhone Spyware Alert: News Sites Compromised | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-24T06:16:44.849487+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-24-v2",
+      "topic_id": null,
+      "improve": [
+        "Lautheit: -16.0 LUFS · Ziel −14"
+      ],
+      "title_de": "iPhone-Spionage: News-Seiten gekapert | Bitey",
+      "title_en": "iPhone Spyware Alert: News Sites Compromised | Bitey"
     }
   ],
   "status": "awaiting_approval"
