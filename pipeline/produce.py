@@ -405,6 +405,18 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
             log(f"Abnahme {lang}: letztes Wort steht einzeln nach einer Pause (klingt abgehackt)")
         res["qa"].setdefault(lang, {}).setdefault("audio", {})["end_clean"] = bool(_clean_now()) and not rep["abrupt"]
         res["qa"][lang]["audio"]["end_isolated"] = rep["isolated"]
+        try:  # Endwert messen, nicht den Wert vor dem Nachregeln berichten
+            fl_ = qa.final_lufs(full[lang])
+            if fl_ is not None:
+                au = res["qa"][lang]["audio"]
+                au["lufs_before"], au["lufs"] = au.get("lufs"), fl_
+                au["critical"] = [x for x in au.get("critical", []) if not x.startswith("Lautheit")]
+                if not (-15.2 <= fl_ <= -12.5):
+                    au["critical"].append(f"Lautheit {fl_} LUFS (Ziel -14)")
+                vv = res["qa"][lang].get("vision") or {}
+                res["qa"][lang]["ok"] = not au["critical"] and vv.get("ok") is not False
+        except Exception as e:  # noqa: BLE001
+            log(f"Lautheit {lang}: Endmessung fehlgeschlagen ({e})")
     fl["script"](version).write_text(json.dumps(res, ensure_ascii=False, indent=2))  # inkl. Prüfer-Ergebnis
     files, previews, audio_files = [], [], []
     import shutil

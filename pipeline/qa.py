@@ -38,6 +38,13 @@ def _lufs(path: Path) -> float | None:
     return float(m[-1]) if m else None
 
 
+def final_lufs(path) -> float | None:
+    """Lautheit der fertigen Datei – NACH Nachregelung und Rausch-Wächter (Redaktion 24.12.: Bericht zeigte den
+    Wert vor dem Nachregeln, −16,6 statt tatsächlich −14,4 LUFS)."""
+    v = _lufs(Path(path))
+    return round(v, 1) if v is not None else None
+
+
 def _black(path: Path) -> list[tuple[float, float]]:
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-vf", "blackdetect=d=0.25:pic_th=0.97",
                         "-an", "-f", "null", "-"], capture_output=True, text=True)
@@ -56,7 +63,7 @@ def audio_checks(mp4: Path, meta: dict, kind: str) -> dict:
     missing = ({"versions", "mitigations"} if kind == "threat" else {"flow"}) - vis
     if missing:
         res["critical"].append("Pflicht-Szene fehlt: " + ", ".join(sorted(missing)))
-    if dur < (35 if kind == "threat" else 55):
+    if dur < (35 if kind == "threat" else 38):  # Erklärvideo-Ziel 40–50 s (scorecard); 55 meldete jedes gute Video als Fehler
         res["critical"].append(f"Video nur {dur:.0f} s – Inhalt unvollständig?")
     if dur > MAX_DUR[kind]:
         res["warnings"].append(f"Video {dur:.0f} s lang (Ziel ≤ {MAX_DUR[kind]:.0f} s)")

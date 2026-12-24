@@ -100,6 +100,25 @@ def _chunks(words: list[dict], max_words: int = 3, max_chars: int = 20) -> list[
 PUNCH_EVERY, PUNCH_ZOOM, PUNCH_EASE = 2.6, 1.045, 0.22
 
 
+# Sicherheitsabstand Bitey ↔ Untertitel (Redaktion 24.12.: Untertitel „und folg Bitey.“ lag über dem Maskottchen,
+# in Bitey-Szenen verdeckte er die Beine). Der Untertitel-Kasten beginnt bei SUB_TOP (Schrift 72 px); Bitey reicht mit
+# Beinen 205 Einheiten × Skalierung unter seinen Mittelpunkt, dazu Wippen (±12 px) und Punch-in-Zoom (104,5 %).
+SUB_TOP = 1455 - 72
+MASCOT_Y = 960  # Bitey-Szenen: Mitte (vorher 1000 → Beine im Untertitel)
+SUB_GAP = 24
+
+
+def mascot_bottom(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 12) -> float:
+    """Unterkante von Bitey im ungünstigsten Fall (Wippen, Punch-in-Zoom um 960, leichte Drehung)."""
+    return 960 + (my + bob + 205 * ms - 960) * zoom + 6
+
+
+def mascot_clear_y(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 12) -> float:
+    """Mittelpunkt so weit anheben, dass Bitey mit SUB_GAP Abstand über dem Untertitel endet."""
+    over = mascot_bottom(my, ms, zoom, bob) - (SUB_TOP - SUB_GAP)
+    return my - over / zoom if over > 0 else my
+
+
 def _punch(age: float) -> float:
     """Zoomstufe in einer Bitey-Szene: 0–2,6 s normal, dann sanft auf 104,5 %, nach weiteren 2,6 s zurück …"""
     k = int(age // PUNCH_EVERY)
@@ -720,9 +739,10 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         pm = p
         if vis != "mascot" and ((prev_vis != "mascot" and age_s < 0.45) or (next_vis != "mascot" and rest < 0.45)):
             pm = 1.0
-        tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1300, 0.45) if vis == "cta" else (540, 1215, 0.75) if vis == "compare"
-                      else (985, 252, 0.34))  # klein oben rechts zwischen Kopfzeile und Einblendung: sicherer Bereich, keine Überdeckung
-        mx, my, ms = 540 + (tx - 540) * pm, 1000 + (ty - 1000) * pm, 1.72 - (1.72 - ts) * pm
+        tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1268, 0.40) if vis == "cta" else (540, 1215, 0.75) if vis == "compare"
+                      else (985, 240, 0.26))  # klein oben rechts zwischen Datum und Überschrift-Kasten (beides frei, Redaktion 24.12.)
+        mx, my, ms = 540 + (tx - 540) * pm, MASCOT_Y + (ty - MASCOT_Y) * pm, 1.72 - (1.72 - ts) * pm
+        my = mascot_clear_y(my, ms, PUNCH_ZOOM if vis == "mascot" else 1.0, 12 * (1 - 0.5 * p))  # Untertitel darf Bitey nie überdecken (Redaktion 24.12.)
         parts = [_background(t, ampel, CY if explain else None),
                  broll.layer(sc.get("_broll") or [], age_s, rest, FPS, W, H, first=1.0 if si == 0 else 0.0,
                              shade=(sc.get("broll_pick") or {}).get("shade", 0.22))

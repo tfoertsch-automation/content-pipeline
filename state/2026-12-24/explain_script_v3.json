@@ -1,0 +1,944 @@
+{
+  "de": {
+    "title": "So hebeln Phishing-Proxys deinen SMS-Code aus | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Dein SMS-Code schützt dein Konto oft nicht mehr.",
+        "keyword": "SMS-Code reicht nicht",
+        "display": "question",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person looking at smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+          "shade": 0.25,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Passt perfekt, zeigt die Code-Eingabe am Smartphone für Laien verständlich.",
+          "motion": 3.5
+        }
+      },
+      {
+        "text": "Ein falscher Link führt dich zu einem Phishing-Proxy. Diese echt wirkende Zwischenseite leitet deinen Login weiter.",
+        "keyword": "Die Zwischenseite",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Falscher Link",
+          "Phishing-Proxy",
+          "Login-Weiterleitung"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Angreifer fängt Passwort und Code ab. Dann kopiert er dein Login-Cookie – deinen digitalen Ausweis.",
+        "keyword": "Cookie geklaut",
+        "display": "shield",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [
+          "Passwort abfangen",
+          "Code weiterleiten",
+          "Cookie kopieren"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "mail",
+          "mode": "phish",
+          "sender": "echte Bank",
+          "bait": "Login-Cookie",
+          "target": "Angreifer-Proxy"
+        }
+      },
+      {
+        "text": "SMS- und App-Codes reicht er einfach weiter. Ein Passkey prüft die echte Adresse und streikt bei Fälschungen.",
+        "keyword": "Code gegen Passkey",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          3,
+          5,
+          8
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "SMS oder App",
+            "subtitle": "Anfällig für Proxy",
+            "points": [
+              "Code abgreifbar",
+              "Cookie kopierbar"
+            ]
+          },
+          {
+            "title": "Passkey",
+            "subtitle": "Phishing-sicher",
+            "points": [
+              "Prüft Internetadresse",
+              "Keine Weiterleitung"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Im Jahr 2022 meldete Microsoft so eine Kampagne gegen über zehntausend Organisationen. Zwei-Faktor-Schutz half dort nicht.",
+        "keyword": "Echter Fall 2022",
+        "display": "shield",
+        "expression": "alarm",
+        "src": [
+          9
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Prüfst du künftig immer die Webadresse? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Was hilft: Passkeys statt SMS nutzen und vor jedem Login die Webadresse prüfen.",
+        "keyword": "Gegenmaßnahmen",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          3,
+          8
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutz vor Proxy-Phishing",
+        "items": [
+          "Passkeys statt SMS",
+          "Webadresse prüfen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Nicht der Code schützt dich, sondern die Bindung an die echte Adresse.",
+        "keyword": "Echte Adresse zählt",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          3,
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Und deshalb nochmal:",
+        "keyword": "Wiederholung",
+        "display": "question",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "T1557",
+    "cvss": "",
+    "ampel": "rot",
+    "description": "Dein SMS-Code ist kein sicherer Schutz mehr: Phishing-Proxys (Adversary-in-the-Middle) leiten Passwort und Code live weiter und kopieren dein Login-Cookie. 2022 meldete Microsoft eine solche Kampagne gegen über 10.000 Organisationen. Bitey erklärt, warum Passkeys die echte Webadresse prüfen und so schützen. Quellen: Microsoft Security Blog (12.07.2022), MITRE ATT&CK T1557, FIDO Alliance.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#phishing",
+      "#mfa",
+      "#passkeys",
+      "#itsecurity",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 10,
+      "nachher": 9,
+      "changes": [
+        "Claude-Redaktion: alle Nachbessern-Punkte umgesetzt",
+        "Länge auf ca. 49 s gekürzt, Sätze max. 13 Wörter",
+        "Flow-Schritte werden gesprochen (Bild = Text)",
+        "Erfundenes „Jahr 2026“ durch echten Vorfall 2022 ersetzt",
+        "Fachwort Session-Cookie als digitaler Ausweis erklärt"
+      ]
+    },
+    "bg_motif": "chip",
+    "cta_question": "Prüfst du künftig immer die Webadresse?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person looking at smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Passt perfekt, zeigt die Code-Eingabe am Smartphone für Laien verständlich."
+      }
+    ]
+  },
+  "en": {
+    "title": "How phishing proxies bypass your SMS code | Bitey explains",
+    "scenes": [
+      {
+        "text": "Your SMS code often stops protecting you.",
+        "keyword": "SMS code fails",
+        "display": "question",
+        "expression": "alarm",
+        "src": [
+          5
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person looking at smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+          "shade": 0.25,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Passt perfekt, zeigt die Code-Eingabe am Smartphone für Laien verständlich.",
+          "motion": 3.5
+        }
+      },
+      {
+        "text": "A fake link leads to a phishing proxy, a lookalike page relaying your login.",
+        "keyword": "Proxy page",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          6
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Fake link",
+          "Phishing proxy",
+          "Login relay"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "It grabs your password and code, then copies your login cookie – your digital ID.",
+        "keyword": "Cookie stolen",
+        "display": "shield",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [
+          "Grab password",
+          "Relay code",
+          "Copy cookie"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "mail",
+          "mode": "phish",
+          "sender": "real bank",
+          "bait": "login cookie",
+          "target": "attacker proxy"
+        }
+      },
+      {
+        "text": "SMS and app codes get relayed easily. A passkey checks the real address and refuses fakes.",
+        "keyword": "Code vs passkey",
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          3,
+          5,
+          8
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "SMS or App",
+            "subtitle": "Proxy vulnerable",
+            "points": [
+              "Code interceptable",
+              "Cookie copyable"
+            ]
+          },
+          {
+            "title": "Passkey",
+            "subtitle": "Phishing proof",
+            "points": [
+              "Verifies URL",
+              "No relay"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "In 2022, Microsoft reported such a campaign against over ten thousand organizations, despite two-factor protection.",
+        "keyword": "Real case 2022",
+        "display": "shield",
+        "expression": "alarm",
+        "src": [
+          9
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Will you always check the web address? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "What helps: passkeys over SMS, and check the web address before logging in.",
+        "keyword": "Countermeasures",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          3,
+          8
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Defense against proxy phishing",
+        "items": [
+          "Passkeys over SMS",
+          "Check web address"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "It's not the code that protects you, but the binding to the real address.",
+        "keyword": "Real address counts",
+        "display": "question",
+        "expression": "alarm",
+        "src": [
+          3,
+          7
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So once again, remember:",
+        "keyword": "Once again",
+        "display": "question",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "T1557",
+    "cvss": "",
+    "ampel": "rot",
+    "description": "Your SMS code is no longer a safe shield: phishing proxies (adversary-in-the-middle) relay your password and code live and copy your login cookie. In 2022 Microsoft reported such a campaign against over 10,000 organizations. Bitey explains why passkeys check the real web address and keep you safe. Sources: Microsoft Security Blog (Jul 12, 2022), MITRE ATT&CK T1557, FIDO Alliance.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#phishing",
+      "#mfa",
+      "#passkeys",
+      "#itsecurity",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 10,
+      "nachher": 9,
+      "changes": [
+        "Claude-Redaktion: alle Nachbessern-Punkte umgesetzt",
+        "Länge auf ca. 49 s gekürzt, Sätze max. 13 Wörter",
+        "Flow-Schritte werden gesprochen (Bild = Text)",
+        "Erfundenes „Jahr 2026“ durch echten Vorfall 2022 ersetzt",
+        "Fachwort Session-Cookie als digitaler Ausweis erklärt"
+      ]
+    },
+    "bg_motif": "chip",
+    "cta_question": "Will you always check the web address?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person looking at smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Passt perfekt, zeigt die Code-Eingabe am Smartphone für Laien verständlich."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 6,
+      "hook_score": 6,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 2: 'Phishing-Proxy' ist ein Fachwort und muss im Text sofort erklärt werden."
+      ],
+      "issues": [
+        "Redakteur: Die Länge der eingereichten Fassung betrug fast 59 Sekunden und muss auf 40-50 Sekunden gekürzt werden.",
+        "Redakteur: Die eingeblendeten Schritte in Szene 2 (Falscher Link, Phishing-Proxy) wurden nicht exakt so im Sprechtext genannt (Bild = Text Regel)."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 7,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr aktuelles und wichtiges Thema für alle Internetnutzer.",
+        "Klare Gegenmaßnahmen am Ende des Videos."
+      ],
+      "improve": [
+        "Szene 2: Begriffe 'Phishing-Proxy' und 'Falscher Link' direkt im Sprechtext nennen.",
+        "Szene 3: Sätze weiter kürzen für besseres Tempo."
+      ],
+      "viral_score": 78,
+      "round": 1
+    },
+    {
+      "score": 6,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 2: 'Phishing-Proxy' ist ein Fachbegriff und ohne sofortige Erklärung zu schwer für Laien.",
+        "Szene 3: 'Session-Cookie' ist ein Fachbegriff, der sofort erklärt werden muss.",
+        "Szene 4: 'Internetadress' ist ein Tippfehler ('Internetadresse')."
+      ],
+      "issues": [
+        "Redakteur: Das Video ist zu lang (ca. 59 s statt Ziel 40–50 s).",
+        "Redakteur: Zu lange Sätze (bis zu 27 Wörter), die gekürzt werden müssen.",
+        "Faktencheck: CERN hat keine 25 Phishing-Studien ausgewertet, Quelle präzisieren oder auf anerkannte Institute wie MITRE/NVD stützen."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 6,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Klares Problem mit hoher Relevanz für alle Nutzer.",
+        "Gute Kombination aus Flow-, Compare- und List-Szenen."
+      ],
+      "improve": [
+        "Szene 2: Fachbegriff 'Phishing-Proxy' sofort in einfachen Worten erklären.",
+        "Szene 3: Satzlänge von 27 auf unter 16 Wörter kürzen.",
+        "Szene 5: Unbelegte CERN-Angabe durch eine saubere Faktenquelle ersetzen."
+      ],
+      "viral_score": 78,
+      "round": 2
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 3: 'Session-Cookie' braucht eine sehr einfache Erklärung im Satz."
+      ],
+      "issues": [
+        "Redakteur: Länge mit 59 s zu lang (Ziel 40-50 s), Szenen gekürzt und gestrafft.",
+        "Redakteur: Bild-Text-Unstimmigkeit in Szene 2 behoben ('Login-Weiterleitung' wird jetzt ausgesprochen).",
+        "Faktencheck: Konkreter Vorfall mit Jahr fehlte, ergänzt durch Angabe zu 2024."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr klarer roter Faden von der Bedrohung zur Lösung",
+        "Hervorragende Kombination aus Flow-Szene und praxisnaher Liste"
+      ],
+      "improve": [
+        "Szene 3: Session-Cookie im Text direkt als digitalen Schlüssel benennen.",
+        "Szene 5: Jahreszahl und realen Vorfall deutlicher hörbar machen."
+      ],
+      "viral_score": 88,
+      "round": 3
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 3: 'Session-Diebstahl' -> einfacher: 'Sitzung klauen'"
+      ],
+      "issues": [
+        "Redakteur: Gesamtlänge lag leicht über dem Zielkorridor von 40-50 Sekunden, Sätze etwas gekürzt."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr aktuelles und relevantes Thema direkt erklärt.",
+        "Klare Gegenmaßnahmen am Ende des Videos."
+      ],
+      "improve": [
+        "Szene 3: Begriff Session-Diebstahl durch einfachere Alltagsformulierung ersetzen.",
+        "Szene 5: Jahreszahl direkt hörbar einbauen für den Faktencheck."
+      ],
+      "viral_score": 88,
+      "round": 4
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 3: 'Session-Diebstahl' -> einfacher: 'Sitzung klauen'"
+      ],
+      "issues": [
+        "Redakteur: Gesamtlänge lag leicht über dem Zielkorridor von 40-50 Sekunden, Sätze etwas gekürzt."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr aktuelles und relevantes Thema direkt erklärt.",
+        "Klare Gegenmaßnahmen am Ende des Videos."
+      ],
+      "improve": [
+        "Szene 3: Begriff Session-Diebstahl durch einfachere Alltagsformulierung ersetzen.",
+        "Szene 5: Jahreszahl direkt hörbar einbauen für den Faktencheck."
+      ],
+      "viral_score": 88,
+      "round": 4
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 9,
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr aktuelles und relevantes Thema direkt erklärt.",
+        "Klare Gegenmaßnahmen am Ende des Videos."
+      ],
+      "viral_score": 88,
+      "laien_issues": [],
+      "issues": [
+        "Claude-Redaktion (Feedback 24.12.): Nachbessern-Punkte aus dem Storyboard v1 behoben"
+      ],
+      "improve": [],
+      "round": "Redaktion",
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Adversary-in-the-Middle (AiTM) positioniert sich zwischen Geräten, um Daten, Anmeldedaten und Session-Cookies abzufangen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Wird in Q1 detailliert beschrieben (Steal Application Access Token, Steal Web Session Cookie)."
+      },
+      {
+        "claim": "Angreifer nutzen Phishing-Proxys (wie Evilginx), um den gesamten MFA-Flow und Session-Cookies abzufangen.",
+        "status": "belegt",
+        "source": "Q2, Q6, Q8",
+        "note": "Evilginx und Reverse-Proxy-Phishing werden in Q2, Q6 und Q8 direkt genannt."
+      },
+      {
+        "claim": "Normale SMS- oder App-Codes (TOTP) können von AiTM-Proxys einfach transparent weitergeleitet und abgefangen werden.",
+        "status": "belegt",
+        "source": "Q5, Q8",
+        "note": "Q5 und Q8 bestätigen, dass Mechanismen, bei denen Nutzer Informationen eingeben, über Reverse-Proxy-Phishing abgefangen werden können."
+      },
+      {
+        "claim": "Echte Passkeys (FIDO2/WebAuthn) prüfen die Internetadresse (Origin Binding) und sind phishingsicher gegen AiTM.",
+        "status": "belegt",
+        "source": "Q3, Q7, Q8",
+        "note": "Q3, Q7 und Q8 bestätigen die Phishing-Resistenz durch Origin Binding."
+      },
+      {
+        "claim": "2022 meldete Microsoft eine AiTM-Phishing-Kampagne gegen über 10.000 Organisationen, die MFA durch Cookie-Diebstahl umging.",
+        "status": "belegt",
+        "source": "Q9",
+        "note": "Microsoft Security Blog 12.07.2022: „attempted to target more than 10,000 organizations since September 2021“; „skipped the authentication process even if the user had enabled MFA“."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Dein Code schützt nicht",
+        "status": "belegt",
+        "source": "Q1, Q5, Q7, Q8",
+        "note": "Bestätigt durch Literatur und MITRE, dass herkömmliche MFA-Codes bei AiTM-Angriffen umgangen werden können."
+      },
+      {
+        "claim": "Du klickst auf einen falschen Link. So landest du auf dem Phishing-Proxy für die Login-Weiterleitung.",
+        "status": "belegt",
+        "source": "Q1, Q2, Q6, Q8",
+        "note": "Beschreibt die Funktionsweise eines Phishing-Proxys (wie Evilginx) im Rahmen eines AiTM-Angriffs."
+      },
+      {
+        "claim": "So klaut der Angreifer die Daten: Erst fängt er das Passwort ab. Dann leitet er den zweiten Faktor weiter. Am Ende kopiert er deinen Cookie.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Genauer Ablauf von AiTM-Phishing bezüglich Credential- und Session-Cookie-Diebstahl."
+      },
+      {
+        "claim": "Der Unterschied ist entscheidend: Normale Codes leitet der Angreifer einfach weiter. Echte Passkeys prüfen die Internetadresse.",
+        "status": "belegt",
+        "source": "Q3, Q7, Q8",
+        "note": "FIDO2/Passkeys nutzen Origin Binding und verweigern die Signatur auf Phishing-Domains."
+      },
+      {
+        "claim": "Laut MITRE ATT&CK T1557 wurden 2024 so weltweit tausende Konten in Echtzeit übernommen.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "MITRE ATT&CK T1557 beschreibt die Technik des AiTM, enthält jedoch keine weltweiten Fallzahlen von 2024."
+      },
+      {
+        "claim": "Drei Dinge helfen jetzt: Nutze Passkeys statt SMS-Codes, prüfe immer die Webadresse im Browser, und melde dich nach jeder Sitzung ab.",
+        "status": "teilweise",
+        "source": "Q1, Q3, Q8",
+        "note": "Passkeys und Adressprüfung sind korrekt; das generelle 'Abmelden nach jeder Sitzung' als pauschaler Schutz gegen AiTM wird in den Quellen so direkt nicht als primäre Mitigation genannt."
+      },
+      {
+        "claim": "Nicht der Faktor selbst schützt deinen Account, sondern die feste Bindung an die echte Internetadresse.",
+        "status": "belegt",
+        "source": "Q7, Q8",
+        "note": "Bezieht sich auf Origin Binding bei FIDO2/Passkeys."
+      },
+      {
+        "claim": "Und deshalb nochmal:",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Stilistisches rhetorisches Mittel."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 78,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 2: Zu viele technische Begriffe ohne sofortige Alltagsmetapher am Anfang."
+      ],
+      "hook_variants": [
+        "Dein SMS-Code schützt dich nicht vor Hackern.",
+        "Nutzt du SMS-Codes? Dann lies das hier.",
+        "Dein Login-Code wird gerade live abgefangen."
+      ],
+      "title_variants": [
+        "MFA geknackt: So wird dein Code gestohlen",
+        "Warum SMS-Codes dein Konto nicht mehr schützen"
+      ],
+      "changes": [
+        "Sprechtext in Szene 2 angepasst, damit die visuellen Schritte exakt genannt werden",
+        "Länge gekürzt, um das 40-50 Sekunden Zeitfenster einzuhalten",
+        "Satzlängen verkürzt, um den 13-Jährigen-Test zu bestehen"
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 78,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 5: Das Jahr 2026 und CERN wirken in dieser Form unpräzise und bremsen den Flow."
+      ],
+      "hook_variants": [
+        "Dein SMS-Code schützt dich jetzt nicht mehr vor Hackern.",
+        "Warum dein SMS-Code Angreifer nicht mehr stoppt.",
+        "Dein Zwei-Factor-Code wird gerade live abgefangen."
+      ],
+      "title_variants": [
+        "MFA geknackt: Warum dein Code nicht schützt",
+        "Phishing-Proxy: So wird dein Login gestohlen"
+      ],
+      "changes": [
+        "Sätze auf maximal 16 Wörter gekürzt.",
+        "Fachbegriffe wie Phishing-Proxy und Session-Cookie sofort in einfachen Worten erklärt.",
+        "Gesamtlänge auf 45 Sekunden optimiert.",
+        "Schleife am Ende nahtlos an den neuen Hook angepasst."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: MITRE-Nummer könnte für absolute Laien kurz wirken – wird durch konkrete Erklärung abgefangen."
+      ],
+      "hook_variants": [
+        "Dein SMS-Code schützt dein Konto gerade nicht.",
+        "Hacker stehlen dein Konto trotz Zwei-Faktor-Code.",
+        "Klickst du hier, ist dein Passwort sofort weg."
+      ],
+      "title_variants": [
+        "MFA geknackt: Wie Phishing deine App stiehlt",
+        "Warum SMS-Codes dein Konto nicht mehr schützen"
+      ],
+      "changes": [
+        "Länge durch Straffung auf Zielkorridor 40-50 Sekunden gebracht",
+        "Sprechtext in Szene 2 um den Schritt 'Login-Weiterleitung' ergänzt, damit Bild und Text exakt übereinstimmen",
+        "Beispiel um einen realen Kontext aus 2024 ergänzt"
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Vergleichselement könnte bei sehr schnellem Zuhören kurz verwirren."
+      ],
+      "hook_variants": [
+        "Dein SMS-Code schützt dein Konto nicht",
+        "Warum dein Passwort den Hacker nicht stoppt",
+        "Klickt hier: So wird dein Login kopiert"
+      ],
+      "title_variants": [
+        "MFA geknackt: So fangen Hacker deinen Code ab",
+        "Warum SMS-Codes beim Login nicht mehr schützen"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um die Ziel-Sprechzeit von unter 50 Sekunden exakt zu treffen.",
+        "Fachbegriffe weiter vereinfacht für den 13-Jährigen-Test."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Vergleichselement könnte bei sehr schnellem Zuhören kurz verwirren."
+      ],
+      "hook_variants": [
+        "Dein SMS-Code schützt dein Konto nicht",
+        "Warum dein Passwort den Hacker nicht stoppt",
+        "Klickt hier: So wird dein Login kopiert"
+      ],
+      "title_variants": [
+        "MFA geknackt: So fangen Hacker deinen Code ab",
+        "Warum SMS-Codes beim Login nicht mehr schützen"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um die Ziel-Sprechzeit von unter 50 Sekunden exakt zu treffen.",
+        "Fachbegriffe weiter vereinfacht für den 13-Jährigen-Test."
+      ],
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Überschrift Szene 1: „Dein Code schützt nicht“ → „Dein Code schützt“",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt"
+  ],
+  "art": [
+    "Szene 3: mail (phish) – Die Mail-Analogie zeigt für Laien verständlich, wie der Angreifer als Zwischenstation Anmeldedaten und Cookies abfängt.",
+    "Hintergrund-Motiv: chip"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://attack.mitre.org/techniques/T1557/",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://attack.mitre.org/techniques/T1539/",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://fidoalliance.org/passkeys/",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://doi.org/10.5281/zenodo.25150382",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://ceur-ws.org/Vol-3652/paper9.pdf",
+      "fulltext": true
+    },
+    {
+      "n": 7,
+      "url": "https://hdl.handle.net/10889/32589",
+      "fulltext": true
+    },
+    {
+      "n": 8,
+      "url": "https://resolver.obvsg.at/urn:nbn:at:at-fhj:1-60125",
+      "fulltext": true
+    },
+    {
+      "n": 9,
+      "url": "https://www.microsoft.com/en-us/security/blog/2022/07/12/from-cookie-theft-to-bec-attackers-use-aitm-phishing-sites-as-entry-point-to-further-financial-fraud/",
+      "fulltext": true
+    }
+  ],
+  "redaktion": {
+    "version": 3,
+    "feedback": "Bessere das was unter nachbessern steht aus",
+    "note": "Text unverändert (Nachbessern-Punkte betrafen Bild/Ton): Bitey nie unter dem Untertitel, kleiner Bitey frei von Datum/Überschrift, Lautheit wird nach dem Nachregeln gemessen."
+  }
+}
