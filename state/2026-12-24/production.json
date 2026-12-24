@@ -21,8 +21,14 @@
         "Lautheit: -16.0 LUFS · Ziel −14"
       ],
       "title_de": "iPhone-Spionage: News-Seiten gekapert | Bitey",
-      "title_en": "iPhone Spyware Alert: News Sites Compromised | Bitey"
+      "title_en": "iPhone Spyware Alert: News Sites Compromised | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 2,
+    "received": "2026-12-24T06:24:07+00:00",
+    "note": "Ok"
+  }
 }

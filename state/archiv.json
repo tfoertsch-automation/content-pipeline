@@ -332,6 +332,19 @@
         "published": "2026-12-23T14:58:50Z",
         "views": 42
       }
+    },
+    {
+      "key": "2026-12-24:threat",
+      "day": "2026-12-24",
+      "kind": "threat",
+      "version": 2,
+      "title_de": "iPhone-Spionage: News-Seiten gekapert | Bitey",
+      "title_en": "iPhone Spyware Alert: News Sites Compromised | Bitey",
+      "topic_title": "DarkSword-Exploits: Gekaperte Nachrichtenseiten stehlen iPhone-Daten",
+      "topic_id": "",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-24-v2",
+      "handed_over": "2026-12-24T06:24:53.933830+00:00"
     }
   ],
   "youtube_sync": "2026-12-24T05:40:58.241896+00:00"
