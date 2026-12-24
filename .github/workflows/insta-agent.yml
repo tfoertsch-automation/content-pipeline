@@ -1,0 +1,29 @@
+name: Instagram-Agent
+on:
+  schedule:
+    - cron: "11 6 * * 1"   # montags ca. 07:11 Berlin (Winterzeit)
+  push:
+    branches: [main]
+    paths: [".github/insta-now"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: state-writer
+  cancel-in-progress: false
+jobs:
+  insta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 -c "from pipeline import insta_agent; insta_agent.weekly()"
+      - if: always()
+        run: bash scripts/commit-state.sh "Instagram-Agent ${{ github.run_id }}"

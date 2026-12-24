@@ -47,6 +47,15 @@ def send(kind: str, day: str, prod: dict, script: dict) -> None:
             telegram.send(f"<code>{html.escape(s['cta_question'])} 👇</code>")
         telegram.send(f"📸 {flag} <b>Instagram Reels</b> – Beschreibung:")
         telegram.send(f"<code>{html.escape(ig_caption(s, lang))}</code>")
+        try:  # Instagram-Agent: Mehrwert-Kommentare für fremde Reels zum selben Thema
+            from . import insta_agent
+            ideas = insta_agent.comment_ideas(script, lang)
+        except Exception:  # noqa: BLE001
+            ideas = []
+        if ideas:
+            telegram.send(f"💬 {flag} Kommentar-Vorlagen für fremde Reels zu diesem Thema (Reichweite, ohne Eigenwerbung):")
+            for c in ideas:
+                telegram.send(f"<code>{html.escape(c)}</code>")
         if "tiktok" in social_platforms():
             telegram.send(f"🎵 {flag} <b>TikTok</b> – Titel/Beschreibung:")
             telegram.send(f"<code>{html.escape(tt_caption(s, lang))}</code>")
