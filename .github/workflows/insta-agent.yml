@@ -1,7 +1,7 @@
 name: Instagram-Agent
 on:
   schedule:
-    - cron: "11 6 * * 1"   # montags ca. 07:11 Berlin (Winterzeit)
+    - cron: "11 6 * * 1-4"   # Mo–Do ca. 07:11 Berlin; läuft nur bis zum ersten erfolgreichen Lauf der Woche (Gemini-Kontingent)
   push:
     branches: [main]
     paths: [".github/insta-now"]

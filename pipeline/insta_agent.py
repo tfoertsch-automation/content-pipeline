@@ -151,9 +151,13 @@ def comment_ideas(script: dict, lang: str) -> list[str]:
         return []
 
 
-def weekly(log=print) -> None:
+def weekly(log=print, force: bool = False) -> None:
     from . import telegram
     d = _load()
+    ok_runs = [r for r in d.get("runs", []) if sum((r.get("n") or {}).values()) > 0]
+    if not force and ok_runs and (datetime.now(timezone.utc) - datetime.fromisoformat(ok_runs[-1]["time"])).days < 6:
+        log("Instagram-Agent: diese Woche schon erledigt")
+        return
     sug = d.setdefault("suggested", {})
     found = {}
     for lang in ("de", "en"):
