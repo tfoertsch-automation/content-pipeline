@@ -38,8 +38,14 @@
       "topic_id": "aitm-mfa",
       "improve": [],
       "title_de": "So hebeln Phishing-Proxys deinen SMS-Code aus | Bitey erklärt",
-      "title_en": "How phishing proxies bypass your SMS code | Bitey explains"
+      "title_en": "How phishing proxies bypass your SMS code | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 3,
+    "received": "2026-12-24T15:20:03+00:00",
+    "note": "Ok"
+  }
 }
