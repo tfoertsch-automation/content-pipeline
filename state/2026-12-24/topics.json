@@ -1,0 +1,533 @@
+{
+  "token": "[BITEY-2026-12-24]",
+  "model": "gemini-flash-lite-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Apple Notfall-Updates: Kritische Zero-Day-Lücke geschlossen",
+      "title_en": "Apple emergency updates: Critical zero-day vulnerability patched",
+      "hook_de": "Apple warnt vor aktiven Angriffen auf iPhones und Macs.",
+      "hook_en": "Apple warns of active attacks targeting iPhones and Macs.",
+      "summary_de": "Apple hat in der Nacht zu Dienstag umfassende Updates wie iOS 27.3.1 und macOS 27.3.1 bereitgestellt. Grund ist eine aktiv ausgenutzte Schwachstelle, vor der der Konzern ausdrücklich warnt.",
+      "action_de": "Installieren Sie die aktuellen Sicherheitsupdates auf allen Apple-Geräten sofort.",
+      "why": "Betrifft Millionen Endanwender direkt privat und erfordert sofortiges Handeln.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Betrifft Milliarden private iPhone- und Mac-Nutzer weltweit.",
+      "known_public": 10,
+      "known_it": 9,
+      "viral_score": 95,
+      "viral_why": "Enormer Millionen-Verteiler, da fast jeder Zuschauer privat betroffen ist.",
+      "news_score": 9,
+      "viewer_impact": 10,
+      "story_score": 8,
+      "visual_score": 8,
+      "action_score": 9,
+      "strength_de": "Sofortige private Betroffenheit der Zuschauer.",
+      "weakness_de": "Regelmäßige Update-Meldungen können zu Gewöhnungseffekten führen.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 89
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "DarkSword-Exploits: Gekaperte Nachrichtenseiten stehlen iPhone-Daten",
+      "title_en": "DarkSword exploits: Hijacked news sites steal iPhone data",
+      "hook_de": "Der Besuch scheinbar harmloser Nachrichtenportale kann iPhones gefährden.",
+      "hook_en": "Visiting seemingly harmless news portals can compromise iPhones.",
+      "summary_de": "Sicherheitsforscher warnen vor neun internationalen Nachrichten-Websites, die mit den Exploit-Kchains Coruna und DarkSword präpariert wurden, um Passwörter, Nachrichten und Krypto-Wallets von iPhones abzugreifen.",
+      "action_de": "Besuchen Sie unbekannte Websites nur mit aktueller Software und aktivierten Schutzfunktionen.",
+      "why": "Drive-by-Compromise-Gefahr auf bekannten Nachrichtenportalen weltweit.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Trifft alle Internetnutzer, die Nachrichten-Websites über Mobilgeräte aufrufen.",
+      "known_public": 7,
+      "known_it": 6,
+      "viral_score": 82,
+      "viral_why": "Schockierender Effekt: Normale Nachrichtenseiten werden zur Krypto- und Passwortfalle.",
+      "news_score": 8,
+      "viewer_impact": 8,
+      "story_score": 8,
+      "visual_score": 7,
+      "action_score": 6,
+      "strength_de": "Hoher Gruselfaktor für normale Web-Nutzer.",
+      "weakness_de": "Konkrete Schutzmaßnahmen für Endnutzer beschränken sich auf allgemeines Surfen.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 72
+    },
+    {
+      "rank": 3,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "ServiceNow AI Platform: Kritische Lücke wird aktiv ausgenutzt",
+      "title_en": "ServiceNow AI Platform: Critical vulnerability actively exploited",
+      "hook_de": "ServiceNow-Plattformen stehen weltweit im Visier von Cyberkriminellen.",
+      "hook_en": "ServiceNow platforms worldwide are currently targeted by cybercriminals.",
+      "summary_de": "Die ServiceNow AI Platform enthält eine Schwachstelle durch unsichere Reflection (CVE-2026-138442). Angreifer können ohne Authentifizierung Sandbox-Restriktionen umgehen und beliebigen Code ausführen. CISA hat die Lücke offiziell in den KEV-Katalog aufgenommen.",
+      "action_de": "Setzen Sie die vom Hersteller empfohlenen Gegenmaßnahmen und Patches umgehend um.",
+      "why": "Es handelt sich um eine aktive Ausnutzung in einer weit verbreiteten Enterprise-Plattform.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+        "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Steckt in IT-Infrastrukturen vieler großer Unternehmen und Konzerne.",
+      "known_public": 2,
+      "known_it": 9,
+      "viral_score": 85,
+      "viral_why": "Hohe Dringlichkeit und prominentes Enterprise-Produkt mit aktivem KEV-Status.",
+      "news_score": 9,
+      "viewer_impact": 4,
+      "story_score": 7,
+      "visual_score": 6,
+      "action_score": 9,
+      "strength_de": "Extrem hohe Relevanz für Admins durch CISA-Warnung.",
+      "weakness_de": "Produkt ist bei Laien nahezu unbekannt.",
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 66
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Ivanti-Cybervorfall: Angreifer nutzen gestohlene Admin-Geheimnisse",
+      "title_en": "Ivanti cyber incident: Attackers use stolen admin secrets",
+      "hook_de": "Nach Ivanti-Hack greifen Angreifer gezielt auf verbundene Microsoft-Konten zu.",
+      "hook_en": "Following the Ivanti hack, attackers specifically target linked Microsoft accounts.",
+      "summary_de": "Nach dem Cyberangriff auf die Ivanti-IT-Service-Management-Cloud stellte Microsoft fest, dass Angreifer eigene Anmeldegeheimnisse für Microsoft-Tenants erstellt haben. Ein reines Zurücksetzen gestohlener Zugangsdaten reicht somit nicht aus.",
+      "action_de": "Prüfen Sie Microsoft-Tenants auf unerwartete App-Geheimnisse und ergreifen Sie sofortige Kontrollen.",
+      "why": "Zeigt eine raffinierte Persistenz-Methode nach Cloud-Einbrüchen.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Relevanter Cloud-Dienst für zahlreiche Enterprise-Organisationen.",
+      "known_public": 3,
+      "known_it": 8,
+      "viral_score": 78,
+      "viral_why": "Spannender Einblick in fortgeschrittene Angreifer-Techniken bei Cloud-Diensten.",
+      "news_score": 8,
+      "viewer_impact": 6,
+      "story_score": 8,
+      "visual_score": 6,
+      "action_score": 8,
+      "strength_de": "Spannende Detailanalyse zum Angreiferverhalten.",
+      "weakness_de": "Komplexer Hintergrund zu Cloud-Tenants.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 64
+    },
+    {
+      "rank": 5,
+      "kind": "event",
+      "ot": true,
+      "title_de": "Linux-Kernel: Rekordflut von 548 CVEs an nur einem Tag veröffentlicht",
+      "title_en": "Linux kernel: Record flood of 548 CVEs published in a single day",
+      "hook_de": "Über fünfhundert Schwachstellen auf einmal treffen das Rückgrat vieler Systeme.",
+      "hook_en": "Over five hundred vulnerabilities hit the backbone of many systems at once.",
+      "summary_de": "Das Linux-Kernel-Projekt hat an einem einzigen Tag 548 CVEs veröffentlicht – darunter eine 14 Jahre alte lokale Speicher-Leselücke im TUN-Netzwerktreiber. Begleitet wird dies von zahlreichen hochgelagerten CERT-Bund-Warnungen.",
+      "action_de": "Planen Sie zeitnahe Kernel-Updates für Ihre Linux-Server-Infrastruktur ein.",
+      "why": "Historischer CVE-Ansturm erfordert erhöhte Aufmerksamkeit im Admin-Bereich.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Betrifft Linux-Server, Cloud-Instanzen und industrielle OT-Systeme weltweit.",
+      "known_public": 4,
+      "known_it": 10,
+      "viral_score": 80,
+      "viral_why": "Die absurd hohe Zahl von über 500 CVEs an einem Tag sorgt garantiert für Staunen.",
+      "news_score": 9,
+      "viewer_impact": 5,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 7,
+      "strength_de": "Beeindruckende Zahlen und breite Relevanz im Server-Bereich.",
+      "weakness_de": "Kein einzelner exploitabler Bug im Fokus, sondern eine riesige Masse.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 64,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "basics",
+      "ot": false,
+      "title_de": "Supply-Chain-Angriffe: Warum das Update zur Falle wird",
+      "title_en": "Supply-chain attacks: Why the update becomes a trap",
+      "hook_de": "Vertrauenswürdige Software-Updates können heimlich Schadcode in Ihr Netzwerk schleusen.",
+      "hook_en": "Trusted software updates can stealthily smuggle malware into your network.",
+      "summary_de": "Angreifer attackieren zunehmend die Software-Lieferkette statt direkt die Firewalls. Kompromittierte Build-Server oder manipulierte Open-Source-Pakete zeigen, wie verhängnisvoll blentes Vertrauen in Updates sein kann.",
+      "action_de": "Nutzen Sie Software-Bill-of-Materials (SBOM) und prüfen Sie Abhängigkeiten streng.",
+      "why": "Grundlegendes Sicherheitskonzept, das angesichts aktueller Vorfälle unerlässlich ist.",
+      "ampel": "gelb",
+      "display": "question",
+      "cves": [],
+      "sources": [],
+      "confidence": "hoch",
+      "reach_de": "Jedes Unternehmen, das Software entwickelt oder einsetzt.",
+      "known_public": 4,
+      "known_it": 9,
+      "viral_score": 70,
+      "viral_why": "Vermittelt ein wichtiges Hintergrundwissen zu aktuellen Großangriffen.",
+      "news_score": 6,
+      "viewer_impact": 5,
+      "story_score": 6,
+      "visual_score": 7,
+      "action_score": 8,
+      "strength_de": "Zeitloses und hochaktuelles Grundlagenwissen.",
+      "weakness_de": "Keine tagesaktuelle Einzelschwachstelle, sondern konzeptionelles Thema.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 60,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Software-Lieferkette: Schadcode in PyMilvus-Bibliothek entdeckt",
+      "title_en": "Software supply chain: Malicious code discovered in PyMilvus library",
+      "hook_de": "Angreifer verseuchten das offizielle PyPI-Paket für KI-Entwickler mit Schadcode.",
+      "hook_en": "Attackers contaminated the official PyPI package for AI developers with malicious code.",
+      "summary_de": "Mehrere Sicherheitsfirmen warnen, dass die Version 3.0.6 des Python-Pakets PyMilvus mit einem fehlerhaften Skript ausgeliefert wurde, das auf Cloud- und KI-Entwickler-Anmeldeinformationen abzielte.",
+      "action_de": "Prüfen Sie eingesetzte PyMilvus-Versionen und aktualisieren Sie auf bereinigte Releases.",
+      "why": "Aktueller Supply-Chain-Angriff mitten aus dem florierenden KI-Ökosystem.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Trifft Entwickler und Unternehmen, die KI- und Vektordatenbanken nutzen.",
+      "known_public": 3,
+      "known_it": 8,
+      "viral_score": 77,
+      "viral_why": "Kombiniert das Trend-Thema KI mit der akuten Gefahr von Lieferketten-Angriffen.",
+      "news_score": 8,
+      "viewer_impact": 4,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 8,
+      "strength_de": "Perfekter Mix aus KI-Hype und echter IT-Sicherheitsbedrohung.",
+      "weakness_de": "Betrifft primär Python- und KI-Entwickler.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 59,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Movable Type & CatDV: CISA warnt vor neuen KEV-Schwachstellen",
+      "title_en": "Movable Type & CatDV: CISA warns of new KEV vulnerabilities",
+      "hook_de": "Vier frisch entdeckte Lücken in CMS- und Mediaservern werden aktiv ausgenutzt.",
+      "hook_en": "Four newly discovered flaws in CMS and media servers are actively exploited.",
+      "summary_de": "CISA hat vier weitere Sicherheitslücken in den KEV-Katalog aufgenommen, darunter Command Injection in Six Apart Movable Type (CVE-2026-125615) sowie Authentifizierungsfehler und SQL-Injections in Quantum CatDV Server.",
+      "action_de": "Überprüfen Sie betroffene Server und spielen Sie die bereitgestellten Hersteller-Patches ein.",
+      "why": "Aktive Ausnutzung von Server-Komponenten erfordert schnelles Eingreifen.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-125615",
+        "CVE-2026-156441",
+        "CVE-2026-144980",
+        "CVE-2026-156442"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+        "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Spezielle Web-Server und Medieninfrastrukturen im professionellen Einsatz.",
+      "known_public": 1,
+      "known_it": 7,
+      "viral_score": 65,
+      "viral_why": "Fasst mehrere kritische Server-Lücken kompakt zusammen.",
+      "news_score": 8,
+      "viewer_impact": 3,
+      "story_score": 6,
+      "visual_score": 6,
+      "action_score": 8,
+      "strength_de": "Klare Kompakte Warnung für Administratoren.",
+      "weakness_de": "Betrifft eher nischige Enterprise-Software.",
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 55,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die heutige Bedrohungslage ist extrem angespannt: Kritische Zero-Day-Lücken und aktiv ausgenutzte Schwachstellen in ServiceNow, Apple-Systemen und Cloud-Diensten erfordern sofortiges Handeln. Zudem sorgen massive Supply-Chain-Angriffe und eine historische Welle an Linux-Kernel-CVEs für Alarmstimmung bei Administratoren.",
+    "incidents": [
+      {
+        "company": "Dicker Data",
+        "what_de": "Microsoft Cloud Solution Provider-Managementumgebungen wurden kompromittiert.",
+        "impact_de": "Mehrere Tenancies und Cloud-Kunden betroffen.",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "ampel": "rot"
+      },
+      {
+        "company": "Ivanti",
+        "what_de": "IT-Service-Management-Cloud wurde nach Cybervorfall offline genommen.",
+        "impact_de": "Kunden mussten Zugänge prüfen und absichern.",
+        "url": "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "ScyllaDB",
+        "what_de": "Angreifer drangen über bereits gelöschte Jenkins-Anmeldeinformationen erneut ein.",
+        "impact_de": "Scylla Cloud Services betroffen.",
+        "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Sompo",
+        "what_de": "Drittanbieter-Datenleck bei i-entry gefährdet Millionen Kundendatensätze.",
+        "impact_de": "Bis zu 27,57 Millionen Datensätze im Risiko.",
+        "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+        "ampel": "gelb"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Apple warnt vor aktiv ausgenutztem Exploit",
+        "note_de": "iOS 27.3.1, macOS 27.3.1 und weitere Updates stehen bereit.",
+        "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "PyMilvus-Release-Pipeline mit Schadcode manipuliert",
+        "note_de": "Angreifer zielten auf Cloud- und KI-Entwickler-Anmeldeinformationen.",
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Linux-Kernel-Projekt veröffentlicht 548 CVEs an einem Tag",
+        "note_de": "Darunter eine 14 Jahre alte lokale Speicher-Leselücke.",
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "DarkSword-Angriffe auf internationale Nachrichtenportale",
+        "note_de": "Erfassung von iPhone-Passwörtern und Krypto-Wallets.",
+        "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+        "ampel": "rot"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    }
+  ],
+  "explainers": [
+    {
+      "id": "aitm-mfa",
+      "scholar_query": "phishing multi-factor authentication bypass",
+      "kev_cwes": [
+        "CWE-287",
+        "CWE-294"
+      ],
+      "title_de": "Phishing, das MFA aushebelt (Adversary-in-the-Middle)",
+      "title_en": "Phishing that beats MFA (adversary-in-the-middle)",
+      "angle": "Wie AiTM-Phishing Session-Cookies stiehlt und damit MFA umgeht; warum FIDO2/Passkeys dagegen helfen.",
+      "sources": [
+        "https://attack.mitre.org/techniques/T1557/",
+        "https://attack.mitre.org/techniques/T1539/",
+        "https://fidoalliance.org/passkeys/"
+      ],
+      "viral_score": 75,
+      "known_public": 7,
+      "viral_why": "Betrifft jeden, der Zwei-Faktor-Authentifizierung nutzt und glaubt, damit absolut sicher zu sein.",
+      "origin": "backlog",
+      "total_score": 73,
+      "letter": "A"
+    },
+    {
+      "id": "supply-chain",
+      "scholar_query": "software supply chain attack",
+      "kev_cwes": [
+        "CWE-506",
+        "CWE-829"
+      ],
+      "title_de": "Supply-Chain-Angriffe: Wenn das Update der Angriff ist",
+      "title_en": "Supply-chain attacks: when the update is the attack",
+      "angle": "Verseuchte Pakete (npm/PyPI), kompromittierte Build-Systeme und Updates; warum ein Paket tausende Firmen trifft; Gegenmaßnahmen: Pinning, SBOM, Signaturen.",
+      "sources": [
+        "https://attack.mitre.org/techniques/T1195/",
+        "https://slsa.dev/spec/v1.0/about",
+        "https://www.cisa.gov/sbom"
+      ],
+      "viral_score": 82,
+      "known_public": 5,
+      "viral_why": "Betrifft jeden Entwickler und verdeutlicht die Gefahr manipulierter Open-Source-Pakete.",
+      "origin": "vortag",
+      "total_score": 64,
+      "letter": "B"
+    },
+    {
+      "id": "post-quantum-crypto",
+      "title_de": "Post-Quantum: Warum wir neue Verschlüsselung brauchen",
+      "title_en": "Post-Quantum: Why we need new encryption now",
+      "angle": "Erklärung, warum Quantencomputer heutige Verschlüsselung knacken könnten und warum Firmen wie Meta und Microsoft jetzt schon auf neue Standards umstellen. Das Prinzip 'Harvest Now, Decrypt Later'.",
+      "sources": [
+        "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+        "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
+      ],
+      "viral_score": 70,
+      "known_public": 6,
+      "viral_why": "Greift das futuristische und besorgniserregende Thema auf, dass heutige Daten später entschlüsselt werden.",
+      "origin": "vortag",
+      "total_score": 61,
+      "letter": "C"
+    },
+    {
+      "id": "sql-injection-backup",
+      "title_de": "SQL-Injection in Backups: Wie Datenrettung zum Einfallstor wird",
+      "title_en": "SQL Injection in Backups: How data recovery becomes an entry point",
+      "angle": "Erklärung, wie manipulierte Datenbanken in Backup-Prozessen ausgenutzt werden können, um Code auszuführen. Warum selbst vertrauenswürdige Funktionen wie Gerätesicherungen validiert werden müssen.",
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+      ],
+      "viral_score": 72,
+      "known_public": 5,
+      "viral_why": "Zeigt überraschend auf, dass selbst Backups potenziell gefährliche Sicherheitslücken bergen können.",
+      "origin": "vortag",
+      "total_score": 58,
+      "letter": "D"
+    },
+    {
+      "id": "unsafe-reflection",
+      "title_de": "Unsafe Reflection: Wenn Software fremden Code ausführt",
+      "title_en": "Unsafe Reflection: When software executes foreign code",
+      "angle": "Wie Angreifer über ungeprüfte Eingaben Klassen und Code manipulieren, um Sicherheits-Sandboxes zu umgehen. Ein Blick unter die Haube von Enterprise-KI-Plattformen.",
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+      ],
+      "viral_score": 60,
+      "known_public": 4,
+      "viral_why": "Erklärt anschaulich, wie Software unerwartet fremden Code ausführt.",
+      "origin": "vortag",
+      "total_score": 47,
+      "letter": "E"
+    }
+  ]
+}

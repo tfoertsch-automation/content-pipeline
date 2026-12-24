@@ -1,0 +1,900 @@
+[
+  {
+    "id": "CVE-2026-138442",
+    "kind": "cve",
+    "score": 93.2,
+    "kev": {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    "epss": {
+      "CVE-2026-138442": 0.02836
+    },
+    "cvss": {
+      "CVE-2026-138442": {
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: AI is worse for the climate than previously known",
+      "Hacker News: Chinese espionage op. has compromised The Intercept's confidential tip platform"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cybe",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-22T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 91.3,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "published": "2026-12-23T13:40:47+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um root Rechte zu erlangen, um einen Denial of Service herbeizuführen oder einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852",
+        "published": "2026-12-23T12:45:48+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Ausführung von beliebigem Code, die Ausweitung von Berechtigungen, die Offenlegung von Informationen, die Manipulation von Daten oder Denial-of-Service-Zustände.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2730",
+        "published": "2026-12-23T12:40:54+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Zustand herbeizuführen oder nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3579",
+        "published": "2026-12-23T12:35:58+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Daten oder den Systemzustand zu manipulieren, Denial-of-Service-Zustände herbeizuführen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3321",
+        "published": "2026-12-23T12:35:56+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 86.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um den Speicher zu beschädigen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2536",
+        "published": "2026-12-23T12:45:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um nicht näher spezifizierte Angriffe durchzuführen, dazu können DoS-Angriffe, die Offenlegung von Informationen, die Beschädigung des Speichers oder die Umgehung von Sicherheitsmaßnahmen gehören.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2527",
+        "published": "2026-12-23T12:45:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service zu verursachen oder eine nicht näher spezifizierte Auswirkung zu erzielen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3438",
+        "published": "2026-12-23T12:35:58+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel möglicherweise ausnutzen, um Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, den Speicher zu beschädigen, Denial-of-Service-Zustände zu verursachen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3444",
+        "published": "2026-12-23T12:35:57+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
+        "published": "2026-12-23T12:30:58+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-125615",
+    "kind": "cve",
+    "score": 82.7,
+    "kev": {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    "epss": {
+      "CVE-2026-125615": 0.26413
+    },
+    "cvss": {
+      "CVE-2026-125615": {
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: AI is worse for the climate than previously known"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability&nbsp; CVE-2026-156441 Quantum CatDV Server Missing ",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-23T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-156441",
+    "kind": "cve",
+    "score": 74.2,
+    "kev": {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    "epss": {
+      "CVE-2026-156441": 0.00817
+    },
+    "cvss": {
+      "CVE-2026-156441": {
+        "score": 9.1,
+        "severity": "CRITICAL",
+        "version": "3.1"
+      }
+    },
+    "community": [
+      "Hacker News: AI is worse for the climate than previously known"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability&nbsp; CVE-2026-156441 Quantum CatDV Server Missing ",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-23T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-144980",
+    "kind": "cve",
+    "score": 72.6,
+    "kev": {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
+    "epss": {
+      "CVE-2026-144980": 0.00759
+    },
+    "cvss": {
+      "CVE-2026-144980": {
+        "score": 8.7,
+        "severity": "HIGH",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: AI is worse for the climate than previously known"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability&nbsp; CVE-2026-156441 Quantum CatDV Server Missing ",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-23T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen erm gliche",
+    "kind": "event",
+    "score": 69.7,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder vertrauliche Informationen offenzulegen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2403",
+        "published": "2026-12-23T12:45:49+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Auslösung eines Denial-of-Service-Angriffs, die Manipulation oder Offenlegung von Daten, die Ausführung von beliebigem Code, die Erlangung erweiterter Berechtigungen oder die Umgehung von Sicher",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4302",
+        "published": "2026-12-23T08:34:26+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4224",
+        "published": "2026-12-23T08:34:24+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4181",
+        "published": "2026-12-23T08:34:22+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3822",
+        "published": "2026-12-23T08:33:55+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-156442",
+    "kind": "cve",
+    "score": 68.5,
+    "kev": {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    "epss": {
+      "CVE-2026-156442": 0.00457
+    },
+    "cvss": {
+      "CVE-2026-156442": {
+        "score": 7.7,
+        "severity": "HIGH",
+        "version": "3.1"
+      }
+    },
+    "community": [
+      "Hacker News: AI is worse for the climate than previously known"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability&nbsp; CVE-2026-156441 Quantum CatDV Server Missing ",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-23T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen erm glichen ",
+    "kind": "event",
+    "score": 60.1,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
+        "published": "2026-12-23T12:31:03+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
+        "published": "2026-12-23T12:30:49+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Eiin Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial-of-Service-Zustand zu erzeugen oder andere, nicht näher bezeichnete Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1870",
+        "published": "2026-12-23T08:31:55+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen oder nicht bekannte Auswirkungen zu erzielen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1827",
+        "published": "2026-12-23T08:31:52+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen oder nicht näher spezifizierte Auswirkungen zu erzielen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1465",
+        "published": "2026-12-22T11:15:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "hackers breach microsoft cloud partner environments at dicke",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "Hacker News: Microsoft's 1.4B Buildings"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+        "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "published": "2026-12-22T21:25:12+00:00"
+      }
+    ]
+  },
+  {
+    "id": "hackers behind ivanti breach signed in to microsoft tenants ",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "Hacker News: Ask HN: Are you going to stop using Claude at work?",
+      "Hacker News: Microsoft's 1.4B Buildings",
+      "Hacker News: Using GitHub from IPv6-only hosts"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+        "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in la",
+        "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "published": "2026-12-23T08:06:55+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ivanti stoppt it service management cloud nach cybervorfall",
+    "kind": "event",
+    "score": 54.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+    ],
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Ivanti stoppt IT-Service-Management-Cloud nach Cybervorfall",
+        "summary": "Um die Folgen eines Cyberangriffs einzudämmen, hat Ivanti die IT-Service-Management-Cloud offline genommen. Admins müssen ran.",
+        "url": "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html",
+        "published": "2026-12-22T07:47:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ios 27 3 1 macos 27 3 1 weitere updates verf gbar apple warn",
+    "kind": "event",
+    "score": 53.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "Hacker News: Show HN: Walk through Apple's first office"
+    ],
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "iOS 27.3.1, macOS 27.3.1 & weitere Updates verfügbar: Apple warnt vor Exploit",
+        "summary": "Apple hat in der Nacht zum Dienstag alle Betriebssysteme aktualisiert – inklusive älteren Versionen. Es gibt mindestens einen Bericht zu Angriffen.",
+        "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html",
+        "published": "2026-12-22T08:26:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel schwachstelle erm glicht denial o",
+    "kind": "event",
+    "score": 52.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein Angreifer kann eine Schwachstelle in Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3657",
+        "published": "2026-12-23T08:33:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2382",
+        "published": "2026-12-23T08:32:26+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu hoch adobe experience manager forms cloud service mehrer",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "Hacker News: Ask HN: What is your experience with DeepSeek harness?"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [hoch] Adobe Experience Manager Forms Cloud Service: Mehrere Schwachstellen",
+        "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Adobe Experience Manager Forms Cloud Service ausnutzen, um beliebigen Programmcode auszuführen und seine Privilegien zu erweitern.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5504",
+        "published": "2026-12-23T10:55:46+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu mittel linux kernel mehrere schwachstellen erm glichen n",
+    "kind": "event",
+    "score": 50.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5495",
+        "published": "2026-12-23T10:20:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update niedrig linux kernel mehrere schwachstellen erm glich",
+    "kind": "event",
+    "score": 50.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [niedrig] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1587",
+        "published": "2026-12-23T08:31:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel schwachstelle erm glicht nicht spez",
+    "kind": "event",
+    "score": 50.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4342",
+        "published": "2026-12-22T12:31:09+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel golang go module net image crypto mehrere schw",
+    "kind": "event",
+    "score": 47.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic's Crypto-Notes",
+      "Hacker News: Making sense of Anthropic's crypto dump",
+      "Hacker News: Web images leak private information",
+      "Hacker News: We Found the Crypto Wallets Used to Funnel 100s of Millions to Trump and Sons"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Golang Go-Module (Net, Image, Crypto: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Golang Go ausnutzen, um erweiterte Privilegien zu erlangen, Cross-Site-Scripting-Angriffe durchzuführen, Sicherheitsmaßnahmen zu umgehen oder einen Denial-of-Service-Zustand zu verursachen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1653",
+        "published": "2026-12-22T11:15:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "limitierungen f r entwickler anthropic zieht die leiter hint",
+    "kind": "event",
+    "score": 47.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic is speedrunning the \"trust\" problem",
+      "Hacker News: Tell HN: Anthropic doesn't need you forever",
+      "Hacker News: Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "Hacker News: Anthropic's Crypto-Notes"
+    ],
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Limitierungen für Entwickler: Anthropic zieht die Leiter hinter sich hoch",
+        "summary": "Anthropic erlaubt in Zukunft keine Forschung zu bestimmten LLM-Themen mehr. Das kann am Ende zu einem Angriff auf die Freiheit werden. Ein IMHO von Tim Elsner ( Souveränität , Urheberrecht )",
+        "url": "https://www.golem.de/news/limitierungen-fuer-entwickler-anthropic-zieht-die-leiter-hinter-sich-hoch-2612-216621.html",
+        "published": "2026-12-22T08:30:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic says open source maintainers patched 21 337 flaws ",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "Hacker News: Anthropic is speedrunning the \"trust\" problem",
+      "Hacker News: Tell HN: Anthropic doesn't need you forever",
+      "Hacker News: Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+        "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the me",
+        "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+        "published": "2026-12-23T19:36:16+00:00"
+      }
+    ]
+  },
+  {
+    "id": "548 linux kernel cves land in one day led by 14 year old loc",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Books where one page holds what took you years to learn?",
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: The Langlands Lab",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+        "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The",
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "published": "2026-12-23T12:16:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "scylla attacker got back in using stolen credentials scyllad",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Are you going to stop using Claude at work?",
+      "Hacker News: Google got Gemini back to the frontier",
+      "Hacker News: Using GitHub from IPv6-only hosts",
+      "Hacker News: Making AI represent knowledge more accurately using less space"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+        "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into th",
+        "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "published": "2026-12-23T10:00:46+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic and openai launch new ai models with stronger offe",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "Hacker News: Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "Hacker News: Show HN: Tracking HN sentiment on AI labs and their models",
+      "Hacker News: Anthropic is speedrunning the \"trust\" problem"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+        "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Li",
+        "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+        "published": "2026-12-22T12:01:04+00:00"
+      }
+    ]
+  },
+  {
+    "id": "openai s new gpt 6 2 cyber finds and patches flaws without s",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "Hacker News: Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "Hacker News: Forgejo repo on Codeberg potentially compromised",
+      "Hacker News: Cyberattack forces Japan's Suntory to halt alcohol, food shipments"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+        "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+        "published": "2026-12-22T13:47:29+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update kritisch vmware cloud foundation vsphere vcenter serv",
+    "kind": "event",
+    "score": 46.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [kritisch] VMware Cloud Foundation, vSphere, vCenter Server, ESXi, Workstation, Fusion und Tools: Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in VMware Cloud Foundation, vSphere, vCenter Server, ESXi, Workstation, Fusion und Tools ausnutzen, um beliebigen Code auszuführen, erweiterte oder Root-Rechte zu erlangen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen, als Root beliebige Dateien zu schreiben ",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4769",
+        "published": "2026-12-23T08:35:16+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch apple ios ipados macos und safari mehrere schwac",
+    "kind": "event",
+    "score": 45.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "Hacker News: Show HN: Walk through Apple's first office"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Apple iOS, iPadOS, macOS und Safari: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Apple iOS, Apple iPadOS, Apple macOS und Apple Safari ausnutzen, um Root-Rechte zu erlangen, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand auszulösen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5271",
+        "published": "2026-12-22T12:00:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "microsoft perception schickt ki agenten in die cyberabwehr",
+    "kind": "event",
+    "score": 43.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Microsoft's 1.4B Buildings"
+    ],
+    "news": [
+      {
+        "source": "Security-Insider",
+        "title": "Microsoft Perception schickt KI-Agenten in die Cyberabwehr",
+        "summary": "Microsoft Perception lässt in Microsoft Defender KI-Agenten Angriffswege suchen, Risiken bewerten und Lücken schließen. Die Plattform ist seit November allgemein verfügbar, doch einzelne Agenten und Integrationen bleiben in der Preview. Was die Agenten allein tun dürfen, muss jedes Sicherheitsteam vor dem Start festlegen.",
+        "url": "https://www.security-insider.de/microsoft-perception-ki-agenten-defender-a-cfe3504eb59a3939f5f06433d0495c51/",
+        "published": "2026-12-22T10:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "hackers deploy darksword on news sites to steal iphone passw",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Undocumented Hacker News Features",
+      "Hacker News: Anthropic's Crypto-Notes",
+      "Hacker News: Making sense of Anthropic's crypto dump",
+      "Hacker News: We Found the Crypto Wallets Used to Funnel 100s of Millions to Trump and Sons"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+        "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by Nove",
+        "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+        "published": "2026-12-23T11:41:17+00:00"
+      }
+    ]
+  },
+  {
+    "id": "hackers abuse pymilvus release pipeline to target cloud and ",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "Hacker News: GLM-5.4 Weights Released",
+      "Hacker News: Targeted model compression leads to compute multipliers"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+        "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credenti",
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "published": "2026-12-22T14:53:38+00:00"
+      }
+    ]
+  },
+  {
+    "id": "vendor breach puts up to 27 57 million sompo records at risk",
+    "kind": "event",
+    "score": 42.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "Hacker News: We Found the Crypto Wallets Used to Funnel 100s of Millions to Trump and Sons"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+        "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+        "published": "2026-12-23T11:49:58+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update kritisch linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 42.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "Hacker News: Tiny Hat Linux – the new distro for old computers"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [kritisch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um vertrauliche Informationen offenzulegen, Daten zu manipulieren, einen Denial-of-Service-Zustand zu verursachen oder seine Rechte zu erweitern.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2640",
+        "published": "2026-12-23T08:32:50+00:00"
+      }
+    ]
+  }
+]

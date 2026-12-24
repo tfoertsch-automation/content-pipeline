@@ -1,20 +1,20 @@
 {
   "stage": "research",
-  "day": "2026-12-23",
-  "started": "2026-12-23T03:40:53.720854+00:00",
+  "day": "2026-12-24",
+  "started": "2026-12-24T03:41:10.769178+00:00",
   "ok": true,
-  "kev": 2,
-  "items": 351,
-  "candidates": 281,
+  "kev": 6,
+  "items": 345,
+  "candidates": 258,
   "topics": [
-    "Apple patcht aktiv ausgenutzten iPhone Zero-Day",
-    "Google Chrome & Microsoft Edge: Kritische Browser-Lücken",
-    "ServiceNow AI Platform: Kritische Lücke im KEV-Katalog",
-    "9.000 Fake-Skills: KI-Agenten verteilen Windows-Malware",
-    "Zero-Day-Exploits: Wie die digitale Wunderwaffe funktioniert",
-    "Linux Kernel: BSI meldet mehrere schwere Schwachstellen",
-    "Post-Quantum-Ära: Chrome setzt harte Fristen",
-    "Industrie-IT im Visier: Warum OT-Sicherheit anders tickt"
+    "Apple Notfall-Updates: Kritische Zero-Day-Lücke geschlossen",
+    "DarkSword-Exploits: Gekaperte Nachrichtenseiten stehlen iPhone-Daten",
+    "ServiceNow AI Platform: Kritische Lücke wird aktiv ausgenutzt",
+    "Ivanti-Cybervorfall: Angreifer nutzen gestohlene Admin-Geheimnisse",
+    "Linux-Kernel: Rekordflut von 548 CVEs an nur einem Tag veröffentlicht",
+    "Supply-Chain-Angriffe: Warum das Update zur Falle wird",
+    "Software-Lieferkette: Schadcode in PyMilvus-Bibliothek entdeckt",
+    "Movable Type & CatDV: CISA warnt vor neuen KEV-Schwachstellen"
   ],
   "model": "gemini-flash-lite-latest",
   "source_errors": [
@@ -22,5 +22,5 @@
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-23T03:41:29.913910+00:00"
+  "finished": "2026-12-24T03:45:56.522832+00:00"
 }
