@@ -1,0 +1,22 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-24T05:54:42.305423+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "aitm-mfa",
+      "improve": [
+        "Szene 3: Begriff Session-Diebstahl durch einfachere Alltagsformulierung ersetzen.",
+        "Szene 5: Jahreszahl direkt hörbar einbauen für den Faktencheck.",
+        "Länge: 62 s (geschätzt) · Ziel 40–50 s",
+        "Längster Satz: 20 Wörter · Ziel ≤ 16",
+        "Bild = Text: Szene 2: Schritt „Phishing-Proxy“ wird eingeblendet, aber nicht gesprochen – im Sprechtext dieser Szene nennen; Szene 2: Schritt „Login-Weiterleitung“ wird eingeblendet, aber nicht gesprochen – im Sprechtext dieser Szene nennen"
+      ],
+      "title_de": "So hebeln Phishing-Proxys deinen SMS-Code aus | Bitey erklärt",
+      "title_en": "How phishing proxies bypass your SMS code | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

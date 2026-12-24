@@ -1,41 +1,31 @@
 {
   "stage": "produce",
-  "day": "2026-12-23",
-  "started": "2026-12-23T10:32:10.143516+00:00",
+  "day": "2026-12-24",
+  "started": "2026-12-24T05:41:50.271322+00:00",
   "ok": true,
   "jobs": [
     {
+      "kind": "threat",
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "iPhone-Spionage: News-Seiten gekapert | Bitey",
+      "factcheck_ok": false,
+      "viral": 90
+    },
+    {
       "kind": "explain",
       "ok": true,
-      "version": 6,
-      "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v6",
+      "version": 1,
+      "storyboard": true,
+      "title": "So hebeln Phishing-Proxys deinen SMS-Code aus | Bitey erklärt",
       "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
-      },
-      "score": 9,
-      "viral": 90,
-      "qa": {
-        "de": false,
-        "en": false
-      }
+      "viral": 88
     }
   ],
-  "finished": "2026-12-23T10:34:51.817314+00:00",
-  "version": 6,
-  "title": "Zero-Day: Wenn Angreifer schneller sind | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-23-v6",
+  "finished": "2026-12-24T05:54:44.197891+00:00",
+  "version": 1,
+  "title": "So hebeln Phishing-Proxys deinen SMS-Code aus | Bitey erklärt",
   "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 97%)"
-  },
-  "score": 9,
-  "viral": 90,
-  "qa": {
-    "de": false,
-    "en": false
-  }
+  "viral": 88
 }

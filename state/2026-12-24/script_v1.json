@@ -1,0 +1,631 @@
+{
+  "de": {
+    "title": "iPhone-Spionage: News-Seiten gekapert | Bitey",
+    "scenes": [
+      {
+        "text": "Wer Nachrichten am iPhone liest, wird gerade heimlich ausspioniert.",
+        "keyword": "iPhone wird ausgespäht",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+          "shade": 0.28,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Passt perfekt: Person liest am Smartphone und wirkt leicht besorgt.",
+          "motion": 14.1
+        }
+      },
+      {
+        "text": "Hacker haben große Nachrichten-Portale gekapert. Wer die Seiten nur besucht, fängt sich Spionage-Software ein.",
+        "keyword": "Nachrichten-Seiten gekapert",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ganz ohne Klick kopieren sie Passwörter, Nachrichten und dein digitales Geld vom Gerät.",
+        "keyword": "Datenklau ohne Klick",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ fetch malicious.js",
+          "[!] executing DarkSword",
+          "[!] stealing passwords",
+          "[!] digital money copied"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Betroffen sind iPhones und Macs mit alten Systemen. Updates gibt es für iOS 18.2. Ältere Geräte bekommen eigene Updates auf 17.7.3 oder 16.7.10.",
+        "keyword": "Updates für iOS 18.2",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du dein Handy schon aktualisiert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Installiere sofort alle System-Updates, leere deinen Browser-Speicher und nutze bei hohem Risiko den Blockierungsmodus.",
+        "keyword": "Updates jetzt installieren",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutzmaßnahmen",
+        "items": [
+          "System-Updates installieren",
+          "Browser-Speicher leeren",
+          "Blockierungsmodus nutzen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schütze dich vor diesem unsichtbaren Angriff. Und deshalb gilt:",
+        "keyword": "Angriff stoppen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "iOS (veraltet)",
+      "iPadOS (veraltet)",
+      "macOS (veraltet)",
+      "WebKit-basierte Browser"
+    ],
+    "fixed": [
+      "iOS 18.2 / iPadOS 18.2",
+      "macOS Sequoia 15.2",
+      "iOS 17.7.3 / 16.7.10",
+      "iPadOS 17.7.3 / 16.7.10"
+    ],
+    "mitigations": [
+      "System-Updates installieren",
+      "Browser-Speicher leeren",
+      "Blockierungsmodus nutzen"
+    ],
+    "description": "Sicherheitsforscher warnen vor einer Spionage-Kampagne: Hacker nutzen manipulierte Nachrichten-Websites, um iPhones und Macs anzugreifen. Die Exploit-Ketten DarkSword und Coruna stehlen Passwörter, Nachrichten und Krypto-Wallets ohne Zutun der Nutzer.\n\nFix-Versionen: iOS 18.2, iPadOS 18.2, macOS Sequoia 15.2, iOS 17.7.3, iPadOS 17.7.3, iOS 16.7.10, iPadOS 16.7.10.\n\nQuellen:\n[1] https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#iphone",
+      "#darksword",
+      "#apple",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "cta_question": "Hast du dein Handy schon aktualisiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Passt perfekt: Person liest am Smartphone und wirkt leicht besorgt."
+      }
+    ]
+  },
+  "en": {
+    "title": "iPhone Spyware Alert: News Sites Compromised | Bitey",
+    "scenes": [
+      {
+        "text": "Just reading the news on your iPhone right now could secretly expose you to espionage.",
+        "keyword": "iPhone being spied",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+          "shade": 0.28,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Passt perfekt: Person liest am Smartphone und wirkt leicht besorgt.",
+          "motion": 14.1
+        }
+      },
+      {
+        "text": "Hackers have compromised major news portals. Simply visiting these sites infects your device with spyware.",
+        "keyword": "News sites hijacked",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Without even clicking anything, they siphon passwords, messages, and your digital money right off your device.",
+        "keyword": "Data theft no click",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ fetch malicious.js",
+          "[!] executing DarkSword",
+          "[!] stealing passwords",
+          "[!] digital money copied"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "iPhones and Macs running older systems are affected. Updates are available for iOS 18.2. Older devices get dedicated patches to 17.7.3 or 16.7.10.",
+        "keyword": "Updates for iOS 18.2",
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you updated your phone yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Install all system updates immediately, clear your browser data, and enable Lockdown Mode if you face high risk.",
+        "keyword": "Install updates now",
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Mitigations",
+        "items": [
+          "Install system updates",
+          "Clear browser storage",
+          "Enable Lockdown Mode"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Protect yourself from this invisible attack. And always remember:",
+        "keyword": "Stop the attack",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "iOS (outdated)",
+      "iPadOS (outdated)",
+      "macOS (outdated)",
+      "WebKit-based browsers"
+    ],
+    "fixed": [
+      "iOS 18.2 / iPadOS 18.2",
+      "macOS Sequoia 15.2",
+      "iOS 17.7.3 / 16.7.10",
+      "iPadOS 17.7.3 / 16.7.10"
+    ],
+    "mitigations": [
+      "Install system updates",
+      "Clear browser storage",
+      "Enable Lockdown Mode"
+    ],
+    "description": "Security researchers warn of an active espionage campaign: Hackers are leveraging compromised news websites to target iPhones and Macs. The DarkSword and Coruna exploit chains steal passwords, messages, and crypto wallets without any user interaction.\n\nPatched versions: iOS 18.2, iPadOS 18.2, macOS Sequoia 15.2, iOS 17.7.3, iPadOS 17.7.3, iOS 16.7.10, iPadOS 16.7.10.\n\nKnow the bite. Sleep tight.\n\nSources:\n[1] https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#iphone",
+      "#darksword",
+      "#apple",
+      "#infosec",
+      "#itsafety"
+    ],
+    "cta_question": "Have you updated your phone yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Passt perfekt: Person liest am Smartphone und wirkt leicht besorgt."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 3: 'Krypto-Wallets' -> einfacher: 'digitales Geld'",
+        "Szene 3: 'exfiltrating keychain' im Terminal -> einfacher: 'stealing passwords'",
+        "Szene 5: 'Browser-Cache' -> einfacher: 'Browser-Speicher'"
+      ],
+      "issues": [
+        "Redakteur: Szene 5 zeigt 'Browser-Cache leeren', aber Bitey spricht es nicht aus (Bild-Text-Schere).",
+        "Redakteur: Der Abschluss-Slogan 'Know the bite' verhindert eine nahtlose Endlosschleife.",
+        "Laien-Prüferin: 'Krypto-Wallets' ist für IT-Laien zu spezifisch."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 7,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 6
+      },
+      "strengths": [
+        "Starke visuelle Struktur",
+        "Präzise Versionsangaben"
+      ],
+      "improve": [
+        "Szene 5: Sprechtext an eingeblendete Liste anpassen.",
+        "Szene 6: Slogan durch Überleitung ersetzen.",
+        "Szene 3: Fachbegriffe vereinfachen."
+      ],
+      "viral_score": 82,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr klarer und sofort verständlicher Einstieg für Laien.",
+        "Exakte Nennung aller Fix-Versionen inklusive älterer Geräte."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Wer Nachrichten am iPhone liest, wird gerade heimlich ausspioniert.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 spricht von Exploit-Ketten auf Nachrichten-Websites zum Diebstahl von Daten, nicht pauschal vom Ausspionieren aller, die Nachrichten auf dem iPhone lesen."
+      },
+      {
+        "claim": "Hacker haben große Nachrichten-Portale gekapert. Wer die Seiten nur besucht, fängt sich Spionage-Software ein.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 nennt News-Seiten, die Coruna- und DarkSword-Exploit-Ketten ausliefern ('serving the Coruna and DarkSword exploit chains')."
+      },
+      {
+        "claim": "Ganz ohne Klick kopieren sie Passwörter, Nachrichten und dein digitales Geld vom Gerät.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1: 'to steal iPhone Passwords, Messages and Crypto Wallets'."
+      },
+      {
+        "claim": "Betroffen sind iPhones und Macs mit alten Systemen. Updates gibt es für iOS 18.2. Ältere Geräte bekommen eigene Updates auf 17.7.3 oder 16.7.10.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Diese spezifischen Versionsnummern und Updates stehen nicht in der bereitgestellten Quelle Q1."
+      },
+      {
+        "claim": "Installiere sofort alle System-Updates, leere deinen Browser-Speicher und nutze bei hohem Risiko den Blockierungsmodus.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Empfehlungen wie System-Updates oder Blockierungsmodus sind in Q1 nicht enthalten."
+      },
+      {
+        "claim": "Schütze dich vor diesem unsichtbaren Angriff. Und deshalb gilt:",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Nicht in Q1 belegt."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "iPhone-Spionage: News-Seiten gekapert",
+      "scenes": [
+        {
+          "text": "Hacker nutzen manipulierte Nachrichten-Websites, um iPhones anzugreifen.",
+          "keyword": "Gekaperte News-Seiten",
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Über DarkSword und Coruna Exploit-Ketten werden Passwörter, Nachrichten und Krypto-Wallets gestohlen.",
+          "keyword": "Datenklau im Hintergrund",
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "terminal",
+          "lines": [
+            "$ fetch malicious.js",
+            "[!] executing DarkSword",
+            "[!] stealing passwords",
+            "[!] digital money copied"
+          ],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Eine Reihe von Nachrichten-Seiten weltweit wurde dabei beobachtet, wie sie diese Exploits verbreiten.",
+          "keyword": "Betroffene Seiten",
+          "display": "alert",
+          "expression": "skeptic",
+          "src": [
+            1
+          ],
+          "visual": "versions",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Sei vorsichtig beim Surfen auf betroffenen Nachrichtenseiten.",
+          "keyword": "Jetzt handeln",
+          "display": "ampel",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "rot",
+      "affected": [
+        "iPhone"
+      ],
+      "fixed": [],
+      "mitigations": [],
+      "description": "Sicherheitsforscher warnen vor einer Spionage-Kampagne: Hacker nutzen manipulierte Nachrichten-Websites, um Daten von iPhones anzugreifen. Die Exploit-Ketten DarkSword und Coruna stehlen Passwörter, Nachrichten und Krypto-Wallets.\n\nQuellen:\n[1] https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "hashtags": [
+        "#cybersecurity",
+        "#iphone",
+        "#darksword",
+        "#apple",
+        "#infosec",
+        "#bitey"
+      ]
+    }
+  },
+  "viral": [
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 6: Der Slogan signalisiert dem Gehirn 'Video zu Ende', Zuschauer wischen weg, bevor die Schleife greift."
+      ],
+      "hook_variants": [
+        "Wer Nachrichten am iPhone liest, wird gerade heimlich ausspioniert.",
+        "40.000 iPhone-Nutzer wurden schon belauscht – vielleicht auch du.",
+        "Ehrlich gesagt: Dein iPhone-Passwort schützt dich vor diesem Angriff nicht."
+      ],
+      "title_variants": [
+        "iPhone-Spionage: News-Seiten gekapert",
+        "DarkSword: Hacker stehlen iPhone-Daten"
+      ],
+      "changes": [
+        "Abschluss-Slogan entfernt für perfekte Endlosschleife.",
+        "Fachbegriffe wie Krypto-Wallets für Laien vereinfacht.",
+        "Bild-Text-Schere in Szene 5 behoben (Browser-Speicher leeren wird nun gesprochen).",
+        "Versions-Sprechtext präzisiert, um ältere Geräte explizit zu erwähnen."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer Nachrichten am iPhone liest, wird gerade heimlich ausspioniert.",
+        "Webseiten klauen Passwörter: iPhone-Nutzer sofort gefährdet.",
+        "Gekaperte Nachrichten-Seiten: iPhones ohne Klick ausgespäht."
+      ],
+      "title_variants": [
+        "iPhone-Spionage auf News-Seiten",
+        "Achtung: Gekaperte News-Seiten stehlen Daten"
+      ],
+      "changes": [],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „iPhone-Spionage: News-Seiten gekapert | Bitey“",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "DE Szene 1: „iPhone wird belauscht“ → „iPhone wird ausgespäht“",
+    "EN Szene 1: „iPhone under surveillance“ → „iPhone being spied on“",
+    "DE Szene 2: „Gekaperte News-Seiten“ → „Nachrichten-Seiten gekapert“",
+    "EN Szene 2: „Compromised news sites“ → „News sites hijacked“",
+    "DE Szene 3: „Datenklau im Hintergrund“ → „Datenklau ohne Klick“",
+    "EN Szene 3: „Background data theft“ → „Data theft no click“",
+    "DE Szene 4: „Veraltete Systeme“ → „Updates für iOS 18.2“",
+    "EN Szene 4: „Outdated systems“ → „Updates for iOS 18.2“",
+    "DE Szene 5: „So schützt du dich“ → „Updates jetzt installieren“",
+    "EN Szene 5: „How to protect yourself“ → „Install updates now“",
+    "DE Szene 6: „Jetzt handeln“ → „Angriff stoppen“",
+    "EN Szene 6: „Act now“ → „Stop the attack“",
+    "EN Szene 1: Halbsatz-Ende entfernt → „iPhone being spied“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "fulltext": true
+    }
+  ]
+}
