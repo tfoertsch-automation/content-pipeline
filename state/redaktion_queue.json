@@ -8,7 +8,7 @@
       "text"
     ],
     "queued": "2026-12-24T06:12:49.941575+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Bessere die Punkte aus nachbessern nach",
       "received": "2026-12-24T06:12:18+00:00",
@@ -16,7 +16,9 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "started": "2026-12-24T08:05:00+00:00"
+    "started": "2026-12-24T08:05:00+00:00",
+    "done": "2026-12-24T11:05:00+00:00",
+    "note": "v2 produziert (Nachbessern-Punkte aus Storyboard behoben); Rest-Punkte von v2 werden im Folgeeintrag bearbeitet."
   },
   {
     "day": "2026-12-24",
@@ -27,13 +29,14 @@
       "text"
     ],
     "queued": "2026-12-24T09:29:56.387142+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Bessere das was unter nachbessern steht aus",
       "received": "2026-12-24T09:28:37+00:00",
       "reuse_script": false,
       "auto_approve": false,
       "from_storyboard": false
-    }
+    },
+    "started": "2026-12-24T11:05:00+00:00"
   }
 ]
