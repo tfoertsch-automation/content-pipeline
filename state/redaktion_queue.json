@@ -29,7 +29,7 @@
       "text"
     ],
     "queued": "2026-12-24T09:29:56.387142+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Bessere das was unter nachbessern steht aus",
       "received": "2026-12-24T09:28:37+00:00",
@@ -37,6 +37,8 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "started": "2026-12-24T11:05:00+00:00"
+    "started": "2026-12-24T11:05:00+00:00",
+    "done": "2026-12-24T10:25:00+00:00",
+    "note": "v3 produziert: Bitey nie mehr unter dem Untertitel (geometrische Prüfung), kleiner Bitey frei von Datum/Überschrift, Lautheit nach dem Nachregeln berichtet (DE −14,3 / EN −14,2 LUFS), Ende digital still, Prüfer ok, keine offenen Nachbessern-Punkte."
   }
 ]
