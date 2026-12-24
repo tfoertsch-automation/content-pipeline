@@ -468,6 +468,7 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
               "first_pass": fc.get("claims", []), "corrected": True}
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
     script = _edit(script, True, topic, sources, reviews, fc, feedback, log)
+    script = _final_gate(script, True, topic, sources, fc, log)
     from . import art_director
     art = art_director.direct(script, topic, topic.get("_day", ""), log=log)
     brand_fixes = brand.enforce(script, "explain", "de")
@@ -809,6 +810,43 @@ def _edit(script: dict, explain: bool, topic: dict, sources: list, reviews: list
     return new
 
 
+def _final_gate(script: dict, explain: bool, topic: dict, sources: list, fc: dict, log, rounds: int = 2) -> dict:
+    """Schlussabnahme nach Redaktion/Faktencheck/Text-Redakteur: die GEMESSENEN Punkte (Länge, Satzlänge, Bild = Text,
+    Lesezeit, Pflichtinhalte) werden erneut geprüft. Bis 24.12. gingen Storyboards mit offenen „Nachbessern“-Punkten
+    raus, weil nach den Runden niemand mehr gemessen hat. Jetzt: gezielt nachbessern (Kürzen erlaubt), nur übernehmen,
+    wenn weniger Mängel und keine neuen unbelegten Aussagen."""
+    from . import cta, editor, scorecard
+    def bad_of(s):
+        return [f"{n}: {v}" for n, v, ok in scorecard.metrics(s, explain) if not ok and n != "Text-Redakteur"]
+    bad = bad_of(script)
+    src = "\n".join(s.get("text", "")[:1500] for s in sources)
+    tw = (82, 98) if explain else (62, 82)
+    for r in range(rounds):
+        if not bad:
+            break
+        log(f"Schlussabnahme Runde {r + 1}: {len(bad)} gemessene Mängel → gezielt nachbessern")
+        new = editor.polish(script, explain, topic.get("title_de") or topic.get("title", ""), src, cta.loop(), log=log,
+                            open_points=["GEMESSENER MANGEL (Pflicht): " + b for b in bad], passes=1, target_words=tw,
+                            fact_notes=[f"{c.get('claim')}: {c.get('status')}" for c in fc.get("claims") or []][:12])
+        if new is script:
+            break
+        nb = bad_of(new)
+        if len(nb) >= len(bad):
+            log("Schlussabnahme: Nachbesserung nicht besser – bleibt")
+            break
+        try:
+            if _bad_claims(fact_check(new, sources)) > _bad_claims(fc):
+                log("Schlussabnahme: Nachbesserung bringt unbelegte Aussagen – bleibt")
+                break
+        except Exception as e:  # noqa: BLE001
+            log(f"Schlussabnahme: Gegenprüfung übersprungen: {llm.redact(str(e))[:80]}")
+        new["format"] = script.get("format", new.get("format"))
+        script, bad = new, nb
+    if bad:
+        log("Schlussabnahme: offen bleibt – " + "; ".join(bad)[:300])
+    return script
+
+
 def word_count(s: dict) -> int:
     return sum(len(sc["text"].split()) for sc in s.get("scenes", []))
 
@@ -832,6 +870,7 @@ def produce_scripts(topic: dict, candidates: list[dict], note: str = "", feedbac
             log("Korrektur des Faktenprüfers verworfen (hätte Pflicht-Szenen/Länge entfernt) – Hinweise bleiben in der Freigabe")
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
     script = _edit(script, False, topic, sources, reviews, fc, feedback, log)
+    script = _final_gate(script, False, topic, sources, fc, log)
     brand_fixes = brand.enforce(script, "threat", "de")
     en = translate(script)
     brand_fixes += ["EN: " + x for x in brand.enforce(en, "threat", "en")]

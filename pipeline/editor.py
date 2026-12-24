@@ -29,6 +29,9 @@ HANDWERK:
   („Dann sind deine Lampen offen“ ist unklar).
 - Korrekt und vorsichtig: nur Fakten aus Skript/Quellen, nichts dazuerfinden, keine falschen Gewissheiten
   („lokal ist sicher“ → „lokal ist schwerer angreifbar“); Zahlen/Jahre/Firmen nur, wenn belegt.
+- „Echter Vorfall mit Jahr“ heißt: ein datiertes Ereignis aus den Quellen (Kampagne, Angriff, Behördenmeldung) mit
+  Wer/Was/Wie viele. NIE eine Jahreszahl nur „hörbar einbauen“ (kein „bereits im Jahr <aktuelles Jahr>“, kein
+  Katalogeintrag wie „MITRE T1557 beschrieb …“ als Vorfall). Steht kein datierter Vorfall in den Quellen, Szene lassen.
 - Bleib beim gewählten Thema/Titel; ein Beispiel darf es illustrieren, aber nicht ersetzen.
 - Tonalität: freundlich, klar, leicht umgangssprachlich, per du, kein Clickbait-Geschrei, keine Ausrufezeichen-Ketten.
 - Aufzählungen: die Punkte in „items/steps/columns“ müssen wörtlich (Wortstamm) im gesprochenen Text vorkommen.
@@ -88,12 +91,14 @@ def _score(v) -> int:
 
 
 def polish(script: dict, explain: bool, topic_title: str, sources_text: str, loop: bool, log=print,
-           open_points: list | None = None, fact_notes: list | None = None, passes: int = 2) -> dict:
+           open_points: list | None = None, fact_notes: list | None = None, passes: int = 2,
+           target_words: tuple[int, int] | None = None) -> dict:
     """Redigiert das Skript in bis zu 2 Durchgängen (zweiter nur, wenn er sich selbst unter 9/10 bewertet);
     gibt es unverändert zurück, wenn eine Überarbeitung Struktur oder Inhalt verletzt."""
     cur, first = script, None
     for n in range(passes):
-        new = _pass(cur, explain, topic_title, sources_text, loop, log, open_points if n == 0 else None, fact_notes)
+        new = _pass(cur, explain, topic_title, sources_text, loop, log, open_points if n == 0 else None, fact_notes,
+                    target_words)
         if new is cur:
             break
         first = first if first is not None else (new.get("editor") or {}).get("vorher")
@@ -107,7 +112,8 @@ def polish(script: dict, explain: bool, topic_title: str, sources_text: str, loo
 
 
 def _pass(script: dict, explain: bool, topic_title: str, sources_text: str, loop: bool, log=print,
-          open_points: list | None = None, fact_notes: list | None = None) -> dict:
+          open_points: list | None = None, fact_notes: list | None = None,
+          target_words: tuple[int, int] | None = None) -> dict:
     scenes = script.get("scenes") or []
     if not scenes:
         return script
@@ -133,7 +139,7 @@ Redigiere jede Szene. Antworte als JSON:
 {{"vorher": 1-10 (ganze Zahl), "nachher": 1-10 (ganze Zahl, streng: 9 nur bei wirklich redaktionsreifem Text), "scenes": [{{"i": 0, "text": "...", "keyword": "...", "items": [], "steps": [],
 "columns": [], "list_title": "", "lines": []}}], "changes": ["max. 5 wichtigste Änderungen, je max. 12 Wörter"],
 "title": "optional besserer Titel (max. 60 Zeichen) oder leer"}}
-Gib nur Felder zurück, die die Szene vorher hatte; Wortzahl gesamt ±10 % zum Original."""
+Gib nur Felder zurück, die die Szene vorher hatte; {f"Wortzahl gesamt {target_words[0]}–{target_words[1]} (ohne Aufruf-Szene; GEMESSENE MÄNGEL haben Vorrang)" if target_words else "Wortzahl gesamt ±10 % zum Original"}."""
     try:
         d, _ = llm.generate_json(prompt)
         out = d.get("scenes") or []
@@ -142,7 +148,12 @@ Gib nur Felder zurück, die die Szene vorher hatte; Wortzahl gesamt ±10 % zum O
             return script
         before = sum(len(s.get("text", "").split()) for s in scenes)
         after = sum(len(str(o.get("text", "")).split()) for o in out)
-        if not before or abs(after - before) / before > 0.18:
+        if target_words:
+            lo_w, hi_w = target_words
+            ok_len = before and (lo_w * 0.92 <= after <= hi_w * 1.05 or abs(after - before) / before <= 0.18)
+        else:
+            ok_len = before and abs(after - before) / before <= 0.18
+        if not ok_len:
             log(f"Text-Redakteur: Länge {before}→{after} Wörter zu stark verändert – Fassung verworfen")
             return script
         new = json.loads(json.dumps(script))

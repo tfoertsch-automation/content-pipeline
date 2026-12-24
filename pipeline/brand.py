@@ -36,9 +36,9 @@ CTA_SECONDS = 14  # Puffer für die Sprechzeit des Aufrufs
 STOP = {"de": {"im", "in", "am", "an", "auf", "aus", "bei", "mit", "nach", "von", "vom", "zu", "zum", "zur", "für", "über",
                "unter", "per", "durch", "gegen", "ohne", "um", "und", "oder", "aber", "der", "die", "das", "den", "dem",
                "des", "ein", "eine", "einen", "einem", "einer", "ist", "sind", "wird", "werden", "hat", "kann", "so", "wie",
-               "als", "wenn", "dass", "nicht", "noch", "sehr", "ganz", "mehr", "&"},
+               "als", "wenn", "dass", "noch", "sehr", "ganz", "&"},  # „nicht“/„mehr“ NIE abschneiden: kehrt die Aussage um
         "en": {"in", "on", "at", "by", "of", "to", "for", "with", "from", "via", "and", "or", "but", "the", "a", "an",
-               "is", "are", "can", "will", "has", "as", "if", "that", "not", "more", "very", "&"}}
+               "is", "are", "can", "will", "has", "as", "if", "that", "very", "&"}}  # "not"/"more" bleiben
 
 
 def headline_safe(kw: str, lang: str) -> str:

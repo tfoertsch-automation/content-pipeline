@@ -282,8 +282,17 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         progress.step("Skript übernehmen/überarbeiten", force=True)
     new_voice = False
     if job.get("reuse_script") and prod["versions"]:
-        log("Nur neu vertonen/rendern – Skript bleibt unverändert")
-        res = json.loads(fl["script"](version - 1).read_text())
+        pre = fl["script"](version)
+        if pre.exists() and json.loads(pre.read_text()).get("en"):
+            # Claude-Redaktion hat das korrigierte Skript schon als neue Version abgelegt -> dieses verwenden
+            # (früher wurde hier stur die Vorversion geladen und die Korrektur ging verloren); Text neu -> neue Stimme
+            log("Skript der Claude-Redaktion wird übernommen (neu vertonen)")
+            res = json.loads(pre.read_text())
+            res.pop("qa", None)
+            new_voice = True
+        else:
+            log("Nur neu vertonen/rendern – Skript bleibt unverändert")
+            res = json.loads(fl["script"](version - 1).read_text())
         # aktuelle Markenregeln (z. B. Schleifen-Ende) auch auf übernommene Skripte anwenden;
         # ändert sich dabei gesprochener Text, wird die Stimme neu erzeugt statt wiederverwendet
         from . import brand

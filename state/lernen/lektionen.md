@@ -10,3 +10,4 @@
 - 2026-12-23: Zuschauer-Kommentar „Was ist mit iPads, die die 27 nie bekommen haben?“ → bei Sicherheitslücken IMMER alle Versionen mit Fix nennen, auch Updates für ältere Versionszweige/Geräte (Grafik, Sprechtext, Beschreibung).
 - 2026-12-24 (Creator-Videos): Vor dem Redigieren den Text als gelangweilter Zuschauer lesen, jede Wegwisch-Stelle neu schreiben.
 - 2026-12-24 (Creator-Videos): Kommentare erfolgreicher Videos zum selben Thema zeigen, was Zuschauer fragen → naheliegende Frage im Video beantworten.
+- 2026-12-24: Storyboard ging mit offenen „Nachbessern“-Punkten raus (62 s, 20-Wort-Satz, Flow-Schritte nicht gesprochen, erfundenes „bereits im Jahr 2026“, Überschrift ohne „nicht“) → Schlussabnahme misst nach dem Text-Redakteur erneut und bessert gezielt nach; „nicht/mehr“ wird in Überschriften nie abgeschnitten; Jahr nur als datierter echter Vorfall; CVSS nur bei echten CVEs; Redaktions-Skript wird bei reuse_script tatsächlich verwendet.
