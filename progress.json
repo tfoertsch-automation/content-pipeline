@@ -1,1 +1,13 @@
-{}
+{
+ "2026-12-24:explain": {
+  "version": 2,
+  "stage": "video",
+  "step": "Skript übernehmen/überarbeiten",
+  "detail": "",
+  "n": 1,
+  "of": 6,
+  "started": "2026-12-24T07:08:23.750232+00:00",
+  "updated": "2026-12-24T07:08:23.750254+00:00",
+  "run": "51532854940"
+ }
+}
