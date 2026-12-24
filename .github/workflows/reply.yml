@@ -32,12 +32,21 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           GH_TOKEN: ${{ github.token }}
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          CLAUDE_REDAKTION_TOKEN: ${{ secrets.CLAUDE_REDAKTION_TOKEN }}  # nur ob gesetzt: Sofortstart ankündigen
           # Abschlussprüfung 12 Uhr: Commit-Nachricht enthält [final] -> Erinnerung, wenn noch etwas offen ist
           FINAL_CHECK: ${{ (contains(github.event.head_commit.message, '[final]') || github.event.client_payload.final == true) && '1' || '0' }}
         run: python3 -m pipeline.check_reply
       - name: Status speichern
         if: always()
         run: bash scripts/commit-state.sh "Antwort ${{ github.run_id }}"
+      - name: Claude-Redaktion sofort starten (nach dem Commit, damit Claude den Eintrag sieht)
+        if: always()
+        env:
+          CLAUDE_REDAKTION_TOKEN: ${{ secrets.CLAUDE_REDAKTION_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python3 -m pipeline.redaktion fire
+          bash scripts/commit-state.sh "Redaktion-Start ${{ github.run_id }}"
 
   produce:
     needs: reply

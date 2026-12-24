@@ -69,7 +69,8 @@ def pending_jobs(day: str) -> list[dict]:
             fb = json.loads(f["fb"].read_text())
             jobs.append({"kind": kind, "choice": choice, "prod": prod, "feedback": fb.get("text", ""),
                          "reuse_script": bool(fb.get("reuse_script")), "from_storyboard": bool(fb.get("from_storyboard")),
-                         "auto_approve": bool(fb.get("auto_approve"))})
+                         "auto_approve": bool(fb.get("auto_approve")),
+                         "redaktion_note": str(fb.get("redaktion_note") or "")})
         elif not prod["versions"]:
             jobs.append({"kind": kind, "choice": choice, "prod": prod, "feedback": "", "reuse_script": False})
     return jobs

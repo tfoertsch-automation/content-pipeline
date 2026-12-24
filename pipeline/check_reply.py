@@ -189,6 +189,13 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
                     "Antworte auf <b>diese</b> Nachricht (wischen → Antworten) und schreib, was anders werden soll.",
                     "Änderung", ref={"kind": kind, "day": day})
     else:
+        from . import redaktion
+        if redaktion.active() and redaktion.open_for(day, kind) and redaktion.add_note(day, kind, text, received):
+            # Claude arbeitet schon an diesem Video: Antwort als Nachtrag mitgeben statt neues Feedback anzustoßen
+            notify.send(f"📎 {name}: Nachtrag an Claude übergeben",
+                        f"<i>{_esc(text)}</i>\nClaude berücksichtigt das vor der nächsten Version.",
+                        f"{token} Nachtrag an Claude: {text}")
+            return
         if len(prod["versions"]) >= 8:
             notify.send(f"{name}: maximal 8 Versionen erreicht",
                         "Für heute sind 8 Versionen erreicht. Tippe bei der letzten auf ✅ Freigeben.", "Max. 5 Versionen.")
@@ -213,10 +220,11 @@ def handle_video(d: Path, day: str, log: dict, kind: str = "threat", tg: list | 
                 notify.send(f"🔄 {name}: Änderung übernommen – v{version + 1} kommt",
                             f"Dein Feedback: <i>{_esc(text)}</i>", f"{token} Feedback: {text}")
             return
-        redaktion.enqueue(day, kind, version, text, cats, fb)
+        entry = redaktion.enqueue(day, kind, version, text, cats, fb)
         notify.send(f"🧑‍💻 {name}: Claude-Redaktion übernimmt",
-                    f"Dein Feedback: <i>{_esc(text)}</i>\nClaude behebt die Ursache (nicht nur dieses Video) und "
-                    "schickt dir die neue Version – meist innerhalb von 60–90 Minuten.",
+                    f"Dein Feedback: <i>{_esc(text)}</i>\n{redaktion.start_hint(entry)}, behebt die Ursache "
+                    "(nicht nur dieses Video) und meldet sich, sobald die neue Version produziert wird. "
+                    "Weitere Antworten zu diesem Video gehen als Nachtrag an Claude.",
                     f"{token} Feedback an Claude: {text}")
         return
         if auto:

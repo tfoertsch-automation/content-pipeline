@@ -278,6 +278,17 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     sb_stage = (os.environ.get("STORYBOARD", "1") == "1" and not job.get("reuse_script") and not job.get("auto_approve")
                 and (not pv0 or pv0[-1].get("storyboard")))
     progress.start(day, kind, version, "storyboard" if sb_stage else "video")
+    if job.get("redaktion_note"):  # Zwischenstand der Claude-Redaktion: was geändert wurde, und dass es jetzt läuft
+        try:
+            from . import telegram
+            if telegram.enabled():
+                nm = "Erklärvideo" if kind == "explain" else "Bug des Tages"
+                telegram.send(f"🧑‍💻 <b>Claude-Redaktion · {html.escape(nm)}</b>\n"
+                              f"{html.escape(job['redaktion_note'][:1500])}\n\n"
+                              f"▶️ v{version} wird jetzt produziert (ca. 10–20 Min.). Antworten hierauf gehen als "
+                              "Nachtrag an Claude.", ref={"kind": kind, "day": day})
+        except Exception as e:  # noqa: BLE001
+            log("Telegram (Redaktions-Zwischenstand):", e)
     if not sb_stage:
         progress.step("Skript übernehmen/überarbeiten", force=True)
     new_voice = False
@@ -553,7 +564,7 @@ def _send_telegram(kind, day, version, res, previews, body_html, warn, rel_url, 
                f"Viralität {last_v.get('viral_score', '–')}/100 · Fakten {fc} · Prüfer {qa_txt}"
                + (f"\nDein Feedback: <i>{html.escape(feedback[:200])}</i>" if feedback else "")
                + "\n\nAuf dieses Video <b>antworten</b> (nach links wischen):\n✅ <b>ok</b> = freigeben\n"
-                 "✏️ sonst einfach den Änderungswunsch schreiben\n⏱ Wird zur nächsten vollen :39-Uhrzeit verarbeitet.")
+                 "✏️ sonst einfach den Änderungswunsch schreiben\n⏱ Deine Antwort wird in ca. 1 Minute verarbeitet.")
         buttons = None  # Knöpfe brauchen einen Server für sofortige Reaktion – Antworten funktionieren zuverlässig
         de = next((p for p in previews if "_de_" in p.name), previews[0])
         en = next((p for p in previews if "_en_" in p.name), None)
