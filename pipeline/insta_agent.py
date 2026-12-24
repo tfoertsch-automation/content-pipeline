@@ -1,6 +1,6 @@
 """Instagram-Reichweiten-Agent (wie der LinkedIn-Agent, nur für Instagram).
 
-Einmal pro Woche (Montag früh):
+Einmal pro Woche (Freitag früh):
   1. sucht mit Gemini + Google-Suche aktive Security-/Tech-Accounts auf Instagram (DE für @bitey_bug_de,
      EN für @bitey_bug_en) – bevorzugt mittelgroße Accounts mit aktiver Community statt riesiger Accounts
      ohne Engagement,
