@@ -93,7 +93,7 @@
       "youtube_en": {
         "id": "3iuVyC2jR00",
         "published": "2026-12-18T12:41:27Z",
-        "views": 13
+        "views": 14
       }
     },
     {
@@ -119,7 +119,7 @@
       "youtube_en": {
         "id": "clGU32JuL8U",
         "published": "2026-12-19T09:02:06Z",
-        "views": 21
+        "views": 22
       }
     },
     {
@@ -231,7 +231,7 @@
       "youtube_de": {
         "id": "Iaw8dyNAGcU",
         "published": "2026-12-21T16:33:34Z",
-        "views": 100
+        "views": 101
       },
       "youtube_en": {
         "id": "8TzSQQ9drx4",
@@ -254,7 +254,7 @@
       "youtube_de": {
         "id": "epYeCUlDDsU",
         "published": "2026-12-22T16:25:07Z",
-        "views": 65
+        "views": 73
       },
       "youtube_en": {
         "id": "QYnFjzUNVVY",
@@ -302,12 +302,12 @@
       "youtube_de": {
         "id": "D7bE3dGOVQ8",
         "published": "2026-12-23T11:45:59Z",
-        "views": 117
+        "views": 114
       },
       "youtube_en": {
         "id": "yZJne62gtPc",
         "published": "2026-12-23T11:48:04Z",
-        "views": 37
+        "views": 36
       }
     },
     {
@@ -325,7 +325,7 @@
       "youtube_de": {
         "id": "FwvRGpMIVNc",
         "published": "2026-12-23T15:01:11Z",
-        "views": 72
+        "views": 74
       },
       "youtube_en": {
         "id": "AyP7QkTsAH4",
@@ -348,12 +348,12 @@
       "youtube_de": {
         "id": "1oZUcvrG_6Y",
         "published": "2026-12-24T07:03:14Z",
-        "views": 136
+        "views": 166
       },
       "youtube_en": {
         "id": "7HVadn4zLLw",
         "published": "2026-12-24T07:01:02Z",
-        "views": 6
+        "views": 7
       }
     },
     {
@@ -367,8 +367,18 @@
       "topic_id": "aitm-mfa",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-24-v3",
-      "handed_over": "2026-12-24T15:20:54.980233+00:00"
+      "handed_over": "2026-12-24T15:20:54.980233+00:00",
+      "youtube_de": {
+        "id": "x4SNyjEZ0f4",
+        "published": "2026-12-24T16:20:45Z",
+        "views": 8
+      },
+      "youtube_en": {
+        "id": "TtYpEp1Hmvo",
+        "published": "2026-12-24T16:18:19Z",
+        "views": 2
+      }
     }
   ],
-  "youtube_sync": "2026-12-24T14:55:38.385330+00:00"
+  "youtube_sync": "2026-12-24T16:55:38.858595+00:00"
 }
