@@ -8,12 +8,12 @@
  "2026-12-24:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Überschriften: DE Szene 1: „iPhone wird belauscht“ → „iPhone wird ausgespäht“; E",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-24T05:41:52.094023+00:00",
-  "updated": "2026-12-24T05:52:48.307074+00:00",
+  "updated": "2026-12-24T05:53:09.226180+00:00",
   "run": "51519707822"
  }
 }
