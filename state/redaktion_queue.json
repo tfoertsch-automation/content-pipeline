@@ -17,5 +17,23 @@
       "from_storyboard": false
     },
     "started": "2026-12-24T08:05:00+00:00"
+  },
+  {
+    "day": "2026-12-24",
+    "kind": "explain",
+    "version": 2,
+    "text": "Bessere das was unter nachbessern steht aus",
+    "cats": [
+      "text"
+    ],
+    "queued": "2026-12-24T09:29:56.387142+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Bessere das was unter nachbessern steht aus",
+      "received": "2026-12-24T09:28:37+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    }
   }
 ]
