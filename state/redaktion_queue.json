@@ -1,0 +1,20 @@
+[
+  {
+    "day": "2026-12-24",
+    "kind": "explain",
+    "version": 1,
+    "text": "Bessere die Punkte aus nachbessern nach",
+    "cats": [
+      "text"
+    ],
+    "queued": "2026-12-24T06:12:49.941575+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Bessere die Punkte aus nachbessern nach",
+      "received": "2026-12-24T06:12:18+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    }
+  }
+]
