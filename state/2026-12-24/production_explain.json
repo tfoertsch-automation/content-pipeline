@@ -16,6 +16,19 @@
       ],
       "title_de": "So hebeln Phishing-Proxys deinen SMS-Code aus | Bitey erklärt",
       "title_en": "How phishing proxies bypass your SMS code | Bitey explains"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-24T07:12:49.273153+00:00",
+      "feedback": "Bessere die Punkte aus nachbessern nach",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-24-v2",
+      "topic_id": "aitm-mfa",
+      "improve": [
+        "Lautheit: -16.6 LUFS · Ziel −14",
+        "Bildprüfung: 1 Fehler: Der Untertitel ('und folg Bitey.') überdeckt das Maskottchen (4 Kleinigkeit(en))"
+      ],
+      "title_de": "So hebeln Phishing-Proxys deinen SMS-Code aus | Bitey erklärt",
+      "title_en": "How phishing proxies bypass your SMS code | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
