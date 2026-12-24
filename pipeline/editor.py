@@ -31,7 +31,12 @@ HANDWERK:
   („lokal ist sicher“ → „lokal ist schwerer angreifbar“); Zahlen/Jahre/Firmen nur, wenn belegt.
 - Bleib beim gewählten Thema/Titel; ein Beispiel darf es illustrieren, aber nicht ersetzen.
 - Tonalität: freundlich, klar, leicht umgangssprachlich, per du, kein Clickbait-Geschrei, keine Ausrufezeichen-Ketten.
-- Aufzählungen: die Punkte in „items/steps/columns“ müssen wörtlich (Wortstamm) im gesprochenen Text vorkommen."""
+- Aufzählungen: die Punkte in „items/steps/columns“ müssen wörtlich (Wortstamm) im gesprochenen Text vorkommen.
+- GELANGWEILTER-ZUSCHAUER-TEST (Pflicht, vor dem Redigieren): Lies den Text als gelangweilter Zuschauer, der beim
+  kleinsten Leerlauf wegwischt. Markiere jede Stelle, an der du wegwischen würdest (Floskel, Wiederholung, Vorrede,
+  Pointe zu spät, unklarer Fachbegriff) und schreib genau diese Stellen neu.
+- ZUSCHAUERFRAGE VORWEGNEHMEN: Welche naheliegende Frage käme sofort in den Kommentaren (z. B. „Und ältere Geräte?“,
+  „Bin ich betroffen?“)? Wenn die Quellen sie beantworten, kurz mit beantworten."""
 
 
 def lessons() -> list[str]:
@@ -109,7 +114,9 @@ def _pass(script: dict, explain: bool, topic_title: str, sources_text: str, loop
     keep = ("text", "keyword", "items", "steps", "columns", "list_title", "lines")
     view = [{"i": i, "visual": s.get("visual", "mascot"), **{k: s[k] for k in keep if s.get(k)}} for i, s in enumerate(scenes)]
     les = lessons()
+    from . import vorbild
     prompt = f"""{CRAFT}
+{vorbild.lessons_text(15)}
 {"GELERNTE LEKTIONEN (aus früherem Feedback – unbedingt anwenden):" + chr(10) + chr(10).join("- " + x for x in les) if les else ""}
 FORMAT: {"Erklärvideo (40–50 s ≈ 82–100 Wörter)" if explain else "Bug des Tages (30–42 s ≈ 62–85 Wörter)"}.
 GEWÄHLTES THEMA: {topic_title}

@@ -111,3 +111,77 @@ def run(log=print) -> None:
                                 "videos": [{k: a[k] for k in ("id", "title", "views", "lang")} for a in analyses]},
                                ensure_ascii=False, indent=2))
     log(f"Vorbild-Agent: {len(analyses)} Vorbilder analysiert, {len(pats)} Regeln abgeleitet")
+
+
+_QCACHE: dict[str, list[str]] = {}
+
+
+def viewer_questions(query: str, log=print, n_videos: int = 4) -> list[str]:
+    if query in _QCACHE:  # pro Lauf nur einmal suchen (API-Kontingent schonen)
+        return _QCACHE[query]
+    _QCACHE[query] = out = _viewer_questions(query, log, n_videos)
+    return out
+
+
+def _viewer_questions(query: str, log=print, n_videos: int = 4) -> list[str]:
+    """Zuschauerfragen zum Thema (Tipp aus Creator-Videos 23.12.: Kommentare erfolgreicher Videos zeigen, was
+    Zuschauer wissen wollen). Sucht die meistgesehenen Videos der letzten 60 Tage zum Thema und sammelt Fragen
+    aus ihren Kommentaren – z. B. „Was ist mit iPads, die die 27 nie bekommen haben?“. Nur öffentlicher API-Schlüssel."""
+    key = os.environ.get("YOUTUBE_API_KEY", "")
+    if not key or not query.strip():
+        return []
+    try:
+        after = (datetime.now(timezone.utc) - timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        p = {"part": "snippet", "q": query[:90], "type": "video", "order": "viewCount", "publishedAfter": after,
+             "maxResults": n_videos, "key": key}
+        with urllib.request.urlopen("https://www.googleapis.com/youtube/v3/search?" + urllib.parse.urlencode(p),
+                                    timeout=20) as r:
+            ids = [it["id"]["videoId"] for it in json.loads(r.read()).get("items", [])]
+        qs: list[str] = []
+        for vid in ids:
+            try:
+                p = {"part": "snippet", "videoId": vid, "order": "relevance", "maxResults": 40,
+                     "textFormat": "plainText", "key": key}
+                with urllib.request.urlopen("https://www.googleapis.com/youtube/v3/commentThreads?"
+                                            + urllib.parse.urlencode(p), timeout=20) as r:
+                    for it in json.loads(r.read()).get("items", []):
+                        t = it["snippet"]["topLevelComment"]["snippet"]["textDisplay"].strip().replace("\n", " ")
+                        if "?" in t and 12 <= len(t) <= 220 and "http" not in t:
+                            qs.append(t)
+            except Exception:  # noqa: BLE001  (Kommentare deaktiviert o. Ä.)
+                continue
+        seen, out = set(), []
+        for q in qs:
+            k = q.lower()[:40]
+            if k not in seen:
+                seen.add(k)
+                out.append(q)
+        if out:
+            log(f"Zuschauerfragen: {len(out)} aus {len(ids)} Videos zu „{query[:40]}“")
+        return out[:10]
+    except Exception as e:  # noqa: BLE001
+        log(f"Zuschauerfragen: nicht verfügbar ({str(e)[:80]})")
+        return []
+
+
+def questions_block(topic: dict, log=print) -> str:
+    q = " ".join(str(topic.get(k, "")) for k in ("product", "title_de", "title")) or ""
+    if topic.get("cve") and topic.get("product"):
+        q = str(topic.get("product"))
+    qs = viewer_questions(q.strip()[:90], log=log)
+    if not qs:
+        return ""
+    return ("\nZUSCHAUERFRAGEN aus Kommentaren erfolgreicher Videos zu diesem Thema – die wichtigste naheliegende Frage "
+            "im Video kurz beantworten (nur mit Belegen aus den QUELLEN), damit sie nicht erst in unseren Kommentaren "
+            "kommt:\n" + "\n".join(f"- {x}" for x in qs))
+
+
+def lessons_text(limit: int = 25) -> str:
+    """Gelernte Regeln aus allen Rückmeldungen (state/lernen/lektionen.md) für alle Agenten."""
+    try:
+        lines = [l[2:].strip() for l in (STATE / "lernen" / "lektionen.md").read_text().splitlines() if l.startswith("- ")]
+    except Exception:  # noqa: BLE001
+        return ""
+    if not lines:
+        return ""
+    return "GELERNTE REGELN AUS ALLEN RÜCKMELDUNGEN (nie wieder falsch machen):\n" + "\n".join(f"- {l}" for l in lines[-limit:])

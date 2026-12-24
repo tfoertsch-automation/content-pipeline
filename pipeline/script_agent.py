@@ -416,6 +416,7 @@ BLICKWINKEL: {topic.get('angle', '')}
 
 RECHERCHE (aktuelle Faktensammlung mit Google-Suche; Zahlen nur übernehmen, wenn sie auch in den QUELLEN stehen):
 {brief or '(keine)'}
+{_questions(topic)}
 
 QUELLEN:
 {_src_block(sources)}
@@ -513,6 +514,7 @@ und sage das im Text – erfinde nie Versionsnummern.
 Die erste Szene ist der Hook, die letzte Szene endet mit "Know the bite. Sleep tight."
 "src" nennt die Quellennummern, die die Aussagen der Szene belegen.
 THEMA: {json.dumps(topic, ensure_ascii=False)}{extra}
+{_questions(topic)}
 
 QUELLEN:
 {_src_block(sources)}
@@ -693,6 +695,14 @@ def _recent_hooks(n: int = 6) -> list[str]:
     return hooks[:n]
 
 
+def _questions(topic: dict) -> str:
+    try:
+        from . import vorbild
+        return vorbild.questions_block(topic)
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def _style(explain: bool) -> str:
     from . import design, vorbild
     recent = _recent_hooks()
@@ -704,7 +714,7 @@ def _style(explain: bool) -> str:
     loop_rule = cta.LOOP_RULE if cta.loop() else ""
     return "\n".join(x for x in [STYLE_EXPLAIN if explain else STYLE, HOOK_TYPES, loop_rule,
                                   ("LETZTE HOOKS (anderen Typ und andere Formulierung wählen): " + " | ".join(recent))
-                                  if recent else "", vorbild.rules_text(), design.rules_text(), team] if x)
+                                  if recent else "", vorbild.rules_text(), vorbild.lessons_text(), design.rules_text(), team] if x)
 
 
 def _rules(explain: bool) -> str:

@@ -8,3 +8,5 @@
 - 2026-12-23 (Review): Derselbe Clip zweimal im Bug des Tages → Clips im Video immer verschieden.
 - 2026-12-23 (Review): Häufigste Rückläufer waren doppelte Frage, fehlender realer Vorfall, zu wenige Maßnahmen → feste Abnahme-Punkte in den Überarbeitungsrunden VOR dem Storyboard.
 - 2026-12-23: Zuschauer-Kommentar „Was ist mit iPads, die die 27 nie bekommen haben?“ → bei Sicherheitslücken IMMER alle Versionen mit Fix nennen, auch Updates für ältere Versionszweige/Geräte (Grafik, Sprechtext, Beschreibung).
+- 2026-12-24 (Creator-Videos): Vor dem Redigieren den Text als gelangweilter Zuschauer lesen, jede Wegwisch-Stelle neu schreiben.
+- 2026-12-24 (Creator-Videos): Kommentare erfolgreicher Videos zum selben Thema zeigen, was Zuschauer fragen → naheliegende Frage im Video beantworten.
