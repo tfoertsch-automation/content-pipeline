@@ -1,41 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-24",
-  "started": "2026-12-24T07:08:23.747483+00:00",
+  "started": "2026-12-24T10:06:22.845419+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 2,
+      "version": 3,
       "title": "So hebeln Phishing-Proxys deinen SMS-Code aus | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-24-v2",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-24-v3",
       "factcheck_ok": true,
       "voices": {
         "de": "gemini-3.8-flash-tts / Charon (Abgleich 83%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 91%)"
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 92%)"
       },
       "score": 8,
       "viral": 88,
       "qa": {
-        "de": false,
-        "en": false
+        "de": true,
+        "en": true
       }
     }
   ],
-  "finished": "2026-12-24T07:12:51.030871+00:00",
-  "version": 2,
+  "finished": "2026-12-24T10:14:00.099939+00:00",
+  "version": 3,
   "title": "So hebeln Phishing-Proxys deinen SMS-Code aus | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-24-v2",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-24-v3",
   "factcheck_ok": true,
   "voices": {
     "de": "gemini-3.8-flash-tts / Charon (Abgleich 83%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 91%)"
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 92%)"
   },
   "score": 8,
   "viral": 88,
   "qa": {
-    "de": false,
-    "en": false
+    "de": true,
+    "en": true
   }
 }
