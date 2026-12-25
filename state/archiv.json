@@ -22,7 +22,7 @@
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 72
+        "views": 73
       }
     },
     {
@@ -302,7 +302,7 @@
       "youtube_de": {
         "id": "D7bE3dGOVQ8",
         "published": "2026-12-23T11:45:59Z",
-        "views": 120
+        "views": 121
       },
       "youtube_en": {
         "id": "yZJne62gtPc",
@@ -348,12 +348,12 @@
       "youtube_de": {
         "id": "1oZUcvrG_6Y",
         "published": "2026-12-24T07:03:14Z",
-        "views": 183
+        "views": 184
       },
       "youtube_en": {
         "id": "7HVadn4zLLw",
         "published": "2026-12-24T07:01:02Z",
-        "views": 27
+        "views": 28
       }
     },
     {
@@ -394,12 +394,12 @@
       "youtube_de": {
         "id": "9FNNSUZ8wFU",
         "published": "2026-12-25T09:31:19Z",
-        "views": 51
+        "views": 63
       },
       "youtube_en": {
         "id": "79WSdyh1puc",
         "published": "2026-12-25T09:33:34Z",
-        "views": 12
+        "views": 31
       }
     },
     {
@@ -415,8 +415,18 @@
         "CVE-2026-125615"
       ],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-25-v5",
-      "handed_over": "2026-12-25T10:40:00.077777+00:00"
+      "handed_over": "2026-12-25T10:40:00.077777+00:00",
+      "youtube_de": {
+        "id": "PTfm_a2BHRU",
+        "published": "2026-12-25T13:45:31Z",
+        "views": 1
+      },
+      "youtube_en": {
+        "id": "BeWc36iKXW0",
+        "published": "2026-12-25T13:32:29Z",
+        "views": 3
+      }
     }
   ],
-  "youtube_sync": "2026-12-25T10:55:37.420590+00:00"
+  "youtube_sync": "2026-12-25T14:55:37.416440+00:00"
 }
