@@ -171,6 +171,7 @@ SCHEMA = """{
  "scenes": [
    {"text": "gesprochener Text dieser Szene (1–2 kurze Sätze)",
     "keyword": "Überschrift oben: vollständige kurze Überschrift (1–4 Wörter, max. 24 Zeichen), nie ein Halbsatz",
+    "beat_keywords": ["nur bei visual=mascot: für JEDEN weiteren Satz/Halbsatz der Szene ein neues Stichwort (1–3 Wörter, max. 24 Zeichen, steht im Satz), z. B. 'iOS 27.3.1', 'Trojaner' – sorgt für einen Bildwechsel alle 2–3 s"],
     "visual": "mascot|terminal|versions|mitigations",
     "lines": ["nur bei terminal: 3–5 symbolische Konsolenzeilen"],
     "display": "kev|cve|alert|ampel|shield|question",
@@ -245,6 +246,7 @@ SCHEMA_EXPLAIN = """{
  "title": "YouTube-Titel max. 70 Zeichen",
  "scenes": [
    {"text": "gesprochener Text (1–2 kurze Sätze)", "keyword": "Überschrift oben: vollständige kurze Überschrift (1–4 Wörter, max. 24 Zeichen), nie ein Halbsatz",
+    "beat_keywords": ["nur bei visual=mascot: für JEDEN weiteren Satz/Halbsatz der Szene ein neues Stichwort (1–3 Wörter, max. 24 Zeichen, steht im Satz), z. B. 'iOS 27.3.1', 'Trojaner' – sorgt für einen Bildwechsel alle 2–3 s"],
     "visual": "mascot|flow|compare|list|terminal",
     "steps": ["nur bei flow"], "columns": [{"title": "", "subtitle": "", "points": [""]}],
     "list_title": "nur bei list", "items": ["nur bei list"], "lines": ["nur bei terminal"],
@@ -630,6 +632,7 @@ def _clean(s: dict) -> dict:
         scenes.append({
             "text": t,
             "keyword": (sc.get("keyword") or "").strip()[:40],  # nie mitten im Satz abschneiden
+            "beat_keywords": [str(x).strip()[:24] for x in (sc.get("beat_keywords") or []) if str(x).strip()][:6],
             "display": sc.get("display") if sc.get("display") in DISPLAYS else "kev",
             "expression": sc.get("expression") if sc.get("expression") in EXPRESSIONS else "neutral",
             "src": sc.get("src") or [],

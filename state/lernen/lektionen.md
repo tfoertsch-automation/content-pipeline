@@ -17,3 +17,4 @@
 - 2026-12-25 (Erklärvideo v3): 35 s statt 40–50 s, obwohl das Storyboard passte → Sprechtempo neu gemessen (2,45 statt 2,05 Wörter/s seit dem Pausen-Kürzen); Wortziele Erklärvideo 100–120, Bug des Tages 72–95.
 - 2026-12-25 (Erklärvideo v3): „Untertitel-Sync 0,62 s“ war ein Knackser vor digitaler Stille, kein echter Versatz → Stimmeinsatz zählt erst bei anhaltendem Ton (≥ 60 ms); Schleifen-Ende „übernehmen,:“ → Komma vor dem Doppelpunkt wird entfernt; Übersetzung muss gleiche Szenenzahl haben (sonst zweiter Versuch).
 - 2026-12-25 (Erklärvideo v4, eigene Prüfung): 53 s statt 45 s – drei Versionsnummern machten aus 14 Wörtern 10 s Sprechzeit → Längenschätzung zählt Zahlen gesprochen mehrfach („9.3.2“ ≈ 5 Wörter, Jahr ≈ 2).
+- 2026-12-25 (Bildwechsel): Bitey-Szenen in Takte von 1,6–2,6 s teilen – je Takt neue Überschrift (Stichwort des Satzes), neuer Bildausschnitt und passende Anzeige (Beat-Agent).

@@ -672,7 +672,10 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1726"/><stop offset="1" stop-color="#132a42"/></linearGradient>
 <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="{CY if explain else AMPEL_COL.get(ampel, G)}" stop-opacity="0.16"/><stop offset="1" stop-color="#0b1726" stop-opacity="0"/></radialGradient>
 </defs>'''
-    from . import broll
+    from . import broll, beats as beatmod
+    for s_ in scenes:  # Beat-Agent: Bitey-Szenen in Takte mit eigener Überschrift/Bildausschnitt teilen
+        if s_.get("visual", "mascot") == "mascot" and os.environ.get("BEATS", "1") == "1":
+            s_["_beats"] = beatmod.plan(s_, meta["words"], lang)
     for s_ in scenes:  # Stock-Clips für markierte Szenen (Hook + max. 1 weitere) vorbereiten
         if s_.get("broll") and s_.get("visual", "mascot") == "mascot":
             s_["_broll"] = broll.frames(s_["broll"], s_["end"] - s_["start"], FPS, W, H, s_.get("broll_pick"))
@@ -742,7 +745,14 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1268, 0.40) if vis == "cta" else (540, 1215, 0.75) if vis == "compare"
                       else (985, 240, 0.26))  # klein oben rechts zwischen Datum und Überschrift-Kasten (beides frei, Redaktion 24.12.)
         mx, my, ms = 540 + (tx - 540) * pm, MASCOT_Y + (ty - MASCOT_Y) * pm, 1.72 - (1.72 - ts) * pm
-        my = mascot_clear_y(my, ms, PUNCH_ZOOM if vis == "mascot" else 1.0, 12 * (1 - 0.5 * p))  # Untertitel darf Bitey nie überdecken (Redaktion 24.12.)
+        bts = sc.get("_beats") if vis == "mascot" and not in_tail else None
+        bz, bx, by = beatmod.values(bts, age_s) if bts else (1.0, 0.0, 0.0)
+        if bts:  # Takt: Bitey springt mit dem Bildausschnitt mit (leicht), Anzeige passt zur Aussage
+            _, b_now, b_age = beatmod.current(bts, age_s)
+            disp = b_now["display"] if b_now else disp
+            mx += bx * 0.8
+            ms *= 1 + (bz - 1) * 0.35
+        my = mascot_clear_y(my, ms, PUNCH_ZOOM if vis == "mascot" and not bts else 1.0, 12 * (1 - 0.5 * p))  # Untertitel darf Bitey nie überdecken (Redaktion 24.12.)
         parts = [_background(t, ampel, CY if explain else None),
                  broll.layer(sc.get("_broll") or [], age_s, rest, FPS, W, H, first=1.0 if si == 0 else 0.0,
                              shade=(sc.get("broll_pick") or {}).get("shade", 0.22))
@@ -766,7 +776,11 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
                                 ampel=ampel, t=t, talk=float(talk[f]) if not in_tail else 0.0, blink=blink, rot=rot))
         # Dezenter Punch-in (Design-Studie: alle 2–3 s ein visueller Reiz) – nur Hintergrund/Clip und Bitey,
         # nie Texte, Grafiken, Kopfzeile oder Untertitel; in Grafik-Szenen und im Abspann gar nicht
-        if vis == "mascot" and not in_tail:
+        if bts:  # Beat-Schnitt: Hintergrund/Clip springt in den Ausschnitt des Takts (Bitey ist schon versetzt)
+            tf = beatmod.transform(bz, bx, by)
+            if tf:
+                parts = [f'<g {tf}>{"".join(parts[:3])}</g>', *parts[3:]]
+        elif vis == "mascot" and not in_tail:
             z = _punch(age_s)
             if z != 1.0:
                 tf = f'transform="translate(540 960) scale({z:.4f}) translate(-540 -960)"'
@@ -781,7 +795,14 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         else:
             # Szene 1: Überschrift ab dem ersten Bild voll sichtbar (entscheidet im Feed übers Weiterwischen)
             kw_age = t - sc["start"] + (1.0 if si == 0 else 0.0)
-            parts.append(_keyword(sc.get("keyword", ""), kw_age, sc["expression"] == "alarm", accent))
+            kw_txt = sc.get("keyword", "")
+            if bts:
+                bk, b_now, b_age = beatmod.current(bts, age_s)
+                if bk > 0 and b_now and not b_now.get("same"):
+                    kw_txt, kw_age = b_now["kw"], b_age
+                elif bk > 0 and b_now:
+                    kw_txt = b_now["kw"]
+            parts.append(_keyword(kw_txt, kw_age, sc["expression"] == "alarm", accent))
             parts.append(_subtitle(chunk, t, accent))
         if sources_line:
             parts.append(f'<text x="540" y="1640" text-anchor="middle" font-family="{FONT}" font-size="28" '
