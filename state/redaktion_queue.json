@@ -40,5 +40,24 @@
     "started": "2026-12-24T11:05:00+00:00",
     "done": "2026-12-24T10:25:00+00:00",
     "note": "v3 produziert: Bitey nie mehr unter dem Untertitel (geometrische Prüfung), kleiner Bitey frei von Datum/Überschrift, Lautheit nach dem Nachregeln berichtet (DE −14,3 / EN −14,2 LUFS), Ende digital still, Prüfer ok, keine offenen Nachbessern-Punkte."
+  },
+  {
+    "day": "2026-12-25",
+    "kind": "threat",
+    "version": 1,
+    "text": "Setze Punkt 1 unter nachbessern um",
+    "cats": [
+      "text"
+    ],
+    "queued": "2026-12-25T08:12:38.940268+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Setze Punkt 1 unter nachbessern um",
+      "received": "2026-12-25T08:11:24+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]

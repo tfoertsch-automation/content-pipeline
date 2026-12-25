@@ -1,18 +1,13 @@
 {
-  "time": "2026-12-25T06:40:39.659711+00:00",
+  "time": "2026-12-25T08:12:35.458013+00:00",
   "replies": [
     {
-      "kind": "topic",
-      "first_line": "1 D",
-      "parsed": {
-        "skip": false,
-        "ranks": [
-          1
-        ],
-        "note": "",
-        "explainer": "D",
-        "received": "Fri, 25 Dec 2026 07:14:23 +0100"
-      }
+      "kind": "threat",
+      "first_line": "Setze Punkt 1 unter nachbessern um"
+    },
+    {
+      "kind": "explain",
+      "first_line": "Ok"
     }
   ],
   "token": "[BITEY-2026-12-25]"
