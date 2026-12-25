@@ -50,7 +50,7 @@
       "text"
     ],
     "queued": "2026-12-25T08:12:38.940268+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Setze Punkt 1 unter nachbessern um",
       "received": "2026-12-25T08:11:24+00:00",
@@ -59,7 +59,9 @@
       "from_storyboard": false
     },
     "nachtraege": [],
-    "claimed_at": "2026-12-25T09:02:30+00:00"
+    "claimed_at": "2026-12-25T09:02:30+00:00",
+    "done": "2026-12-25T09:27:04+00:00",
+    "note": "v2 produziert: Szene 6 spricht alle drei eingeblendeten Maßnahmen (inkl. Fernzugriffs-Tools); Ursache behoben (bildtext.sync_panels). Prüfung: Sync 0,01 s, −14,3 LUFS, Ende sauber, Bildprüfung ok; EN 34,5 s (Heuristik-Grenze 35 s, Inhalt vollständig)."
   },
   {
     "day": "2026-12-25",
