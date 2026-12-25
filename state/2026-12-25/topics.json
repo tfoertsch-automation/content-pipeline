@@ -1,0 +1,520 @@
+{
+  "token": "[BITEY-2026-12-25]",
+  "model": "gemini-flash-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "event",
+      "ot": false,
+      "title_de": "KI-Hack kapert beliebte Gaming- und Download-Websites",
+      "title_en": "AI Tool Hijacks Five Gaming Download Sites to Spread Malware",
+      "hook_de": "Gefälschte Spieledownloads infizieren reihenweise Rechner über gekaperte Download-Seiten mit Malware.",
+      "hook_en": "Hijacked gaming websites are spreading nasty malware to thousands of computers.",
+      "summary_de": "Ein russischsprachiger Angreifer hat mithilfe eines KI-Penetration-Testing-Tools fünf Gaming- und Software-Portale übernommen. Echte Installationsdateien wurden durch Windows-Schadsoftware ersetzt, die Angreifern vollen Fernzugriff verschafft. Viele private Nutzer luden die Trojaner ahnungslos herunter.",
+      "action_de": "Kürzlich heruntergeladene Software auf Malware scannen und Passwörter vorsorglich ändern.",
+      "why": "Starke Betroffenheit normaler Nutzer und Gamer durch KI-unterstützte Supply-Chain-Infektionen.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Beliebte Download-Seiten für Computerspiele und Freeware mit Millionen privater Nutzer weltweit.",
+      "known_public": 7,
+      "known_it": 6,
+      "viral_score": 86,
+      "viral_why": "Private Endnutzer und Gamer sind direkt betroffen, was hohe Klickraten garantiert.",
+      "news_score": 9,
+      "viewer_impact": 9,
+      "story_score": 9,
+      "visual_score": 9,
+      "action_score": 8,
+      "strength_de": "Hohe Emotionalität für Gamer und Endanwender mit klarer Schadensgefahr.",
+      "weakness_de": "Betroffene Website-Namen müssen im Video allgemein gehalten werden.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 80
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Firefox & Thunderbird: BSI warnt vor mehreren Sicherheitslücken",
+      "title_en": "Firefox & Thunderbird: BSI Warns of Multiple Security Flaws",
+      "hook_de": "Mehrere gefährliche Sicherheitslücken bedrohen aktuell Nutzer von Firefox und Thunderbird gleichermaßen.",
+      "hook_en": "Critical security flaws are currently threatening millions of Firefox and Thunderbird users.",
+      "summary_de": "Das BSI stuft neue Schwachstellen in Mozilla Firefox, Firefox ESR und Thunderbird als hohes Risiko ein. Angreifer können Sicherheitsvorkehrungen umgehen, Berechtigungen erweitern oder schädliche Aktionen auf Endgeräten auslösen. Updates stehen für alle Plattformen bereit.",
+      "action_de": "Öffnen Sie das Einstellungsmenü von Firefox und Thunderbird, um die Updates sofort zu laden.",
+      "why": "Breites Verbraucherthema mit direktem Handlungsbedarf für Millionen Privatanwender.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5094"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Auf Millionen privaten und geschäftlichen Computern weltweit im täglichen Einsatz.",
+      "known_public": 9,
+      "known_it": 9,
+      "viral_score": 73,
+      "viral_why": "Fast jeder Zuschauer nutzt Browser und Mail-Clients und kann sofort updaten.",
+      "news_score": 7,
+      "viewer_impact": 9,
+      "story_score": 5,
+      "visual_score": 7,
+      "action_score": 10,
+      "strength_de": "Sehr hoher Alltagsbezug und kinderleichte Schutzmaßnahme für jedermann.",
+      "weakness_de": "Regelmäßige Browser-Updates wirken routiniert, Dringlichkeit muss klar sein.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 78
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": false,
+      "title_de": "PaperCut: KI-gestützte Zero-Day-Angriffe auf Druckserver",
+      "title_en": "PaperCut: AI-Driven Zero-Day Exploits Target Print Servers",
+      "hook_de": "Kriminelle greifen weltweit Druckerserver mit KI-gesteuerten Angriffen massenhaft an.",
+      "hook_en": "Criminals are attacking print servers worldwide using automated AI exploits.",
+      "summary_de": "PaperCut warnt vor der aktiven Ausnutzung mehrerer ungepatchter Zero-Day-Lücken in internetfähigen NG/MF-Servern. Angreifer setzen dabei auf mehrstufige, KI-generierte Angriffsmuster. Zahlreiche Unternehmen und Bildungseinrichtungen sind unmittelbar bedroht.",
+      "action_de": "Trennen Sie PaperCut-Server sofort vom öffentlichen Internet und prüfen Sie Zugriffsprotokolle.",
+      "why": "Ungepatchte Zero-Days unter aktiver Ausnutzung mit moderner KI-Methodik erfordern sofortige Reaktion.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Läuft in zahllosen Unternehmen, Universitäten und Behörden für das zentrale Druckmanagement.",
+      "known_public": 3,
+      "known_it": 9,
+      "viral_score": 88,
+      "viral_why": "Kombination aus KI-Angriffen und akuter Zero-Day-Gefahr sorgt für hohe Aufmerksamkeit.",
+      "news_score": 9,
+      "viewer_impact": 5,
+      "story_score": 8,
+      "visual_score": 8,
+      "action_score": 9,
+      "strength_de": "Faszinierender Aspekt KI-gesteuerter Angriffe auf kritische Büro-Infrastruktur.",
+      "weakness_de": "Druckersoftware klingt trocken, muss über den KI-Hack fesselnd inszeniert werden.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 67
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Linux-Kernel: Rekord von 548 Schwachstellen an einem Tag",
+      "title_en": "Linux Kernel: Record 548 Vulnerabilities Land in a Single Day",
+      "hook_de": "Unglaubliche 548 Sicherheitslücken im Linux-Kernel wurden an einem einzigen Tag veröffentlicht.",
+      "hook_en": "A massive 548 Linux kernel vulnerabilities were published in a single day.",
+      "summary_de": "Das Linux-Kernel-Projekt hat an einem einzigen Tag 548 neue CVEs veröffentlicht. Angeführt wird die Welle von einer 14 Jahre alten Schwachstelle im TUN-Netzwerktreiber, die unprivilegierten lokalen Nutzern das Auslesen von Kernel-Speicher erlaubt. Zahlreiche Distributionen rollen Notfall-Pakete aus.",
+      "action_de": "Bringen Sie installierte Linux-Kernel über Ihre Paketverwaltung schnellstmöglich auf den neuesten Stand.",
+      "why": "Historischer Höchststand veröffentlichter Kernel-Lücken mit breiter Auswirkung auf Server.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Treibt das gesamte Internet, Cloud-Rechenzentren, Android-Geräte und Embedded-Systeme an.",
+      "known_public": 5,
+      "known_it": 10,
+      "viral_score": 77,
+      "viral_why": "Die schiere Zahl 548 und ein 14 Jahre alter Bug faszinieren IT-Zuschauer.",
+      "news_score": 9,
+      "viewer_impact": 4,
+      "story_score": 7,
+      "visual_score": 8,
+      "action_score": 8,
+      "strength_de": "Beeindruckende Zahl als starker Aufhänger für das Short-Format.",
+      "weakness_de": "Viele Lücken sind lokal/theoretisch, Fokus auf den 14-Jahre-Bug lenken.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 64
+    },
+    {
+      "rank": 5,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Microsoft Tenants: Ivanti-Angreifer erzeugen geheime Hintertüren",
+      "title_en": "Microsoft Tenants: Ivanti Attackers Create Covert Backdoors",
+      "hook_de": "Hacker bauten sich unbemerkt eigene Hintertüren in fremde Microsoft-Mandanten ein.",
+      "hook_en": "Hackers built stealthy backdoors into corporate Microsoft tenants using stolen secrets.",
+      "summary_de": "Angreifer, die Zugangsdaten aus Ivantis Cloud-Service-Desk erbeuteten, drangen in Microsoft-Cloud-Umgebungen von Kunden ein. Dort erstellten sie eigene App-Secrets für legitime Anwendungen, um sich dauerhaften Zugriff zu sichern. Das bloße Austauschen kompromittierter Passwörter schließt die Angreifer nicht aus.",
+      "action_de": "Prüfen Sie Entra-ID-App-Registrierungen auf neu erstellte Secrets und verdächtige Anmeldungen.",
+      "why": "Perfide Persistenz-Methode in weit verbreiteten Microsoft-Unternehmensumgebungen.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Microsoft 365 und Azure Tenants sind das Fundament fast aller modernen Firmennetze.",
+      "known_public": 4,
+      "known_it": 9,
+      "viral_score": 76,
+      "viral_why": "Microsoft-Mandanten betreffen fast jeden IT-Admin und verdeutlichen raffinierte Hintertüren.",
+      "news_score": 8,
+      "viewer_impact": 4,
+      "story_score": 8,
+      "visual_score": 6,
+      "action_score": 8,
+      "strength_de": "Reale Warnung vor unsichtbaren Zweitschlüsseln in der eigenen Cloud.",
+      "weakness_de": "Komplexes Identitätsmanagement, bildlich als heimlicher Nachschlüssel erklärbar.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 62,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Quantum CatDV: Zero-Days erlauben Admin-Konto-Erstellung",
+      "title_en": "Quantum CatDV: Zero-Days Allow Remote Admin Account Creation",
+      "hook_de": "Zwei aktiv ausgenutzte Sicherheitslücken erlauben Angreifern die sofortige Erstellung von Admin-Konten.",
+      "hook_en": "Two actively exploited zero-days allow hackers to create rogue admin accounts.",
+      "summary_de": "Die US-Behörde CISA warnt vor zwei aktiv ausgenutzten Zero-Day-Lücken in Quantum CatDV Server. Eine fehlende Authentifizierung ermöglicht es nicht autorisierten Angreifern aus der Ferne, vollwertige Administrator-Accounts anzulegen. Eine zusätzliche SQL-Injection gefährdet die Datenintegrität.",
+      "action_de": "CatDV-Server unverzüglich isolieren oder Hersteller-Patches gemäß CISA-Anweisung einspielen.",
+      "why": "CISA-KEV-Eintrag mit Notfall-Frist und CVSS 9.1 bei aktiver Ausnutzung.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-156441",
+        "CVE-2026-156442"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+        "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Enterprise-Lösung zur Medienverwaltung bei TV-Sendern, Produktionsstudios und Großkonzernen.",
+      "known_public": 1,
+      "known_it": 6,
+      "viral_score": 75,
+      "viral_why": "Kritischer Exploit: Fremde Angreifer machen sich selbst per Klick zum Administrator.",
+      "news_score": 9,
+      "viewer_impact": 2,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 9,
+      "strength_de": "Drastische Auswirkung: Fremde schalten sich per Knopfdruck zum Admin frei.",
+      "weakness_de": "Nischenprodukt, Fokus muss auf dem drastischen Exploit-Mechanismus liegen.",
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 58,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Six Apart Movable Type: Kritische RCE-Lücke aktiv ausgenutzt",
+      "title_en": "Six Apart Movable Type: Critical RCE Flaw Actively Exploited",
+      "hook_de": "Eine kritische Schwachstelle in Movable Type wird bereits aktiv von Kriminellen ausgenutzt.",
+      "hook_en": "A critical flaw in Movable Type is being actively exploited right now.",
+      "summary_de": "CISA warnt vor aktiven Angriffen auf das Content-Management-System Six Apart Movable Type. Die Lücke im Installations-Assistenten erlaubt nicht authentifizierten Angreifern das Ausführen beliebiger Betriebssystem-Befehle per manipulierter Anfrage. Sie wird mit CVSS 9.3 als extrem kritisch eingestuft.",
+      "action_de": "Installieren Sie Sicherheits-Patches sofort oder sperren Sie den Zugriff auf Installationsskripte.",
+      "why": "Aktiv ausgenutzte Command Injection mit maximaler Auswirkung im CISA-KEV-Katalog.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-125615",
+        "CVE-2026-144980"
+      ],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Beliebtes CMS- und Publishing-System für Corporate-Websites und News-Plattformen.",
+      "known_public": 2,
+      "known_it": 7,
+      "viral_score": 68,
+      "viral_why": "Sehr hoher CVSS-Score und CISA-Notfallwarnung signalisieren unmittelbare Gefahr.",
+      "news_score": 8,
+      "viewer_impact": 3,
+      "story_score": 6,
+      "visual_score": 6,
+      "action_score": 8,
+      "strength_de": "Einfaches Angriffsprinzip: Befehle direkt über das Webformular einschleusen.",
+      "weakness_de": "Movable Type ist weniger bekannt als WordPress, CMS-Gefahr allgemein betonen.",
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 57,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "event",
+      "ot": false,
+      "title_de": "ScyllaDB: Angreifer kehrt mit gelöschten Credentials zurück",
+      "title_en": "ScyllaDB Breach: Hacker Returns via Deleted Jenkins Credentials",
+      "hook_de": "Gelöschte Zugangsdaten reichten einem Hacker für den zweiten Einbruch bei ScyllaDB.",
+      "hook_en": "Deleted credentials still let a hacker break into ScyllaDB a second time.",
+      "summary_de": "Nach einem Einbruch in Scylla Cloud verschaffte sich der Täter erneut Zugriff auf die Systeme. Er nutzte gestohlene Credentials, die ScyllaDB zwar im Jenkins-Server gelöscht hatte, die von den ausstellenden Cloud-Diensten aber weiterhin akzeptiert wurden. Kundendaten und Quellcode sind kompromittiert.",
+      "action_de": "Widerrufen Sie kompromittierte Tokens immer direkt am Identitätsanbieter und nicht nur lokal.",
+      "why": "Eklatante Warnung vor Schein-Sicherheit bei der Bereinigung kompromittierter Cloud-Infrastrukturen.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Breit genutzte NoSQL-Datenbank bei Tech-Konzernen und großen SaaS-Plattformen.",
+      "known_public": 2,
+      "known_it": 8,
+      "viral_score": 79,
+      "viral_why": "Spannender Ermittlungs-Fail: Hacker kommt trotz Patch und Löschung einfach wieder.",
+      "news_score": 8,
+      "viewer_impact": 3,
+      "story_score": 8,
+      "visual_score": 7,
+      "action_score": 7,
+      "strength_de": "Hervorragende Lehrstunde für IT-Profis über unvollständige Incident-Bereinigung.",
+      "weakness_de": "Cloud-Architektur-Details müssen für Shorts extrem vereinfacht werden.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 56,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Eine Welle aktiver Zero-Day-Ausnutzungen betrifft Druckserver von PaperCut sowie Medien- und CMS-Systeme von Quantum und Six Apart. Gleichzeitig nutzen Angreifer gestohlene Zugangsdaten bei ScyllaDB, Redis und Ivanti-Kunden für persistente Hintertüren. IT-Verantwortliche müssen Schnittstellen und Cloud-Secrets sofort überprüfen.",
+    "incidents": [
+      {
+        "company": "ScyllaDB",
+        "what_de": "Einbrecher verschafften sich über bereits gelöschte Jenkins-Credentials erneuten Zugriff auf Cloud-Systeme.",
+        "impact_de": "Kundendaten und Quellcode in Entwicklungs- und Produktivumgebungen kompromittiert.",
+        "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Redis",
+        "what_de": "Nach einem vorherigen Einbruch wurden gestohlene Zugangsdaten für unbefugte Systemzugriffe verwendet.",
+        "impact_de": "Entwicklungssysteme betroffen, Angreifer versuchten weitere Zugriffe.",
+        "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Ivanti / Microsoft-Kunden",
+        "what_de": "Angreifer nutzten gestohlene Cloud-Desk-Zugangsdaten, um eigene App-Secrets in Microsoft-Tenants anzulegen.",
+        "impact_de": "Dauerhafter Backdoor-Zugriff auf Microsoft-Umgebungen betroffener Unternehmenskunden.",
+        "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Kansas Department of Labor",
+        "what_de": "Gouverneurin rief Notstand nach einem KI-gestützten Cyberangriff auf das Arbeitsministerium aus.",
+        "impact_de": "Behördenbetrieb massiv gestört, Notstandsverordnung erlassen.",
+        "url": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
+        "ampel": "rot"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Anthropic meldet 21.000 Patches durch KI-Scanner",
+        "note_de": "Maintainer behoben tausende gemeldete Lücken in Open-Source-Software.",
+        "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+        "ampel": "gruen"
+      },
+      {
+        "title_de": "Grafana schließt kritische Lücke in SQL-Ausdrücken",
+        "note_de": "Einfache Viewer konnten potenziell beliebigen Code auf dem Server ausführen.",
+        "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "SpaceX drosselte Starlink für ukrainische Drohnen",
+        "note_de": "Unternehmen bestätigte gezielte Geschwindigkeitsbegrenzungen für Militärdrohnen.",
+        "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "BSI warnt vor mehreren Schwachstellen in PHP",
+        "note_de": "Lücken ermöglichen Denial-of-Service und teils Ausführung von Schadcode.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5384",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Sicherheitslücken in Citrix Systems UniconOS gemeldet",
+        "note_de": "Rechteausweitung und Datenmanipulation möglich, Patches zeitnah anwenden.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5534",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    }
+  ],
+  "explainers": [
+    {
+      "id": "zombie-credentials-token-revocation",
+      "title_de": "Zombie-Tokens: Warum Passwort-Löschen Angreifer nicht aussperrt",
+      "title_en": "Zombie Tokens: Why deleting credentials fails to lock out hackers",
+      "angle": "Erklärt den Unterschied zwischen dem Löschen von Passwörtern und dem aktiven Widerrufen von API-Tokens und Secrets. Anhand aktueller Vorfälle wird gezeigt, wie Angreifer trotz scheinbar gelöschter Zugangsdaten im Netzwerk bleiben.",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+      ],
+      "viral_score": 84,
+      "known_public": 6,
+      "viral_why": "Betrifft jeden Cloud-Dienst und erklärt ein fatales Missverständnis bei Account-Sicherheit.",
+      "origin": "neu",
+      "total_score": 74,
+      "letter": "A"
+    },
+    {
+      "id": "supply-chain",
+      "scholar_query": "software supply chain attack",
+      "kev_cwes": [
+        "CWE-506",
+        "CWE-829"
+      ],
+      "title_de": "Supply-Chain-Angriffe: Wenn das Update der Angriff ist",
+      "title_en": "Supply-chain attacks: when the update is the attack",
+      "angle": "Verseuchte Pakete (npm/PyPI), kompromittierte Build-Systeme und Updates; warum ein Paket tausende Firmen trifft; Gegenmaßnahmen: Pinning, SBOM, Signaturen.",
+      "sources": [
+        "https://attack.mitre.org/techniques/T1195/",
+        "https://slsa.dev/spec/v1.0/about",
+        "https://www.cisa.gov/sbom"
+      ],
+      "viral_score": 82,
+      "known_public": 7,
+      "viral_why": "Zeigt eindrücklich, warum selbst offiziellen Software-Downloads nicht blind vertraut werden darf.",
+      "origin": "vortag",
+      "total_score": 72,
+      "letter": "B"
+    },
+    {
+      "id": "lotl",
+      "scholar_query": "living off the land",
+      "title_de": "Living off the Land: Angriffe nur mit Windows-Bordmitteln",
+      "title_en": "Living off the land: attacks using only built-in tools",
+      "angle": "Warum Angreifer PowerShell, WMI & Co. nutzen, wieso Virenscanner das schwer erkennen, was hilft.",
+      "sources": [
+        "https://www.cisa.gov/resources-tools/resources/identifying-and-mitigating-living-land-techniques",
+        "https://attack.mitre.org/techniques/T1059/001/",
+        "https://lolbas-project.github.io/"
+      ],
+      "viral_score": 74,
+      "known_public": 5,
+      "viral_why": "Spannender Einblick in Taktiken, die wie ein Spionageroman klingen.",
+      "origin": "backlog",
+      "total_score": 64,
+      "letter": "C"
+    },
+    {
+      "id": "os-command-injection",
+      "title_de": "Command Injection: Wenn Webseiten Systembefehle ausführen",
+      "title_en": "Command Injection: When websites execute system commands",
+      "angle": "Wie Angreifer durch unsauber gefilterte Web-Formulare direkte Shell-Befehle auf dem Server ausführen können. Warum Entwickler Benutzereingaben niemals blind an das Betriebssystem übergeben dürfen.",
+      "cves": [
+        "CVE-2026-125615"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+      ],
+      "viral_score": 75,
+      "known_public": 4,
+      "viral_why": "Anschauliche Erklärung des absoluten Albtraums für jeden Webserver-Betreiber.",
+      "origin": "neu",
+      "total_score": 61,
+      "letter": "D"
+    },
+    {
+      "id": "iec62443-zones",
+      "scholar_query": "IEC 62443",
+      "title_de": "OT-Security: Zonen und Conduits nach IEC 62443",
+      "title_en": "OT security: zones and conduits (IEC 62443)",
+      "angle": "Warum Industrienetze in Zonen mit Sicherheitsstufen aufgeteilt werden und Verbindungen (Conduits) kontrolliert sein müssen; einfaches Beispiel Büro → Leitstand → Steuerung.",
+      "sources": [
+        "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
+        "https://www.cisa.gov/topics/industrial-control-systems",
+        "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/ICS/ics_node.html"
+      ],
+      "viral_score": 62,
+      "known_public": 3,
+      "viral_why": "Wichtiges Grundlagenwissen für die Schnittstelle zwischen klassischer IT und Fabriksteuerung.",
+      "origin": "backlog",
+      "total_score": 49,
+      "letter": "E"
+    }
+  ]
+}

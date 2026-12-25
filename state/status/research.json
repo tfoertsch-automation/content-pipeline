@@ -1,26 +1,26 @@
 {
   "stage": "research",
-  "day": "2026-12-24",
-  "started": "2026-12-24T03:41:10.769178+00:00",
+  "day": "2026-12-25",
+  "started": "2026-12-25T03:40:48.032161+00:00",
   "ok": true,
-  "kev": 6,
-  "items": 345,
-  "candidates": 258,
+  "kev": 4,
+  "items": 322,
+  "candidates": 189,
   "topics": [
-    "Apple Notfall-Updates: Kritische Zero-Day-Lücke geschlossen",
-    "DarkSword-Exploits: Gekaperte Nachrichtenseiten stehlen iPhone-Daten",
-    "ServiceNow AI Platform: Kritische Lücke wird aktiv ausgenutzt",
-    "Ivanti-Cybervorfall: Angreifer nutzen gestohlene Admin-Geheimnisse",
-    "Linux-Kernel: Rekordflut von 548 CVEs an nur einem Tag veröffentlicht",
-    "Supply-Chain-Angriffe: Warum das Update zur Falle wird",
-    "Software-Lieferkette: Schadcode in PyMilvus-Bibliothek entdeckt",
-    "Movable Type & CatDV: CISA warnt vor neuen KEV-Schwachstellen"
+    "KI-Hack kapert beliebte Gaming- und Download-Websites",
+    "Firefox & Thunderbird: BSI warnt vor mehreren Sicherheitslücken",
+    "PaperCut: KI-gestützte Zero-Day-Angriffe auf Druckserver",
+    "Linux-Kernel: Rekord von 548 Schwachstellen an einem Tag",
+    "Microsoft Tenants: Ivanti-Angreifer erzeugen geheime Hintertüren",
+    "Quantum CatDV: Zero-Days erlauben Admin-Konto-Erstellung",
+    "Six Apart Movable Type: Kritische RCE-Lücke aktiv ausgenutzt",
+    "ScyllaDB: Angreifer kehrt mit gelöschten Credentials zurück"
   ],
-  "model": "gemini-flash-lite-latest",
+  "model": "gemini-flash-latest",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-24T03:45:56.522832+00:00"
+  "finished": "2026-12-25T03:46:54.023090+00:00"
 }
