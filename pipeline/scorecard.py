@@ -10,7 +10,9 @@ import re
 LABELS = [("hook", "Hook (stoppt das Wischen)"), ("verstaendlich", "Verständlichkeit für Laien"),
           ("spannung", "Spannungsbogen"), ("emotion", "Neugier / Betroffenheit"), ("nutzen", "Nutzen / Tipp"),
           ("bildsprache", "Bildsprache"), ("ende", "Schluss")]
-WPS = 2.05  # Sprechtempo der Stimme (Wörter pro Sekunde), gemessen an den Videos vom 13. und 19.12.
+WPS = 2.45  # Sprechtempo der Stimme (Wörter/s). Neu gemessen 25.12. an allen Videos seit 21.12. (Median DE 2,45;
+# vorher 2,05 aus dem 13./19.12. – seit dem Pausen-Kürzen spricht die Stimme schneller, Storyboards schätzten
+# die Länge ~20 % zu hoch, und fertige Erklärvideos kamen mit 35 s statt 40–50 s heraus)
 
 
 def _icon(v: float, top: float = 10) -> str:

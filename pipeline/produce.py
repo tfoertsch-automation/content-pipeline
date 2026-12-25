@@ -312,6 +312,8 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
                 before = [x.get("text") for x in res[lang_].get("scenes", [])]
                 had_cta = any(x.get("visual") == "cta" for x in res[lang_].get("scenes", []))
                 fx = brand.enforce(res[lang_], kind, lang_)
+                from . import bildtext
+                fx += bildtext.sync_panels(res[lang_])  # Maßnahmen-Grafik = gesprochene Punkte
                 if had_cta:
                     brand.add_cta(res[lang_], kind, lang_, res[lang_].get("cta_question", ""))
                 if [x.get("text") for x in res[lang_].get("scenes", [])] != before:

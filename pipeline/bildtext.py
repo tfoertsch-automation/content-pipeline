@@ -63,3 +63,26 @@ def check(script: dict) -> list[str]:
                 issues.append(f"Szene {i + 1}: „{m.group(0)}“ angekündigt, aber keine passende Liste/Schritte "
                               f"eingeblendet – als Liste oder Schritte zeigen und alle nennen")
     return issues
+
+
+def sync_panels(script: dict) -> list[str]:
+    """Maßnahmen-Grafik zeigt script["mitigations"], der Text-Redakteur schreibt aber Sprechtext und Szenen-„items“ um.
+    25.12.: eingeblendet „System auf Fernzugriffs-Tools prüfen“, gesprochen „jeden Drittanbieter-Download prüfen“
+    (die Szene hatte die passenden items, die Grafik nahm die alte Liste). Regel: Was gesprochen wird, wird gezeigt –
+    sind die Szenen-items gesprochen und die Liste nicht, ersetzt die Szenen-Liste die Grafik-Liste; sonst
+    übernimmt die Szene die Grafik-Liste (eine Quelle, keine zwei abweichenden Listen)."""
+    fixes = []
+    for i, sc in enumerate(script.get("scenes") or []):
+        if sc.get("visual") != "mitigations":
+            continue
+        text = sc.get("text", "")
+        mit = [x for x in (script.get("mitigations") or [])[:4] if isinstance(x, str) and x.strip()]
+        its = [x for x in (sc.get("items") or [])[:4] if isinstance(x, str) and x.strip()]
+        mit_ok = bool(mit) and all(_spoken(x, text) for x in mit)
+        its_ok = bool(its) and all(_spoken(x, text) for x in its)
+        if its_ok and not mit_ok:
+            script["mitigations"] = [str(x)[:34] for x in its]
+            fixes.append(f"Szene {i + 1}: Maßnahmen-Grafik zeigt jetzt die gesprochenen Punkte ({'; '.join(its)})")
+        elif mit and its != mit:
+            sc["items"] = list(mit)
+    return fixes

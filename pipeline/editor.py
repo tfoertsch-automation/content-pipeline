@@ -124,7 +124,7 @@ def _pass(script: dict, explain: bool, topic_title: str, sources_text: str, loop
     prompt = f"""{CRAFT}
 {vorbild.lessons_text(15)}
 {"GELERNTE LEKTIONEN (aus früherem Feedback – unbedingt anwenden):" + chr(10) + chr(10).join("- " + x for x in les) if les else ""}
-FORMAT: {"Erklärvideo (40–50 s ≈ 82–100 Wörter)" if explain else "Bug des Tages (30–42 s ≈ 62–85 Wörter)"}.
+FORMAT: {"Erklärvideo (40–50 s ≈ 100–120 Wörter)" if explain else "Bug des Tages (30–42 s ≈ 72–95 Wörter)"}.
 GEWÄHLTES THEMA: {topic_title}
 {"SCHLEIFEN-ENDE: der letzte Satz bricht so ab, dass der ERSTE Satz ihn grammatisch und inhaltlich fortsetzt – lies "
  "beide hintereinander laut; kein Slogan, keine Verabschiedung." if loop else ""}

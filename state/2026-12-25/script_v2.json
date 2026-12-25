@@ -1,0 +1,608 @@
+{
+  "de": {
+    "title": "KI-Hack: Trojaner in Gaming-Downloads | Bitey",
+    "scenes": [
+      {
+        "text": "Hacker kapern fünf bekannte Gaming-Portale und verteilen dort gefährliche Trojaner.",
+        "keyword": "Gamer werden gehackt",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "playing video games",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/04/29/37585-414024825_large.mp4",
+          "shade": 0.32,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Sehr passende Gaming-Optik, symbolisiert visuell den gehackten Zustand perfekt.",
+          "motion": 16.3
+        }
+      },
+      {
+        "text": "Ein russischsprachiger Angreifer knackte die Server mit einem neuen KI-Werkzeug.",
+        "keyword": "KI knackt Server",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Er ersetzte echte Programme heimlich durch Schadsoftware und steuert so deinen PC aus der Ferne.",
+        "keyword": "Hacker steuert deinen PC",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ remote_access: granted",
+          "[!] malware: active",
+          "[!] legitimate_file: replaced"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Scanne deinen Computer jetzt sofort auf Viren und ändere deine Passwörter.",
+        "keyword": "PC scannen & Passwörter",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du jetzt deinen PC komplett gescannt? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Mach einen Virenscan und prüfe dein System auf fremde Fernzugriffs-Tools. Lade Programme nur direkt beim Hersteller.",
+        "keyword": "Fernzugriff aufspüren",
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutzmaßnahmen",
+        "items": [
+          "Virenscan durchführen",
+          "Auf Fernzugriffs-Tools prüfen",
+          "Nur beim Hersteller laden"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein einziger verseuchter Download reicht. Und deshalb nochmal:",
+        "keyword": "Ein Download reicht",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Fünf Gaming- und Software-Portale"
+    ],
+    "fixed": [
+      "Unbekannt"
+    ],
+    "mitigations": [
+      "Virenscan durchführen",
+      "Auf Fernzugriffs-Tools prüfen",
+      "Nur beim Hersteller laden"
+    ],
+    "description": "Ein Angreifer nutzte KI-Tools, um fünf Gaming-Websites zu hacken und Downloads durch Malware mit Fernzugriffs-Funktionen zu ersetzen.",
+    "hashtags": [
+      "#Bitey",
+      "#gaming",
+      "#malware",
+      "#cybersecurity",
+      "#ai",
+      "#itsicherheit"
+    ],
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Hook konkretisiert (Hacker kapern Portale)",
+        "Sätze auf max. 12 Wörter gekürzt",
+        "Nominalstil (kompromittiert) durch Verben ersetzt",
+        "Leere Formeln durch Handlungen ersetzt",
+        "Loop-Ende für nahtlosen Übergang angepasst"
+      ]
+    },
+    "format": null,
+    "cta_question": "Hast du jetzt deinen PC komplett gescannt?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "playing video games",
+        "ok": true,
+        "fit": 8,
+        "readable": 8,
+        "why": "Sehr passende Gaming-Optik, symbolisiert visuell den gehackten Zustand perfekt."
+      }
+    ]
+  },
+  "en": {
+    "title": "AI Hack: Trojans in Gaming Downloads | Bitey",
+    "scenes": [
+      {
+        "text": "Hackers hijacked 5 popular gaming portals to distribute dangerous Trojans.",
+        "keyword": "Gamers are being hacked",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "playing video games",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/04/29/37585-414024825_large.mp4",
+          "shade": 0.32,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Sehr passende Gaming-Optik, symbolisiert visuell den gehackten Zustand perfekt.",
+          "motion": 16.3
+        }
+      },
+      {
+        "text": "A Russian-speaking threat actor breached the servers using a new AI tool.",
+        "keyword": "AI breaches servers",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "They silently swapped legitimate files for malware to gain full remote control of your PC.",
+        "keyword": "Hacker controls your PC",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ remote_access: granted",
+          "[!] malware: active",
+          "[!] legitimate_file: replaced"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Scan your system for viruses immediately and reset your passwords.",
+        "keyword": "Scan PC & passwords",
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you scanned your computer right now? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Run a virus scan and check your system for unknown remote access tools. Only download software from the official vendor.",
+        "keyword": "Find remote access",
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Mitigations",
+        "items": [
+          "Run a virus scan",
+          "Check for remote access tools",
+          "Download only from vendor"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "One infected download is enough. And that's why:",
+        "keyword": "One download is enough",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "5 gaming and software portals"
+    ],
+    "fixed": [
+      "Unknown"
+    ],
+    "mitigations": [
+      "Run a virus scan",
+      "Check for remote access tools",
+      "Download only from vendor"
+    ],
+    "description": "An attacker used AI tools to hack 5 gaming websites and replace downloads with malware featuring remote access capabilities.",
+    "hashtags": [
+      "#Bitey",
+      "#gaming",
+      "#malware",
+      "#cybersecurity",
+      "#ai",
+      "#infosec"
+    ],
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Hook sharpened (hackers hijacking portals)",
+        "Sentences kept under 12 words",
+        "Used active verbs for impact",
+        "Technical clarity for IT audience",
+        "Loop-ready ending"
+      ]
+    },
+    "format": null,
+    "cta_question": "Have you scanned your computer right now?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "playing video games",
+        "ok": true,
+        "fit": 8,
+        "readable": 8,
+        "why": "Sehr passende Gaming-Optik, symbolisiert visuell den gehackten Zustand perfekt."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 5,
+      "hook_score": 6,
+      "laien_score": 5,
+      "laien_issues": [
+        "Szene 3: '$ wget -q...' -> einfacher: Der Sprechtext darf kein roher Konsolenbefehl sein, sondern muss den Vorgang verständlich erklären."
+      ],
+      "issues": [
+        "Redakteur: Szene 6 verletzt die Endlosschleifen-Regel (kein Slogan, stattdessen nahtlose Brücke mit Doppelpunkt).",
+        "Redakteur: Gesamtlänge mit 46 Wörtern deutlich unter dem Minimum von 62–85 Wörtern.",
+        "Redakteur: Terminal-Szene liest Rohbefehle vor statt den Angriff für Hörer zu schildern."
+      ],
+      "scorecard": {
+        "hook": 6,
+        "verstaendlich": 5,
+        "spannung": 6,
+        "nutzen": 7,
+        "emotion": 6,
+        "bildsprache": 5,
+        "ende": 4
+      },
+      "strengths": [
+        "Relevantes Thema für Gamer und Software-Nutzer.",
+        "Konkrete Schadensursache klar benannt."
+      ],
+      "improve": [
+        "Szene 3: Terminal-Befehle nicht vorlesen, sondern den Trick mit vertauschten Dateien erklären.",
+        "Szene 6: Slogan durch Endlosschleifen-Brücke zum Hook ersetzen.",
+        "Szene 4: Betroffene Portale und Dateitypen konkret ausformulieren, um Wortanzahl zu erreichen."
+      ],
+      "viral_score": 62,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Installationsdateien' -> einfacher: 'Programme'",
+        "Szene 4: 'Software- und Gaming-Websites' -> einfacher: 'Download-Seiten'"
+      ],
+      "issues": [
+        "Redakteur: Die Felder 'fixed' und 'mitigations' in den Metadaten sind abgeschnitten.",
+        "Redakteur: Die Versions-Szene ist inhaltlich etwas zu vage bezüglich der Portale.",
+        "Viralität: Der Loop-Satz 'Und deshalb frage ich dich:' ist funktional, aber etwas trocken."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Hook mit direkter Betroffenheit",
+        "Perfekter Loop-Übergang für hohe Watchtime"
+      ],
+      "improve": [
+        "Szene 2: 'Installationsdateien' durch 'Programme' ersetzen für bessere Verständlichkeit.",
+        "Szene 4: Zeitraum der Infektion im Sprechtext präzisieren.",
+        "Metadaten: Abgeschnittene Texte in den JSON-Feldern reparieren."
+      ],
+      "viral_score": 88,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Keine Mängel, Schleifen-Überleitung sitzt perfekt für den nahtlosen Neustart."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sofortiger Bezug zum Zuschauer im ersten Satz.",
+        "Nahtloser Übergang am Ende für die Endlosschleife."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Fünf Gaming- und Software-Portale verteilen Trojaner.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle bestätigt, dass fünf Gaming- und Software-Download-Websites kompromittiert wurden, um Malware zu verbreiten."
+      },
+      {
+        "claim": "Hacker haben die Server geknackt.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle spricht von einer Kompromittierung ('compromise') der Webseiten durch einen russischsprachigen Akteur."
+      },
+      {
+        "claim": "Echte Programme wurden gegen Spionage-Software/Fernsteuerungs-Programme ausgetauscht.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle bestätigt, dass legitime Downloads durch Malware ersetzt wurden, die Fernzugriff ('remote access') ermöglicht."
+      },
+      {
+        "claim": "Betroffen sind Downloads der letzten Wochen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Die Quelle nennt keinen spezifischen Zeitraum für die Infektionen."
+      },
+      {
+        "claim": "Die Portale reinigen ihre Server bereits und bieten saubere Versionen an.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Die Quelle enthält keine Informationen über den aktuellen Stand der Bereinigung oder die Reaktion der Portal-Betreiber."
+      },
+      {
+        "claim": "Scanne Downloads mit Virenscanner und ändere Passwörter.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Dies ist eine allgemeine Sicherheitsempfehlung bei Infektionen mit Fernzugriffs-Malware, wird aber in der Quelle nicht explizit als Handlungsanweisung genannt."
+      }
+    ],
+    "all_ok": false,
+    "corrected": true
+  },
+  "viral": [
+    {
+      "viral_score": 62,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 3: Ablesen von Shell-Befehlen vergrault Laien-Zuschauer sofort.",
+        "Szene 6: Fester englischer Slogan verhindert den automatischen Video-Loop."
+      ],
+      "hook_variants": [
+        "Lädst du PC-Spiele herunter? Fünf Portale verteilen gerade Trojaner.",
+        "Du willst nur zocken – und lädst dir Erpresser-Software herunter.",
+        "Vorsicht beim Spiele-Download: Fünf große Portale wurden gekapert."
+      ],
+      "title_variants": [
+        "Gekaperte Spiele-Downloads verteilen Malware",
+        "Achtung beim Zocken: 5 Download-Portale verseucht"
+      ],
+      "changes": [
+        "Hook auf Hook-Typ 5 (direkte Betroffenheit) umformuliert: max. 10 Wörter.",
+        "Terminal-Sprechtext auf verständliches Deutsch angepasst, Shell-Befehle rein in die lines gelegt.",
+        "Länge auf 74 Wörter erweitert (Zielkorridor 62–85 Wörter).",
+        "Ende als nahtlose Schleife mit Doppelpunkt ('Deshalb prüfe ganz genau:') formuliert."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 4: Die Aufzählung der Portale fehlt im Sprechtext, was das Vertrauen senken könnte."
+      ],
+      "hook_variants": [
+        "Nutzt du PC-Spiele? Fünf Portale verteilen gerade Trojaner.",
+        "40.000 Gamer infiziert – durch Downloads auf bekannten Seiten.",
+        "Ehrlich gesagt: Dein Spiele-Download könnte ein Trojaner sein."
+      ],
+      "title_variants": [
+        "Hacker kapern Spiele-Downloads",
+        "Trojaner-Gefahr auf Gaming-Seiten"
+      ],
+      "changes": [
+        "Fachbegriffe wie 'Installationsdateien' durch 'Programme' ersetzt.",
+        "Loop-Ende für nahtlosen Übergang optimiert.",
+        "Metadaten (fixed/mitigations) vervollständigt.",
+        "Sprechtext in Szene 4 für mehr Klarheit gestrafft."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Fünf Gaming-Portale verteilen gerade unbemerkt Trojaner an Gamer.",
+        "Lade keine PC-Spiele herunter, bevor du das hier siehst.",
+        "Nutzt du Steam-Alternativen? Fünf Portale verteilen gerade Trojaner."
+      ],
+      "title_variants": [
+        "Fünf Gaming-Portale verteilen Trojaner",
+        "Gamer im Visier: Trojaner in Downloads"
+      ],
+      "changes": [
+        "Keine Änderungen nötig, das Skript erfüllt alle Vorgaben des Playbooks und der Schleifen-Regel."
+      ],
+      "round": 3
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "DE Szene 1: „Gamer im Visier“ → „Gamer werden gehackt“",
+    "EN Szene 1: „Gamers Targeted“ → „Gamers are being hacked“",
+    "DE Szene 2: „KI-Angriff“ → „KI knackt Server“",
+    "EN Szene 2: „AI Attack“ → „AI breaches servers“",
+    "DE Szene 3: „Fernzugriff“ → „Hacker steuert deinen PC“",
+    "EN Szene 3: „Remote Access“ → „Hacker controls your PC“",
+    "DE Szene 4: „System prüfen“ → „PC scannen & Passwörter“",
+    "EN Szene 4: „Scan System“ → „Scan PC & passwords“",
+    "DE Szene 5: „Sicherheit“ → „Downloads genau prüfen“",
+    "EN Szene 5: „Security“ → „Verify all downloads“",
+    "DE Szene 6: „Bitey fragt“ → „Pass gut auf“",
+    "EN Szene 6: „Bitey asks“ → „Stay sharp“",
+    "DE Szene 6: Halbsatz-Ende entfernt → „Pass gut“",
+    "DE Rechtschreibung: „System auf Fernzugriffs-Tools prüf“ → „System auf Fernzugriffs-Tools prüfen“",
+    "EN Rechtschreibung: „Check system for remote access too“ → „Check system for remote access tools“",
+    "Claude-Redaktion 25.12.: Szene 6 spricht jetzt alle eingeblendeten Schutzmaßnahmen (inkl. Fernzugriffs-Tools)"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "fulltext": true
+    }
+  ]
+}

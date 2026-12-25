@@ -89,7 +89,9 @@ def audio_checks(mp4: Path, meta: dict, kind: str) -> dict:
             if v < -45:
                 quiet += 1
             else:
-                if quiet >= 12 and v > -30:
+                # Stimmeinsatz = anhaltender Ton (≥ 60 ms der nächsten 100 ms), kein Einzel-Knackser vor digitaler
+                # Stille (25.12.: Klick bei 19,40 s vor 0,5 s Nullen wurde als Einsatz gewertet -> „0,62 s Versatz“)
+                if quiet >= 12 and v > -30 and int((win[k:k + 10] > -40).sum()) >= 6:
                     onset = (max(0, i0) + k) / 100
                     break
                 if v > -30:

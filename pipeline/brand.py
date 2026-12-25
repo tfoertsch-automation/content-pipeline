@@ -144,7 +144,7 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
         while len(scenes) > 1 and not scenes[-1]["text"].strip():
             scenes.pop()  # Szene bestand nur aus dem Slogan
         last = scenes[-1]
-        t = re.sub(r"[\s.…:]+$", "", last["text"])
+        t = re.sub(r"[\s.…:,;–-]+$", "", last["text"])  # auch Komma: „übernehmen,:“ (25.12.)
         m = re.search(r"[,;–-]?\s*\b(denn|weil|und|aber|also|dass|sodass|because|and|but|so|since)\s*[:…]?$", t, re.I)
         if m:
             bridge = {"de": "Und deshalb nochmal:", "en": "That's why:"}["en" if key[1] == "en" else "de"]
