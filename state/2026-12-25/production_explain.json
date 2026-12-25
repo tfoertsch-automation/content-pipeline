@@ -1,0 +1,18 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-25T07:17:05.861948+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "os-command-injection",
+      "improve": [
+        "Längster Satz: 17 Wörter · Ziel ≤ 16"
+      ],
+      "title_de": "Command Injection: Server absichern | Bitey erklärt",
+      "title_en": "Command Injection: Secure your server | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

@@ -1,0 +1,18 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-25T07:15:28.771101+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "improve": [
+        "Bild = Text: Szene 6: Gegenmaßnahme „System auf Fernzugriffs-Tools prüfen“ wird eingeblendet, aber nicht gesprochen – im Sprechtext dieser Szene nennen"
+      ],
+      "title_de": "KI-Hack: Trojaner in Gaming-Downloads | Bitey",
+      "title_en": "AI Hack: Trojans in Gaming Downloads | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}

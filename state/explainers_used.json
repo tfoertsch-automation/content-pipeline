@@ -7,5 +7,6 @@
  "identity-verification-leaks",
  "smart-home-cloud-security",
  "zero-day-exploit",
- "aitm-mfa"
+ "aitm-mfa",
+ "os-command-injection"
 ]
