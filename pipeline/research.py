@@ -152,9 +152,10 @@ def covered(local, days: int = 14) -> tuple[set, list[str]]:
     return cves | a_cves, list(dict.fromkeys(titles + a_titles))
 
 
-GEWICHTE = {"viral_score": (0.20, 100), "viewer_impact": (0.20, 10), "known_public": (0.15, 10),
+GEWICHTE = {"viral_score": (0.15, 100), "viewer_impact": (0.20, 10), "known_public": (0.10, 10),
             "likelihood": (0.10, 100), "story_score": (0.10, 10), "action_score": (0.10, 10),
-            "news_score": (0.05, 10), "visual_score": (0.05, 10), "known_it": (0.05, 10)}
+            "demand_score": (0.15, 100),  # echte Nachfrage auf YouTube (Nachfrage-Agent, 25.12.)
+            "news_score": (0.04, 10), "visual_score": (0.03, 10), "known_it": (0.03, 10)}
 CONF_ABZUG = {"hoch": 0, "mittel": 5, "niedrig": 15}
 
 
@@ -216,7 +217,7 @@ def _h2(title: str) -> str:
 
 def render_mail(day: str, token: str, topics: list[dict], stats: dict,
                 briefing: dict | None = None, kev: list[dict] | None = None,
-                explain_opts: list[dict] | None = None) -> tuple[str, str]:
+                explain_opts: list[dict] | None = None, teil2: list[dict] | None = None) -> tuple[str, str]:
     briefing, kev = briefing or {}, kev or []
     lage = briefing.get("lage", "gelb")
     lage_txt = {"rot": "ROT", "gelb": "GELB", "gruen": "GRÜN"}.get(lage, "GELB")
@@ -291,6 +292,11 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
 
     # --- Themenauswahl
     parts.append(_h2("THEMEN FÜR DAS VIDEO – BITTE WÄHLEN"))
+    for r in (teil2 or []):  # Nachfrage-Agent: eigene Erfolge fortsetzen
+        parts.append(f'<div style="background:#fff7e0;border-left:4px solid #f5a623;padding:8px 12px;margin:8px 0;font-size:14px">'
+                     f'🔁 <b>Teil 2 empfohlen:</b> „{html.escape(r["title"][:80])}“ ({r["lang"].upper()}) läuft '
+                     f'{r["factor"]}× besser als deine anderen Videos ({r["views"]} Aufrufe). Für eine Fortsetzung in Telegram: '
+                     f'<code>/wunsch Teil 2: {html.escape(r["title"][:50])}</code></div>')
     parts.append('<p style="font-size:12px;color:#667;margin:2px 0">Sortiert nach <b>Gesamtscore</b> (fest gewichtet): '
                  'Viralität 20 % · betrifft Zuschauer privat 20 % · bekannt bei Laien 15 % · Eintrittswahrscheinlichkeit 10 % · '
                  'Story 10 % · klarer Tipp 10 % · Neuigkeit 5 % · bebilderbar 5 % · bekannt in der IT 5 %; '
@@ -331,7 +337,7 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
     </tr><tr>
       {_meter("Neuigkeit", t.get("news_score"), 10)}{_meter("betrifft Zuschauer", t.get("viewer_impact"), 10)}{_meter("Story", t.get("story_score"), 10)}
     </tr><tr>
-      {_meter("Bebilderbar", t.get("visual_score"), 10)}{_meter("klarer Tipp", t.get("action_score"), 10)}<td></td>
+      {_meter("Bebilderbar", t.get("visual_score"), 10)}{_meter("klarer Tipp", t.get("action_score"), 10)}{_meter("Nachfrage YouTube", t.get("demand_score"), 100) if t.get("demand_score") is not None else "<td></td>"}
     </tr></table>
     <div style="font-size:13px"><b>Verbreitung:</b> {html.escape(t.get('reach_de',''))}</div>
     <div style="font-size:13px"><b>Eintrittswahrscheinlichkeit:</b> {html.escape((t.get('likelihood') or {}).get('label',''))}</div>
@@ -468,6 +474,13 @@ def main() -> int:
         for h in (briefing.get("headlines", []) or []) + (briefing.get("incidents", []) or []):
             if h.get("url") not in allowed:
                 h["url"] = ""
+        try:  # Nachfrage-Agent: wie viele Leute schauen gerade Videos zu diesem Thema? (Ausreißer = 🔥)
+            from . import nachfrage
+            nachfrage.annotate(topics)
+            teil2 = nachfrage.teil2()
+        except Exception as e:  # noqa: BLE001
+            print("Nachfrage-Agent:", str(e)[:120])
+            teil2 = []
         for t in topics:
             t["likelihood"] = likelihood(t, top)
             t["total_score"] = total_score(t)
@@ -478,11 +491,11 @@ def main() -> int:
             t["extra"] = True  # weitere Themen: kompakt in der Mail, aber genauso bewertet und wählbar
         explain_opts = explainers.pick(result.get("explainers") or [], yest_opts, backlog, allowed)
         write_state(day, "topics.json", {"token": token, "model": model, "topics": topics,
-                                         "briefing": briefing, "kev": kev, "explainers": explain_opts})
+                                         "briefing": briefing, "kev": kev, "explainers": explain_opts, "teil2": teil2})
 
         stats = {"kev": len(kev), "items": len(items), "cands": len(cands), "errors": errors, "model": model}
         html_body, text_body = render_mail(local.strftime("%d.%m.%Y"), token, topics, stats, briefing, kev,
-                                            explain_opts)
+                                            explain_opts, teil2=teil2)
         lage = {"rot": "ROT", "gelb": "GELB", "gruen": "GRÜN"}.get(briefing.get("lage", ""), "")
         mailer.send_html(f"{token} Security Briefing{' · Lage ' + lage if lage else ''} – Themen wählen",
                          html_body, text_body)

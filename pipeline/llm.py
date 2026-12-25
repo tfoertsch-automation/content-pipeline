@@ -135,7 +135,7 @@ def generate_grounded(prompt: str) -> tuple[str, list[dict], str]:
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0.2}}
     errors = []
-    for model in candidate_models()[:2]:
+    for model in [m for m in candidate_models() if "gemma" not in m][:6]:  # 404/429 bei einzelnen Modellen kommt vor (25.12.)
         try:
             r = requests.post(f"{API}/models/{model}:generateContent", headers=_headers(), json=body, timeout=180)
         except requests.RequestException as e:

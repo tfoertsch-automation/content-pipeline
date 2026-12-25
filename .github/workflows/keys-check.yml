@@ -17,24 +17,23 @@ jobs:
       - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           python3 - <<'PY'
-          import os
-          from pipeline import broll, comments
-          print("PIXABAY gesetzt:", bool(os.environ.get("PIXABAY_API_KEY")), "| YOUTUBE_API_KEY gesetzt:", bool(os.environ.get("YOUTUBE_API_KEY")))
-          for q in ("person using smartphone", "wifi router lights"):
-              fr = broll.frames(q, 4.0, 30, 1080, 1920)
-              print("B-Roll", repr(q), "->", len(fr), "Bilder")
-          for lang in ("de", "en"):
-              try:
-                  print("Kommentare", lang, "->", len(comments._fetch(lang)))
-              except Exception as e:
-                  print("Kommentare", lang, "FEHLER", str(e)[:150])
-          n = comments.collect()
-          print("neue Kommentare gemeldet:", len(n))
+          import json
+          from pipeline import nachfrage, llm
+          for q in ("iPhone Sicherheitslücke Update", "Shelly Smart Home Lücke"):
+              d = nachfrage.demand({"title_de": q})
+              print("Nachfrage", repr(q), "->", json.dumps({k: d.get(k) for k in ("demand_score", "views_top", "outlier", "error")}))
+              for ex in d.get("examples", [])[:2]:
+                  print("   ", ex["ratio"], ex["views"], ex["subs"], ex["title"][:60])
+          print("Teil 2:", nachfrage.teil2())
+          try:
+              t, src, m = llm.generate_grounded("Nenne 2 aktive deutschsprachige Instagram-Accounts zu Phishing-Warnungen (nur Handles).")
+              print("Grounding OK mit", m, "|", t[:120].replace("\n", " "))
+          except Exception as e:
+              print("Grounding FEHLER", str(e)[:200])
           PY
       - if: always()
         run: bash scripts/commit-state.sh "Schlüssel-Test ${{ github.run_id }}"

@@ -18,3 +18,4 @@
 - 2026-12-25 (Erklärvideo v3): „Untertitel-Sync 0,62 s“ war ein Knackser vor digitaler Stille, kein echter Versatz → Stimmeinsatz zählt erst bei anhaltendem Ton (≥ 60 ms); Schleifen-Ende „übernehmen,:“ → Komma vor dem Doppelpunkt wird entfernt; Übersetzung muss gleiche Szenenzahl haben (sonst zweiter Versuch).
 - 2026-12-25 (Erklärvideo v4, eigene Prüfung): 53 s statt 45 s – drei Versionsnummern machten aus 14 Wörtern 10 s Sprechzeit → Längenschätzung zählt Zahlen gesprochen mehrfach („9.3.2“ ≈ 5 Wörter, Jahr ≈ 2).
 - 2026-12-25 (Bildwechsel): Bitey-Szenen in Takte von 1,6–2,6 s teilen – je Takt neue Überschrift (Stichwort des Satzes), neuer Bildausschnitt und passende Anzeige (Beat-Agent).
+- 2026-12-25 (Creator-Video Ausreißer): Themen auch nach echter YouTube-Nachfrage wählen (Aufrufe, Ausreißer Aufrufe/Abos ≥ 3); eigene Videos ≥ 2,5× Median → Teil 2 vorschlagen.
