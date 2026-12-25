@@ -8,12 +8,12 @@
  "2026-12-25:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (6 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 1: „Gamer im Visier“ → „Gamer werden gehackt“; EN Szene ",
+  "n": 5,
   "of": 6,
   "started": "2026-12-25T06:44:52.880461+00:00",
-  "updated": "2026-12-25T07:03:53.430768+00:00",
+  "updated": "2026-12-25T07:09:06.235570+00:00",
   "run": "51741272627"
  }
 }
