@@ -121,7 +121,28 @@ VIDEOS DER WOCHE:
 Antworte NUR als JSON nach diesem Schema:
 {SCHEMA}"""
     data, _ = llm.generate_json(prompt)
-    return _clean(data)
+    out = _clean(data)
+    for _ in range(2):  # Länge und Aufbau absichern (Probelauf 25.12.: nur 866 Wörter, kein Intro)
+        words = sum(len(x["text"].split()) for ch in out["chapters"] for x in ch["scenes"])
+        intro = bool(out["chapters"]) and "intro" in out["chapters"][0]["title"].lower()
+        if words >= MIN_WORDS and intro:
+            break
+        fix = []
+        if words < MIN_WORDS:
+            fix.append(f"Das Skript hat nur {words} Wörter – erweitere auf 1.050–1.250 Wörter: mehr Erklärung, wie es "
+                       "funktioniert, Alltagsvergleiche, Einordnung und konkrete Schritte in den Themen-Kapiteln "
+                       "(nur Fakten aus den VIDEOS DER WOCHE, nichts erfinden).")
+        if not intro:
+            fix.append("Das erste Kapitel MUSS „Intro“ heißen (Hook + Ausblick, 25–40 s).")
+        data, _ = llm.generate_json(prompt + "\n\nBISHERIGES SKRIPT:\n" + json.dumps(out, ensure_ascii=False)
+                                    + "\n\nÜBERARBEITE ES: " + " ".join(fix))
+        cand = _clean(data)
+        if cand["chapters"]:
+            out = cand
+    return out
+
+
+MIN_WORDS = 1000
 
 
 def _clean(d: dict) -> dict:
@@ -136,15 +157,17 @@ def _clean(d: dict) -> dict:
             s = {"text": t, "keyword": str(sc.get("keyword", ""))[:24], "visual": v,
                  "display": sc.get("display") or "shield", "expression": sc.get("expression") or "neutral"}
             if v == "flow":
-                s["steps"] = [str(x)[:28] for x in (sc.get("steps") or [])][:3] or ["", "", ""]
+                s["steps"] = [str(x)[:28] for x in (sc.get("steps") or []) if str(x).strip()][:3]
             if v == "list":
                 s["list_title"] = str(sc.get("list_title", ""))[:28]
-                s["items"] = [str(x)[:34] for x in (sc.get("items") or [])][:4]
+                s["items"] = [str(x)[:34] for x in (sc.get("items") or []) if str(x).strip()][:4]
             if v == "compare":
                 s["columns"] = [{"title": str(c.get("title", ""))[:20], "subtitle": str(c.get("subtitle", ""))[:20],
-                                 "points": [str(p)[:26] for p in (c.get("points") or [])][:3]}
+                                 "points": [str(p)[:26] for p in (c.get("points") or []) if str(p).strip()][:3]}
                                 for c in (sc.get("columns") or [])][:2]
-            if (v == "list" and not s.get("items")) or (v == "compare" and len(s.get("columns", [])) < 2):
+            if ((v == "list" and not s.get("items")) or (v == "flow" and len(s.get("steps", [])) < 2)
+                    or (v == "compare" and (len(s.get("columns", [])) < 2
+                                            or not all(c["points"] for c in s.get("columns", []))))):
                 s["visual"] = "mascot"
             scs.append(s)
         if scs:
