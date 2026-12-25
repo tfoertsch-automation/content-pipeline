@@ -119,6 +119,8 @@ def fallback(log=print) -> None:
     for e in q:
         if e["status"] != "open" or now < deadline(e):
             continue
+        if e["kind"] == "weekly":  # Wochenrückblick hat keine automatische Überarbeitung – bleibt für Claude offen
+            continue
         fl = files(STATE / e["day"], e["kind"])
         if not fl["fb"].exists():
             fb = dict(e["fallback_fb"])

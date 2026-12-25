@@ -1,0 +1,41 @@
+name: Wochenrückblick
+on:
+  schedule:
+    - cron: "7 16 * * 6"   # samstags ca. 17:07 Berlin (Winterzeit)
+  push:
+    branches: [main]
+    paths: [".github/weekly-now"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: produce
+  cancel-in-progress: false
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          pip install -r requirements.txt
+          mkdir -p ~/.local/share/fonts && cp assets/fonts/*.otf ~/.local/share/fonts/ && fc-cache -f >/dev/null
+      - name: Whisper-Modell zwischenspeichern
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-base-v1
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          if grep -qi dry .github/weekly-now 2>/dev/null && [ "${{ github.event_name }}" = "push" ]; then export WEEKLY_DRY=1; fi
+          python3 -m pipeline.weekly
+      - if: always()
+        run: bash scripts/commit-state.sh "Wochenrückblick ${{ github.run_id }}"

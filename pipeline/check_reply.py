@@ -327,6 +327,15 @@ def telegram_events(day: str, d: Path) -> list[dict]:
                           "/wunsch THEMA – Themenwunsch (z. B. aus Instagram-Kommentaren) fürs Briefing\n/plan – Upload-Plan: wann welches Video wohin (ist auch oben angeheftet)\n/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/kanal NAME – Instagram/TikTok-Name im Abspann einblenden\n/kanal tiktok – TikTok-Konto ist fertig, Verweise aktivieren\n/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
                           "„ok“ = weiter, jeder andere Text = Änderungswunsch.")
             continue
+        if re.match(r"(?i)^(/?rückblick|/?rueckblick|/?wochenrückblick)\b[:\s]", txt + " "):
+            fbt = re.sub(r"(?i)^/?(wochen)?r(ü|ue)ckblick[:\s]*", "", txt).strip()
+            if fbt:
+                from . import redaktion
+                redaktion.enqueue(datetime.now(BERLIN).strftime("%Y-%m-%d"), "weekly", 0, fbt, ["text"], {})
+                telegram.send(f"🧑‍💻 Wochenrückblick: Claude-Redaktion übernimmt\nDein Feedback: <i>{html.escape(fbt)}</i>")
+            else:
+                telegram.send("Feedback zum Wochenrückblick: <code>Rückblick: Kapitel 2 kürzer</code>")
+            continue
         if txt.lower().startswith("/wunsch"):
             topic = txt.split(None, 1)[1].strip() if len(txt.split(None, 1)) > 1 else ""
             if topic:
