@@ -254,7 +254,7 @@
       "youtube_de": {
         "id": "epYeCUlDDsU",
         "published": "2026-12-22T16:25:07Z",
-        "views": 74
+        "views": 75
       },
       "youtube_en": {
         "id": "QYnFjzUNVVY",
@@ -302,12 +302,12 @@
       "youtube_de": {
         "id": "D7bE3dGOVQ8",
         "published": "2026-12-23T11:45:59Z",
-        "views": 117
+        "views": 120
       },
       "youtube_en": {
         "id": "yZJne62gtPc",
         "published": "2026-12-23T11:48:04Z",
-        "views": 36
+        "views": 37
       }
     },
     {
@@ -325,12 +325,12 @@
       "youtube_de": {
         "id": "FwvRGpMIVNc",
         "published": "2026-12-23T15:01:11Z",
-        "views": 89
+        "views": 90
       },
       "youtube_en": {
         "id": "AyP7QkTsAH4",
         "published": "2026-12-23T14:58:50Z",
-        "views": 55
+        "views": 57
       }
     },
     {
@@ -348,7 +348,7 @@
       "youtube_de": {
         "id": "1oZUcvrG_6Y",
         "published": "2026-12-24T07:03:14Z",
-        "views": 180
+        "views": 183
       },
       "youtube_en": {
         "id": "7HVadn4zLLw",
@@ -371,12 +371,12 @@
       "youtube_de": {
         "id": "x4SNyjEZ0f4",
         "published": "2026-12-24T16:20:45Z",
-        "views": 58
+        "views": 60
       },
       "youtube_en": {
         "id": "TtYpEp1Hmvo",
         "published": "2026-12-24T16:18:19Z",
-        "views": 9
+        "views": 10
       }
     },
     {
@@ -390,7 +390,17 @@
       "topic_id": "",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-25-v2",
-      "handed_over": "2026-12-25T09:28:50.071351+00:00"
+      "handed_over": "2026-12-25T09:28:50.071351+00:00",
+      "youtube_de": {
+        "id": "9FNNSUZ8wFU",
+        "published": "2026-12-25T09:31:19Z",
+        "views": 51
+      },
+      "youtube_en": {
+        "id": "79WSdyh1puc",
+        "published": "2026-12-25T09:33:34Z",
+        "views": 12
+      }
     },
     {
       "key": "2026-12-25:explain",
@@ -408,5 +418,5 @@
       "handed_over": "2026-12-25T10:40:00.077777+00:00"
     }
   ],
-  "youtube_sync": "2026-12-25T06:55:38.270001+00:00"
+  "youtube_sync": "2026-12-25T10:55:37.420590+00:00"
 }
