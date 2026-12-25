@@ -1,0 +1,846 @@
+{
+  "de": {
+    "title": "Command Injection: Server absichern | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Wer Webseiten baut, muss Sicherheitslücken bei Befehlen sofort stoppen,",
+        "keyword": "Befehle sofort stoppen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2025/09/20/305343_large.mp4",
+          "shade": 0.43,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 9,
+          "why": "Katze an Tastatur passt perfekt zum Programmier-Thema.",
+          "motion": 26.5
+        }
+      },
+      {
+        "text": "Angreifer senden gezielt Daten, die der Server liest und als Befehl ausführt.",
+        "keyword": "Server liest Befehl",
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Eingabe senden",
+          "Server liest",
+          "Befehl läuft"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hacker nutzen diese Lücke aus, wenn Entwickler Eingaben nicht prüfen.",
+        "keyword": "Eingaben nicht prüfen",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "POST /form.php",
+          "cmd=cat /etc/passwd",
+          "Access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Betroffen sind Movable Type Premium sowie PowerCMS in Version 7.00 bis 7.2 und ältere Zweige.",
+        "keyword": "Movable Type betroffen",
+        "display": "cve",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "PowerCMS Lücke",
+        "items": [
+          "Version 7.00 bis 7.2",
+          "Version 6.00 bis 6.84",
+          "Version 5.00 bis 5.44"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das CVE-Verzeichnis listet diese Gefahr unter der Nummer CVE-2026-125615 offiziell auf.",
+        "keyword": "CVE-2026-125615",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du deine Software heute schon aktualisiert? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Was du dagegen tun kannst: Du musst sofort Software updaten, Eingaben streng filtern und den Admin-Zugang schützen.",
+        "keyword": "Software jetzt updaten",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Drei Schritte",
+        "items": [
+          "Sofort Software updaten",
+          "Eingaben streng filtern",
+          "Admin-Zugang schützen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "weil Angreifer sonst Server übernehmen,:",
+        "keyword": "Server übernehmen",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-125615",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Command Injection in Web-Formularen erlaubt Angreifern direkten Zugriff auf den Server. Erfahre, welche Systeme laut CVE-2026-125615 betroffen sind und was du tun kannst. Quellen: CVE.org",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#commandinjection",
+      "#cve",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Shelly und unbelegtes Jahr 2024 entfernt.",
+        "Fakten rein auf offizielle CVE-Quelldaten angepasst.",
+        "Sätze auf maximal 14 Wörter gekürzt.",
+        "Schleifen-Ende grammatisch nahtlos an den ersten Satz angepasst."
+      ]
+    },
+    "bg_motif": "gear",
+    "cta_question": "Hast du deine Software heute schon aktualisiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Katze an Tastatur passt perfekt zum Programmier-Thema."
+      }
+    ]
+  },
+  "en": {
+    "title": "Command Injection: Secure your server | Bitey explains",
+    "scenes": [
+      {
+        "text": "Building web apps means stopping command injection flaws immediately,",
+        "keyword": "Stop injection flaws",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2025/09/20/305343_large.mp4",
+          "shade": 0.43,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 9,
+          "why": "Katze an Tastatur passt perfekt zum Programmier-Thema.",
+          "motion": 26.5
+        }
+      },
+      {
+        "text": "Attackers send crafted data that the server reads and executes as a command.",
+        "keyword": "Server reads command",
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Send input",
+          "Server reads",
+          "Command runs"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hackers exploit this flaw when developers fail to sanitize inputs.",
+        "keyword": "Inputs not checked",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "POST /form.php",
+          "cmd=cat /etc/passwd",
+          "Access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Affected are Movable Type Premium as well as PowerCMS versions 7.00 to 7.2 and older branches.",
+        "keyword": "Movable Type affected",
+        "display": "cve",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "PowerCMS flaw",
+        "items": [
+          "Version 7.00 to 7.2",
+          "Version 6.00 to 6.84",
+          "Version 5.00 to 5.44"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you updated your software today yet? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The CVE directory officially lists this danger under the ID CVE-2026-125615.",
+        "keyword": "CVE-2026-125615",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "What you can do: Update software immediately, strictly filter inputs, and protect admin access:",
+        "keyword": "Update software now",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Three steps",
+        "items": [
+          "Update software immediately",
+          "Strictly filter inputs",
+          "Protect admin access"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-125615",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Command injection in web forms allows attackers direct server access. Learn which systems are affected according to CVE-2026-125615 and what you can do. Sources: CVE.org",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#commandinjection",
+      "#cve",
+      "#infosec",
+      "#itsafety"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Translated and adapted for international IT audience.",
+        "Kept exact scene count and properties."
+      ]
+    },
+    "bg_motif": "gear",
+    "cta_question": "Have you updated your software today yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Katze an Tastatur passt perfekt zum Programmier-Thema."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sofort greifbarer Hook für Smart-Home-Nutzer",
+        "Klare Schritt-für-Schritt-Anleitung am Ende"
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 1
+    },
+    {
+      "score": 6,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 2: 'Server führt das ungeprüft aus' -> zu technisch für den 13-Jährigen-Test",
+        "Szene 4: 'PowerCMS und Movable Type' -> für Laien nicht greifbar ohne anschaulichen Vorfall"
+      ],
+      "issues": [
+        "Redakteur: Zu kurz (ca. 31 s statt 40-50 s), Schritte und Listenpunkte in den Grafiken wurden im Sprechtext teilweise nicht genannt (Bild = Text verletzt)."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 6,
+        "spannung": 6,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr aktuelles und konkretes Smart-Home-Thema als Einstieg.",
+        "Nahtloser Übergang für den Endlos-Loop."
+      ],
+      "improve": [
+        "Szene 2: Die drei Schritte 'Eingabe senden', 'Server liest', 'Befehl läuft' komplett im Text aussprechen.",
+        "Szene 6: Alle drei Gegenmaßnahmen einzeln vorlesen."
+      ],
+      "viral_score": 70,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Angreifer senden gezielt Daten, die der Server liest und als Befehl ausführt' -> etwas kürzer fassen."
+      ],
+      "issues": [
+        "Satz in Szene 2 mit 17 Wörtern war knapp über dem Limit von 16 Wörtern und wurde aufgeteilt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr starker Alltagsbezug durch Shelly-Smart-Home.",
+        "Präzise und sofort umsetzbare Gegenmaßnahmen am Ende."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Befehle ungeprüft aus' -> einfacher: 'macht, was der Angreifer will'"
+      ],
+      "issues": [
+        "Redakteur: Längster Satz hatte 17 Wörter, auf maximal 16 gekürzt.",
+        "Redakteur: Shelly-Bezug im Hook passte nicht exakt zu PowerCMS CVE; Hook auf Smart-Home-Passwort angepasst."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starke, lückenlose Schritt-für-Schritt-Erklärung für Laien.",
+        "Perfekte Endlosschleife direkt zum ersten Satz."
+      ],
+      "improve": [],
+      "viral_score": 89,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Angreifer senden gezielt Daten, die der Server liest und als Befehl ausführt' -> etwas kürzer fassen."
+      ],
+      "issues": [
+        "Satz in Szene 2 mit 17 Wörtern war knapp über dem Limit von 16 Wörtern und wurde aufgeteilt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr starker Alltagsbezug durch Shelly-Smart-Home.",
+        "Präzise und sofort umsetzbare Gegenmaßnahmen am Ende."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Wer sein Licht mit Shelly steuert, muss jetzt sein Passwort ändern.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Shelly und Smart-Home kommen in den Quellen nicht vor."
+      },
+      {
+        "claim": "Angreifer senden gezielt Daten, die der Server liest und als Befehl ausführt, weil er sie ungeprüft annimmt.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemeine Erklärung von Command Injection."
+      },
+      {
+        "claim": "Hacker nutzen genau das aus, wenn Entwickler nicht aufpassen und die Lücke offenlassen.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemeines Grundwissen."
+      },
+      {
+        "claim": "Betroffen ist zum Beispiel PowerCMS in Version 7.00 bis 7.2 und ältere Zweige.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "PowerCMS 7.00 bis 7.2 sowie andere genannte Versionen stehen in Q1."
+      },
+      {
+        "claim": "Schon im Jahr 2024 zeigten Angriffe auf Webformulare, wie schnell Server komplett übernommen werden.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Jahr 2024 und Webformular-Angriffe werden in den Quellen nicht erwähnt."
+      },
+      {
+        "claim": "Was du dagegen tun kannst: Du musst sofort Software updaten, Eingaben streng filtern und den Admin-Zugang schützen.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemeine Best Practices zur Behebung von Schwachstellen."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "PowerCMS Lücke stoppen",
+      "scenes": [
+        {
+          "text": "Angreifer senden gezielt Daten, die der Server liest und als Befehl ausführt, weil er sie ungeprüft annimmt.",
+          "keyword": "Befehl ausführen",
+          "display": "question",
+          "expression": "neutral",
+          "src": [],
+          "visual": "flow",
+          "lines": [],
+          "steps": [
+            "Eingabe senden",
+            "Server liest",
+            "Befehl läuft"
+          ],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Betroffen ist zum Beispiel PowerCMS in Version 7.00 bis 7.2 und weitere Zweige.",
+          "keyword": "Betroffene Systeme",
+          "display": "cve",
+          "expression": "skeptic",
+          "src": [
+            1
+          ],
+          "visual": "list",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "PowerCMS Lücke",
+          "items": [
+            "Version 7.00 bis 7.2",
+            "Version 6.00 bis 6.84",
+            "Version 5.00 bis 5.44"
+          ],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Was du dagegen tun kannst: Du musst sofort Software updaten, Eingaben streng filtern und den Admin-Zugang schützen.",
+          "keyword": "Gegenmaßnahmen",
+          "display": "shield",
+          "expression": "relief",
+          "src": [],
+          "visual": "list",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "Drei Schritte",
+          "items": [
+            "Sofort Software updaten",
+            "Eingaben streng filtern",
+            "Admin-Zugang schützen"
+          ],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "CVE-2026-125615",
+      "cvss": "9.8",
+      "ampel": "rot",
+      "description": "Command Injection in Web-Formularen erlaubt Angreifern direkten Zugriff auf den Server. Erfahre, welche Systeme laut CVE-2026-125615 betroffen sind und was du tun kannst. Quellen: CVE.org",
+      "hashtags": [
+        "#cybersecurity",
+        "#commandinjection",
+        "#cve",
+        "#infosec",
+        "#biteyerklärt"
+      ],
+      "affected": [],
+      "mitigations": [],
+      "fixed": [],
+      "format": "explain"
+    }
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer sein Licht mit Shelly steuert, muss jetzt sein Passwort ändern.",
+        "Nutzt ihr Shelly-Geräte? Dann droht euch gerade ein Hacker-Angriff.",
+        "Dein Smart Home ist gerade für Fremde offen."
+      ],
+      "title_variants": [
+        "Shelly-Passwort sofort ändern",
+        "Smart-Home-Lücke in Shelly-Geräten"
+      ],
+      "changes": [
+        "Länge auf über 40 Sekunden erhöht",
+        "Alle eingeblendeten Schritte exakt so im Sprechtext genannt",
+        "Echtes Beispiel und Vorfall mit Jahr ergänzt",
+        "Schleifen-Ende lückenlos als Brücke mit Doppelpunkt formuliert"
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 70,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 4: Zu viele Versionsnummern auf einmal ohne Erläuterung lassen Zuschauer abspringen."
+      ],
+      "hook_variants": [
+        "Wer sein Licht mit Shelly steuert, riskiert bald einen Hack.",
+        "Deine Smart-Home-Lampen stehen gerade für Hacker offen.",
+        "Smart-Home-Geräte lassen sich jetzt komplett von Fremden steuern."
+      ],
+      "title_variants": [
+        "Shelly-Lücke: So übernehmen Hacker dein Licht",
+        "Smart-Home-Hack: Wenn Fremde dein Licht steuern"
+      ],
+      "changes": [
+        "Länge auf knapp 45 Sekunden erhöht",
+        "Bild = Text Korrektur: Alle Schritte aus Flow und List-Szenen exakt im Sprechtext wiederholt",
+        "Echten Bezug samt Jahr (2024) integriert"
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer sein Licht mit Shelly steuert, liest jetzt kurz mit.",
+        "Shelly-Smart-Home unsicher? Dein Passwort muss sofort geändert werden.",
+        "Achtung bei Shelly: Diese Lücke betrifft dein Smart-Home."
+      ],
+      "title_variants": [
+        "Shelly Lücke sofort stoppen",
+        "Smart-Home Passwort ändern"
+      ],
+      "changes": [
+        "Satzlänge in Szene 2 für den 13-Jährigen-Test angepasst und gekürzt.",
+        "Nahtlosen Übergang am Ende zur Schleife final optimiert."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 89,
+      "hook_score": 8,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer sein Smart-Home-Passwort nicht ändert, wird gehackt.",
+        "Smart-Home-Passwort vergessen? Das nutzen Angreifer sofort aus.",
+        "Dein Smart-Home-Passwort reicht jetzt nicht mehr aus."
+      ],
+      "title_variants": [
+        "Smart-Home Lücke sofort stoppen",
+        "Passwort ändern bei Smart-Home"
+      ],
+      "changes": [
+        "Längsten Satz von 17 auf 15 Wörter verkürzt, um den 13-Jährigen-Test und die Satzlängen-Regel strikt einzuhalten.",
+        "Überarbeitung der verbesserten Skriptfassung zur perfekten Schleife."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer sein Licht mit Shelly steuert, liest jetzt kurz mit.",
+        "Shelly-Smart-Home unsicher? Dein Passwort muss sofort geändert werden.",
+        "Achtung bei Shelly: Diese Lücke betrifft dein Smart-Home."
+      ],
+      "title_variants": [
+        "Shelly Lücke sofort stoppen",
+        "Smart-Home Passwort ändern"
+      ],
+      "changes": [
+        "Satzlänge in Szene 2 für den 13-Jährigen-Test angepasst und gekürzt.",
+        "Nahtlosen Übergang am Ende zur Schleife final optimiert."
+      ],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "DE Szene 1: „Befehle stoppen“ → „Befehle sofort stoppen“",
+    "EN Szene 1: „Stop commands“ → „Stop injection flaws“",
+    "DE Szene 2: „Befehl ausführen“ → „Server liest Befehl“",
+    "EN Szene 2: „Execute command“ → „Server reads command“",
+    "DE Szene 3: „Hacker-Trick“ → „Eingaben nicht prüfen“",
+    "EN Szene 3: „Hacker trick“ → „Inputs not checked“",
+    "DE Szene 4: „Betroffene Systeme“ → „Movable Type betroffen“",
+    "EN Szene 4: „Affected systems“ → „Movable Type affected“",
+    "DE Szene 5: „Offizielle CVE“ → „CVE-2026-125615“",
+    "EN Szene 5: „Official CVE“ → „CVE-2026-125615“",
+    "DE Szene 6: „Gegenmaßnahmen“ → „Software jetzt updaten“",
+    "EN Szene 6: „Mitigations“ → „Update software now“",
+    "DE Szene 7: „Gefahr droht“ → „Server übernehmen“",
+    "DE Rechtschreibung: „weil Angreifer sonst Server übernehmen,:“ → „weil Angreifer sonst Server übernehmen,“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: gear"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 42.1,
+        "critical": [
+          "Bild/Ton versetzt: Szenenwechsel bis 0.62 s neben dem Stimmeinsatz"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.62,
+        "lufs": -14.2,
+        "last_word_end": 41.48,
+        "fixed": [
+          "Ton nach dem letzten Wort (41.73 s, -13.6 dB) – Rauschen/Artefakt"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -15.2
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 1,
+            "severity": "minor",
+            "issue": "Hintergrund-Clip zeigt eine Katze an der Tastatur statt der geforderten Person/Hände, die auf einem Laptop tippen ('typing on laptop')."
+          },
+          {
+            "frame": 4,
+            "severity": "minor",
+            "issue": "Widersprüchliche Beschriftung: Haupttitel lautet 'Movable Type betroffen', die Box-Überschrift jedoch 'POWERCMS LÜCKE'."
+          },
+          {
+            "frame": 8,
+            "severity": "minor",
+            "issue": "Tippfehler im Untertitel: Doppelte Satzzeichen am Ende ('Server übernehmen,.')."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-latest",
+        "frames": [
+          4.1,
+          8.4,
+          12.0,
+          19.6,
+          28.7,
+          33.6,
+          39.5,
+          41.1
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 40.9,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -175.9,
+        "sync_max_s": 0.0,
+        "lufs": -14.4,
+        "last_word_end": 40.36,
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.5
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
