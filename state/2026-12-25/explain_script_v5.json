@@ -1,0 +1,723 @@
+{
+  "de": {
+    "title": "Command Injection: Server absichern | Bitey erklärt",
+    "scenes": [
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "Eine einzige Anfrage aus dem Internet, und Fremde steuern deinen Webserver.",
+        "keyword": "Server ferngesteuert",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "broll": "typing on laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2025/09/20/305343_large.mp4",
+          "shade": 0.43,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 9,
+          "why": "Katze an Tastatur passt perfekt zum Programmier-Thema.",
+          "motion": 26.5
+        }
+      },
+      {
+        "lines": [],
+        "steps": [
+          "Anfrage senden",
+          "Ungeprüft weiter",
+          "Befehl läuft"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "Das heißt Command Injection. Die Webseite gibt eine Anfrage ungeprüft weiter. Der Server führt sie als Befehl aus.",
+        "keyword": "So läuft der Angriff",
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "flow"
+      },
+      {
+        "lines": [
+          "POST /mt-wizard.cgi",
+          "Host: blog.example.com",
+          "[!] command executed"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "Genau das passiert gerade bei Movable Type, einer beliebten Blog-Software.",
+        "keyword": "Movable Type betroffen",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal"
+      },
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "Seit dem 23. Dezember 2026 warnt die US-Behörde CISA: Die Lücke wird aktiv ausgenutzt.",
+        "keyword": "Aktiv ausgenutzt",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot"
+      },
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "Angreifer brauchen dafür nicht mal ein Passwort.",
+        "keyword": "Kein Passwort nötig",
+        "display": "cve",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot"
+      },
+      {
+        "text": "Hast du deine Software heute schon aktualisiert? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Movable Type",
+        "items": [
+          "Version 9.3.2",
+          "Version 9.0.12",
+          "Version 8.8.8"
+        ],
+        "doors": {},
+        "analogy": null,
+        "text": "Sicher sind die Versionen 9.3.2, 9.0.12 und 8.8.8. PowerCMS hat ebenfalls Updates.",
+        "keyword": "Diese Updates schützen",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "list"
+      },
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Drei Schritte",
+        "items": [
+          "Update einspielen",
+          "Server auf Zugriffe prüfen",
+          "Eingaben streng prüfen"
+        ],
+        "doors": {},
+        "analogy": null,
+        "text": "Was du tun kannst: Update sofort einspielen. Server auf fremde Zugriffe prüfen. Und Eingaben immer streng prüfen. Denn ohne Update gilt:",
+        "keyword": "Was du tun kannst",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "list"
+      }
+    ],
+    "cve": "CVE-2026-125615",
+    "cvss": "9.3",
+    "ampel": "rot",
+    "description": "Eine einzige Anfrage reicht: Über eine Command-Injection-Lücke (CVE-2026-125615, CVSS 9,3) führen Angreifer ohne Login Befehle auf Servern mit Movable Type und PowerCMS aus. Seit dem 23.12.2026 laut CISA aktiv ausgenutzt. Sicher: Movable Type 9.3.2, 9.0.12 und 8.8.8; für PowerCMS gibt es Updates vom Hersteller. Quellen: NVD, CVE.org",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#commandinjection",
+      "#cve",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Shelly und unbelegtes Jahr 2024 entfernt.",
+        "Fakten rein auf offizielle CVE-Quelldaten angepasst.",
+        "Sätze auf maximal 14 Wörter gekürzt.",
+        "Schleifen-Ende grammatisch nahtlos an den ersten Satz angepasst."
+      ]
+    },
+    "bg_motif": "gear",
+    "cta_question": "Hast du deine Software heute schon aktualisiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Katze an Tastatur passt perfekt zum Programmier-Thema."
+      }
+    ]
+  },
+  "en": {
+    "title": "Command Injection: Secure your server | Bitey explains",
+    "scenes": [
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "One single request from the internet, and strangers control your web server.",
+        "keyword": "Server hijacked",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "broll": "typing on laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2025/09/20/305343_large.mp4",
+          "shade": 0.43,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 9,
+          "why": "Katze an Tastatur passt perfekt zum Programmier-Thema.",
+          "motion": 26.5
+        }
+      },
+      {
+        "lines": [],
+        "steps": [
+          "Send request",
+          "Passed on unchecked",
+          "Command runs"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "That's called command injection. The website passes a request on unchecked. The server runs it as a command.",
+        "keyword": "How the attack works",
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "flow"
+      },
+      {
+        "lines": [
+          "POST /mt-wizard.cgi",
+          "Host: blog.example.com",
+          "[!] command executed"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "That's happening right now with Movable Type, a popular blogging platform.",
+        "keyword": "Movable Type affected",
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal"
+      },
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "Since December 23, 2026, the US agency CISA warns: the flaw is being actively exploited.",
+        "keyword": "Actively exploited",
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot"
+      },
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "text": "Attackers don't even need a password.",
+        "keyword": "No password needed",
+        "display": "cve",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot"
+      },
+      {
+        "text": "Have you updated your software today yet? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Movable Type",
+        "items": [
+          "Version 9.3.2",
+          "Version 9.0.12",
+          "Version 8.8.8"
+        ],
+        "doors": {},
+        "analogy": null,
+        "text": "Safe versions are 9.3.2, 9.0.12 and 8.8.8. PowerCMS has updates too.",
+        "keyword": "These updates protect",
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "list"
+      },
+      {
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Three steps",
+        "items": [
+          "Install the update",
+          "Check server for access",
+          "Validate every input"
+        ],
+        "doors": {},
+        "analogy": null,
+        "text": "What you can do: Install the update now. Check your server for unknown access. And strictly validate every input. Because without it:",
+        "keyword": "What you can do",
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "list"
+      }
+    ],
+    "cve": "CVE-2026-125615",
+    "cvss": "9.3",
+    "ampel": "rot",
+    "description": "One request is enough: a command injection flaw (CVE-2026-125615, CVSS 9.3) lets attackers run commands on Movable Type and PowerCMS servers without logging in. Actively exploited according to CISA since Dec 23, 2026. Safe: Movable Type 9.3.2, 9.0.12 and 8.8.8; PowerCMS has vendor updates. Sources: NVD, CVE.org",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#commandinjection",
+      "#cve",
+      "#infosec",
+      "#itsafety"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Translated and adapted for international IT audience.",
+        "Kept exact scene count and properties."
+      ]
+    },
+    "bg_motif": "gear",
+    "cta_question": "Have you updated your software today yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Katze an Tastatur passt perfekt zum Programmier-Thema."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sofort greifbarer Hook für Smart-Home-Nutzer",
+        "Klare Schritt-für-Schritt-Anleitung am Ende"
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 1
+    },
+    {
+      "score": 6,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 2: 'Server führt das ungeprüft aus' -> zu technisch für den 13-Jährigen-Test",
+        "Szene 4: 'PowerCMS und Movable Type' -> für Laien nicht greifbar ohne anschaulichen Vorfall"
+      ],
+      "issues": [
+        "Redakteur: Zu kurz (ca. 31 s statt 40-50 s), Schritte und Listenpunkte in den Grafiken wurden im Sprechtext teilweise nicht genannt (Bild = Text verletzt)."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 6,
+        "spannung": 6,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr aktuelles und konkretes Smart-Home-Thema als Einstieg.",
+        "Nahtloser Übergang für den Endlos-Loop."
+      ],
+      "improve": [
+        "Szene 2: Die drei Schritte 'Eingabe senden', 'Server liest', 'Befehl läuft' komplett im Text aussprechen.",
+        "Szene 6: Alle drei Gegenmaßnahmen einzeln vorlesen."
+      ],
+      "viral_score": 70,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Angreifer senden gezielt Daten, die der Server liest und als Befehl ausführt' -> etwas kürzer fassen."
+      ],
+      "issues": [
+        "Satz in Szene 2 mit 17 Wörtern war knapp über dem Limit von 16 Wörtern und wurde aufgeteilt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr starker Alltagsbezug durch Shelly-Smart-Home.",
+        "Präzise und sofort umsetzbare Gegenmaßnahmen am Ende."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Befehle ungeprüft aus' -> einfacher: 'macht, was der Angreifer will'"
+      ],
+      "issues": [
+        "Redakteur: Längster Satz hatte 17 Wörter, auf maximal 16 gekürzt.",
+        "Redakteur: Shelly-Bezug im Hook passte nicht exakt zu PowerCMS CVE; Hook auf Smart-Home-Passwort angepasst."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starke, lückenlose Schritt-für-Schritt-Erklärung für Laien.",
+        "Perfekte Endlosschleife direkt zum ersten Satz."
+      ],
+      "improve": [],
+      "viral_score": 89,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Angreifer senden gezielt Daten, die der Server liest und als Befehl ausführt' -> etwas kürzer fassen."
+      ],
+      "issues": [
+        "Satz in Szene 2 mit 17 Wörtern war knapp über dem Limit von 16 Wörtern und wurde aufgeteilt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr starker Alltagsbezug durch Shelly-Smart-Home.",
+        "Präzise und sofort umsetzbare Gegenmaßnahmen am Ende."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "all_ok": true,
+    "corrected": false,
+    "claims": [
+      {
+        "claim": "Movable Type und PowerCMS: OS Command Injection über mt-wizard.cgi, ohne Anmeldung",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "NVD-Beschreibung"
+      },
+      {
+        "claim": "Seit 23.12.2026 im CISA-KEV-Katalog (aktiv ausgenutzt)",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "NVD: Date Added December 23, 2026"
+      },
+      {
+        "claim": "Schweregrad 9,3 von 10",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "CVSS 4.0 (JPCERT/CC) 9.3 CRITICAL"
+      },
+      {
+        "claim": "Sicher: Movable Type 9.3.2, 9.0.12, 8.8.8",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "NVD Affected Products: Unaffected 9.3.2 / 9.0.12 / 8.8.8"
+      },
+      {
+        "claim": "Für PowerCMS gibt es Updates",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "NVD-Referenz powercms.jp release-fix-202612 (Release Notes)"
+      },
+      {
+        "claim": "Command Injection: ungeprüfte Eingabe wird als Systembefehl ausgeführt",
+        "status": "grundwissen",
+        "source": "",
+        "note": "CWE-78"
+      }
+    ]
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer sein Licht mit Shelly steuert, muss jetzt sein Passwort ändern.",
+        "Nutzt ihr Shelly-Geräte? Dann droht euch gerade ein Hacker-Angriff.",
+        "Dein Smart Home ist gerade für Fremde offen."
+      ],
+      "title_variants": [
+        "Shelly-Passwort sofort ändern",
+        "Smart-Home-Lücke in Shelly-Geräten"
+      ],
+      "changes": [
+        "Länge auf über 40 Sekunden erhöht",
+        "Alle eingeblendeten Schritte exakt so im Sprechtext genannt",
+        "Echtes Beispiel und Vorfall mit Jahr ergänzt",
+        "Schleifen-Ende lückenlos als Brücke mit Doppelpunkt formuliert"
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 70,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 4: Zu viele Versionsnummern auf einmal ohne Erläuterung lassen Zuschauer abspringen."
+      ],
+      "hook_variants": [
+        "Wer sein Licht mit Shelly steuert, riskiert bald einen Hack.",
+        "Deine Smart-Home-Lampen stehen gerade für Hacker offen.",
+        "Smart-Home-Geräte lassen sich jetzt komplett von Fremden steuern."
+      ],
+      "title_variants": [
+        "Shelly-Lücke: So übernehmen Hacker dein Licht",
+        "Smart-Home-Hack: Wenn Fremde dein Licht steuern"
+      ],
+      "changes": [
+        "Länge auf knapp 45 Sekunden erhöht",
+        "Bild = Text Korrektur: Alle Schritte aus Flow und List-Szenen exakt im Sprechtext wiederholt",
+        "Echten Bezug samt Jahr (2024) integriert"
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer sein Licht mit Shelly steuert, liest jetzt kurz mit.",
+        "Shelly-Smart-Home unsicher? Dein Passwort muss sofort geändert werden.",
+        "Achtung bei Shelly: Diese Lücke betrifft dein Smart-Home."
+      ],
+      "title_variants": [
+        "Shelly Lücke sofort stoppen",
+        "Smart-Home Passwort ändern"
+      ],
+      "changes": [
+        "Satzlänge in Szene 2 für den 13-Jährigen-Test angepasst und gekürzt.",
+        "Nahtlosen Übergang am Ende zur Schleife final optimiert."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 89,
+      "hook_score": 8,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer sein Smart-Home-Passwort nicht ändert, wird gehackt.",
+        "Smart-Home-Passwort vergessen? Das nutzen Angreifer sofort aus.",
+        "Dein Smart-Home-Passwort reicht jetzt nicht mehr aus."
+      ],
+      "title_variants": [
+        "Smart-Home Lücke sofort stoppen",
+        "Passwort ändern bei Smart-Home"
+      ],
+      "changes": [
+        "Längsten Satz von 17 auf 15 Wörter verkürzt, um den 13-Jährigen-Test und die Satzlängen-Regel strikt einzuhalten.",
+        "Überarbeitung der verbesserten Skriptfassung zur perfekten Schleife."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer sein Licht mit Shelly steuert, liest jetzt kurz mit.",
+        "Shelly-Smart-Home unsicher? Dein Passwort muss sofort geändert werden.",
+        "Achtung bei Shelly: Diese Lücke betrifft dein Smart-Home."
+      ],
+      "title_variants": [
+        "Shelly Lücke sofort stoppen",
+        "Smart-Home Passwort ändern"
+      ],
+      "changes": [
+        "Satzlänge in Szene 2 für den 13-Jährigen-Test angepasst und gekürzt.",
+        "Nahtlosen Übergang am Ende zur Schleife final optimiert."
+      ],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "DE Szene 1: „Befehle stoppen“ → „Befehle sofort stoppen“",
+    "EN Szene 1: „Stop commands“ → „Stop injection flaws“",
+    "DE Szene 2: „Befehl ausführen“ → „Server liest Befehl“",
+    "EN Szene 2: „Execute command“ → „Server reads command“",
+    "DE Szene 3: „Hacker-Trick“ → „Eingaben nicht prüfen“",
+    "EN Szene 3: „Hacker trick“ → „Inputs not checked“",
+    "DE Szene 4: „Betroffene Systeme“ → „Movable Type betroffen“",
+    "EN Szene 4: „Affected systems“ → „Movable Type affected“",
+    "DE Szene 5: „Offizielle CVE“ → „CVE-2026-125615“",
+    "EN Szene 5: „Official CVE“ → „CVE-2026-125615“",
+    "DE Szene 6: „Gegenmaßnahmen“ → „Software jetzt updaten“",
+    "EN Szene 6: „Mitigations“ → „Update software now“",
+    "DE Szene 7: „Gefahr droht“ → „Server übernehmen“",
+    "DE Rechtschreibung: „weil Angreifer sonst Server übernehmen,:“ → „weil Angreifer sonst Server übernehmen,“",
+    "Claude-Redaktion 25.12. v5: auf ca. 45 s gekürzt (Zahlen werden langsam gesprochen)"
+  ],
+  "art": [
+    "Hintergrund-Motiv: gear"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+      "fulltext": true
+    }
+  ]
+}

@@ -15,6 +15,21 @@ WPS = 2.45  # Sprechtempo der Stimme (Wörter/s). Neu gemessen 25.12. an allen V
 # die Länge ~20 % zu hoch, und fertige Erklärvideos kamen mit 35 s statt 40–50 s heraus)
 
 
+def spoken_words(text: str) -> int:
+    """Wörter, wie die Stimme sie spricht: Zahlen zählen mehrfach („9.3.2“ = neun Punkt drei Punkt zwei = 5,
+    „2026“ = 2). 25.12.: drei Versionsnummern machten aus 14 Wörtern 10 s Sprechzeit, das Video wurde 53 statt 45 s."""
+    n = 0
+    for tok in text.split():
+        if not re.search(r"[A-Za-zÄÖÜäöüß0-9]", tok):
+            continue
+        runs = re.findall(r"\d+", tok)
+        if not runs:
+            n += 1
+            continue
+        n += sum(2 if len(r) >= 3 else 1 for r in runs) + len(runs) - 1 + len(re.findall(r"[A-Za-zÄÖÜäöüß]{2,}", tok))
+    return n
+
+
 def _icon(v: float, top: float = 10) -> str:
     r = v / top
     return "🟢" if r >= 0.85 else ("🟡" if r >= 0.7 else "🔴")
@@ -23,12 +38,12 @@ def _icon(v: float, top: float = 10) -> str:
 def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[str, str, bool]]:
     """Gemessene Werte: (Name, Wert, im Zielbereich?)."""
     texts = [s.get("text", "") for s in script.get("scenes", []) if s.get("visual") != "cta"]  # ohne festen Abschluss
-    words = sum(len(t.split()) for t in texts)
+    words = sum(spoken_words(t) for t in texts)
     lo, hi = (40, 50) if explain else (30, 42)
     dur = None
     a = ((qa or {}).get("de") or {}).get("audio") or {}
     if a.get("duration"):
-        cta_words = sum(len(s.get("text", "").split()) for s in script.get("scenes", []) if s.get("visual") == "cta")
+        cta_words = sum(spoken_words(s.get("text", "")) for s in script.get("scenes", []) if s.get("visual") == "cta")
         dur = float(a["duration"]) - cta_words / WPS
     est = dur or words / WPS
     sents = [x for t in texts for x in re.split(r"(?<=[.!?])\s+", t) if x.strip()]
@@ -141,7 +156,7 @@ def _abnahme(script: dict, explain: bool) -> list[tuple[str, str, bool]]:
     for i, sc in enumerate(scenes, 1):
         if sc.get("visual") in lesezeit.PANELS:
             need = lesezeit.needed(sc)
-            spoken = len(sc.get("text", "").split()) / WPS
+            spoken = spoken_words(sc.get("text", "")) / WPS
             if need > spoken + lesezeit.MAX_PAD:
                 slow.append(f"Szene {i} braucht {need:.0f} s Lesezeit, gesprochen nur {spoken:.0f} s")
     out.append(("Grafik lesbar", "ok" if not slow else slow[0] + " – Text in der Grafik kürzen oder ausführlicher sprechen", not slow))
