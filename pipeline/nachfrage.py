@@ -60,6 +60,11 @@ def demand(topic: dict, region: str = "DE", lang: str = "de") -> dict:
                                id=",".join({v["snippet"]["channelId"] for v in vids})).get("items", [])}
         rows = []
         for v in vids:
+            t = v["snippet"]["title"]
+            al = (v["snippet"].get("defaultAudioLanguage") or v["snippet"].get("defaultLanguage") or "")[:2]
+            if (al and al not in ("de", "en")) or any(ord(ch) > 0x17F for ch in t if ch.isalpha()) \
+                    or any(ch in t for ch in "ăắằơưđũĩạảấầậẩẫểễệềếọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ"):
+                continue  # nur deutsch-/englischsprachige Videos zählen (Probelauf: vietnamesische Treffer)
             views = int(v["statistics"].get("viewCount") or 0)
             subs = chans.get(v["snippet"]["channelId"], 0)
             rows.append({"title": v["snippet"]["title"][:90], "channel": v["snippet"]["channelTitle"][:40],
