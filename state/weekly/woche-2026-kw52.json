@@ -1,0 +1,636 @@
+{
+  "title": "Achtung: Kritische Updates für iPhone, Mac & Shelly (KW 52)",
+  "thumb_text": "IPHONE & SHELLY ALARM",
+  "description": "In dieser Woche gibt es dringenden Handlungsbedarf für Apple-Nutzer und Smart-Home-Fans. Wir erklären dir, warum du dein iPhone sofort updaten musst und was hinter dem Datenleck bei Shelly steckt. Außerdem erfährst du, wie du Sicherheitslücken mit KEV und EPSS richtig priorisierst.",
+  "hashtags": [
+    "#cybersecurity",
+    "#appleupdate",
+    "#shelly",
+    "#itsicherheit",
+    "#bitey"
+  ],
+  "chapters": [
+    {
+      "title": "Apple-Alarm: Sofort updaten",
+      "scenes": [
+        {
+          "text": "Diese Woche müssen Apple-Nutzer besonders schnell handeln, um ihre Geräte vor aktiven Angriffen zu schützen.",
+          "keyword": "Apple Sicherheits-Update",
+          "visual": "mascot",
+          "display": "alert",
+          "expression": "alarm"
+        },
+        {
+          "text": "Hacker nutzen derzeit kritische Lücken aus, um iPhones und Macs komplett ohne Passwort zu übernehmen.",
+          "keyword": "Angriff ohne Passwort",
+          "visual": "flow",
+          "display": "alert",
+          "expression": "neutral",
+          "steps": [
+            "Lücke finden",
+            "Schadcode senden",
+            "Gerät übernehmen"
+          ]
+        },
+        {
+          "text": "Besonders gefährlich ist eine Schwachstelle in der Backup-Funktion, über die Kriminelle heimlich Befehle auf dein Handy schleusen.",
+          "keyword": "Backup-Lücke",
+          "visual": "list",
+          "display": "alert",
+          "expression": "neutral",
+          "list_title": "Gefahrenquelle",
+          "items": [
+            "Manipulierte Backups",
+            "Heimliche Befehle",
+            "Datenzugriff",
+            "Aktive Attacken"
+          ]
+        },
+        {
+          "text": "Apple hat bereits bestätigt, dass diese Fehler für gezielte Attacken im Netz genutzt werden.",
+          "keyword": "Aktive Ausnutzung",
+          "visual": "mascot",
+          "display": "kev",
+          "expression": "skeptic"
+        },
+        {
+          "text": "Wenn Fachleute eine Lücke finden, die dem Hersteller noch völlig unbekannt ist, nennen wir das eine Zero-Day-Lücke.",
+          "keyword": "Zero-Day erklärt",
+          "visual": "compare",
+          "display": "question",
+          "expression": "neutral",
+          "columns": [
+            {
+              "title": "Normaler Fehler",
+              "subtitle": "Bekannt",
+              "points": [
+                "Patch verfügbar",
+                "Risiko kalkulierbar"
+              ]
+            },
+            {
+              "title": "Zero-Day",
+              "subtitle": "Unbekannt",
+              "points": [
+                "Kein Schutz bereit",
+                "Hacker im Vorteil"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Der Name kommt daher, dass der Entwickler genau null Tage Zeit hatte, ein Update vorzubereiten, bevor der erste Angriff startete.",
+          "keyword": "Null Tage Zeit",
+          "visual": "mascot",
+          "display": "alert",
+          "expression": "neutral"
+        },
+        {
+          "text": "Hinter fast jedem dieser Updates steckt eine CVE-Nummer, die Experten weltweit hilft, den Fehler genau zu identifizieren.",
+          "keyword": "Was ist eine CVE?",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "CVE-Bedeutung",
+          "items": [
+            "Eindeutiger Name",
+            "Globale Datenbank",
+            "Fehler-Beschreibung",
+            "Sicherheits-Standard"
+          ]
+        },
+        {
+          "text": "Ein Update ist wie der Austausch eines kaputten Schlosses an deiner Haustür, bevor ein Dieb die Klinke drückt.",
+          "keyword": "Das digitale Schloss",
+          "visual": "mascot",
+          "display": "shield",
+          "expression": "relief"
+        },
+        {
+          "text": "Für dein iPhone oder iPad ist jetzt die Version 27.3.1 oder bei neueren Systemen die 18.2 absolut lebensnotwendig.",
+          "keyword": "Wichtige Versionen",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Updates installieren",
+          "items": [
+            "iOS 27.3.1",
+            "iPadOS 27.3.1",
+            "iOS 18.2",
+            "iPadOS 18.2"
+          ]
+        },
+        {
+          "text": "Auch ältere Geräte, die kein iOS 18 mehr erhalten, bekommen wichtige Patches in den Versionen 17.7.3 oder 16.7.10.",
+          "keyword": "Ältere Geräte",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Fix für alte iPads/iPhones",
+          "items": [
+            "iOS 17.7.3",
+            "iOS 16.7.10",
+            "iPadOS 17.7.3",
+            "iPadOS 16.7.10"
+          ]
+        },
+        {
+          "text": "Auf dem Mac solltest du dringend auf macOS Sequoia 15.2 oder die neuesten Sicherheits-Updates für ältere Systeme aktualisieren.",
+          "keyword": "macOS Sicherheit",
+          "visual": "mascot",
+          "display": "shield",
+          "expression": "neutral"
+        },
+        {
+          "text": "Wer Nachrichten auf dem iPhone liest, ist besonders gefährdet, da Hacker große Portale gekapert haben, um beim bloßen Besuch Schadcode zu verteilen.",
+          "keyword": "Gefahr beim Surfen",
+          "visual": "flow",
+          "display": "alert",
+          "expression": "alarm",
+          "steps": [
+            "News-Seite besuchen",
+            "Browser-Lücke genutzt",
+            "Daten abfließen"
+          ]
+        },
+        {
+          "text": "Diese Angriffe kopieren Passwörter und sogar dein digitales Geld vom Gerät, ohne dass du jemals auf einen falschen Link klicken musst.",
+          "keyword": "Unsichtbarer Diebstahl",
+          "visual": "list",
+          "display": "alert",
+          "expression": "skeptic",
+          "list_title": "Geklaute Daten",
+          "items": [
+            "Passwörter",
+            "Nachrichten",
+            "Kryptowährungen",
+            "Browser-Verlauf"
+          ]
+        },
+        {
+          "text": "Öffne sofort deine Einstellungen, prüfe auf Updates und aktiviere die automatische Installation für die Zukunft.",
+          "keyword": "Jetzt handeln",
+          "visual": "mascot",
+          "display": "shield",
+          "expression": "neutral"
+        },
+        {
+          "text": "Denn es gibt noch eine andere Baustelle in deinem Zuhause, die diese Woche Aufmerksamkeit braucht:",
+          "keyword": "Nächstes Thema",
+          "visual": "mascot",
+          "display": "question",
+          "expression": "neutral"
+        }
+      ]
+    },
+    {
+      "title": "Shelly: Passwort-Alarm",
+      "scenes": [
+        {
+          "text": "Wenn du dein Licht oder deine Heizung mit Shelly steuerst, gibt es eine wichtige Sicherheitswarnung für dein Konto.",
+          "keyword": "Shelly Cloud Vorfall",
+          "visual": "mascot",
+          "display": "alert",
+          "expression": "alarm"
+        },
+        {
+          "text": "Unbefugte haben Zugriff auf Sicherungskopien der Shelly-Datenbank erlangt und sensible Informationen kopiert.",
+          "keyword": "Datenbank-Diebstahl",
+          "visual": "flow",
+          "display": "alert",
+          "expression": "neutral",
+          "steps": [
+            "Cloud-Zugriff",
+            "Backup kopiert",
+            "Daten analysiert"
+          ]
+        },
+        {
+          "text": "Dabei sind E-Mail-Adressen und die Internet-Adressen deiner Smart-Home-Geräte in die Hände von Fremden gelangt.",
+          "keyword": "Betroffene Daten",
+          "visual": "list",
+          "display": "alert",
+          "expression": "skeptic",
+          "list_title": "Geleakte Infos",
+          "items": [
+            "E-Mail-Adressen",
+            "Geräte-IDs",
+            "IP-Adressen",
+            "Kontodaten"
+          ]
+        },
+        {
+          "text": "Mit diesen Informationen können Betrüger nun täuschend echte Phishing-Mails verschicken, um an dein Passwort zu kommen.",
+          "keyword": "Phishing-Gefahr",
+          "visual": "mascot",
+          "display": "alert",
+          "expression": "neutral"
+        },
+        {
+          "text": "Ändere dein Passwort deshalb sofort direkt in der Shelly-App und niemals über einen Link in einer E-Mail.",
+          "keyword": "Passwort ändern",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Sicherer Ablauf",
+          "items": [
+            "App öffnen",
+            "Profil wählen",
+            "Passwort ändern",
+            "Keine Mail-Links"
+          ]
+        },
+        {
+          "text": "Solltest du dasselbe Passwort auch bei anderen Diensten nutzen, musst du es dort ebenfalls dringend ersetzen.",
+          "keyword": "Passwort-Hygiene",
+          "visual": "mascot",
+          "display": "alert",
+          "expression": "neutral"
+        },
+        {
+          "text": "Dieser Vorfall zeigt deutlich den Unterschied zwischen der Steuerung über eine Cloud und der lokalen Kontrolle im eigenen WLAN.",
+          "keyword": "Cloud vs. Lokal",
+          "visual": "compare",
+          "display": "question",
+          "expression": "neutral",
+          "columns": [
+            {
+              "title": "Cloud-Steuerung",
+              "subtitle": "Über Hersteller",
+              "points": [
+                "Bequem von überall",
+                "Risiko bei Hack"
+              ]
+            },
+            {
+              "title": "Lokale Steuerung",
+              "subtitle": "Nur im Heimnetz",
+              "points": [
+                "Mehr Privatsphäre",
+                "Kein Cloud-Zwang"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "In der Cloud wandert jeder Schaltbefehl erst zum Server des Herstellers und dann zurück zu deiner Lampe.",
+          "keyword": "Der Cloud-Weg",
+          "visual": "flow",
+          "display": "neutral",
+          "expression": "neutral",
+          "steps": [
+            "Handy sendet",
+            "Server verarbeitet",
+            "Lampe schaltet"
+          ]
+        },
+        {
+          "text": "Das ist zwar komfortabel für Dienste wie Alexa, macht dich aber eben auch abhängig von der Sicherheit des Anbieters.",
+          "keyword": "Komfort vs. Risiko",
+          "visual": "mascot",
+          "display": "neutral",
+          "expression": "neutral"
+        },
+        {
+          "text": "Nutze die Cloud-Funktionen daher nur, wenn du sie wirklich brauchst, und setze immer auf starke, einzigartige Passwörter.",
+          "keyword": "Smarte Sicherheit",
+          "visual": "list",
+          "display": "shield",
+          "expression": "relief",
+          "list_title": "Schutz-Tipps",
+          "items": [
+            "Starkes Passwort",
+            "Cloud nur bei Bedarf",
+            "Lokale Steuerung prüfen",
+            "Updates laden"
+          ]
+        },
+        {
+          "text": "Nach der Passwortänderung musst du Verbindungen zu Google Home oder Alexa eventuell neu einrichten.",
+          "keyword": "Dienste neu koppeln",
+          "visual": "mascot",
+          "display": "neutral",
+          "expression": "neutral"
+        },
+        {
+          "text": "Aber nicht nur private Konten sind im Visier, auch die großen Schutzschilde der Firmen wackeln:",
+          "keyword": "Nächstes Thema",
+          "visual": "mascot",
+          "display": "alert",
+          "expression": "neutral"
+        }
+      ]
+    },
+    {
+      "title": "Cisco & Firewall-Risiken",
+      "scenes": [
+        {
+          "text": "Für Unternehmen und Profi-Netzwerke gibt es diese Woche einen echten Alarm der Stufe Rot bei Cisco-Firewalls.",
+          "keyword": "Cisco VPN-Alarm",
+          "visual": "mascot",
+          "display": "alert",
+          "expression": "alarm"
+        },
+        {
+          "text": "Eine kritische Lücke im VPN-Dienst erlaubt es Angreifern, die komplette Kontrolle zu übernehmen, ohne ein Passwort zu kennen.",
+          "keyword": "Root-Rechte ohne Login",
+          "visual": "flow",
+          "display": "alert",
+          "expression": "neutral",
+          "steps": [
+            "Webanfrage senden",
+            "Speicherfehler nutzen",
+            "Root-Zugriff erhalten"
+          ]
+        },
+        {
+          "text": "Die Lücke hat einen CVSS-Wert von 10,0 erhalten, was der maximalen Bedrohungsstufe in der IT-Sicherheit entspricht.",
+          "keyword": "CVSS 10.0 erklärt",
+          "visual": "compare",
+          "display": "alert",
+          "expression": "neutral",
+          "columns": [
+            {
+              "title": "Niedriger Wert",
+              "subtitle": "1.0 - 3.9",
+              "points": [
+                "Schwer nutzbar",
+                "Wenig Schaden"
+              ]
+            },
+            {
+              "title": "Kritischer Wert",
+              "subtitle": "9.0 - 10.0",
+              "points": [
+                "Leicht nutzbar",
+                "Maximaler Schaden"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Stell dir vor, CVSS sagt dir, wie groß der Schaden in deiner Wohnung wäre, wenn jemand durch die Haustür einbricht.",
+          "keyword": "Der Haustür-Vergleich",
+          "visual": "mascot",
+          "display": "question",
+          "expression": "neutral"
+        },
+        {
+          "text": "Um zu wissen, ob gerade wirklich Diebe in deiner Nachbarschaft unterwegs sind, nutzen wir zusätzlich den EPSS-Wert.",
+          "keyword": "EPSS Wahrscheinlichkeit",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "EPSS-Vorteile",
+          "items": [
+            "Echtzeit-Daten",
+            "Angriffs-Prognose",
+            "Priorisierung",
+            "Ressourcen-Schutz"
+          ]
+        },
+        {
+          "text": "Besonders wichtig ist der KEV-Katalog der CISA, der alle Lücken auflistet, die Kriminelle bereits aktiv für Angriffe nutzen.",
+          "keyword": "KEV-Katalog",
+          "visual": "mascot",
+          "display": "kev",
+          "expression": "neutral"
+        },
+        {
+          "text": "Bei der Cisco-Lücke CVE-2026-131524 ist genau das der Fall: Behörden warnen vor laufenden Attacken auf ASA und FTD Systeme.",
+          "keyword": "Aktive Attacken",
+          "visual": "list",
+          "display": "alert",
+          "expression": "alarm",
+          "list_title": "Betroffene Systeme",
+          "items": [
+            "Cisco ASA VPN",
+            "Cisco FTD VPN",
+            "Remote-Zugänge",
+            "Unternehmensnetze"
+          ]
+        },
+        {
+          "text": "Updates stehen für alle unterstützten Zweige bereit, zum Beispiel die Version 9.16.4.103 für ASA oder 7.0.10 für FTD.",
+          "keyword": "Cisco Fix-Versionen",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Patches einspielen",
+          "items": [
+            "ASA: 9.16.4.103+",
+            "ASA: 9.18.4.94+",
+            "FTD: 7.0.10 / 7.2.12",
+            "FTD: 7.4.8+"
+          ]
+        },
+        {
+          "text": "Eine Firewall ist wie die Haustür zu deinem digitalen Büro, aber oft fehlt diesen Aufpassern ein eigenes Alarmsystem.",
+          "keyword": "Blinde Firewalls",
+          "visual": "mascot",
+          "display": "question",
+          "expression": "skeptic"
+        },
+        {
+          "text": "Forschende zeigten dieses Jahr, dass Angreifer VPN-Tunnel oft unbemerkt überholen können, wenn die Aktivitäten nicht mitgeschrieben werden.",
+          "keyword": "VPN-Tunnel Risiko",
+          "visual": "flow",
+          "display": "alert",
+          "expression": "neutral",
+          "steps": [
+            "Lücke aufspüren",
+            "Zugriff stehlen",
+            "Netz übernehmen"
+          ]
+        },
+        {
+          "text": "Trenne deshalb Admin-Zugänge strikt vom restlichen Netz und protokolliere alle Bewegungen auf deinen Sicherheitsgeräten.",
+          "keyword": "Schutzmaßnahmen",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Firewall-Härtung",
+          "items": [
+            "Updates sofort",
+            "Admin-Netz trennen",
+            "Logging aktivieren",
+            "Regelmäßig prüfen"
+          ]
+        },
+        {
+          "text": "Denn auch abseits der großen Schlagzeilen gab es diese Woche viele kleine, aber gefährliche Vorfälle:",
+          "keyword": "Nächstes Thema",
+          "visual": "mascot",
+          "display": "neutral",
+          "expression": "neutral"
+        }
+      ]
+    },
+    {
+      "title": "Kurz gemeldet",
+      "scenes": [
+        {
+          "text": "Acronis-Nutzer sollten dringend das Backup-Plugin für cPanel auf Version 1.9.3.1039 aktualisieren, um eine Server-Übernahme zu verhindern.",
+          "keyword": "Acronis Backup Fix",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Acronis Update",
+          "items": [
+            "Version 1.9.3.1039+",
+            "Rechte-Ausweitung",
+            "Logs prüfen",
+            "Plugin-Lücke"
+          ]
+        },
+        {
+          "text": "Die britische Steuerbehörde HMRC steht in der Kritik, weil sie eine uralte Oracle-Lücke jahrelang ignorierte und so den Abfluss von 8,5 Millionen Datensätzen ermöglichte.",
+          "keyword": "HMRC Datenskandal",
+          "visual": "list",
+          "display": "alert",
+          "expression": "skeptic",
+          "list_title": "Oracle WebLogic Fix",
+          "items": [
+            "Patches einspielen",
+            "Phishing-Schutz",
+            "Systeme absichern",
+            "CVE-2017-10271"
+          ]
+        },
+        {
+          "text": "Sei vorsichtig beim Versenden von Ausweis-Fotos: Schwärze unnötige Daten und fordere die Löschung der Kopie nach der Identitätsprüfung an.",
+          "keyword": "Ausweis-Foto Schutz",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Sicherer Upload",
+          "items": [
+            "Daten schwärzen",
+            "Nur wenn nötig",
+            "Löschung fordern",
+            "Namensklau stoppen"
+          ]
+        },
+        {
+          "text": "Phishing-Proxys können deinen SMS-Code aushebeln, weshalb du nach Möglichkeit auf Passkeys umsteigen solltest, die fest an die echte Webadresse gebunden sind.",
+          "keyword": "Phishing-Proxy Schutz",
+          "visual": "compare",
+          "display": "shield",
+          "expression": "neutral",
+          "columns": [
+            {
+              "title": "SMS-Code",
+              "subtitle": "Abfangbar",
+              "points": [
+                "Proxy leitet weiter",
+                "Cookie-Diebstahl"
+              ]
+            },
+            {
+              "title": "Passkey",
+              "subtitle": "Sicher",
+              "points": [
+                "Adress-Prüfung",
+                "Nicht kopierbar"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Und damit kommen wir zu deiner Zusammenfassung für diese Woche:",
+          "keyword": "Deine Checkliste",
+          "visual": "mascot",
+          "display": "neutral",
+          "expression": "neutral"
+        }
+      ]
+    },
+    {
+      "title": "Deine Checkliste",
+      "scenes": [
+        {
+          "text": "Hier sind die wichtigsten Schritte, um deine Geräte und Daten diese Woche abzusichern.",
+          "keyword": "Wochen-Checkliste",
+          "visual": "mascot",
+          "display": "shield",
+          "expression": "neutral"
+        },
+        {
+          "text": "Bringe alle deine Apple-Geräte auf den neuesten Stand und achte dabei besonders auf die korrekten Versionsnummern für dein Modell.",
+          "keyword": "Apple Updates",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Apple Fixes",
+          "items": [
+            "iOS 27.3.1 / 18.2",
+            "iOS 17.7.3 / 16.7.10",
+            "macOS Sequoia 15.2",
+            "Auto-Update an"
+          ]
+        },
+        {
+          "text": "Ändere dein Shelly-Passwort direkt in der App und prüfe, ob du das alte Passwort noch an anderen Stellen im Internet verwendest.",
+          "keyword": "Shelly & Passwörter",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Konto-Sicherheit",
+          "items": [
+            "Passwort in App neu",
+            "Überall ersetzen",
+            "Keine Mail-Links",
+            "Cloud-Bedarf prüfen"
+          ]
+        },
+        {
+          "text": "Sichere deine Server und Netzwerke gegen die aktiv ausgenutzten Lücken bei Cisco und Acronis ab.",
+          "keyword": "Profi-Systeme",
+          "visual": "list",
+          "display": "shield",
+          "expression": "neutral",
+          "list_title": "Infrastruktur",
+          "items": [
+            "Cisco ASA/FTD Patch",
+            "Acronis Plugin Fix",
+            "Logging aktivieren",
+            "KEV-Liste prüfen"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Zum Schluss",
+      "scenes": [
+        {
+          "text": "Hast du schon einmal eine Ausweiskopie geschwärzt oder schickst du Fotos immer im Original?",
+          "keyword": "Deine Erfahrung",
+          "visual": "mascot",
+          "display": "question",
+          "expression": "neutral"
+        },
+        {
+          "text": "Schreib es mir in die Kommentare und lass ein Abo da, um keine Sicherheitswarnung mehr zu verpassen.",
+          "keyword": "Community & Abo",
+          "visual": "mascot",
+          "display": "neutral",
+          "expression": "neutral"
+        },
+        {
+          "text": "Für den schnellen Sicherheits-Check zwischendurch schau dir auch meine täglichen Shorts an.",
+          "keyword": "Tägliche Shorts",
+          "visual": "mascot",
+          "display": "neutral",
+          "expression": "neutral"
+        },
+        {
+          "text": "Know the bite. Sleep tight.",
+          "keyword": "Stay safe",
+          "visual": "mascot",
+          "display": "shield",
+          "expression": "relief"
+        }
+      ]
+    }
+  ]
+}
