@@ -378,6 +378,19 @@
         "published": "2026-12-24T16:18:19Z",
         "views": 9
       }
+    },
+    {
+      "key": "2026-12-25:threat",
+      "day": "2026-12-25",
+      "kind": "threat",
+      "version": 2,
+      "title_de": "KI-Hack: Trojaner in Gaming-Downloads | Bitey",
+      "title_en": "AI Hack: Trojans in Gaming Downloads | Bitey",
+      "topic_title": "KI-Hack kapert beliebte Gaming- und Download-Websites",
+      "topic_id": "",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-25-v2",
+      "handed_over": "2026-12-25T09:28:50.071351+00:00"
     }
   ],
   "youtube_sync": "2026-12-25T06:55:38.270001+00:00"

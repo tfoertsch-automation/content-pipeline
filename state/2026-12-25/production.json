@@ -21,8 +21,14 @@
       "topic_id": null,
       "improve": [],
       "title_de": "KI-Hack: Trojaner in Gaming-Downloads | Bitey",
-      "title_en": "AI Hack: Trojans in Gaming Downloads | Bitey"
+      "title_en": "AI Hack: Trojans in Gaming Downloads | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 2,
+    "received": "2026-12-25T09:28:01+00:00",
+    "note": "Freigegeben"
+  }
 }
