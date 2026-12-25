@@ -8,12 +8,12 @@
  "2026-12-25:threat": {
   "version": 2,
   "stage": "video",
-  "step": "Skript übernehmen/überarbeiten",
+  "step": "Stimme DE & EN",
   "detail": "",
-  "n": 1,
+  "n": 2,
   "of": 6,
   "started": "2026-12-25T09:11:32.885485+00:00",
-  "updated": "2026-12-25T09:11:35.211525+00:00",
+  "updated": "2026-12-25T09:11:36.842543+00:00",
   "run": "51760776928"
  }
 }
