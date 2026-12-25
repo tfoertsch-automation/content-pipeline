@@ -41,6 +41,18 @@
       ],
       "title_de": "Command Injection: Server absichern | Bitey erklärt",
       "title_en": "Command Injection: Secure your server | Bitey explains"
+    },
+    {
+      "version": 4,
+      "created": "2026-12-25T09:24:19.986519+00:00",
+      "feedback": "„Länge: 35 s · Ziel 40–50 s“-3 umsetzen",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-25-v4",
+      "topic_id": "os-command-injection",
+      "improve": [
+        "Länge: 53 s · Ziel 40–50 s"
+      ],
+      "title_de": "Command Injection: Server absichern | Bitey erklärt",
+      "title_en": "Command Injection: Secure your server | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
