@@ -153,6 +153,12 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "nachtraege": []
+    "nachtraege": [
+      {
+        "text": "Bessere alle 3 Punkte unter nachbessern nach",
+        "received": "2026-12-26T16:18:41+00:00",
+        "gelesen": false
+      }
+    ]
   }
 ]
