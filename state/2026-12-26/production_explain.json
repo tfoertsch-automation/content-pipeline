@@ -22,6 +22,16 @@
       ],
       "title_de": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
       "title_en": "Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-26T16:21:06.412715+00:00",
+      "feedback": "Anstatt siebenundzwanzig wurde zweiundsiebzig gesagt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-26-v3",
+      "topic_id": "zero-click-exploits",
+      "improve": [],
+      "title_de": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
+      "title_en": "Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

@@ -750,5 +750,93 @@
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-114015",
       "fulltext": true
     }
-  ]
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 39.2,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -14.4,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 38.77,
+        "end_clean": true,
+        "end_isolated": true,
+        "lufs_before": -16.8
+      },
+      "vision": {
+        "ok": false,
+        "issues": [
+          {
+            "frame": 1,
+            "severity": "minor",
+            "issue": "Die Antennen des Maskottchens überlagern das CVE-Schild."
+          },
+          {
+            "frame": 2,
+            "severity": "critical",
+            "issue": "Einblendung weicht vom erwarteten Inhalt ab: 'Echtheitsprüfung' statt 'Fehler in der Prüfung'."
+          },
+          {
+            "frame": 2,
+            "severity": "minor",
+            "issue": "Die Antennen des Maskottchens überlagern das CVE-Schild."
+          },
+          {
+            "frame": 4,
+            "severity": "minor",
+            "issue": "Die Antennen des Maskottchens überlagern das CVE-Schild."
+          },
+          {
+            "frame": 7,
+            "severity": "critical",
+            "issue": "Einblendung weicht vom erwarteten Inhalt ab: 'Angreifer in Nähe' statt 'Dateien ohne Tippen'."
+          },
+          {
+            "frame": 7,
+            "severity": "minor",
+            "issue": "Die Antennen des Maskottchens überlagern das CVE-Schild."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          3.1,
+          8.0,
+          11.9,
+          15.6,
+          24.7,
+          29.6,
+          34.0,
+          38.4
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 41.3,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.02,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 40.85,
+        "end_clean": true,
+        "end_isolated": true,
+        "lufs_before": -16.4
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
 }

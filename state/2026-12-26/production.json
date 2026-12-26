@@ -22,6 +22,19 @@
       ],
       "title_de": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
       "title_en": "iPhone: AirDrop opens PDFs on its own | Bitey"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-26T16:13:17.033300+00:00",
+      "feedback": "Das Video hängt zwischendurch",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-26-v3",
+      "topic_id": null,
+      "improve": [
+        "Schleifen-Übergang: letztes Wort steht abgesetzt nach einer Pause",
+        "Bildprüfung: 2 Fehler: Einblendung weicht vom erwarteten Inhalt ab: 'Echtheitsprüfu; Einblendung weicht vom erwarteten Inhalt ab: 'Angreifer in N (4 Kleinigkeit(en))"
+      ],
+      "title_de": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
+      "title_en": "iPhone: AirDrop opens PDFs on its own | Bitey"
     }
   ],
   "status": "awaiting_approval"
