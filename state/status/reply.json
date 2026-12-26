@@ -1,13 +1,9 @@
 {
-  "time": "2026-12-26T13:44:35.091214+00:00",
+  "time": "2026-12-26T14:07:54.256966+00:00",
   "replies": [
     {
       "kind": "threat",
-      "first_line": "Ok"
-    },
-    {
-      "kind": "explain",
-      "first_line": "Ok"
+      "first_line": "Das Video hängt zwischendurch"
     }
   ],
   "token": "[BITEY-2026-12-26]"

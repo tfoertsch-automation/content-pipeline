@@ -90,5 +90,24 @@
     "claimed_at": "2026-12-25T09:02:30+00:00",
     "done": "2026-12-25T09:33:39+00:00",
     "note": "v4 (Punkte 1–4: Länge, Satzlänge, Sync-Fehlalarm, Listen-Titel/„,:“) und nach eigener Prüfung v5 (v4 war 53 s) produziert. v5: ca. 45 s, keine offenen Nachbessern-Punkte, Sync 0,18 s, −14,3 LUFS, Ende sauber, DE/EN gleich aufgebaut."
+  },
+  {
+    "day": "2026-12-26",
+    "kind": "threat",
+    "version": 2,
+    "text": "Das Video hängt zwischendurch",
+    "cats": [
+      "text"
+    ],
+    "queued": "2026-12-26T14:07:58.681876+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Das Video hängt zwischendurch",
+      "received": "2026-12-26T14:07:00+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]
