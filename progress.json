@@ -8,12 +8,12 @@
  "2026-12-26:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (6 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 1: „AirDrop außer Kontrolle“ → „Dein AirDrop ist offen“;",
+  "n": 5,
   "of": 6,
   "started": "2026-12-26T08:41:30.133080+00:00",
-  "updated": "2026-12-26T09:07:56.574725+00:00",
+  "updated": "2026-12-26T09:16:06.978329+00:00",
   "run": "51923124552"
  }
 }
