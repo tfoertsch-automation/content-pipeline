@@ -433,7 +433,11 @@ def _synth_edge(scenes: list[dict], lang: str, workdir: Path) -> dict:
 def _speakable(scenes: list[dict]) -> list[dict]:
     """Schleifen-Ende endet mit „:“ – für die Stimme als Punkt, sonst haucht die TTS am Ende nach (hörbares Rauschen)."""
     if scenes and scenes[-1].get("text", "").rstrip().endswith((":", "…", "-", "–")):
-        scenes = [*scenes[:-1], {**scenes[-1], "text": scenes[-1]["text"].rstrip().rstrip(":…-–").rstrip() + "."}]
+        t = scenes[-1]["text"].rstrip().rstrip(":…-–").rstrip()
+        # Brücke nach Gedankenstrich („… aus – also nochmal“): für die Stimme mit Komma anhängen. Redaktion 26.12. v5:
+        # am Gedankenstrich machte die TTS 0,6 s Satzpause, die Brücke stand dadurch fast abgesetzt.
+        t = re.sub(r"\s+[–—-]\s+(?=\S+(?:\s+\S+){0,3}$)", ", ", t)
+        scenes = [*scenes[:-1], {**scenes[-1], "text": t + "."}]
     return scenes
 
 

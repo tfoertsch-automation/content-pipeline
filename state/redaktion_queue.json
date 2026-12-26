@@ -145,7 +145,7 @@
       "layout"
     ],
     "queued": "2026-12-26T16:29:05.591175+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Nachbessern: Schleifen-Übergang: letztes Wort steht abgesetzt nach einer Pause; Bildprüfung: 2 Fehler: Falscher Text in der Einblendung: 'Echtheitsprüfung' statt '; Falscher Text in der Einblendung: 'Angreifer in Nähe' statt  (3 Kleinigkeit(en))",
       "received": "2026-12-26T16:29:05.591050+00:00",
@@ -160,6 +160,8 @@
         "gelesen": true
       }
     ],
-    "claimed_at": "2026-12-26T17:02:36+00:00"
+    "claimed_at": "2026-12-26T17:02:36+00:00",
+    "done": "2026-12-26T17:14:58+00:00",
+    "note": "v5 produziert und an Tobias: Ursache des abgesetzten „nochmal“ war die Lesezeit-Pause mitten im Wort (Szenenende lag im Wort) – Pausen jetzt nur in echten Sprechpausen, nie am Schleifen-Ende, alte Pausen bei übernommener Stimme entfernt. Bildfehler waren Fehlalarme (Prüfer kannte Takt-Überschriften nicht) – behoben; Bitey 36 px unter dem CVE-Schild. Prüfung v5: kein abgesetztes Wort, längste Pause 1,0/1,1 s, −14,3 LUFS, Sync 0,0 s, Ende sauber, Bildprüfung ohne Befund, Untertitel ok. Für künftige Videos: Gedankenstrich vor der Schluss-Brücke wird für die Stimme zum Komma."
   }
 ]
