@@ -1,0 +1,519 @@
+{
+  "token": "[BITEY-2026-12-26]",
+  "model": "gemini-3-flash-preview",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "iOS AirDrop 0-Click: PDFs öffnen sich von selbst",
+      "title_en": "iOS AirDrop 0-Click: PDFs open by themselves",
+      "hook_de": "Vorsicht bei AirDrop: Hacker öffnen PDFs auf eurem iPhone ohne Klick.",
+      "hook_en": "Watch out for AirDrop: Hackers open PDFs on your iPhone without a tap.",
+      "summary_de": "Eine Zertifikatslücke in iOS ermöglicht es Angreifern in der Nähe, Dateien via AirDrop zu senden, die sich ohne Nutzerinteraktion öffnen. Betroffen sind auch Geräte, die auf 'Nur Kontakte' eingestellt sind.",
+      "action_de": "Installiert sofort das Sicherheitsupdate auf iOS 27.3.1.",
+      "why": "Betrifft fast jeden iPhone-Nutzer privat und ist technisch hochgradig brisant.",
+      "ampel": "rot",
+      "display": "cve",
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Hunderte Millionen iPhones weltweit, extrem verbreitet im privaten Umfeld.",
+      "known_public": 10,
+      "known_it": 9,
+      "viral_score": 96,
+      "viral_why": "0-Click-Exploits auf iPhones sind der 'Heilige Gral' für Hacker und Klicks.",
+      "news_score": 9,
+      "viewer_impact": 10,
+      "story_score": 8,
+      "visual_score": 9,
+      "action_score": 10,
+      "strength_de": "Maximale Betroffenheit der Zuschauer; klarer Handlungsbedarf.",
+      "weakness_de": "Technische Details der Zertifikatsprüfung sind schwer zu visualisieren.",
+      "demand": {
+        "query": "iOS AirDrop 0-Click: PDFs öffnen sich von selbst",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 10,
+        "examples": []
+      },
+      "demand_score": 10,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 78
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Linux-Schock: Hintertür in Debian und Ubuntu entdeckt",
+      "title_en": "Linux Shock: Backdoor found in Debian and Ubuntu",
+      "hook_de": "Google entdeckt eine jahrelang versteckte Hintertür in eurem Linux-System.",
+      "hook_en": "Google discovers a year-old backdoor hidden in your Linux system.",
+      "summary_de": "Google-Forscher fanden eine Hintertür im Anacron-Paket von Debian, Ubuntu und Kali Linux. Der seit Dezember 2025 aktive Schadcode ermöglicht Angreifern die Eskalation auf Root-Rechte.",
+      "action_de": "Linux-Nutzer sollten ihre Systeme sofort auf die neuesten Paket-Versionen aktualisieren.",
+      "why": "Eine unentdeckte Hintertür in Kern-Distributionen ist ein massives Sicherheitsereignis mit hoher Story-Relevanz.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Standard-Paket in fast allen Debian-basierten Servern und Desktops weltweit.",
+      "known_public": 4,
+      "known_it": 10,
+      "viral_score": 94,
+      "viral_why": "Die Vorstellung einer ein Jahr lang unentdeckten Hintertür in Linux fasziniert und erschreckt.",
+      "news_score": 10,
+      "viewer_impact": 4,
+      "story_score": 10,
+      "visual_score": 8,
+      "action_score": 9,
+      "strength_de": "Enormer Neuigkeitswert und Grusel-Faktor für die IT-Community.",
+      "weakness_de": "Anacron ist Laien unbekannt; muss als 'System-Uhr' erklärt werden.",
+      "demand": {
+        "query": "Linux-Schock: Hintertür in Debian und Ubuntu entdeckt",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 10,
+        "examples": []
+      },
+      "demand_score": 10,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 61
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": true,
+      "title_de": "Energie-Sektor im Visier: Polnische Firmen gehackt",
+      "title_en": "Energy Sector Targeted: Polish Firms Hacked",
+      "hook_de": "Hacker greifen polnische Energieversorger an und dringen tief in Systeme ein.",
+      "hook_en": "Hackers attack Polish energy providers and penetrate deep into systems.",
+      "summary_de": "Mehrere polnische Energieunternehmen wurden Opfer koordinierter Hackerangriffe. Details zum Ausmaß sind noch spärlich, aber die Nationale Sicherheit ist alarmiert.",
+      "action_de": "Betreiber kritischer Infrastrukturen sollten ihre OT-Netzwerke sofort zusätzlich absichern.",
+      "why": "Erfüllt das OT-Kriterium und zeigt die reale Bedrohung für die Infrastruktur.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+      ],
+      "confidence": "mittel",
+      "reach_de": "Kritische Infrastruktur; betrifft potenziell die gesamte Bevölkerung Polens.",
+      "known_public": 7,
+      "known_it": 8,
+      "viral_score": 78,
+      "viral_why": "Angriffe auf die Stromversorgung sind ein klassisches Thriller-Szenario.",
+      "news_score": 8,
+      "viewer_impact": 7,
+      "story_score": 9,
+      "visual_score": 8,
+      "action_score": 4,
+      "strength_de": "Starke visuelle Möglichkeiten (Kraftwerke, Karten).",
+      "weakness_de": "Wenig konkrete technische Details in der Quelle verfügbar.",
+      "demand": {
+        "query": "Energie-Sektor im Visier: Polnische Firmen gehackt",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 10,
+        "examples": []
+      },
+      "demand_score": 10,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 55
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Ungepatchte Windows-Lücke: SMB-Protokoll in Gefahr",
+      "title_en": "Unpatched Windows Flaw: SMB Protocol at Risk",
+      "hook_de": "Microsoft warnt vor einer ungepatchten Lücke im Windows-Netzwerk-Protokoll.",
+      "hook_en": "Microsoft warns of an unpatched flaw in the Windows network protocol.",
+      "summary_de": "Eine Schwachstelle im SMB-Protokoll erlaubt es Angreifern, Dateien ohne gültige Zugangsdaten zu lesen, zu verändern oder zu löschen. Microsoft hat bisher nur Umgehungslösungen, aber keinen Patch veröffentlicht.",
+      "action_de": "Folgt den Microsoft-Empfehlungen zur Deaktivierung unsicherer SMB-Konfigurationen.",
+      "why": "Ein ungepatchter 0-Day in einem so zentralen Protokoll ist hochkritisch.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Steckt in fast jedem Firmennetzwerk und Windows-PC weltweit.",
+      "known_public": 3,
+      "known_it": 10,
+      "viral_score": 82,
+      "viral_why": "Angst vor Ransomware-Wellen durch SMB-Lücken ist in der IT-Welt groß.",
+      "news_score": 9,
+      "viewer_impact": 5,
+      "story_score": 6,
+      "visual_score": 6,
+      "action_score": 8,
+      "strength_de": "Hohe Relevanz für Admins; dringende Warnung.",
+      "weakness_de": "Kein direkter Patch verfügbar, was Zuschauer frustrieren könnte.",
+      "demand": {
+        "query": "Ungepatchte Windows-Lücke: SMB-Protokoll in Gefahr",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 10,
+        "examples": []
+      },
+      "demand_score": 10,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 54
+    },
+    {
+      "rank": 5,
+      "kind": "event",
+      "ot": false,
+      "title_de": "PHP-Notfall: Kritische Lücken gefährden Webseiten",
+      "title_en": "PHP Emergency: Critical Flaws Threaten Websites",
+      "hook_de": "Kritische Lücken in PHP gefährden Millionen von Webseiten weltweit gleichzeitig.",
+      "hook_en": "Critical flaws in PHP endanger millions of websites worldwide simultaneously.",
+      "summary_de": "Mehrere hochriskante Schwachstellen in PHP ermöglichen die Ausführung von beliebigem Code und Denial-of-Service-Angriffe. Angreifer können Daten manipulieren oder vertrauliche Infos stehlen.",
+      "action_de": "Web-Administratoren müssen PHP umgehend auf die neueste Version patchen.",
+      "why": "PHP treibt einen Großteil des Webs an; die Auswirkungen sind massiv.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5384",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0566"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Grundlage für WordPress und Millionen anderer Web-Anwendungen.",
+      "known_public": 3,
+      "known_it": 10,
+      "viral_score": 70,
+      "viral_why": "Die schiere Masse der betroffenen Server macht es zu einer Top-Meldung.",
+      "news_score": 8,
+      "viewer_impact": 4,
+      "story_score": 5,
+      "visual_score": 6,
+      "action_score": 9,
+      "strength_de": "Klarer Patch-Aufruf für eine riesige Zielgruppe.",
+      "weakness_de": "Wenig 'Gesicht' oder Story hinter der Meldung.",
+      "demand": {
+        "query": "PHP-Notfall: Kritische Lücken gefährden Webseiten",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 10,
+        "examples": []
+      },
+      "demand_score": 10,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 50,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "event",
+      "ot": false,
+      "title_de": "ScyllaDB Cloud gehackt: Quellcode gestohlen",
+      "title_en": "ScyllaDB Cloud Hacked: Source Code Stolen",
+      "hook_de": "ScyllaDB Cloud gehackt: Angreifer stehlen Kundendaten und den wertvollen Quellcode.",
+      "hook_en": "ScyllaDB Cloud hacked: Attackers steal customer data and valuable source code.",
+      "summary_de": "Ein Angreifer nutzte eine Zero-Day-Lücke, um in die CI/CD- und Produktionsumgebungen von ScyllaDB einzudringen. Dabei wurden Kundendaten und interner Quellcode entwendet.",
+      "action_de": "ScyllaDB-Kunden sollten ihre API-Keys und Zugangsdaten sofort rotieren.",
+      "why": "Ein prominenter Cloud-Breach mit Zero-Day-Bezug ist immer eine Top-Story.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Wird von vielen Tech-Unternehmen für hochperformante Datenbanken genutzt.",
+      "known_public": 2,
+      "known_it": 8,
+      "viral_score": 74,
+      "viral_why": "Cloud-Sicherheit ist ein Dauerthema mit hohem Diskussionspotenzial.",
+      "news_score": 9,
+      "viewer_impact": 3,
+      "story_score": 8,
+      "visual_score": 7,
+      "action_score": 8,
+      "strength_de": "Konkreter Vorfall mit klarem Opfer und Täter-Vorgehen.",
+      "weakness_de": "ScyllaDB ist außerhalb der Tech-Blase kaum bekannt.",
+      "demand": {
+        "query": "ScyllaDB Cloud gehackt: Quellcode gestohlen",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 10,
+        "examples": []
+      },
+      "demand_score": 10,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 50,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Linux Kernel: Riesen-Update für kritische Lücken",
+      "title_en": "Linux Kernel: Massive Update for Critical Flaws",
+      "hook_de": "Ein riesiges Update-Paket für den Linux-Kernel schließt kritische Sicherheitslücken.",
+      "hook_en": "A massive update package for the Linux kernel closes critical security flaws.",
+      "summary_de": "Zahlreiche Schwachstellen im Linux Kernel wurden heute adressiert, einige davon als 'kritisch' eingestuft. Sie erlauben Rechteausweitung, Datenmanipulation und Denial of Service.",
+      "action_de": "Führt ein vollständiges System-Update durch und startet eure Linux-Server neu.",
+      "why": "Das schiere Volumen der Kernel-Updates heute macht eine Zusammenfassung nötig.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2640",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Das Herzstück fast aller Server, Android-Handys und Cloud-Infrastrukturen.",
+      "known_public": 4,
+      "known_it": 10,
+      "viral_score": 68,
+      "viral_why": "Grundrauschen der IT-Sicherheit, aber durch die Masse heute besonders wichtig.",
+      "news_score": 7,
+      "viewer_impact": 4,
+      "story_score": 4,
+      "visual_score": 5,
+      "action_score": 10,
+      "strength_de": "Hohe Relevanz für die Systemstabilität.",
+      "weakness_de": "Sehr trockenes Thema ohne konkreten 'Bösewicht'.",
+      "demand": {
+        "query": "Linux Kernel: Riesen-Update für kritische Lücken",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 10,
+        "examples": []
+      },
+      "demand_score": 10,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 50,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Java-Sicherheit kompromittiert: Adoptium Key geleakt",
+      "title_en": "Java Security Compromised: Adoptium Key Leaked",
+      "hook_de": "Geleakter Key bei Java-Downloads ermöglichte manipulierte Software für Entwickler.",
+      "hook_en": "Leaked key for Java downloads enabled tampered software for developers.",
+      "summary_de": "Ein kompromittierter Key bei Eclipse Adoptium wurde genutzt, um einen manipulierten Download-Link für Temurin 17 zu signieren. Der Link war für etwa vier Minuten aktiv.",
+      "action_de": "Entwickler sollten die Prüfsummen ihrer letzten Java-Downloads verifizieren.",
+      "why": "Supply-Chain-Angriffe auf Entwickler-Tools haben enorme Hebelwirkung.",
+      "ampel": "gelb",
+      "display": "shield",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Temurin ist eines der meistgenutzten freien Java-JDKs in der Industrie.",
+      "known_public": 2,
+      "known_it": 9,
+      "viral_score": 72,
+      "viral_why": "Die IT-Community reagiert sensibel auf Brüche in der Vertrauenskette.",
+      "news_score": 9,
+      "viewer_impact": 3,
+      "story_score": 7,
+      "visual_score": 5,
+      "action_score": 7,
+      "strength_de": "Spannende '4-Minuten-Zeitfenster'-Story.",
+      "weakness_de": "Sehr nischig für Nicht-Entwickler.",
+      "demand": {
+        "query": "Java-Sicherheit kompromittiert: Adoptium Key geleakt",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 10,
+        "examples": []
+      },
+      "demand_score": 10,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 47,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die Sicherheitslage ist heute kritisch: Eine jahrelange Hintertür in Linux-Standardpaketen und eine 0-Click-Lücke in iOS erfordern sofortige Aufmerksamkeit. Zudem bedroht eine ungepatchte Windows-SMB-Lücke Firmennetzwerke weltweit.",
+    "incidents": [
+      {
+        "company": "Coinbase",
+        "what_de": "Hacker nutzten einen Fehler in der Einzahlungsverarbeitung aus, um Firmengelder zu stehlen.",
+        "impact_de": "Nur Firmengelder betroffen, Kundengelder laut Coinbase sicher.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "ScyllaDB",
+        "what_de": "Ein Zero-Day-Exploit ermöglichte Zugriff auf Entwicklungs-Umgebungen, Quellcode und Kundendaten.",
+        "impact_de": "Cloud-Kunden und geistiges Eigentum der Firma betroffen.",
+        "url": "",
+        "ampel": "rot"
+      },
+      {
+        "company": "KFC Japan",
+        "what_de": "Ein massiver Datenbruch legte Millionen von App-Nutzerkonten offen.",
+        "impact_de": "Bis zu 17,45 Millionen Kundenkonten betroffen.",
+        "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+        "ampel": "rot"
+      },
+      {
+        "company": "Polnische Energiefirmen",
+        "what_de": "Mehrere Unternehmen der Energiebranche wurden Ziel von Hackerangriffen.",
+        "impact_de": "Kritische Infrastruktur in Polen betroffen.",
+        "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+        "ampel": "rot"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "IBM Concert Software: Schwere Sicherheitslücken entdeckt",
+        "note_de": "Angreifer können beliebigen Code ausführen und Administratorrechte erlangen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5519",
+        "ampel": "hoch"
+      },
+      {
+        "title_de": "Adoptium Java: Geleakter Key für manipulierte Downloads genutzt",
+        "note_de": "Kurzzeitig wurde ein manipulierter Download-Link für Temurin 17 signiert.",
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "IBM DB2: Denial of Service und XSS-Lücken",
+        "note_de": "Mehrere Schwachstellen gefährden die Stabilität der Datenbank-Software.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5524",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "ffmpeg: Mehrere Schwachstellen ermöglichen Code-Ausführung",
+        "note_de": "Die weit verbreitete Multimedia-Bibliothek benötigt dringend Updates.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4865",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [],
+  "explainers": [
+    {
+      "id": "zero-click-exploits",
+      "title_de": "0-Click-Exploits: Hacking ohne dass du etwas anklickst",
+      "title_en": "0-Click exploits: Hacking without you clicking anything",
+      "angle": "Erklärt das Konzept von Angriffen, die keine Nutzerinteraktion erfordern, wie die aktuelle AirDrop-Lücke. Es wird verdeutlicht, warum diese Lücken so wertvoll und gefährlich für Privatnutzer sind.",
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+      ],
+      "viral_score": 92,
+      "known_public": 9,
+      "viral_why": "Jeder iPhone-Nutzer versteht die Gefahr, wenn das Handy sich 'von selbst' infiziert.",
+      "origin": "neu",
+      "total_score": 91,
+      "letter": "A"
+    },
+    {
+      "id": "ot-security-energy",
+      "title_de": "OT-Security: Warum Hacker gezielt unsere Energieversorgung angreifen",
+      "title_en": "OT security: Why hackers target our energy supply",
+      "angle": "Erklärt die Besonderheiten von Operational Technology (OT) in Kraftwerken und warum Angriffe auf polnische Energiefirmen Warnsignale für ganz Europa sind.",
+      "sources": [
+        "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+      ],
+      "viral_score": 70,
+      "known_public": 7,
+      "viral_why": "Blackout-Szenarien und kritische Infrastruktur erzeugen hohe Aufmerksamkeit und Emotionen.",
+      "origin": "neu",
+      "total_score": 70,
+      "letter": "B"
+    },
+    {
+      "id": "backdoor-package-manager",
+      "title_de": "Backdoors im Paketmanager: Wenn Linux-Updates zur Falle werden",
+      "title_en": "Backdoors in package managers: When Linux updates become traps",
+      "angle": "Erklärt, wie Angreifer Schadcode direkt in offizielle Software-Repositories einschleusen, um Root-Rechte auf Millionen Systemen zu erlangen. Am Beispiel der Anacron-Lücke wird gezeigt, wie solche Hintertüren über ein Jahr unentdeckt bleiben können.",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      ],
+      "viral_score": 88,
+      "known_public": 4,
+      "viral_why": "Linux-Sicherheit gilt als sicher; Hintertüren in Standard-Paketen zerstören dieses Grundvertrauen massiv.",
+      "origin": "neu",
+      "total_score": 69,
+      "letter": "C"
+    },
+    {
+      "id": "supply-chain",
+      "scholar_query": "software supply chain attack",
+      "kev_cwes": [
+        "CWE-506",
+        "CWE-829"
+      ],
+      "title_de": "Supply-Chain-Angriffe: Wenn das Update der Angriff ist",
+      "title_en": "Supply-chain attacks: when the update is the attack",
+      "angle": "Verseuchte Pakete (npm/PyPI), kompromittierte Build-Systeme und Updates; warum ein Paket tausende Firmen trifft; Gegenmaßnahmen: Pinning, SBOM, Signaturen.",
+      "sources": [
+        "https://attack.mitre.org/techniques/T1195/",
+        "https://slsa.dev/spec/v1.0/about",
+        "https://www.cisa.gov/sbom"
+      ],
+      "viral_score": 82,
+      "known_public": 5,
+      "viral_why": "Aktuelle Vorfälle bei Adoptium und Anacron machen das Thema hochgradig relevant.",
+      "origin": "vortag",
+      "total_score": 64,
+      "letter": "D"
+    },
+    {
+      "id": "smb-vulnerability-risk",
+      "title_de": "SMB-Lücken: Warum Dateifreigaben das größte Firmenrisiko sind",
+      "title_en": "SMB flaws: Why file sharing is the biggest corporate risk",
+      "angle": "Erklärt die Rolle des Server Message Block (SMB) Protokolls in Windows-Netzwerken und warum ungepatchte Lücken dort zu Ransomware-Epidemien führen können.",
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      ],
+      "viral_score": 75,
+      "known_public": 3,
+      "viral_why": "Wichtig für IT-Admins, da SMB das Rückgrat fast jeder Windows-Infrastruktur ist.",
+      "origin": "neu",
+      "total_score": 57,
+      "letter": "E"
+    }
+  ],
+  "teil2": []
+}

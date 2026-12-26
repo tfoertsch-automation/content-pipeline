@@ -1,26 +1,26 @@
 {
   "stage": "research",
-  "day": "2026-12-25",
-  "started": "2026-12-25T03:40:48.032161+00:00",
+  "day": "2026-12-26",
+  "started": "2026-12-26T03:40:56.243410+00:00",
   "ok": true,
-  "kev": 4,
-  "items": 322,
-  "candidates": 189,
+  "kev": 0,
+  "items": 292,
+  "candidates": 157,
   "topics": [
-    "KI-Hack kapert beliebte Gaming- und Download-Websites",
-    "Firefox & Thunderbird: BSI warnt vor mehreren Sicherheitslücken",
-    "PaperCut: KI-gestützte Zero-Day-Angriffe auf Druckserver",
-    "Linux-Kernel: Rekord von 548 Schwachstellen an einem Tag",
-    "Microsoft Tenants: Ivanti-Angreifer erzeugen geheime Hintertüren",
-    "Quantum CatDV: Zero-Days erlauben Admin-Konto-Erstellung",
-    "Six Apart Movable Type: Kritische RCE-Lücke aktiv ausgenutzt",
-    "ScyllaDB: Angreifer kehrt mit gelöschten Credentials zurück"
+    "iOS AirDrop 0-Click: PDFs öffnen sich von selbst",
+    "Linux-Schock: Hintertür in Debian und Ubuntu entdeckt",
+    "Energie-Sektor im Visier: Polnische Firmen gehackt",
+    "Ungepatchte Windows-Lücke: SMB-Protokoll in Gefahr",
+    "PHP-Notfall: Kritische Lücken gefährden Webseiten",
+    "ScyllaDB Cloud gehackt: Quellcode gestohlen",
+    "Linux Kernel: Riesen-Update für kritische Lücken",
+    "Java-Sicherheit kompromittiert: Adoptium Key geleakt"
   ],
-  "model": "gemini-flash-latest",
+  "model": "gemini-3-flash-preview",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-25T03:46:54.023090+00:00"
+  "finished": "2026-12-26T03:43:07.225533+00:00"
 }
