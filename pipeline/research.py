@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import os
 import sys
 import traceback
@@ -90,6 +91,9 @@ Antworte als JSON:
   "kind": "cve" | "event" | "basics",
   "ot": false,
   "title_de": "...", "title_en": "...",
+  "yt_query": "2–4 Suchwörter, so wie Zuschauer auf YouTube danach suchen würden (z. B. 'iPhone AirDrop Lücke')",
+  "vendor": "Hersteller/Produktfamilie in einem Wort, z. B. Apple, Microsoft, Google, Linux, Fortinet",
+  "fix_version": "Version mit dem Fix laut Quellen, z. B. '27.3.1', sonst leer",
   "hook_de": "...", "hook_en": "...",
   "summary_de": "2–3 Sätze, was passiert ist und wer betroffen ist",
   "action_de": "1 Satz: was Zuschauer jetzt tun sollen",
@@ -157,6 +161,54 @@ GEWICHTE = {"viral_score": (0.15, 100), "viewer_impact": (0.20, 10), "known_publ
             "demand_score": (0.15, 100),  # echte Nachfrage auf YouTube (Nachfrage-Agent, 25.12.)
             "news_score": (0.04, 10), "visual_score": (0.03, 10), "known_it": (0.03, 10)}
 CONF_ABZUG = {"hoch": 0, "mittel": 5, "niedrig": 15}
+
+
+VENDORS = {"apple": r"apple|iphone|ipad|ios\b|ipados|macos|\bmac\b|safari|airdrop|icloud",
+           "microsoft": r"microsoft|windows|outlook|office|exchange|teams|azure|edge\b",
+           "google": r"google|android|chrome|pixel|gmail", "linux": r"linux|ubuntu|debian|kernel",
+           "fortinet": r"fortinet|fortigate|forti", "cisco": r"cisco", "samsung": r"samsung|galaxy",
+           "meta": r"whatsapp|instagram|facebook|meta\b"}
+
+
+def _vendor(text: str) -> str:
+    low = text.lower()
+    return next((v for v, rx in VENDORS.items() if re.search(rx, low)), "")
+
+
+def recent_vendors(local, days: int = 7) -> dict:
+    """Hersteller + Fix-Versionen der Bug-Videos der letzten Tage (gegen Themen-Wiederholung, z. B. 3× Apple 27.3.1)."""
+    from datetime import timedelta
+    from . import archiv
+    since = (local - timedelta(days=days)).strftime("%Y-%m-%d")
+    out: dict = {}
+    for v in archiv.load()["videos"]:
+        if v.get("kind") != "threat" or v.get("day", "") < since:
+            continue
+        text = f"{v.get('title_de', '')} {v.get('topic_title', '')}"
+        fixed = []
+        for f in sorted((STATE / v["day"]).glob("script_v*.json"))[-1:]:
+            try:
+                fixed = json.loads(f.read_text()).get("de", {}).get("fixed") or []
+            except Exception:  # noqa: BLE001
+                pass
+        vend = _vendor(text + " " + " ".join(fixed))
+        if vend:
+            e = out.setdefault(vend, {"n": 0, "versions": set(), "titles": []})
+            e["n"] += 1
+            e["versions"] |= set(re.findall(r"\d+\.\d+(?:\.\d+)?", " ".join(fixed)))
+            e["titles"].append(v.get("title_de", "")[:50])
+    return out
+
+
+def repeat_penalty(t: dict, recent: dict) -> tuple[int, str]:
+    vend = _vendor(" ".join(str(t.get(k, "")) for k in ("vendor", "title_de", "summary_de", "yt_query")))
+    e = recent.get(vend)
+    if not e:
+        return 0, ""
+    fv = str(t.get("fix_version") or "")
+    if fv and fv in e["versions"]:
+        return 30, f"gleiches Update ({fv}) wie schon {e['n']}× diese Woche"
+    return min(25, 10 * e["n"]), f"schon {e['n']}× {vend.capitalize()} in den letzten 7 Tagen"
 
 
 def total_score(t: dict) -> int:
@@ -329,7 +381,7 @@ def render_mail(day: str, token: str, topics: list[dict], stats: dict,
   <div style="margin:8px 0;padding:8px 10px;background:#0d1b2a;color:#39ff88;border-radius:6px;font-family:monospace">Hook: {html.escape(t.get('hook_de',''))}</div>
   <div style="margin:6px 0">{html.escape(t.get('summary_de',''))}</div>
   <div style="margin:6px 0"><b>Tipp:</b> {html.escape(t.get('action_de',''))}</div>
-  <div style="font-size:13px;color:#667">Warum heute: {html.escape(t.get('why',''))}</div>
+  <div style="font-size:13px;color:#667">Warum heute: {html.escape(t.get('why',''))}</div>{f'<div style="font-size:13px;color:#b26a00">🔁 Abzug für Wiederholung: {html.escape(t["repeat"])}</div>' if t.get("repeat") else ""}
   <div style="margin:8px 0 2px;padding:8px;border:1px solid #e3e8ee;border-radius:6px">
     <div style="font-size:11px;letter-spacing:1px;color:#5f7891;font-weight:bold">BEWERTUNG &amp; VIRALITÄTS-CHECK</div>
     <table style="width:100%;border-collapse:separate;border-spacing:4px 4px"><tr>
@@ -481,9 +533,18 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             print("Nachfrage-Agent:", str(e)[:120])
             teil2 = []
+        try:
+            recent = recent_vendors(local)
+        except Exception as e:  # noqa: BLE001
+            print("Wiederholungs-Check:", e)
+            recent = {}
         for t in topics:
             t["likelihood"] = likelihood(t, top)
             t["total_score"] = total_score(t)
+            pen, why = repeat_penalty(t, recent)
+            if pen:  # Abwechslung: nicht jeden Tag dasselbe Hersteller-Update (26.12.: 3× Apple 27.3.1)
+                t["total_score"] = max(0, t["total_score"] - pen)
+                t["repeat"] = why
         topics.sort(key=lambda t: -t["total_score"])
         for i, t in enumerate(topics, 1):
             t["rank"] = i

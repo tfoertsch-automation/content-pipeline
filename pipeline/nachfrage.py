@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import os
 import statistics
 import urllib.parse
@@ -35,9 +36,20 @@ def _get(endpoint: str, **params) -> dict:
         return json.loads(r.read())
 
 
+_FILLER = re.compile(r"(?i)\b(jetzt|sofort|schock|notfall|riesen|achtung|gefahr|im visier|entdeckt|gehackt|"
+                     r"kritisch\w*|gefährden|kompromittiert|so|deine?n?|dein|ihr|der|die|das|und|in|für|von|mit)\b")
+
+
 def _query(topic: dict) -> str:
-    q = topic.get("product") or topic.get("title_de") or topic.get("title") or ""
-    return str(q)[:80].strip()
+    """Suchbegriffe wie ein Zuschauer: yt_query der Themenwahl, sonst Kurzform der Schlagzeile (vor dem Doppelpunkt)."""
+    q = topic.get("yt_query") or topic.get("product") or ""
+    if not q:
+        title = str(topic.get("title_de") or topic.get("title") or "")
+        head, _, tail = title.partition(":")
+        q = head if len(head.split()) >= 2 else f"{head} {tail}"
+        q = re.sub(r"(\w)-(?=\s|$)", r"\1", _FILLER.sub(" ", q))
+        q = re.sub(r"\s+", " ", q).strip(" -–:")
+    return str(q)[:60].strip()
 
 
 def demand(topic: dict, region: str = "DE", lang: str = "de") -> dict:
@@ -51,8 +63,12 @@ def demand(topic: dict, region: str = "DE", lang: str = "de") -> dict:
         ids = [it["id"]["videoId"] for it in _get("search", part="snippet", q=q, type="video", order="viewCount",
                                                       publishedAfter=after, maxResults=8, regionCode=region,
                                                       relevanceLanguage=lang).get("items", [])]
-        if not ids:
-            _CACHE[q] = res = {"query": q, "views_top": 0, "outlier": 0.0, "demand_score": 10, "examples": []}
+        if not ids and len(q.split()) > 2:  # zu speziell → mit den ersten zwei Begriffen nochmal
+            ids = [it["id"]["videoId"] for it in _get("search", part="snippet", q=" ".join(q.split()[:2]), type="video",
+                                                          order="viewCount", publishedAfter=after, maxResults=8,
+                                                          regionCode=region, relevanceLanguage=lang).get("items", [])]
+        if not ids:  # keine Treffer = unbekannt (neutral), nicht „keine Nachfrage“
+            _CACHE[q] = res = {"query": q, "error": "keine Treffer"}
             return res
         vids = _get("videos", part="statistics,snippet", id=",".join(ids)).get("items", [])
         chans = {c["id"]: int(c["statistics"].get("subscriberCount") or 0)
