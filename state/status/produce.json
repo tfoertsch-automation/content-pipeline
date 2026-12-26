@@ -1,31 +1,59 @@
 {
   "stage": "produce",
   "day": "2026-12-26",
-  "started": "2026-12-26T08:41:27.841111+00:00",
+  "started": "2026-12-26T13:45:35.748677+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 1,
-      "storyboard": true,
+      "version": 2,
       "title": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-26-v2",
       "factcheck_ok": false,
-      "viral": 92
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 87%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 92%)"
+      },
+      "score": 9,
+      "viral": 92,
+      "qa": {
+        "de": true,
+        "en": true
+      }
     },
     {
       "kind": "explain",
       "ok": true,
-      "version": 1,
-      "storyboard": true,
+      "version": 2,
       "title": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-26-v2",
       "factcheck_ok": true,
-      "viral": 90
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 80%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 88%)"
+      },
+      "score": 9,
+      "viral": 90,
+      "qa": {
+        "de": true,
+        "en": true
+      }
     }
   ],
-  "finished": "2026-12-26T09:35:08.701784+00:00",
-  "version": 1,
+  "finished": "2026-12-26T13:52:47.048564+00:00",
+  "version": 2,
   "title": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-26-v2",
   "factcheck_ok": true,
-  "viral": 90
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 80%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 88%)"
+  },
+  "score": 9,
+  "viral": 90,
+  "qa": {
+    "de": true,
+    "en": true
+  }
 }

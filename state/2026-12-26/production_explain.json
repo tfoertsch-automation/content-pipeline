@@ -10,6 +10,18 @@
       "improve": [],
       "title_de": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
       "title_en": "Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-26T13:52:45.478566+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-26-v2",
+      "topic_id": "zero-click-exploits",
+      "improve": [
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
+      ],
+      "title_de": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
+      "title_en": "Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

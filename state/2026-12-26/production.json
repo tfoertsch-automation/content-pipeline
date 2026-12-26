@@ -10,6 +10,18 @@
       "improve": [],
       "title_de": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
       "title_en": "iPhone: AirDrop opens PDFs on its own | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-26T13:48:51.641654+00:00",
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-26-v2",
+      "topic_id": null,
+      "improve": [
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
+      ],
+      "title_de": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
+      "title_en": "iPhone: AirDrop opens PDFs on its own | Bitey"
     }
   ],
   "status": "awaiting_approval"
