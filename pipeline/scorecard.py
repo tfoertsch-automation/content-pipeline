@@ -115,10 +115,7 @@ def telegram_text(res: dict, explain: bool, qa: dict | None = None) -> str:
     lines.append(f"{'✅' if fc.get('all_ok') else '⚠️'} Fakten: {'alles belegt' if fc.get('all_ok') else 'Hinweise im Bericht'}")
     if rev.get("strengths"):
         lines.append("\n💪 <b>Stark</b>\n" + "\n".join(f"• {html.escape(x, quote=False)}" for x in rev["strengths"][:3]))
-    imp = (rev.get("improve") or []) + [f"{n}: {v}" for n, v, ok in metrics(res.get("de") or {}, explain, qa) if not ok]
-    if imp:
-        lines.append("\n🔧 <b>Nachbessern</b>\n" + "\n".join(f"{i}. {html.escape(x, quote=False)}" for i, x in enumerate(imp[:5], 1)))
-        lines.append("\n<i>Tipp: Antworte z. B. „Punkt 1 umsetzen“ oder schreib deinen eigenen Wunsch.</i>")
+    # „Nachbessern“ wird nicht mehr angezeigt (Wunsch 26.12.): die Agenten erledigen das vor dem Senden selbst
     return "\n".join(lines)
 
 

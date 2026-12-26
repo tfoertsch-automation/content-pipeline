@@ -70,6 +70,33 @@ def _improve(res: dict, explain: bool, qa: dict | None = None) -> list[str]:
                                           if not ok])[:5]
 
 
+MAX_HOLDS = 2  # danach doch zeigen (mit Hinweis), damit nichts endlos hängt
+
+
+def _hold(kind: str, day: str, version: int, res: dict, explain: bool, qa: dict | None, stage: str, prod: dict) -> bool:
+    """Qualitäts-Tor (Wunsch 26.12.): Tobias bekommt nur Fassungen OHNE offene Nachbessern-Punkte.
+    Offene gemessene Mängel → nicht senden, sondern an die Claude-Redaktion (Fallback: automatische Überarbeitung)."""
+    if os.environ.get("GATE", "1") != "1":
+        return False
+    bad = [f"{n}: {v}" for n, v, ok in scorecard.metrics(res.get("de") or {}, explain, qa) if not ok]
+    if not bad:
+        return False
+    held = sum(1 for v in prod.get("versions", []) if v.get("held"))
+    if held >= MAX_HOLDS:
+        return False
+    from . import redaktion, telegram
+    text = f"Automatische Abnahme ({stage}) nicht bestanden – selbst beheben: " + "; ".join(bad)
+    redaktion.enqueue(day, kind, version, text, ["text", "layout"],
+                      {"text": "Nachbessern: " + "; ".join(bad), "received": datetime.now(timezone.utc).isoformat(),
+                       "reuse_script": False, "auto_approve": False, "from_storyboard": False})
+    name = "Erklärvideo" if explain else "Bug des Tages"
+    if telegram.enabled():
+        telegram.send(f"⏳ {name}: v{version} besteht die Qualitätsprüfung noch nicht – die Agenten bessern selbst nach. "
+                      "Du bekommst nur die fertige Fassung (meist in 60–90 Min.).")
+    print(f"Qualitäts-Tor: {name} v{version} zurückgehalten – {'; '.join(bad)[:300]}")
+    return True
+
+
 def _agents_html(res: dict, rev: dict, fc_ok) -> str:
     """Wer hat was gemacht – Status jedes Agenten mit Ampel."""
     def row(ok, name, txt):
@@ -462,9 +489,11 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
     subject = f"{token} {warn}{what + ' ' if what else ''}v{version} zur Freigabe: {res['de'].get('title','')}"
     progress.step("An Telegram senden", force=True)
     auto = bool(job.get("auto_approve"))  # „Änderung … Freigegeben“: nach der Änderung direkt übergeben
-    if not auto and not _send_telegram(kind, day, version, res, previews, body, warn, rel_url, job["feedback"]):
+    held = not auto and _hold(kind, day, version, res, explain, res.get("qa"), "Video", prod)
+    if not auto and not held and not _send_telegram(kind, day, version, res, previews, body, warn, rel_url,
+                                                    job["feedback"]):
         mailer.send_html(subject, body, text, attachments=[(str(p), "video/mp4") for p in previews])
-    prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(),
+    prod["versions"].append({"version": version, "created": datetime.now(timezone.utc).isoformat(), "held": held,
                              "feedback": job["feedback"], "release": rel_url, "topic_id": topic.get("id"),
                              "improve": _improve(res, explain, res.get("qa")),
                              "title_de": res["de"].get("title"), "title_en": res["en"].get("title")})
@@ -524,7 +553,11 @@ def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
             f"Laien-Verständlichkeit {lay}/10 · Viralität {viral}/100 · Fakten {fc}")
     ref = {"kind": kind, "day": day}
     from . import telegram
-    if telegram.enabled():
+    prod0 = json.loads(fl["prod"].read_text()) if fl["prod"].exists() else {"versions": []}
+    held = _hold(kind, day, version, res, explain, None, "Storyboard", prod0)
+    if held:
+        pass
+    elif telegram.enabled():
         telegram.send_file(sb, head + "\n\nAuf dieses Bild <b>antworten</b>: <b>ok</b> = Video produzieren, "
                            "sonst Änderungswunsch schreiben.", "photo", ref=ref)
         telegram.send(scorecard.telegram_text(res, explain), ref=ref)
@@ -537,7 +570,8 @@ def _storyboard_stage(job, kind, day, version, topic, res, local, fl) -> dict:
                          "<br><br>Antworte mit ok (Video produzieren) oder deinem Änderungswunsch.",
                          re.sub(r"<[^>]+>", "", "\n".join(lines)), attachments=[(str(sb), "image/jpeg")])
     prod = job["prod"]
-    prod["versions"].append({"version": version, "storyboard": True, "created": datetime.now(timezone.utc).isoformat(),
+    prod["versions"].append({"version": version, "storyboard": True, "held": held,
+                             "created": datetime.now(timezone.utc).isoformat(),
                              "feedback": job["feedback"], "release": "", "topic_id": topic.get("id"),
                              "improve": _improve(res, explain),
                              "title_de": res["de"].get("title"), "title_en": res["en"].get("title")})

@@ -817,7 +817,7 @@ def _edit(script: dict, explain: bool, topic: dict, sources: list, reviews: list
     return new
 
 
-def _final_gate(script: dict, explain: bool, topic: dict, sources: list, fc: dict, log, rounds: int = 2) -> dict:
+def _final_gate(script: dict, explain: bool, topic: dict, sources: list, fc: dict, log, rounds: int = 4) -> dict:
     """Schlussabnahme nach Redaktion/Faktencheck/Text-Redakteur: die GEMESSENEN Punkte (Länge, Satzlänge, Bild = Text,
     Lesezeit, Pflichtinhalte) werden erneut geprüft. Bis 24.12. gingen Storyboards mit offenen „Nachbessern“-Punkten
     raus, weil nach den Runden niemand mehr gemessen hat. Jetzt: gezielt nachbessern (Kürzen erlaubt), nur übernehmen,
@@ -841,8 +841,8 @@ def _final_gate(script: dict, explain: bool, topic: dict, sources: list, fc: dic
             break
         nb = bad_of(new)
         if len(nb) >= len(bad):
-            log("Schlussabnahme: Nachbesserung nicht besser – bleibt")
-            break
+            log("Schlussabnahme: Nachbesserung nicht besser – nächster Versuch")
+            continue
         try:
             if _bad_claims(fact_check(new, sources)) > _bad_claims(fc):
                 log("Schlussabnahme: Nachbesserung bringt unbelegte Aussagen – bleibt")
