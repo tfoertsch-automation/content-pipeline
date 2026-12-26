@@ -94,9 +94,16 @@ def write_script(items: list[dict], kw: int) -> dict:
 erklärt IT-Sicherheit für Laien, per du, ruhig, präzise, ohne Panik). Schreibe das Skript für das LANGE Video
 „Security der Woche“ (Kalenderwoche {kw}) auf Deutsch, Ziel 1.050–1.250 gesprochene Wörter (ca. 8–10 Minuten).
 
-AUFBAU (Kapitel):
-1. „Intro“ (25–40 s): Hook mit der wichtigsten Folge für den Zuschauer, dann Ausblick, was kommt. Kein „Hallo und willkommen“.
-2. Höchstens 5 Themen-Kapitel für die wichtigsten Themen (zuerst, was die meisten Zuschauer betrifft; Erklär-
+AUFBAU (Kapitel) – als COUNTDOWN der Themen (Muster erfolgreicher Listen-Videos, 26.12.):
+1. „Intro“ (25–40 s): Startet mit einem Problem, das der Zuschauer kennt („Du bekommst jede Woche Update-Hinweise und
+   weißt nicht, welcher wirklich wichtig ist …“), dann das Versprechen (z. B. „die 5 Lücken der Woche, die dich
+   wirklich betreffen – und was du in 2 Minuten dagegen tust“), dann ein offener Bogen: „Die gefährlichste habe ich
+   mir bis zum Schluss aufgehoben.“ Danach EIN kurzer Abo-Satz. Kein „Hallo und willkommen“.
+   Die Themen-Kapitel heißen „Platz 5: …“, „Platz 4: …“ usw. bis „Platz 1: …“ (gefährlichstes zuletzt).
+   Jedes Themen-Kapitel folgt DEMSELBEN festen Ablauf: Was ist passiert → Betrifft es dich? → Was du jetzt tust →
+   „Biteys Einschätzung“: wie gefährlich wirklich (ehrlich, auch „halb so wild, wenn …“).
+   Vor Platz 1 ein kurzer Musterbruch: „Ist dir aufgefallen, was alle bisherigen Lücken gemeinsam haben?“ + 1 Satz Erkenntnis.
+2. Höchstens 5 Themen-Kapitel (Countdown) für die wichtigsten Themen (zuerst, was die meisten Zuschauer betrifft; Erklär-
    Themen passend einbauen, z. B. „Zero-Day“ als Erklärung im Kapitel zur passenden Lücke). Alle übrigen Themen in
    EIN Kapitel „Kurz gemeldet“ (je Thema 1–2 Sätze inkl. was tun). Pro Themen-Kapitel:
    Was ist passiert, wen trifft es, wie funktioniert es (einfach erklärt, ein Alltagsvergleich), was genau tun
