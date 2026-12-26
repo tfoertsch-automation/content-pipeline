@@ -33,8 +33,8 @@ def main() -> None:
         out.parent.mkdir(parents=True, exist_ok=True)
         render.storyboard(s["de"], "de", local.strftime("%d.%m.%Y"), _domains([x["url"] for x in s.get("sources", [])]), out)
         name = "Erklärvideo" if kind == "explain" else "Bug des Tages"
-        telegram.send_file(out, f"🎬 <b>Storyboard {name} v{v} – vollständig neu gesendet</b>\n"
-                           f"{s['de'].get('title', '')}\nVorher waren durch einen Fehler nur 1–3 Bilder zu sehen.\n\n"
+        telegram.send_file(out, f"🎬 <b>Storyboard {name} v{v} – vollständig, mit Clips</b>\n"
+                           f"{s['de'].get('title', '')}\nJetzt mit allen Szenen und den Clips.\n\n"
                            "Auf dieses Bild <b>antworten</b>: <b>ok</b> = Video produzieren, sonst Änderungswunsch.",
                            "photo", ref={"kind": kind, "day": day})
         print("gesendet:", kind, v)
