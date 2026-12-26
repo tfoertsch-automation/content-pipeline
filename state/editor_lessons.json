@@ -70,6 +70,16 @@
       "text": "Vor- und Nachteile langsamer präsentieren und mit spürbaren Sprechpausen versehen, damit das Auge mitkommt.",
       "since": "2026-12-23",
       "source": "Feedback Erklärvideo"
+    },
+    {
+      "text": "Keine Fakten ausschmücken: „Millionen Geräte weltweit“ oder „unerwartet hart“ nur, wenn eine Quelle das belegt.",
+      "since": "2026-12-26",
+      "source": "Redaktion Erklärvideo"
+    },
+    {
+      "text": "Grafiken bekommen Zeit durch ausführlicheres Sprechen oder weniger Text in der Grafik – nie durch lange Stille (max. ca. 1 s Pause).",
+      "since": "2026-12-26",
+      "source": "Feedback Bug des Tages"
     }
   ]
 }

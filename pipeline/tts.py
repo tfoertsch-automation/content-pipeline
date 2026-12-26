@@ -200,6 +200,52 @@ def _gemini_tts(text: str, lang: str, out_wav: Path) -> str:
     raise RuntimeError("Gemini-TTS nicht verfügbar: " + "; ".join(errors))
 
 
+# --- Zahlen für die Stimme ausschreiben (Redaktion 26.12.: Gemini-TTS sprach „27.3.1“ als „zweiundsiebzig Punkt
+# drei Punkt eins“ – im Deutschen werden Einer und Zehner vertauscht gesprochen, das Modell verdreht das bei
+# Ziffern). Nur der Text an die Stimme ändert sich; Untertitel und Grafiken zeigen weiter Ziffern.
+_DE_ONES = ["null", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf",
+            "zwölf", "dreizehn", "vierzehn", "fünfzehn", "sechzehn", "siebzehn", "achtzehn", "neunzehn"]
+_DE_TENS = ["", "", "zwanzig", "dreißig", "vierzig", "fünfzig", "sechzig", "siebzig", "achtzig", "neunzig"]
+
+
+def de_number(n: int) -> str:
+    """Ganze Zahl 0–9999 als deutsches Zahlwort (21 -> einundzwanzig, 2026 -> zweitausendsechsundzwanzig)."""
+    if n < 20:
+        return _DE_ONES[n]
+    if n < 100:
+        e, z = n % 10, n // 10
+        return (("ein" if e == 1 else _DE_ONES[e]) + "und" if e else "") + _DE_TENS[z]
+    if n < 1000:
+        h, r = divmod(n, 100)
+        return ("ein" if h == 1 else _DE_ONES[h]) + "hundert" + (de_number(r) if r else "")
+    if n < 10000:
+        t, r = divmod(n, 1000)
+        return ("ein" if t == 1 else _DE_ONES[t]) + "tausend" + (de_number(r) if r else "")
+    return " ".join(_DE_ONES[int(c)] for c in str(n))
+
+
+def _de_version(m: re.Match) -> str:
+    parts = m.group(0).split(".")
+    if all(len(p) == 3 for p in parts[1:]):  # Tausenderpunkt („1.000“) – keine Version
+        return m.group(0)
+    if len(parts) == 3 and len(parts[2]) == 4:  # Datum („26.12.2026“)
+        return m.group(0)
+    return " Punkt ".join(de_number(int(p)) if len(p) <= 4 else " ".join(_DE_ONES[int(c)] for c in p) for p in parts)
+
+
+def _de_cve(m: re.Match) -> str:
+    year, num = m.group(1), m.group(2)
+    return f"CVE {de_number(int(year))}, {' '.join(_DE_ONES[int(c)] for c in num)}"
+
+
+def speech_text(text: str, lang: str) -> str:
+    """Text so, wie die Stimme ihn bekommt: deutsche Versionsnummern und CVE-Kennungen ausgeschrieben."""
+    if lang != "de":
+        return text
+    text = re.sub(r"\bCVE-(\d{4})-(\d{4,7})\b", _de_cve, text)
+    return re.sub(r"(?<![\d.])\d{1,4}(?:\.\d{1,4})+(?![\d])", _de_version, text)
+
+
 _WHISPER = None
 
 
@@ -286,7 +332,7 @@ def _synth_gemini(scenes: list[dict], lang: str, workdir: Path, max_speech: floa
             tokens.append(tok)
             owner.append(i)
     raw = workdir / "gemini_raw.wav"
-    model = _gemini_tts(text, lang, raw)
+    model = _gemini_tts(speech_text(text, lang), lang, raw)
     # Mitgesprochene Stilangabe am Anfang erkennen und abschneiden
     heard_raw = _transcribe_words(raw, lang)
     cut = _first_script_time(tokens, heard_raw, lang)

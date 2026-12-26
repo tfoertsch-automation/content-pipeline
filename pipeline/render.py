@@ -119,6 +119,9 @@ def mascot_clear_y(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 
     return my - over / zoom if over > 0 else my
 
 
+DRIFT_ZOOM = 0.035
+
+
 def _punch(age: float) -> float:
     """Zoomstufe in einer Bitey-Szene: 0–2,6 s normal, dann sanft auf 104,5 %, nach weiteren 2,6 s zurück …"""
     k = int(age // PUNCH_EVERY)
@@ -772,6 +775,12 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             parts.append(_explain_panel(vis, sc, lang, t - sc["start"], p, accent))
         elif vis != "mascot" and p > 0:
             parts.append(_panel(vis, sc, script, lang, t - sc["start"], sc["end"] - sc["start"], p))
+        if vis not in ("mascot", "cta") and p > 0 and not in_tail:
+            # Grafik-Szenen nie als Standbild (Redaktion 26.12.: „Das Video hängt zwischendurch“ – 11 s dieselbe
+            # Versionsgrafik): langsamer, gleichmäßiger Zoom von Hintergrund und Grafik (max. +3,5 %), Text bleibt ruhig lesbar
+            dz = 1.0 + DRIFT_ZOOM * p * min(1.0, max(0.0, age_s) / max(4.0, sc["end"] - sc["start"]))  # p: beim Ausblenden weich zurück
+            tfd = f'transform="translate(540 960) scale({dz:.4f}) translate(-540 -960)"'
+            parts = [f'<g {tfd}>{"".join(parts[:3])}</g>', *parts[3:-1], f'<g {tfd}>{parts[-1]}</g>']
         parts.append(mascot.bug(mx, my + bob * (1 - 0.5 * p), ms, expression=expr, display=disp, cve=cve, cvss=cvss,
                                 ampel=ampel, t=t, talk=float(talk[f]) if not in_tail else 0.0, blink=blink, rot=rot))
         # Dezenter Punch-in (Design-Studie: alle 2–3 s ein visueller Reiz) – nur Hintergrund/Clip und Bitey,

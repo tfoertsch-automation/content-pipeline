@@ -1,23 +1,40 @@
 """Lesezeit-Agent: Grafiken mit viel Text (Vergleich, Liste, Ablauf, Tipps, Versionen) bleiben lange genug stehen.
 Ist eine solche Szene kürzer als die Lesezeit ihrer Einblendungen, wird am Szenenende eine kurze Sprechpause
-eingefügt (max. 2 s) – Stimme, Untertitel und Szenen verschieben sich entsprechend. So muss niemand pausieren."""
+eingefügt – Stimme, Untertitel und Szenen verschieben sich entsprechend. So muss niemand pausieren.
+
+Redaktion 26.12. („Das Video hängt zwischendurch“): 2,5 s Stille + stehende Versionsgrafik = 11 s Standbild, das
+wirkte wie ein Hänger. Deshalb: Pause höchstens so lang, dass die gesamte Sprechpause ≤ MAX_GAP bleibt, und die
+Lesezeit zählt nur, was die Grafik wirklich zeigt (Versionsliste: 2 betroffene Zeilen bei > 3 Fix-Versionen, „/“
+ist kein Wort). Reicht das nicht, meldet die Schlussabnahme (scorecard) die Szene – Text kürzen statt Stille."""
 from __future__ import annotations
 
 import subprocess
 from pathlib import Path
 
 PANELS = ("compare", "list", "flow", "mitigations", "versions", "analogy")
-BASE, PER_WORD, MAX_PAD = 2.0, 0.4, 2.5
+BASE, PER_WORD, MAX_PAD = 2.0, 0.4, 0.8
+MAX_GAP = 1.2  # längste Sprechpause (natürliche Pause + Lesezeit-Pause) in Sekunden
+
+
+def _wc(x) -> int:
+    return len([w for w in str(x).split() if any(ch.isalnum() for ch in w)])
+
+
+def version_items(script: dict) -> list[str]:
+    """Genau die Zeilen, die render._panel für „versions“ zeigt."""
+    fixed = list(script.get("fixed") or [])[:6]
+    n_aff = 2 if len(fixed) > 3 else 4
+    return list(script.get("affected") or [])[:n_aff] + fixed
 
 
 def _panel_words(sc: dict) -> int:
-    n = len(str(sc.get("list_title", "")).split())
+    n = _wc(sc.get("list_title", ""))
     for k in ("items", "steps", "mitigations"):
-        n += sum(len(str(x).split()) for x in sc.get(k) or [])
+        n += sum(_wc(x) for x in sc.get(k) or [])
     for c in sc.get("columns") or []:
         if isinstance(c, dict):
-            n += len(str(c.get("title", "")).split()) + len(str(c.get("subtitle", "")).split())
-            n += sum(len(str(p).split()) for p in c.get("points") or [])
+            n += _wc(c.get("title", "")) + _wc(c.get("subtitle", ""))
+            n += sum(_wc(p) for p in c.get("points") or [])
     return n
 
 
@@ -32,11 +49,19 @@ def apply(meta: dict, log=print, script: dict | None = None) -> dict:
         if sc.get("visual") not in PANELS:
             continue
         if sc.get("visual") == "versions" and script:  # Versionsliste steht im Skript, nicht in der Szene
-            sc = {**sc, "items": list(script.get("affected") or [])[:4] + list(script.get("fixed") or [])[:6]}
+            sc = {**sc, "items": version_items(script)}
         have = sc["end"] - sc["start"]
         want = needed(sc)
+        scs = meta["scenes"]
         if want > have + 0.2:
-            pads.append((sc["end"], round(min(MAX_PAD, want - have), 2), i))
+            # vorhandene Sprechpause bis zum nächsten Wort mitrechnen: zusammen nie länger als MAX_GAP
+            words = [w for w in (meta.get("words") or []) if sc["start"] <= w["start"] < sc["end"] + 0.01]
+            last = max((w["end"] for w in words), default=sc["end"])
+            nxt = scs[i + 1]["start"] if i + 1 < len(scs) else sc["end"]
+            room = max(0.0, MAX_GAP - max(0.0, nxt - last))
+            pad = round(min(MAX_PAD, want - have, room), 2)
+            if pad >= 0.1:
+                pads.append((sc["end"], pad, i))
     if not pads:
         return meta
     wav = Path(meta["audio"])

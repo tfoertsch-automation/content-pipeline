@@ -155,7 +155,7 @@ def _abnahme(script: dict, explain: bool) -> list[tuple[str, str, bool]]:
     slow = []
     for i, sc in enumerate(scenes, 1):
         if sc.get("visual") in lesezeit.PANELS:
-            need = lesezeit.needed(sc)
+            need = lesezeit.needed({**sc, "items": lesezeit.version_items(script)} if sc.get("visual") == "versions" else sc)
             spoken = spoken_words(sc.get("text", "")) / WPS
             if need > spoken + lesezeit.MAX_PAD:
                 slow.append(f"Szene {i} braucht {need:.0f} s Lesezeit, gesprochen nur {spoken:.0f} s")

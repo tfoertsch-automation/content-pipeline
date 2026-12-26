@@ -51,6 +51,30 @@ def _black(path: Path) -> list[tuple[float, float]]:
     return [(float(a), float(b)) for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", r.stderr)]
 
 
+MAX_GAP_S = 1.5     # längste erlaubte Sprechpause mitten im Video
+MAX_FREEZE_S = 3.0  # längstes erlaubtes Standbild (Pixel praktisch unverändert)
+
+
+def _freezes(path: Path, until: float) -> list[tuple[float, float]]:
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-t", f"{until:.2f}", "-vf",
+                        f"freezedetect=n=-60dB:d={MAX_FREEZE_S}", "-an", "-f", "null", "-"], capture_output=True, text=True)
+    st = [float(x) for x in re.findall(r"freeze_start: ([\d.]+)", r.stderr)]
+    du = [float(x) for x in re.findall(r"freeze_duration: ([\d.]+)", r.stderr)]
+    return list(zip(st, du))
+
+
+def swapped_numbers(words: list[dict], heard: list[dict]) -> list[str]:
+    """Zahl im Skript, die die Spracherkennung nur mit vertauschten Ziffern hört („27.3.1“ -> „72.3.1“, 26.12.)."""
+    said = [x for h in heard for x in re.findall(r"\d+", str(h.get("text", "")))]
+    out = []
+    for w in words:
+        for num in re.findall(r"\d{2}", str(w.get("text", ""))) if re.search(r"\d+\.\d", str(w.get("text", ""))) else []:
+            rev = num[::-1]
+            if rev != num and num not in said and rev in said:
+                out.append(f"{w['text']} klang wie {rev}")
+    return list(dict.fromkeys(out))
+
+
 def audio_checks(mp4: Path, meta: dict, kind: str) -> dict:
     a = _pcm(mp4)
     env = _env(a)
@@ -107,6 +131,29 @@ def audio_checks(mp4: Path, meta: dict, kind: str) -> dict:
     res["lufs"] = lufs
     if lufs is not None and not (LUFS_OK[0] <= lufs <= LUFS_OK[1]):
         res["critical"].append(f"Lautheit {lufs:.1f} LUFS (Ziel -14)")
+    # Hänger (Redaktion 26.12.: „Das Video hängt zwischendurch“ – 2,5 s Stille auf stehender Grafik):
+    # lange Sprechpause mitten im Video und langes Standbild sind Fehler, nicht Geschmack
+    first = min([w["start"] for w in words[:3]] or [0.0])
+    gaps, q0 = [], None
+    for k in range(int(first * 100), int(last_end * 100)):
+        if k < len(env) and env[k] < -45:
+            q0 = k if q0 is None else q0
+        else:
+            if q0 is not None and (k - q0) / 100 > MAX_GAP_S:
+                gaps.append((q0 / 100, (k - q0) / 100))
+            q0 = None
+    res["max_gap_s"] = round(max((g for _, g in gaps), default=0.0), 2)
+    if gaps:
+        res["critical"].append("Sprechpause " + ", ".join(f"{g:.1f} s bei {t:.1f} s" for t, g in gaps[:3])
+                               + " – wirkt wie ein Hänger")
+    frz = _freezes(mp4, last_end)
+    res["freeze_max_s"] = round(max((d for _, d in frz), default=0.0), 1)
+    if frz:
+        res["critical"].append("Standbild " + ", ".join(f"{d:.1f} s ab {t:.1f} s" for t, d in frz[:3])
+                               + " – Bild steht still, wirkt wie ein Hänger")
+    sw = swapped_numbers(words, heard)
+    if sw:
+        res["critical"].append("Zahl falsch gesprochen: " + ", ".join(sw[:3]))
     blacks = _black(mp4)
     if blacks:
         res["critical"].append("Schwarzbild bei " + ", ".join(f"{s:.1f}–{e:.1f} s" for s, e in blacks[:3]))
