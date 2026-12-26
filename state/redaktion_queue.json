@@ -145,7 +145,7 @@
       "layout"
     ],
     "queued": "2026-12-26T16:29:05.591175+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Nachbessern: Schleifen-Übergang: letztes Wort steht abgesetzt nach einer Pause; Bildprüfung: 2 Fehler: Falscher Text in der Einblendung: 'Echtheitsprüfung' statt '; Falscher Text in der Einblendung: 'Angreifer in Nähe' statt  (3 Kleinigkeit(en))",
       "received": "2026-12-26T16:29:05.591050+00:00",
@@ -159,6 +159,7 @@
         "received": "2026-12-26T16:18:41+00:00",
         "gelesen": false
       }
-    ]
+    ],
+    "claimed_at": "2026-12-26T17:02:36+00:00"
   }
 ]
