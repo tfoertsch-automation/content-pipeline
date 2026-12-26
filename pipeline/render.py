@@ -113,6 +113,22 @@ def mascot_bottom(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 1
     return 960 + (my + bob + 205 * ms - 960) * zoom + 6
 
 
+CHIP_Y, CHIP_H = 510, 70  # CVE-Schild unter der Überschrift (Kasten endet bei ~493)
+MASCOT_TOP = 201  # Antennenspitze über dem Mittelpunkt (Einheiten × Skalierung, gemessen inkl. Drehung)
+
+
+def mascot_fit_below(my: float, ms: float, top_limit: float, zoom: float = PUNCH_ZOOM, bob: float = 12) -> tuple[float, float]:
+    """Bitey zwischen CVE-Schild und Untertitel einpassen (Redaktion 26.12.: Antennen ragten ins CVE-Schild):
+    erst nach unten schieben, nur wenn der Platz nicht reicht, minimal verkleinern."""
+    top = 960 + (my - bob - MASCOT_TOP * ms - 960) * zoom - 6
+    if top >= top_limit:
+        return my, ms
+    avail = (SUB_TOP - SUB_GAP) - top_limit
+    if (2 * MASCOT_TOP * ms + 4 + 2 * bob) * zoom + 12 > avail:
+        ms = ((avail - 12) / zoom - 2 * bob - 4) / (2 * MASCOT_TOP)
+    return 960 + (top_limit + 6 - 960) / zoom + bob + MASCOT_TOP * ms, ms
+
+
 def mascot_clear_y(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 12) -> float:
     """Mittelpunkt so weit anheben, dass Bitey mit SUB_GAP Abstand über dem Untertitel endet."""
     over = mascot_bottom(my, ms, zoom, bob) - (SUB_TOP - SUB_GAP)
@@ -227,8 +243,8 @@ def _cve_chip(cve: str, cvss: str, ampel: str) -> str:
     size = 44
     w = _text_w(txt, size) * 1.12 + 70
     col = AMPEL_COL.get(ampel, A)
-    return (f'<rect x="{540-w/2:.0f}" y="522" width="{w:.0f}" height="74" rx="37" fill="#06140c" stroke="{col}" stroke-width="4"/>'
-            f'<text x="540" y="575" text-anchor="middle" font-family="{MONO}" font-weight="bold" font-size="{size}" '
+    return (f'<rect x="{540-w/2:.0f}" y="{CHIP_Y}" width="{w:.0f}" height="{CHIP_H}" rx="35" fill="#06140c" stroke="{col}" stroke-width="4"/>'
+            f'<text x="540" y="{CHIP_Y + 51}" text-anchor="middle" font-family="{MONO}" font-weight="bold" font-size="{size}" '
             f'fill="{col}">{escape(txt)}</text>')
 
 
@@ -756,6 +772,9 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             mx += bx * 0.8
             ms *= 1 + (bz - 1) * 0.35
         my = mascot_clear_y(my, ms, PUNCH_ZOOM if vis == "mascot" and not bts else 1.0, 12 * (1 - 0.5 * p))  # Untertitel darf Bitey nie überdecken (Redaktion 24.12.)
+        chip_on = bool(cve) and not in_tail and not explain and vis not in ("cta", "mitigations", "list", "compare")
+        if chip_on and vis == "mascot":  # Antennen nie ins CVE-Schild (Redaktion 26.12.)
+            my, ms = mascot_fit_below(my, ms, CHIP_Y + CHIP_H + 10, PUNCH_ZOOM if not bts else 1.0, 12)
         parts = [_background(t, ampel, CY if explain else None),
                  broll.layer(sc.get("_broll") or [], age_s, rest, FPS, W, H, first=1.0 if si == 0 else 0.0,
                              shade=(sc.get("broll_pick") or {}).get("shade", 0.22))
@@ -794,7 +813,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             if z != 1.0:
                 tf = f'transform="translate(540 960) scale({z:.4f}) translate(-540 -960)"'
                 parts = [f'<g {tf}>{"".join(parts[:3])}</g>', *parts[3:-1], f'<g {tf}>{parts[-1]}</g>']
-        if not in_tail and not explain and vis not in ("cta", "mitigations", "list", "compare"):
+        if chip_on:
             parts.append(_cve_chip(cve, cvss, ampel))  # nicht über Aufruf/Tipps legen (Handle, Schilder)
         if in_tail:
             k = min(1.0, (t - meta["duration"]) / 0.3)
