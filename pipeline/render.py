@@ -114,6 +114,7 @@ def mascot_bottom(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 1
 
 
 CHIP_Y, CHIP_H = 510, 70  # CVE-Schild unter der Überschrift (Kasten endet bei ~493)
+CHIP_CLEAR = 36  # Mindestabstand Antennenspitze ↔ Unterkante CVE-Schild (Redaktion 26.12., v4)
 MASCOT_TOP = 201  # Antennenspitze über dem Mittelpunkt (Einheiten × Skalierung, gemessen inkl. Drehung)
 
 
@@ -124,8 +125,8 @@ def mascot_fit_below(my: float, ms: float, top_limit: float, zoom: float = PUNCH
     if top >= top_limit:
         return my, ms
     avail = (SUB_TOP - SUB_GAP) - top_limit
-    if (2 * MASCOT_TOP * ms + 4 + 2 * bob) * zoom + 12 > avail:
-        ms = ((avail - 12) / zoom - 2 * bob - 4) / (2 * MASCOT_TOP)
+    if ((MASCOT_TOP + 205) * ms + 2 * bob) * zoom + 12 > avail:  # Höhe exakt wie mascot_bottom (Unterkante 205)
+        ms = ((avail - 12) / zoom - 2 * bob) / (MASCOT_TOP + 205)
     return 960 + (top_limit + 6 - 960) / zoom + bob + MASCOT_TOP * ms, ms
 
 
@@ -774,7 +775,8 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         my = mascot_clear_y(my, ms, PUNCH_ZOOM if vis == "mascot" and not bts else 1.0, 12 * (1 - 0.5 * p))  # Untertitel darf Bitey nie überdecken (Redaktion 24.12.)
         chip_on = bool(cve) and not in_tail and not explain and vis not in ("cta", "mitigations", "list", "compare")
         if chip_on and vis == "mascot":  # Antennen nie ins CVE-Schild (Redaktion 26.12.)
-            my, ms = mascot_fit_below(my, ms, CHIP_Y + CHIP_H + 10, PUNCH_ZOOM if not bts else 1.0, 12)
+            # sichtbarer Abstand (36 px): bei 10 px wirkten die Antennenspitzen für die Bildprüfung wie „im Schild“
+            my, ms = mascot_fit_below(my, ms, CHIP_Y + CHIP_H + CHIP_CLEAR, PUNCH_ZOOM if not bts else 1.0, 12)
         parts = [_background(t, ampel, CY if explain else None),
                  broll.layer(sc.get("_broll") or [], age_s, rest, FPS, W, H, first=1.0 if si == 0 else 0.0,
                              shade=(sc.get("broll_pick") or {}).get("shade", 0.22))

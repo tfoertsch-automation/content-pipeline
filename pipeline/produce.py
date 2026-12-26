@@ -231,6 +231,8 @@ def _prepare_audio(res: dict, lang: str, work: Path, prev_audio: Path, max_speec
     if tj.exists() and tw.exists():
         meta = json.loads(tj.read_text())
         meta["audio"] = str(tw)
+        from . import lesezeit
+        meta = lesezeit.undo(meta, work / f"reuse_{lang}", log=log)  # Pausen werden gleich neu (richtig) gesetzt
         if meta.get("heard"):  # Wortanfänge auf Stimmeinsatz, Artefakte am Ende entfernen
             meta["heard"] = tts.snap_words(meta["heard"], tw)
             meta["duration"] = tts.cut_after_last_word(tw, meta["heard"][-1]["end"])

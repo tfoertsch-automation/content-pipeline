@@ -191,12 +191,31 @@ def _complaints() -> list[str]:
         return []
 
 
+def _headline_at(sc: dict, t: float, meta: dict, lang: str) -> str:
+    """Überschrift, die zum Zeitpunkt t wirklich zu sehen ist. Bitey-Szenen wechseln sie im Takt (Beat-Agent);
+    Redaktion 26.12.: der Prüfer erwartete das Szenen-Stichwort und meldete die Takt-Überschriften
+    („Echtheitsprüfung“, „Angreifer in Nähe“) als „falscher Text“."""
+    kw = sc.get("keyword") or ""
+    try:
+        from . import beats
+        bts = sc.get("_beats")
+        if bts is None and sc.get("visual", "mascot") == "mascot":
+            bts = beats.plan(sc, meta.get("words") or [], lang)
+        if bts:
+            k, b, _ = beats.current(bts, t - sc["start"])
+            if k > 0 and b:  # wie render.py
+                return b["kw"]
+    except Exception:  # noqa: BLE001
+        pass
+    return kw
+
+
 def vision_check(mp4: Path, meta: dict, script: dict, kind: str, lang: str) -> dict:
     scenes = meta.get("scenes") or []
     times, expect = [], []
     for i, sc in enumerate(scenes[:9]):
         times.append(max(sc["start"] + 0.3, sc["end"] - 0.35))  # Ende der Szene: Panel/Tipp-Animation fertig
-        exp = {"bild": len(times), "einblendung": sc.get("keyword"), "grafik": sc.get("visual")}
+        exp = {"bild": len(times), "einblendung": _headline_at(sc, times[-1], meta, lang), "grafik": sc.get("visual")}
         if (sc.get("broll_pick") or {}).get("url"):
             exp["hintergrund"] = f"echter Stock-Clip ({sc.get('broll')}), leicht abgedunkelt"
         for k in ("steps", "items", "lines", "columns", "doors", "analogy"):
@@ -216,7 +235,8 @@ Prüfe NUR, was du siehst:
 - Text abgeschnitten, aus dem Bild ragend, überlappend oder unlesbar klein?
 - Elemente verdecken sich (Maskottchen über Text, Untertitel über Grafik)?
 - Zahlen/Versionen/CVE im Bild weichen vom Skript ab? Versionen als Ziffern?
-- Tippfehler, falsche Sprache, leere Kästen?
+- Tippfehler, falsche Sprache, leere Kästen? (In GROSSBUCHSTABEN wird ß korrekt als SS geschrieben, z. B.
+  „GEGENMASSNAHMEN“ – das ist kein Fehler.)
 - Maskottchen und Kopfzeile "BITEY" erkennbar?
 - Überdeckt irgendein Element ein anderes (Schild/CVE-Kennung, Überschrift, Kanalname, Like/Abo/Kommentar, Grafik,
   Untertitel, Maskottchen)? Jede Überdeckung ist ein echter Mangel.
