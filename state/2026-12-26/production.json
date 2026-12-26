@@ -59,8 +59,14 @@
       "topic_id": null,
       "improve": [],
       "title_de": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
-      "title_en": "iPhone: AirDrop opens PDFs on its own | Bitey"
+      "title_en": "iPhone: AirDrop opens PDFs on its own | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 5,
+    "received": "2026-12-26T19:15:09+00:00",
+    "note": "Freigegeben"
+  }
 }
