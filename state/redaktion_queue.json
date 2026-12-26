@@ -109,5 +109,24 @@
       "from_storyboard": false
     },
     "nachtraege": []
+  },
+  {
+    "day": "2026-12-26",
+    "kind": "explain",
+    "version": 2,
+    "text": "Anstatt siebenundzwanzig wurde zweiundsiebzig gesagt",
+    "cats": [
+      "text"
+    ],
+    "queued": "2026-12-26T14:08:40.621325+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Anstatt siebenundzwanzig wurde zweiundsiebzig gesagt",
+      "received": "2026-12-26T14:08:07+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]

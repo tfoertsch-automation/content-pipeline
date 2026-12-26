@@ -53,6 +53,15 @@
    "kind": "threat",
    "day": "2026-12-26",
    "time": "2026-12-26T14:07:58.681722+00:00"
+  },
+  {
+   "text": "Anstatt siebenundzwanzig wurde zweiundsiebzig gesagt",
+   "cats": [
+    "text"
+   ],
+   "kind": "explain",
+   "day": "2026-12-26",
+   "time": "2026-12-26T14:08:40.621125+00:00"
   }
  ]
 }
