@@ -31,8 +31,14 @@
       "topic_id": "zero-click-exploits",
       "improve": [],
       "title_de": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
-      "title_en": "Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains"
+      "title_en": "Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 3,
+    "received": "2026-12-26T19:16:19+00:00",
+    "note": "Freigegeben"
+  }
 }

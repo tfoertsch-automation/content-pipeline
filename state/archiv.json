@@ -441,6 +441,21 @@
       ],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-26-v5",
       "handed_over": "2026-12-26T19:16:18.853341+00:00"
+    },
+    {
+      "key": "2026-12-26:explain",
+      "day": "2026-12-26",
+      "kind": "explain",
+      "version": 3,
+      "title_de": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
+      "title_en": "Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains",
+      "topic_title": "0-Click-Exploits: Hacking ohne dass du etwas anklickst",
+      "topic_id": "zero-click-exploits",
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-26-v3",
+      "handed_over": "2026-12-26T19:17:20.476833+00:00"
     }
   ],
   "youtube_sync": "2026-12-26T16:55:37.114010+00:00"
