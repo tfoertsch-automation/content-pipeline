@@ -65,12 +65,12 @@
       "youtube_de": {
         "id": "ytFZCadnpkg",
         "published": "2026-12-18T12:34:17Z",
-        "views": 29
+        "views": 30
       },
       "youtube_en": {
         "id": "jB57EoTprDE",
         "published": "2026-12-18T12:39:48Z",
-        "views": 31
+        "views": 32
       }
     },
     {
@@ -254,7 +254,7 @@
       "youtube_de": {
         "id": "epYeCUlDDsU",
         "published": "2026-12-22T16:25:07Z",
-        "views": 86
+        "views": 88
       },
       "youtube_en": {
         "id": "QYnFjzUNVVY",
@@ -348,7 +348,7 @@
       "youtube_de": {
         "id": "1oZUcvrG_6Y",
         "published": "2026-12-24T07:03:14Z",
-        "views": 191
+        "views": 200
       },
       "youtube_en": {
         "id": "7HVadn4zLLw",
@@ -371,12 +371,12 @@
       "youtube_de": {
         "id": "x4SNyjEZ0f4",
         "published": "2026-12-24T16:20:45Z",
-        "views": 70
+        "views": 73
       },
       "youtube_en": {
         "id": "TtYpEp1Hmvo",
         "published": "2026-12-24T16:18:19Z",
-        "views": 13
+        "views": 17
       }
     },
     {
@@ -394,12 +394,12 @@
       "youtube_de": {
         "id": "9FNNSUZ8wFU",
         "published": "2026-12-25T09:31:19Z",
-        "views": 137
+        "views": 174
       },
       "youtube_en": {
         "id": "79WSdyh1puc",
         "published": "2026-12-25T09:33:34Z",
-        "views": 57
+        "views": 70
       }
     },
     {
@@ -419,14 +419,14 @@
       "youtube_de": {
         "id": "PTfm_a2BHRU",
         "published": "2026-12-25T13:45:31Z",
-        "views": 77
+        "views": 141
       },
       "youtube_en": {
         "id": "BeWc36iKXW0",
         "published": "2026-12-25T13:32:29Z",
-        "views": 31
+        "views": 32
       }
     }
   ],
-  "youtube_sync": "2026-12-25T23:05:39.067199+00:00"
+  "youtube_sync": "2026-12-26T05:40:45.047565+00:00"
 }
