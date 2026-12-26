@@ -8,12 +8,12 @@
  "2026-12-26:threat": {
   "version": 3,
   "stage": "video",
-  "step": "Stimme DE & EN",
-  "detail": "Stimme: gemini-3.8-flash-tts / Charon (Abgleich 91%)",
-  "n": 2,
+  "step": "Rendern DE & EN",
+  "detail": "beide Sprachen parallel, dauert ca. 5–10 Min.",
+  "n": 3,
   "of": 6,
   "started": "2026-12-26T16:09:26.462121+00:00",
-  "updated": "2026-12-26T16:10:08.418290+00:00",
+  "updated": "2026-12-26T16:10:10.456066+00:00",
   "run": "51972997732"
  }
 }
