@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-26T09:35:06.452653+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "zero-click-exploits",
+      "improve": [],
+      "title_de": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
+      "title_en": "Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

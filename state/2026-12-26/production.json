@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "created": "2026-12-26T09:27:16.508467+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
+      "title_en": "iPhone: AirDrop opens PDFs on its own | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}

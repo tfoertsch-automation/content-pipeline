@@ -1,41 +1,31 @@
 {
   "stage": "produce",
-  "day": "2026-12-25",
-  "started": "2026-12-25T09:27:57.533474+00:00",
+  "day": "2026-12-26",
+  "started": "2026-12-26T08:41:27.841111+00:00",
   "ok": true,
   "jobs": [
     {
+      "kind": "threat",
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
+      "factcheck_ok": false,
+      "viral": 92
+    },
+    {
       "kind": "explain",
       "ok": true,
-      "version": 5,
-      "title": "Command Injection: Server absichern | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-25-v5",
+      "version": 1,
+      "storyboard": true,
+      "title": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
       "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 92%)"
-      },
-      "score": 9,
-      "viral": 92,
-      "qa": {
-        "de": true,
-        "en": true
-      }
+      "viral": 90
     }
   ],
-  "finished": "2026-12-25T09:32:52.802977+00:00",
-  "version": 5,
-  "title": "Command Injection: Server absichern | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-25-v5",
+  "finished": "2026-12-26T09:35:08.701784+00:00",
+  "version": 1,
+  "title": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
   "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 92%)"
-  },
-  "score": 9,
-  "viral": 92,
-  "qa": {
-    "de": true,
-    "en": true
-  }
+  "viral": 90
 }

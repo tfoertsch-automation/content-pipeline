@@ -1,0 +1,754 @@
+{
+  "de": {
+    "title": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
+    "scenes": [
+      {
+        "text": "Wer ein iPhone nutzt, verliert gerade die Kontrolle über AirDrop.",
+        "keyword": "Dein AirDrop ist offen",
+        "beat_keywords": [
+          "iPhone",
+          "AirDrop Kontrolle"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+          "shade": 0.25,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Ruhige Handhabung eines Smartphones, lenkt nicht vom Sprechertext ab.",
+          "motion": 3.5
+        }
+      },
+      {
+        "text": "Ich sehe: Ein Fehler in der Echtheitsprüfung lässt fremde Dateien auf dein Handy schmuggeln.",
+        "keyword": "Fehler in der Prüfung",
+        "beat_keywords": [
+          "Ich sehe",
+          "Schad-Dateien"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Angreifer fälschen einfach deine Kennung und senden präparierte Schaddateien.",
+        "keyword": "Kennung gefälscht",
+        "beat_keywords": [
+          "Kennung fälschen",
+          "Schad-PDFs"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ air-spoof --target victim.local",
+          "[!] identity: owner spoofed",
+          "[!] sending malicious.pdf",
+          "[+] 0-click: file opened"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das hebelt sogar die wichtige Einstellung 'Nur Kontakte' komplett aus.",
+        "keyword": "'Nur Kontakte' umgangen",
+        "beat_keywords": [
+          "Nur Kontakte",
+          "Schutz aus"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das Update auf 27.3.1 schließt die Lücke. Ältere Geräte erhalten 18.7.13 oder 26.7.5.",
+        "keyword": "Update auf 27.3.1",
+        "beat_keywords": [
+          "Update 27.3.1",
+          "Lücke zu"
+        ],
+        "display": "cve",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "iOS 27.3.1",
+          "iOS 18.7.13 / 17.7.12",
+          "iPadOS 26.7.5"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du das neue Update schon installiert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ohne Update können Angreifer in der Nähe Dateien auf deinem Gerät öffnen, ohne dass du tippst.",
+        "keyword": "Dateien ohne Tippen",
+        "beat_keywords": [
+          "Angreifer in Nähe",
+          "0-Click Datei"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Installiere das Update oder schalte AirDrop vorerst ganz aus. Also nochmal:",
+        "keyword": "Update installieren",
+        "beat_keywords": [
+          "Update laden",
+          "AirDrop aus"
+        ],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Update auf 27.3.1 / 18.7.13",
+          "AirDrop deaktivieren"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-114015",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "iOS/iPadOS vor 27.3.1",
+      "macOS vor 27.3.1",
+      "watchOS vor 27.3.1"
+    ],
+    "fixed": [
+      "iOS 27.3.1 / 18.7.13",
+      "iPadOS 26.7.5 / 17.7.12",
+      "macOS 27.3.1 / 26.7.5",
+      "watchOS 27.3.1 / 26.6.2"
+    ],
+    "mitigations": [
+      "Update auf 27.3.1 / 18.7.13",
+      "AirDrop deaktivieren"
+    ],
+    "description": "Eine Sicherheitslücke in Apples AirDrop ermöglicht es Angreifern in der Nähe, Dateien auf iPhones ohne Nutzerinteraktion zu öffnen. Selbst die Einstellung 'Nur Kontakte' schützt nicht davor.\n\nQuellen:\n[Q1] https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html\n[Q2] https://www.cve.org/CVERecord?id=CVE-2026-114015",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#apple",
+      "#ios",
+      "#airdrop",
+      "#0click",
+      "#iphone",
+      "#securitypatch"
+    ],
+    "editor": null,
+    "cta_question": "Hast du das neue Update schon installiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Ruhige Handhabung eines Smartphones, lenkt nicht vom Sprechertext ab."
+      },
+      {
+        "scene": 4,
+        "query": "phone contact list",
+        "ok": false
+      }
+    ]
+  },
+  "en": {
+    "title": "iPhone: AirDrop opens PDFs on its own | Bitey",
+    "scenes": [
+      {
+        "text": "iPhone users, you're losing control over your AirDrop right now.",
+        "keyword": "Your AirDrop is open",
+        "beat_keywords": [
+          "iPhone",
+          "AirDrop control"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+          "shade": 0.25,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Ruhige Handhabung eines Smartphones, lenkt nicht vom Sprechertext ab.",
+          "motion": 3.5
+        }
+      },
+      {
+        "text": "I see: A flaw in the authentication check allows strangers to smuggle files onto your device.",
+        "keyword": "Auth-Check Flaw",
+        "beat_keywords": [
+          "I see",
+          "malicious files"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers simply spoof your identity and send prepared malicious payloads.",
+        "keyword": "Identity Spoofed",
+        "beat_keywords": [
+          "spoofing identity",
+          "malicious PDFs"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ air-spoof --target victim.local",
+          "[!] identity: owner spoofed",
+          "[!] sending malicious.pdf",
+          "[+] 0-click: file opened"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This completely bypasses the critical 'Contacts Only' security setting.",
+        "keyword": "Contacts-Only Bypass",
+        "beat_keywords": [
+          "Contacts Only",
+          "protection disabled"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Update 27.3.1 patches the hole. Older devices receive 18.7.13 or 26.7.5.",
+        "keyword": "Update to 27.3.1",
+        "beat_keywords": [
+          "Update 27.3.1",
+          "flaw patched"
+        ],
+        "display": "cve",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "iOS 27.3.1",
+          "iOS 18.7.13 / 17.7.12",
+          "iPadOS 26.7.5"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you installed the new update yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Without the update, nearby attackers can force-open files on your device—zero clicks required.",
+        "keyword": "Zero-Click Files",
+        "beat_keywords": [
+          "nearby attackers",
+          "0-click file"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Install the update or disable AirDrop for now. So, remember:",
+        "keyword": "Install the update",
+        "beat_keywords": [
+          "download update",
+          "disable AirDrop"
+        ],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          2
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Update to 27.3.1 / 18.7.13",
+          "Disable AirDrop"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-114015",
+    "cvss": "",
+    "ampel": "gelb",
+    "affected": [
+      "iOS/iPadOS before 27.3.1",
+      "macOS before 27.3.1",
+      "watchOS before 27.3.1"
+    ],
+    "fixed": [
+      "iOS 27.3.1 / 18.7.13",
+      "iPadOS 26.7.5 / 17.7.12",
+      "macOS 27.3.1 / 26.7.5",
+      "watchOS 27.3.1 / 26.6.2"
+    ],
+    "mitigations": [
+      "Update to 27.3.1 / 18.7.13",
+      "Disable AirDrop"
+    ],
+    "description": "A vulnerability in Apple's AirDrop allows nearby attackers to open files on iPhones without user interaction. Even the 'Contacts Only' setting offers no protection.\n\nSources:\n[Q1] https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html\n[Q2] https://www.cve.org/CVERecord?id=CVE-2026-114015",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#apple",
+      "#ios",
+      "#airdrop",
+      "#0click",
+      "#iphone",
+      "#securitypatch"
+    ],
+    "editor": null,
+    "cta_question": "Have you installed the new update yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Ruhige Handhabung eines Smartphones, lenkt nicht vom Sprechertext ab."
+      },
+      {
+        "scene": 4,
+        "query": "phone contact list",
+        "ok": false
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 1: 'ohne dein Zutun' -> einfacher: 'ganz von allein'",
+        "Szene 2: 'Zertifikatsprüfung' -> einfacher: 'digitale Ausweiskontrolle'"
+      ],
+      "issues": [
+        "Redakteur: Der Sprechtext in Szene 6 vernachlässigt die iPadOS- und watchOS-Updates, die in den Quellen stehen."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Hook mit direkter Folge",
+        "Perfektes Timing für Short-Form"
+      ],
+      "improve": [
+        "Szene 1: 'ohne dein Zutun' durch 'ganz von allein' ersetzen.",
+        "Szene 2: Technischen Fokus durch bildhaftere Sprache auflockern.",
+        "Szene 6: Alle relevanten Fix-Pfade kurz erwähnen."
+      ],
+      "viral_score": 88,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 2: 'digitale Ausweiskontrolle' -> einfacher: 'Prüfung der Identität'"
+      ],
+      "issues": [
+        "Redakteur: Wortanzahl am unteren Limit, etwas mehr Fleisch für 30s+ nötig.",
+        "Laien-Prüferin: 'Ausweiskontrolle' ist ein Vergleich, der laut Regeln entfällt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Hook",
+        "Gute Loop-Überleitung"
+      ],
+      "improve": [
+        "Szene 2: Vergleich 'Ausweiskontrolle' entfernen.",
+        "Szene 7: Loop-Ende präzisieren."
+      ],
+      "viral_score": 88,
+      "round": 2
+    },
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Identität prüfen' -> einfacher: 'Echtheits-Prüfung'",
+        "Szene 3: 'präparierte Dateien' -> einfacher: 'Schad-Dateien'"
+      ],
+      "issues": [
+        "Redakteur: Szene 6 zeigt 'AirDrop deaktivieren' nicht im Sprechtext, obwohl es eine wichtige Maßnahme ist.",
+        "Redakteur: Die Loop-Überleitung 'Also nochmal:' ist gut, aber der Text davor könnte die Dringlichkeit stärker betonen."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Hook",
+        "Präzise Terminal-Szene"
+      ],
+      "improve": [
+        "Szene 7: Maßnahme 'AirDrop deaktivieren' im Sprechtext ergänzen.",
+        "Szene 2: Abstrakte Begriffe für Laien vereinfachen."
+      ],
+      "viral_score": 82,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr präziser Hook mit direkter Betroffenheit für iPhone-Nutzer.",
+        "Lückenloser Übergang für den Endlos-Schleifen-Modus."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 4
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Ein Zertifikatsfehler (Echtheits-Prüfung) in iOS erlaubt es Angreifern in der Nähe, sich via AirDrop als Gerätebesitzer auszugeben.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt 'A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop'."
+      },
+      {
+        "claim": "Angreifer können Dateien (z. B. PDFs) senden, die sich ohne Tippen/Nutzerinteraktion (0-Click) auf dem iPhone öffnen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt 'push a file that opened without a tap' und 'Force iPhones to Open AirDrop PDFs Without a Tap'."
+      },
+      {
+        "claim": "Der Angriff hebelt selbst die Einstellung 'Nur Kontakte' aus.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 belegt 'even on phones set to receive only from contacts'."
+      },
+      {
+        "claim": "Apple schließt die Sicherheitslücke CVE-2026-114015 mit iOS 27.3.1 sowie Patches für ältere Versionen (u. a. 18.7.13, 26.7.5).",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "In Q1 und Q2 explizit als behoben bzw. betroffene Versionen vor 27.3.1 / 18.7.13 / 26.7.5 aufgeführt."
+      },
+      {
+        "claim": "Hacker können das Handy im Vorbeigehen komplett übernehmen.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "In den Quellen wird lediglich belegt, dass Dateien/PDFs ohne Nutzerinteraktion geöffnet werden, nicht jedoch eine vollständige Geräteübernahme."
+      },
+      {
+        "claim": "Empfehlung: Update installieren oder AirDrop deaktivieren.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Update schließt die Lücke; Deaktivieren von AirDrop verhindert die Ausnutzung über diesen Vektor."
+      }
+    ],
+    "all_ok": false,
+    "corrected": true
+  },
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Der Begriff Zertifikatsprüfung wirkt trocken und könnte zum Wegwischen führen."
+      ],
+      "hook_variants": [
+        "iPhone: Angreifer öffnen PDFs via AirDrop – ganz von allein.",
+        "Nutzt du AirDrop? Dann öffnen sich PDFs jetzt von selbst.",
+        "AirDrop-Gefahr: Fremde steuern dein iPhone ohne einen Klick."
+      ],
+      "title_variants": [
+        "iPhone öffnet PDFs von selbst: AirDrop-Lücke",
+        "AirDrop 0-Click: Apple-Geräte in Gefahr"
+      ],
+      "changes": [
+        "Fachbegriffe für Laien übersetzt (Zertifikatsprüfung -> digitale Ausweiskontrolle).",
+        "Sprechtext geglättet für besseren Flow und natürlicheren Klang.",
+        "Fix-Versionen in Szene 6 präzisiert, um der Quellenlage gerecht zu werden.",
+        "Schleifen-Ende für nahtlosen Übergang optimiert."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Fachbegriff 'Ausweiskontrolle' könnte als ungenau wahrgenommen werden."
+      ],
+      "hook_variants": [
+        "Nutzt du AirDrop? Dann öffnet dein iPhone gerade fremde PDFs.",
+        "iPhone: Angreifer schicken dir Dateien, die sich von selbst öffnen.",
+        "Wer AirDrop auf 'Nur Kontakte' hat, ist trotzdem nicht sicher."
+      ],
+      "title_variants": [
+        "AirDrop-Lücke: iPhone öffnet PDFs",
+        "0-Click-Gefahr für alle Apple-Geräte"
+      ],
+      "changes": [
+        "Vergleich 'Ausweiskontrolle' entfernt",
+        "Wortanzahl für 30s+ optimiert",
+        "Loop-Ende geschärft"
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 6: Die reine Aufzählung von Versionsnummern ohne direkte Handlungsaufforderung kann zum Wegwischen führen."
+      ],
+      "hook_variants": [
+        "Wer ein iPhone nutzt, verliert gerade die Kontrolle über AirDrop.",
+        "Dein iPhone öffnet Dateien von Fremden – ganz automatisch.",
+        "AirDrop-Lücke: Hacker kapern dein iPhone im Vorbeigehen."
+      ],
+      "title_variants": [
+        "iPhone: AirDrop außer Kontrolle",
+        "AirDrop: Fremde öffnen PDFs"
+      ],
+      "changes": [
+        "Sprechtext in Szene 7 um 'AirDrop deaktivieren' ergänzt, um Bild-Text-Sync zu gewährleisten.",
+        "Fachbegriffe für Laien vereinfacht (Echtheits-Prüfung statt Identität).",
+        "Szenenstruktur optimiert, um alle Fix-Versionen in einer Szene zu zeigen und Platz für eine Dringlichkeits-Einordnung zu schaffen.",
+        "Loop-Ende für nahtlosen Übergang verfeinert."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer ein iPhone nutzt, verliert gerade die Kontrolle über AirDrop.",
+        "AirDrop auf dem iPhone: Fremde schmuggeln heimlich Dateien ein.",
+        "iPhone-Sicherheitslücke: AirDrop empfängt Dateien ohne deine Erlaubnis."
+      ],
+      "title_variants": [
+        "iPhone: AirDrop öffnet PDFs von allein",
+        "Achtung iPhone: AirDrop-Lücke schmuggeln Dateien ein"
+      ],
+      "changes": [],
+      "round": 4
+    }
+  ],
+  "brand": [
+    "Überschrift Szene 4: „Nur Kontakte aus“ → „Nur Kontakte“",
+    "Überschrift Szene 7: „Update oder Aus“ → „Update“",
+    "Titel mit Signatur: „iPhone: AirDrop öffnet PDFs von allein | Bitey“",
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit",
+    "EN: Pflicht-Hashtags ergänzt: #infosec",
+    "DE Szene 1: „AirDrop außer Kontrolle“ → „Dein AirDrop ist offen“",
+    "EN Szene 1: „AirDrop out of control“ → „Your AirDrop is open“",
+    "DE Szene 2: „Echtheits-Prüfung“ → „Fehler in der Prüfung“",
+    "DE Szene 4: „Nur Kontakte“ → „'Nur Kontakte' umgangen“",
+    "DE Szene 7: „Update“ → „Update installieren“",
+    "EN Szene 7: „Update“ → „Install the update“",
+    "DE Rechtschreibung: „Ich sehe: Ein Fehler in der Echtheits-Prüfung lässt Fremde D“ → „Ich sehe: Ein Fehler in der Echtheitsprüfung lässt fremde Da“",
+    "DE Rechtschreibung: „Angreifer fälschen einfach deine Kennung und senden präparie“ → „Angreifer fälschen einfach deine Kennung und senden präparie“",
+    "EN Rechtschreibung: „Contacts Only bypass“ → „Contacts-Only Bypass“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-114015",
+      "fulltext": true
+    }
+  ]
+}

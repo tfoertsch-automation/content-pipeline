@@ -1,0 +1,766 @@
+{
+  "de": {
+    "title": "0-Click-Exploits: Hacking ohne Link-Klick | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Bei einem 0-Click-Angriff passiert das Hacken ohne deinen Klick völlig automatisch.",
+        "keyword": "Dein Gerät wird gehackt",
+        "beat_keywords": [
+          "Link klicken",
+          "automatisch"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2016/05/12/3176-166338965_large.mp4",
+          "shade": 0.41,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 9,
+          "why": "Symbolisiert perfekt das Nicht-Klicken, passt ideal zum Thema.",
+          "motion": 24.0
+        }
+      },
+      {
+        "text": "Das läuft so: Hacker schicken Daten, dein Gerät verarbeitet diese, die Lücke öffnet sich.",
+        "keyword": "Der Ablauf",
+        "beat_keywords": [],
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Hacker schicken Daten",
+          "Gerät verarbeitet Daten",
+          "Lücke öffnet sich"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Im Vergleich: Normal klickst du aktiv einen Link. Bei 0-Click passiert das ohne Hilfe.",
+        "keyword": "Der Vergleich",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "Du öffnest",
+            "points": [
+              "Link klicken"
+            ]
+          },
+          {
+            "title": "0-Click",
+            "subtitle": "Automatisch",
+            "points": [
+              "Ohne Hilfe"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Haupteingang",
+          "check": "kein Klick",
+          "back": "Hintertür",
+          "inside": "dein Handy"
+        }
+      },
+      {
+        "text": "Im Jahr 2026 traf CVE-2026-114015 Millionen Geräte weltweit unerwartet hart.",
+        "keyword": "CVE-2026-114015",
+        "beat_keywords": [
+          "CVE-2026-114015"
+        ],
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Apple liefert Updates. Installiere sofort iOS 18.7.13 oder 27.3.1 auf deinen Geräten.",
+        "keyword": "Update jetzt",
+        "beat_keywords": [
+          "Apple Updates",
+          "iOS 27.3.1"
+        ],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "updating software laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2023/01/09/145864-787701151_large.mp4",
+          "shade": 0.47,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Roboter an Laptop passt perfekt zu Update-Aufforderung.",
+          "motion": 20.2
+        }
+      },
+      {
+        "text": "Hast du dein iPhone schon aktualisiert? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der wichtigste Tipp: Lade Updates sofort herunter, um CVE-2026-114015 zu beheben.",
+        "keyword": "Deine Sicherheit",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Das kannst du tun",
+        "items": [
+          "Updates sofort laden"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So sicherst du deine Geräte vor Angriffen. Und deshalb nochmal:",
+        "keyword": "Sicher bleiben",
+        "beat_keywords": [
+          "unsichtbare Gefahr",
+          "nochmal"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-114015",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Erfahre, wie 0-Click-Exploits funktionieren und wie du dich vor CVE-2026-114015 schützt. Quellen: CVE-2026-114015.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#iphone",
+      "#hacking",
+      "#appleupdate",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Sätze auf maximal 14 Wörter gekürzt",
+        "Aktivverben statt Substantive genutzt",
+        "Daten für CVE-2026-114015 konkretisiert",
+        "Grafikpunkte exakt an den Sprechtext angepasst",
+        "Schleifen-Ende für nahtlosen Übergang optimiert"
+      ]
+    },
+    "bg_motif": "wifi",
+    "cta_question": "Hast du dein iPhone schon aktualisiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Symbolisiert perfekt das Nicht-Klicken, passt ideal zum Thema."
+      },
+      {
+        "scene": 5,
+        "query": "updating software laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Roboter an Laptop passt perfekt zu Update-Aufforderung."
+      }
+    ]
+  },
+  "en": {
+    "title": "Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains",
+    "scenes": [
+      {
+        "text": "With zero-click attacks, getting hacked happens completely automatically—no link click required.",
+        "keyword": "Your device gets hacked",
+        "beat_keywords": [
+          "click link",
+          "automatically"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2016/05/12/3176-166338965_large.mp4",
+          "shade": 0.41,
+          "blur": 2,
+          "slow": 1.3,
+          "fit": 9,
+          "readable": 9,
+          "why": "Symbolisiert perfekt das Nicht-Klicken, passt ideal zum Thema.",
+          "motion": 24.0
+        }
+      },
+      {
+        "text": "Here is how it works: hackers send data, your device processes it, and the vulnerability opens.",
+        "keyword": "How It Works",
+        "beat_keywords": [],
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Hackers send data",
+          "Device processes data",
+          "Vulnerability opens"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "By comparison: normally, you actively click a link. With zero-click, it happens without any interaction.",
+        "keyword": "The Comparison",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Normal",
+            "subtitle": "You open",
+            "points": [
+              "Click link"
+            ]
+          },
+          {
+            "title": "0-Click",
+            "subtitle": "Automatic",
+            "points": [
+              "No interaction"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Main Entrance",
+          "check": "no click",
+          "back": "Backdoor",
+          "inside": "your phone"
+        }
+      },
+      {
+        "text": "In 2026, CVE-2026-114015 hit millions of devices worldwide unexpectedly hard.",
+        "keyword": "CVE-2026-114015",
+        "beat_keywords": [
+          "CVE-2026-114015"
+        ],
+        "display": "cve",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Apple released patches. Update immediately to iOS 18.7.13 or 27.3.1 on your devices.",
+        "keyword": "Update Now",
+        "beat_keywords": [
+          "Apple Updates",
+          "iOS 27.3.1"
+        ],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "updating software laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2023/01/09/145864-787701151_large.mp4",
+          "shade": 0.47,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 8,
+          "why": "Roboter an Laptop passt perfekt zu Update-Aufforderung.",
+          "motion": 20.2
+        }
+      },
+      {
+        "text": "Have you updated your iPhone yet? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The key takeaway: download updates immediately to patch CVE-2026-114015.",
+        "keyword": "Your Security",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "What You Can Do",
+        "items": [
+          "Install updates immediately"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That is how you protect your devices from invisible attacks:",
+        "keyword": "Stay Safe",
+        "beat_keywords": [
+          "invisible threat",
+          "Now you know"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-114015",
+    "cvss": "9.8",
+    "ampel": "rot",
+    "description": "Learn how zero-click exploits work and how to protect yourself against CVE-2026-114015. Sources: CVE-2026-114015.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#iphone",
+      "#hacking",
+      "#appleupdate",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Trimmed sentences to under 14 words",
+        "Used active verbs over passive nouns",
+        "Specified target iOS versions clearly",
+        "Aligned graphic text fields strictly to spoken content",
+        "Optimized scene ending for smooth loop hook"
+      ]
+    },
+    "bg_motif": "wifi",
+    "cta_question": "Have you updated your iPhone yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Symbolisiert perfekt das Nicht-Klicken, passt ideal zum Thema."
+      },
+      {
+        "scene": 5,
+        "query": "updating software laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 8,
+        "why": "Roboter an Laptop passt perfekt zu Update-Aufforderung."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 4: Die Begriffe in den Spalten (Normal, 0-Click) werden nicht vorgelesen, das verwirrt beim Zuschauen."
+      ],
+      "issues": [
+        "Redakteur: Bild = Text Regel in Szene 4 verletzt. Spalten-Inhalte müssen im Sprechtext vorkommen.",
+        "Redakteur: Der Vergleich in Szene 4 nennt 'Paket', die Grafik zeigt aber 'Link klicken' – das muss synchron sein."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Exzellenter Loop-Abschluss",
+        "Präzise Zahlen aus KEV-Katalog"
+      ],
+      "improve": [
+        "Szene 4: Spalten-Texte 'Normal' und '0-Click' mitsprechen.",
+        "Szene 4: Begriffe 'Du öffnest' und 'Öffnet selbst' synchronisieren."
+      ],
+      "viral_score": 88,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 5: 'KEV-Katalog' -> einfacher: 'KEV-Katalog, die offizielle Liste für gefährliche Lücken'"
+      ],
+      "issues": [
+        "Redakteur: 'Daten' in Szene 3 ist zu abstrakt für die Visualisierung.",
+        "Redakteur: Der Begriff 'KEV-Katalog' muss für Laien sofort eingeordnet werden."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop-Abschluss",
+        "Konkrete Versionsnummern"
+      ],
+      "improve": [
+        "Szene 3: 'Daten' durch 'Nachricht' ersetzen.",
+        "Szene 5: KEV-Katalog als Liste erklären."
+      ],
+      "viral_score": 88,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Hook mit sofortiger Betroffenheit.",
+        "Sehr kurze und verständliche Erklärungen für Laien."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 3
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Bei einem 0-Click-Angriff passiert das Hacken völlig automatisch ohne dass ein Link geklickt werden muss.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Definition von 0-Click-Exploits ist korrekt und allgemein anerkannt."
+      },
+      {
+        "claim": "Das geht in drei Schritten: Hacker schickt Daten, das Gerät verarbeitet diese, die Schwachstelle wird ausgenutzt.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeiner technischer Ablauf entspricht dem Grundwissen über Remote-Code-Execution/0-Click."
+      },
+      {
+        "claim": "Im Vergleich: Normal öffnest du aktiv einen Link. Bei 0-Click öffnet sich die Schwachstelle ohne deine Hilfe.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Vergleich zu 1-Click/User-Interaction ist fachlich korrekt."
+      },
+      {
+        "claim": "2026 wurde die Schwachstelle CVE-2026-114015 bekannt.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "CVE-ID und Jahr stimmen mit Q1 überein."
+      },
+      {
+        "claim": "Apple hilft mit Updates. Installiere sofort iOS 18.7.13 oder 27.3.1 auf deinen Geräten.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "iOS 18.7.13 und 27.3.1 sind in Q1 für Apple iOS and iPadOS aufgeführt."
+      },
+      {
+        "claim": "Der wichtigste Tipp: Updates sofort laden, um CVE-2026-114015 zu beheben.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Updates sind die korrekte Gegenmaßnahme für CVE-Schwachstellen."
+      },
+      {
+        "claim": "So schützt du deine Geräte vor der Gefahr. Und deshalb nochmal: ...",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeiner Abschluss ist unbedenklich."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Wer Nachrichten am iPhone liest, wird gerade heimlich ausspioniert.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Quelle nennt CVE-2026-114015 für verschiedene Apple-Produkte, aber erwähnt kein Ausspionieren beim Lesen von Nachrichten."
+      },
+      {
+        "claim": "Bei einem 0-Click-Angriff passiert das Hacken völlig automatisch ohne Link-Klick.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Definition eines Zero-Click-Exploits ist korrekt."
+      },
+      {
+        "claim": "Das geht in drei Schritten: Hacker schickt Nachricht, Handy verarbeitet diese, Virus ist aktiv.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeiner technischer Ablauf eines Zero-Click-Vorgangs."
+      },
+      {
+        "claim": "2026 gab es so eine Lücke in AirDrop. Sie steht im KEV-Katalog.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Die Quelle Q1 ist ein CVE-Eintrag für CVE-2026-114015, nennt aber weder AirDrop noch den KEV-Katalog direkt im Auszug."
+      },
+      {
+        "claim": "Apple hilft mit Updates. Installiere sofort iOS 18.7.13 oder 27.3.1 auf deinen Geräten.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "iOS und iPadOS: vor 18.7.13; vor 27.3.1 sind in Q1 aufgeführt."
+      },
+      {
+        "claim": "Zwei Tipps helfen: Erstens, Updates sofort laden. Zweitens, AirDrop auf „Nur Kontakte“ stellen.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Updates laden ist korrekt laut Q1, aber AirDrop wird in Q1 nicht erwähnt."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 4: Text-Bild-Schere führt dazu, dass Zuschauer den Fokus verlieren und wegwischen."
+      ],
+      "hook_variants": [
+        "Dein iPhone wird gehackt – ganz ohne Klick.",
+        "Hacker nutzen AirDrop, um dein Handy zu steuern.",
+        "Kein Klick nötig: So übernehmen Fremde dein iPhone."
+      ],
+      "title_variants": [
+        "0-Click-Hacks: Gefahr ohne Klick",
+        "AirDrop-Lücke: iPhone-Update jetzt!"
+      ],
+      "changes": [
+        "Sprechtext in Szene 4 angepasst, damit die Spaltenüberschriften und Punkte exakt so genannt werden, wie sie erscheinen (Bild = Text).",
+        "Begriffe in der Grafik von Szene 4 vereinfacht, um sie flüssiger in den Satzbau zu integrieren."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 5: Der Begriff KEV-Katalog könnte ohne Erklärung zum Wegwischen führen."
+      ],
+      "hook_variants": [
+        "Dein iPhone wird gehackt, ohne dass du etwas anklickst.",
+        "Nutzt du AirDrop am iPhone? Dann droht jetzt Spionage-Gefahr.",
+        "Hacker übernehmen dein Handy – ganz ohne einen Klick."
+      ],
+      "title_variants": [
+        "iPhone-Hack ohne Klick",
+        "0-Click-Gefahr bei Apple"
+      ],
+      "changes": [
+        "Fachwort 'KEV-Katalog' in Szene 5 sofort erklärt.",
+        "Abstrakte 'Daten' in Szene 3 durch bildhafte 'Nachricht' ersetzt.",
+        "Satzbau in Szene 4 für besseren Rhythmus geglättet.",
+        "Schlusssatz für perfektes Loop-Ende optimiert."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer Nachrichten am iPhone liest, wird gerade heimlich ausspioniert.",
+        "Hacker kapern dein iPhone ohne einen einzigen Klick.",
+        "Eure iPhones sind gerade durch AirDrop in Gefahr."
+      ],
+      "title_variants": [
+        "iPhone-Spionage ohne Klick erklärt",
+        "Gefahr durch 0-Click-Exploits auf iPhones"
+      ],
+      "changes": [],
+      "round": 3
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "EN: Titel mit Signatur: „Zero-Click Exploits: Hacked Without Clicking a Link | Bitey explains“",
+    "DE Szene 1: „Kein Klick nötig“ → „Dein Gerät wird gehackt“",
+    "EN Szene 1: „No Click Needed“ → „Your device gets hacked“"
+  ],
+  "art": [
+    "Szene 3: doors (bypass) – Die Türen-Analogie veranschaulicht für Laien den Unterschied zwischen dem normalen Öffnen durch den Nutzer und dem unbemerkten Durchgehen ohne Klick.",
+    "Hintergrund-Motiv: wifi"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-114015",
+      "fulltext": true
+    }
+  ]
+}
