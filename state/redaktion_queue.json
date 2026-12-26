@@ -100,7 +100,7 @@
       "text"
     ],
     "queued": "2026-12-26T14:07:58.681876+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Das Video hängt zwischendurch",
       "received": "2026-12-26T14:07:00+00:00",
@@ -108,7 +108,8 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "nachtraege": []
+    "nachtraege": [],
+    "claimed_at": "2026-12-26T16:02:36+00:00"
   },
   {
     "day": "2026-12-26",
@@ -119,7 +120,7 @@
       "text"
     ],
     "queued": "2026-12-26T14:08:40.621325+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Anstatt siebenundzwanzig wurde zweiundsiebzig gesagt",
       "received": "2026-12-26T14:08:07+00:00",
@@ -127,6 +128,7 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "nachtraege": []
+    "nachtraege": [],
+    "claimed_at": "2026-12-26T16:02:36+00:00"
   }
 ]
