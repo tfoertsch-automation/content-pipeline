@@ -861,12 +861,24 @@ def storyboard(script: dict, lang: str, date: str, sources_line: str, out_jpg: P
     meta = {"audio": "", "duration": t, "scenes": scenes, "words": words}
     times = [max(s["start"] + 0.3, s["end"] - 0.3) for s in scenes][:12]
     shots = render(meta, script, lang, date, sources_line, out_jpg.with_suffix(".png"), stills=times)
+    # Raster mit Pillow (ffmpeg-tile hat zuletzt nur 1–3 Bilder geliefert, 26.12.)
+    from PIL import Image, ImageDraw, ImageFont
     cols = 4 if len(shots) > 6 else 3
-    pattern = str(shots[0]).rsplit("_", 1)[0] + "_%02d.png"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-start_number", "0", "-i", pattern, "-vf",
-                    f"scale=270:480,drawtext=text='%{{eif\\:n+1\\:d}}':x=12:y=h-52:fontsize=38:fontcolor=white:"
-                    f"box=1:boxcolor=black@0.6,tile={cols}x{-(-len(shots) // cols)}:padding=6:color=0x07111c",
-                    "-frames:v", "1", "-q:v", "3", str(out_jpg)], check=True)
+    rows = -(-len(shots) // cols)
+    tw, th, pad = 270, 480, 6
+    sheet = Image.new("RGB", (cols * (tw + pad) + pad, rows * (th + pad) + pad), (7, 17, 28))
+    try:
+        font = ImageFont.truetype(str(Path(__file__).resolve().parent.parent / "assets" / "fonts" / "Inter-Bold.otf"), 34)
+    except Exception:  # noqa: BLE001
+        font = ImageFont.load_default()
+    for i, sp in enumerate(shots):
+        im = Image.open(sp).convert("RGB").resize((tw, th), Image.LANCZOS)
+        x, y = pad + (i % cols) * (tw + pad), pad + (i // cols) * (th + pad)
+        sheet.paste(im, (x, y))
+        d = ImageDraw.Draw(sheet)
+        d.rectangle([x + 8, y + th - 52, x + 52, y + th - 8], fill=(0, 0, 0))
+        d.text((x + 18, y + th - 50), str(i + 1), font=font, fill=(255, 255, 255))
+    sheet.save(out_jpg, quality=88)
     for sp in shots:
         sp.unlink(missing_ok=True)
     return out_jpg

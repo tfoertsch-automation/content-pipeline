@@ -69,6 +69,15 @@ def pick_keyword(words: list[str], lang: str, used: set[str]) -> str:
     return w[:24]
 
 
+_PRON = {"ich", "du", "wir", "ihr", "er", "sie", "es", "i", "we", "you", "he", "she", "it", "mein", "my"}
+
+
+def _valid(k: str) -> bool:
+    """Stichwort taugt als Überschrift: kein Pronomen-/Füllwort-Satzanfang wie „Ich sehe“ (26.12.)."""
+    ws = [_clean(w).lower() for w in k.split() if _clean(w)]
+    return bool(ws) and not any(w in _PRON for w in ws) and not all(w in _STOP for w in ws)
+
+
 def _display(text: str, base: str) -> str:
     if _ASK.search(text):
         return "question"
@@ -106,7 +115,7 @@ def plan(scene: dict, words: list[dict], lang: str) -> list[dict]:
         if i + 1 < len(cuts):
             out_cuts.append(cuts[i + 1])
     out_cuts = sorted(set(round(x, 3) for x in out_cuts))
-    given = [str(k)[:24] for k in (scene.get("beat_keywords") or []) if str(k).strip()]
+    given = [str(k)[:24] for k in (scene.get("beat_keywords") or []) if _valid(str(k))]
     used = {scene.get("keyword", "").lower()} | {_clean(x).lower() for x in scene.get("keyword", "").split()}
     beats = []
     for i, c in enumerate(out_cuts):

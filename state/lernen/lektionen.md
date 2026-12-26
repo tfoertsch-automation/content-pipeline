@@ -20,3 +20,4 @@
 - 2026-12-25 (Bildwechsel): Bitey-Szenen in Takte von 1,6–2,6 s teilen – je Takt neue Überschrift (Stichwort des Satzes), neuer Bildausschnitt und passende Anzeige (Beat-Agent).
 - 2026-12-25 (Creator-Video Ausreißer): Themen auch nach echter YouTube-Nachfrage wählen (Aufrufe, Ausreißer Aufrufe/Abos ≥ 3); eigene Videos ≥ 2,5× Median → Teil 2 vorschlagen.
 - 2026-12-26: Nachfrage 10/100 bei allen Themen, weil die Klick-Schlagzeile als Suchbegriff diente → eigene Suchwörter (yt_query), keine Treffer = neutral. 3× Apple 27.3.1 in einer Woche → Abzug für gleichen Hersteller (−10 je Video, max. −25) bzw. gleiche Fix-Version (−30).
+- 2026-12-26: Storyboard zeigte nur 1–3 Bilder (ffmpeg-Raster brach ab) → Raster mit Pillow. Stichwörter wie „Ich sehe“ (Pronomen/Füllwörter) nie als Überschrift.
