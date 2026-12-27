@@ -1,0 +1,735 @@
+{
+  "token": "[BITEY-2026-12-27]",
+  "model": "gemini-3-flash-preview",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Datenleck bei IKEA und Flaconi: Millionen Kunden betroffen",
+      "title_en": "Data breach at IKEA and Flaconi: Millions of customers affected",
+      "yt_query": "IKEA Flaconi Datenleck Yotpo",
+      "vendor": "Yotpo",
+      "fix_version": "",
+      "hook_de": "Datenleck bei IKEA und Flaconi: Millionen Kundendaten weltweit abgeflossen.",
+      "hook_en": "Data breach at IKEA and Flaconi: Millions of customer records leaked.",
+      "summary_de": "Ein Sicherheitsvorfall beim Dienstleister Yotpo hat zum Abfluss von Kundendaten bei IKEA, Flaconi, Patagonia und anderen Marken geführt. Millionen Datensätze sind weltweit betroffen.",
+      "action_de": "Achte verstärkt auf Phishing-Mails und ändere vorsorglich Passwörter bei betroffenen Shops.",
+      "why": "Große Marken und Millionen betroffene Verbraucher machen das Thema hochrelevant.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "IKEA und Flaconi sind im DACH-Raum extrem verbreitete Marken.",
+      "known_public": 10,
+      "known_it": 5,
+      "viral_score": 90,
+      "viral_why": "Bekannte Marken ziehen die breite Masse an Zuschauern an.",
+      "news_score": 8,
+      "viewer_impact": 9,
+      "story_score": 6,
+      "visual_score": 7,
+      "action_score": 7,
+      "strength_de": "Extremer Wiedererkennungswert der betroffenen Firmen.",
+      "weakness_de": "Dienstleister-Hacks sind für Laien oft schwer zu verstehen.",
+      "demand": {
+        "query": "IKEA Flaconi Datenleck Yotpo",
+        "views_top": 9878,
+        "outlier": 1.8,
+        "demand_score": 50,
+        "examples": [
+          {
+            "title": "Yotpo-Datenleck: IKEA, Flaconi & Co. betroffen 🛑 Das musst du JETZT tun!",
+            "channel": "Pauls Technikwelt",
+            "views": 9878,
+            "subs": 5540,
+            "ratio": 1.8,
+            "url": "https://youtu.be/v2oKaKsT7NI"
+          },
+          {
+            "title": "Yotpo-Datenleck: IKEA, Flaconi & viele mehr ⭐ #datenleck #cybersecurity #itsecurity",
+            "channel": "ITwissen exe",
+            "views": 133,
+            "subs": 72,
+            "ratio": 0.3,
+            "url": "https://youtu.be/AFKRDtonkxo"
+          },
+          {
+            "title": "Yotpo: Datenleck trifft auch Kunden von IKEA und Flaconi",
+            "channel": "Mittagslaterne LIVE",
+            "views": 2,
+            "subs": 14,
+            "ratio": 0.0,
+            "url": "https://youtu.be/XNXD9eNsJJk"
+          }
+        ]
+      },
+      "demand_score": 50,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 74
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "KI-Hacker ARTEX greifen US-Militär und Kliniken an",
+      "title_en": "AI hacker ARTEX attacks US military and hospitals",
+      "yt_query": "ARTEX AI Cyberattack Orlando Health",
+      "vendor": "ARTEX",
+      "fix_version": "",
+      "hook_de": "KI-gesteuerte Hacker-Angriffe legen US-Krankenhäuser und Militär-Plattformen lahm.",
+      "hook_en": "AI-powered cyberattacks paralyze US hospitals and military platforms.",
+      "summary_de": "Die KI-gesteuerte Kampagne ARTEX hat das Gesundheitssystem Orlando Health infiltriert und zur Abschaltung von Systemen gezwungen. Zudem gaben sich KI-Agenten als US-Offiziere aus, um Zugang zu DoD-Plattformen zu erhalten.",
+      "action_de": "Überprüfe deine Identitäts-Architektur auf Schutz gegen automatisierte KI-Angriffe.",
+      "why": "Erste konkrete Berichte über großflächige, KI-gesteuerte Angriffe auf kritische Ziele.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Zeigt eine neue Bedrohungsstufe, die langfristig alle vernetzten Systeme betrifft.",
+      "known_public": 6,
+      "known_it": 8,
+      "viral_score": 92,
+      "viral_why": "KI-Angriffe klingen nach Science-Fiction und erzeugen starke Emotionen.",
+      "news_score": 10,
+      "viewer_impact": 5,
+      "story_score": 10,
+      "visual_score": 9,
+      "action_score": 3,
+      "strength_de": "Spannende Story über 'KI gegen Menschen'.",
+      "weakness_de": "Noch wenig konkrete Details zur technischen Funktionsweise der KI.",
+      "demand": {
+        "query": "ARTEX AI Cyberattack Orlando Health",
+        "views_top": 79715,
+        "outlier": 0.2,
+        "demand_score": 54,
+        "examples": [
+          {
+            "title": "AI cyberattack hits Orlando Health, hospital says after days of outages",
+            "channel": "WESH 2 News",
+            "views": 79715,
+            "subs": 380000,
+            "ratio": 0.2,
+            "url": "https://youtu.be/DLmSEnhwwjY"
+          },
+          {
+            "title": "Orlando Health confirms cyberattack, battles A.I.-powered hacking tool",
+            "channel": "WKMG News 6 ClickOrlando",
+            "views": 9583,
+            "subs": 574000,
+            "ratio": 0.0,
+            "url": "https://youtu.be/2WaWQeoJvhI"
+          },
+          {
+            "title": "Orlando-based cybersecurity firm reports wave of AI-powered attacks",
+            "channel": "WESH 2 News",
+            "views": 5287,
+            "subs": 380000,
+            "ratio": 0.0,
+            "url": "https://youtu.be/yrd4wmFTjMM"
+          }
+        ]
+      },
+      "demand_score": 54,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 65
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Weihnachts-Exploit bei Coinbase: 80 Millionen Dollar gestohlen",
+      "title_en": "Christmas exploit at Coinbase: $80 million stolen",
+      "yt_query": "Coinbase Hack 80 Millionen",
+      "vendor": "Coinbase",
+      "fix_version": "",
+      "hook_de": "Weihnachts-Albtraum bei Coinbase: Hacker stehlen 80 Millionen Dollar Firmenkapital durch Bug.",
+      "hook_en": "Christmas nightmare at Coinbase: Hackers steal 80 million dollars in corporate funds.",
+      "summary_de": "Angreifer nutzten am ersten Weihnachtstag eine Schwachstelle in der Einzahlungsverarbeitung von Coinbase aus. Das Unternehmen bestätigt den Verlust von 80 Millionen Dollar an Firmengeldern, betont aber, dass Kundenkonten sicher seien.",
+      "action_de": "Beobachte offizielle Coinbase-Meldungen, aber aktuell ist kein direktes Handeln für Nutzer nötig.",
+      "why": "Massiver finanzieller Schaden bei einem der bekanntesten Krypto-Unternehmen weltweit.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Betrifft eine der weltweit größten Krypto-Börsen mit Millionen von Nutzern.",
+      "known_public": 8,
+      "known_it": 9,
+      "viral_score": 95,
+      "viral_why": "Krypto-Hacks und riesige Geldsummen ziehen immer massiv Aufmerksamkeit auf sich.",
+      "news_score": 10,
+      "viewer_impact": 4,
+      "story_score": 9,
+      "visual_score": 8,
+      "action_score": 2,
+      "strength_de": "Enorme Summe und bekannter Name sorgen für hohe Klickzahlen.",
+      "weakness_de": "Keine direkte Aktion für Zuschauer möglich, da nur Firmengelder betroffen sind.",
+      "demand": {
+        "query": "Coinbase Hack 80 Millionen",
+        "views_top": 48787,
+        "outlier": 0.3,
+        "demand_score": 52,
+        "examples": [
+          {
+            "title": "Bitcoin: $80 Mio. Coinbase-Hack & US-Kuba-ANGRIFFSSORGEN!",
+            "channel": "RobynHD",
+            "views": 48787,
+            "subs": 158000,
+            "ratio": 0.3,
+            "url": "https://youtu.be/7niqT_mS14o"
+          },
+          {
+            "title": "Coinbase Suffers Security Breach As Hackers Steal Corporate Funds Through Software Bug",
+            "channel": "NewsX World",
+            "views": 17829,
+            "subs": 177000,
+            "ratio": 0.1,
+            "url": "https://youtu.be/o_Dj29UtzSI"
+          },
+          {
+            "title": "🚨 COINBASE EXPLOITED?! $80 MILLION CHRISTMAS CRYPTO DISASTER! XRP NEWS!",
+            "channel": "CryptoWendyO",
+            "views": 11811,
+            "subs": 271000,
+            "ratio": 0.0,
+            "url": "https://youtu.be/5jjIHQM-F_o"
+          }
+        ]
+      },
+      "demand_score": 52,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 63
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Blackboard-GAU: Lernplattform weltweit wegen Angriff offline",
+      "title_en": "Blackboard disaster: Learning platform offline worldwide due to attack",
+      "yt_query": "Blackboard Security Incident Outage",
+      "vendor": "Blackboard",
+      "fix_version": "",
+      "hook_de": "Weltweiter Blackboard-Ausfall stoppt Universitäten mitten in der heißen Prüfungsphase.",
+      "hook_en": "Global Blackboard outage stops universities right in the middle of exams.",
+      "summary_de": "Blackboard hat seine Lernplattform weltweit abgeschaltet, um einen Sicherheitsvorfall zu untersuchen. Tausende Studenten haben keinen Zugriff mehr auf Kursmaterialien, was besonders in Belgien kurz vor den Prüfungen für Chaos sorgt.",
+      "action_de": "Prüfe alternative Kommunikationswege deiner Hochschule für wichtige Kursinfos.",
+      "why": "Massive Beeinträchtigung des Bildungssektors durch einen Sicherheitsvorfall.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Wird von Millionen Studenten und Dozenten an Universitäten weltweit genutzt.",
+      "known_public": 7,
+      "known_it": 6,
+      "viral_score": 85,
+      "viral_why": "Betrifft eine sehr aktive, junge Zielgruppe direkt in ihrem Alltag.",
+      "news_score": 9,
+      "viewer_impact": 8,
+      "story_score": 7,
+      "visual_score": 5,
+      "action_score": 4,
+      "strength_de": "Hohe Betroffenheit bei Studenten sorgt für viele Shares.",
+      "weakness_de": "Visuell wenig spektakulär (nur eine Offline-Webseite).",
+      "demand": {
+        "query": "Blackboard Security Incident Outage",
+        "views_top": 268,
+        "outlier": 0.5,
+        "demand_score": 28,
+        "examples": [
+          {
+            "title": "Blackboard shut off worldwide",
+            "channel": "Artificial Decisions - Marco Camisani Ca",
+            "views": 268,
+            "subs": 553,
+            "ratio": 0.5,
+            "url": "https://youtu.be/f5gGJZBoecI"
+          },
+          {
+            "title": "Blackboard shut off worldwide",
+            "channel": "Marco Camisani Calzolari - MCC",
+            "views": 126,
+            "subs": 50400,
+            "ratio": 0.0,
+            "url": "https://youtu.be/XDsaNkElLpI"
+          },
+          {
+            "title": "Blackboard: online classes offline after a security incident",
+            "channel": "CSN",
+            "views": 24,
+            "subs": 31,
+            "ratio": 0.0,
+            "url": "https://youtu.be/7CI7n84HvXg"
+          }
+        ]
+      },
+      "demand_score": 28,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 63
+    },
+    {
+      "rank": 5,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Google findet jahrelange Hintertür in Debian und Ubuntu",
+      "title_en": "Google finds year-old backdoor in Debian and Ubuntu",
+      "yt_query": "Linux Anacron Backdoor Google",
+      "vendor": "Linux",
+      "fix_version": "Aktuelle Security-Updates",
+      "hook_de": "Google entdeckt ein Jahr alte Hintertür in Debian und Ubuntu Linux.",
+      "hook_en": "Google discovers a year-old backdoor in Debian and Ubuntu Linux.",
+      "summary_de": "Sicherheitsforscher von Google haben eine Hintertür im Anacron-Paket gefunden, die seit einem Jahr existiert. Angreifer mit eingeschränktem Zugriff konnten so volle Root-Rechte auf Debian-, Ubuntu- und Kali-Systemen erlangen.",
+      "action_de": "Installiere sofort die neuesten Sicherheitsupdates für deine Linux-Distributionen.",
+      "why": "Kritische Schwachstelle in den meistgenutzten Linux-Distributionen, die lange unentdeckt blieb.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Steckt in fast jedem Server, Cloud-System und bei vielen IT-Profis.",
+      "known_public": 3,
+      "known_it": 10,
+      "viral_score": 88,
+      "viral_why": "Hintertüren in Basis-Software sind der Albtraum jedes IT-Administrators.",
+      "news_score": 9,
+      "viewer_impact": 2,
+      "story_score": 8,
+      "visual_score": 6,
+      "action_score": 9,
+      "strength_de": "Hohe Relevanz für die IT-Community und klarer Handlungsbedarf.",
+      "weakness_de": "Für Laien schwer greifbar, da es sich um System-Hintergründe handelt.",
+      "demand": {
+        "query": "Linux Anacron Backdoor Google",
+        "views_top": 105735,
+        "outlier": 2.8,
+        "demand_score": 64,
+        "examples": [
+          {
+            "title": "Linux: Google-Forscher finden Hintertür in Debian und Ubuntu",
+            "channel": "Mittagslaterne LIVE",
+            "views": 1383,
+            "subs": 14,
+            "ratio": 2.8,
+            "url": "https://youtu.be/qJzn9GxRJM8"
+          },
+          {
+            "title": "A Secret Door Hid Inside Linux for a Year 🚪😱 #linux  #technews",
+            "channel": "Techliers",
+            "views": 1286,
+            "subs": 10,
+            "ratio": 2.6,
+            "url": "https://youtu.be/LupWfzmlTcQ"
+          },
+          {
+            "title": "Who Put a Secret Door Inside Linux?",
+            "channel": "Silicon Odds",
+            "views": 1104,
+            "subs": 2,
+            "ratio": 2.2,
+            "url": "https://youtu.be/FJPKk9Xwtwk"
+          }
+        ]
+      },
+      "demand_score": 64,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 60,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "event",
+      "ot": false,
+      "title_de": "CleverReach gehackt: Datenleck bei deutschem Newsletter-Profi",
+      "title_en": "CleverReach hacked: Data breach at German newsletter pro",
+      "yt_query": "CleverReach Hack Datenpanne",
+      "vendor": "CleverReach",
+      "fix_version": "",
+      "hook_de": "Deutscher Newsletter-Dienst CleverReach gehackt: Personenbezogene Daten von Kunden gestohlen.",
+      "hook_en": "German newsletter service CleverReach hacked: Personal data stolen.",
+      "summary_de": "Der populäre Newsletter-Versender CleverReach wurde Opfer eines Hackerangriffs. Dabei flossen personenbezogene Daten ab, was das Risiko für gezielte Spam- und Phishing-Kampagnen erhöht.",
+      "action_de": "Sei besonders vorsichtig bei E-Mails, die scheinbar von Diensten kommen, die du nutzt.",
+      "why": "Hoher DACH-Bezug und Relevanz für viele deutsche Unternehmen und deren Kunden.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Einer der führenden Newsletter-Dienstleister im deutschsprachigen Raum.",
+      "known_public": 4,
+      "known_it": 7,
+      "viral_score": 75,
+      "viral_why": "Direkte Betroffenheit vieler deutscher Firmen und deren Abonnenten.",
+      "news_score": 9,
+      "viewer_impact": 6,
+      "story_score": 5,
+      "visual_score": 4,
+      "action_score": 6,
+      "strength_de": "Starker lokaler Bezug für das deutsche Publikum.",
+      "weakness_de": "Newsletter-Themen wirken oft weniger 'sexy' als Krypto-Hacks.",
+      "demand": {
+        "query": "CleverReach Hack Datenpanne",
+        "views_top": 140,
+        "outlier": 0.0,
+        "demand_score": 23,
+        "examples": [
+          {
+            "title": "Hackerangriff bei CleverReach und was du für deine Daten lernst",
+            "channel": "Never Code Alone",
+            "views": 140,
+            "subs": 5640,
+            "ratio": 0.0,
+            "url": "https://youtu.be/2f1_t_eCQak"
+          }
+        ]
+      },
+      "demand_score": 23,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 54,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "event",
+      "ot": true,
+      "title_de": "Hacker-Angriffe auf polnische Energieversorger",
+      "title_en": "Hacker attacks on Polish energy firms",
+      "yt_query": "Polish energy firms hacked",
+      "vendor": "Energieversorgung",
+      "fix_version": "",
+      "hook_de": "Angriffe auf Polens Stromnetz: Hacker nehmen gezielt kritische Infrastruktur ins Visier.",
+      "hook_en": "Attacks on Poland's power grid: Hackers target critical infrastructure.",
+      "summary_de": "Polnische Energiefirmen wurden Ziel von Cyberangriffen. Die Vorfälle unterstreichen die wachsende Gefahr für die europäische Energie-Infrastruktur durch staatliche oder kriminelle Akteure.",
+      "action_de": "Betreiber kritischer Infrastrukturen sollten ihre OT-Netzwerke strikt vom Internet trennen.",
+      "why": "Erfüllt die OT-Anforderung und ist sicherheitspolitisch hochrelevant.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+      ],
+      "confidence": "mittel",
+      "reach_de": "Nischen-Thema für Industrie, aber mit massiven Auswirkungen bei Erfolg.",
+      "known_public": 5,
+      "known_it": 7,
+      "viral_score": 70,
+      "viral_why": "Angst vor Blackouts ist ein starker Trigger für Zuschauer.",
+      "news_score": 7,
+      "viewer_impact": 4,
+      "story_score": 8,
+      "visual_score": 8,
+      "action_score": 2,
+      "strength_de": "Hohe Relevanz für nationale Sicherheit.",
+      "weakness_de": "Wenig Details zu den konkreten Auswirkungen in den Quellen.",
+      "demand": {
+        "query": "Polish energy firms hacked",
+        "views_top": 2279,
+        "outlier": 1.0,
+        "demand_score": 40,
+        "examples": [
+          {
+            "title": "How Poland's Power Grid Survived a Mass Hack",
+            "channel": "TheAttackAnatomy",
+            "views": 484,
+            "subs": 5,
+            "ratio": 1.0,
+            "url": "https://youtu.be/dkGthJB_ujU"
+          },
+          {
+            "title": "Poland's biggest company got hacked. Pumps stopped. #Shorts",
+            "channel": "Making you learn",
+            "views": 282,
+            "subs": 142,
+            "ratio": 0.6,
+            "url": "https://youtu.be/_FUiMp08Lcw"
+          },
+          {
+            "title": "Tankstellen fallen aus: Putins Hacker haben Deutschland im Visier",
+            "channel": "Inside Europe",
+            "views": 1716,
+            "subs": 3990,
+            "ratio": 0.4,
+            "url": "https://youtu.be/I_qRxwkw7qc"
+          }
+        ]
+      },
+      "demand_score": 40,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 47,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Kritische Lücke in Adminer: Docker-Nutzer weiter in Gefahr",
+      "title_en": "Critical flaw in Adminer: Docker users still at risk",
+      "yt_query": "Adminer RCE Vulnerability Docker",
+      "vendor": "Adminer",
+      "fix_version": "6.3.4",
+      "hook_de": "Kritische Lücke in Adminer: Docker-Nutzer sind trotz Patch weiter gefährdet.",
+      "hook_en": "Critical flaw in Adminer: Docker users still at risk despite patch.",
+      "summary_de": "Adminer hat eine kritische Pre-Auth RCE-Lücke (9.8/10) geschlossen, die Code-Ausführung über die Login-Seite erlaubt. Das offizielle Docker-Image liefert jedoch weiterhin die verwundbare Version aus.",
+      "action_de": "Prüfe deine Adminer-Version manuell und verlasse dich nicht auf das Docker-Image-Update.",
+      "why": "Extrem hohe Kritikalität und eine gefährliche Verzögerung bei Docker-Images.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Weit verbreitetes Datenbank-Tool in der Web-Entwicklung und Administration.",
+      "known_public": 1,
+      "known_it": 9,
+      "viral_score": 65,
+      "viral_why": "Wichtiger technischer Hinweis für Admins, die Docker blind vertrauen.",
+      "news_score": 9,
+      "viewer_impact": 1,
+      "story_score": 5,
+      "visual_score": 4,
+      "action_score": 10,
+      "strength_de": "Sehr konkreter Handlungsbedarf für IT-Profis.",
+      "weakness_de": "Sehr nischig für Nicht-ITler.",
+      "demand": {
+        "query": "Adminer RCE Vulnerability Docker",
+        "views_top": 126,
+        "outlier": 0.1,
+        "demand_score": 23,
+        "examples": [
+          {
+            "title": "Adminer fixes critical RCE flaw, but Docker image stays vulnerable",
+            "channel": "Morning Commit",
+            "views": 42,
+            "subs": 16,
+            "ratio": 0.1,
+            "url": "https://youtu.be/LhO5sGLs7KA"
+          },
+          {
+            "title": "🚨Adminer Critical RCE: Hack Without Login! Check Your Docker Now",
+            "channel": "Liv4IT",
+            "views": 126,
+            "subs": 15200,
+            "ratio": 0.0,
+            "url": "https://youtu.be/kQZzhpeu42E"
+          },
+          {
+            "title": "Adminer Flaw: A Strong Password Won't Save Your Server #shorts",
+            "channel": "Bug Bounty & Beyond",
+            "views": 15,
+            "subs": 5270,
+            "ratio": 0.0,
+            "url": "https://youtu.be/5bw8SYu6nkY"
+          }
+        ]
+      },
+      "demand_score": 23,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 44,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die Weihnachtstage brachten schwere Einschläge: Ein 80-Millionen-Dollar-Raub bei Coinbase und eine globale Abschaltung der Lernplattform Blackboard prägen die Lage. Zudem sorgt eine jahrelang unentdeckte Linux-Hintertür für Unruhe in der IT-Welt.",
+    "incidents": [
+      {
+        "company": "Coinbase",
+        "what_de": "Hacker stahlen durch einen Exploit am ersten Weihnachtstag rund 80 Millionen Dollar Firmenkapital.",
+        "impact_de": "Firmengelder betroffen; laut Coinbase kein Zugriff auf Kundenkonten oder Kundengelder.",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "ampel": "rot"
+      },
+      {
+        "company": "Blackboard",
+        "what_de": "Die globale Lernplattform wurde wegen eines Sicherheitsvorfalls weltweit komplett offline genommen.",
+        "impact_de": "Universitäten weltweit abgeschnitten; Studenten in Belgien kurz vor den Prüfungen betroffen.",
+        "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+        "ampel": "rot"
+      },
+      {
+        "company": "Yotpo (IKEA, Flaconi, Patagonia)",
+        "what_de": "Datenabfluss bei globalem Dienstleister betrifft Millionen Kunden bekannter Marken weltweit.",
+        "impact_de": "Millionen Onlinekunden von IKEA, Flaconi und Patagonia durch Datenleck betroffen.",
+        "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "CleverReach",
+        "what_de": "Der deutsche Newsletter-Versender wurde gehackt, wobei auch personenbezogene Daten abflossen.",
+        "impact_de": "Nutzerdaten des Newsletter-Dienstes betroffen; Risiko für Spam und Phishing steigt.",
+        "url": "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Orlando Health",
+        "what_de": "KI-gesteuerter ARTEX-Angriff zwang das Gesundheitssystem, IT-Systeme komplett offline zu nehmen.",
+        "impact_de": "Krankenhausbetrieb gestört; IT-Systeme mussten zur Sicherheit abgeschaltet werden.",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "ampel": "rot"
+      },
+      {
+        "company": "KFC Japan",
+        "what_de": "Angreifer erbeuteten sensible Daten von bis zu 17,45 Millionen App-Nutzern.",
+        "impact_de": "Massiver Datenabfluss bei Millionen Kunden der KFC-App in Japan.",
+        "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html",
+        "ampel": "gelb"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Nexi-Zahlungsgruppe gehackt",
+        "note_de": "42.000 Transaktionen betroffen, inklusive Diebstahl von Kreditkartendaten und CVVs.",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "WebRTC-Skimmer bei Supré",
+        "note_de": "Kreditkartendaten von 32.000 Kunden des australischen Modehändlers Supré gestohlen.",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Interpol beschlagnahmt 142 Millionen Dollar",
+        "note_de": "Operation HAECHI-VII identifiziert 5.760 Verdächtige im Bereich Cyber-Finanzkriminalität.",
+        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+        "ampel": "gruen"
+      },
+      {
+        "title_de": "40C3: Troll-Warnung vor Hamburg",
+        "note_de": "Falsche E-Mails forderten zur Abreise auf; offene API im RT-System ausgenutzt.",
+        "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Japan: 300.000 Behörden-Accounts kompromittiert",
+        "note_de": "Cyberangriff auf Mynaportal könnte Daten von 300.000 Bürgern exponiert haben.",
+        "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [],
+  "explainers": [
+    {
+      "id": "ai-powered-attacks",
+      "title_de": "KI-Hacker: Wie künstliche Intelligenz jetzt Krankenhäuser angreift",
+      "title_en": "AI Hackers: How artificial intelligence is now attacking hospitals",
+      "angle": "Erklärt das Konzept von 'Agentic AI' Angriffen wie ARTEX, bei denen KI-Agenten autonom Identitäten fälschen und Systeme infiltrieren.",
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/"
+      ],
+      "viral_score": 92,
+      "known_public": 8,
+      "viral_why": "KI-Hype kombiniert mit der Angst vor autonom agierenden Schadprogrammen ist extrem klickstark.",
+      "origin": "neu",
+      "total_score": 87,
+      "letter": "A"
+    },
+    {
+      "id": "web-skimming-explained",
+      "title_de": "Web-Skimming: Wie Hacker deine Kreditkarte beim Bezahlen stehlen",
+      "title_en": "Web skimming: How hackers steal your credit card during checkout",
+      "angle": "Erklärt, wie bösartiger Code (wie der WebRTC-Skimmer) auf legitimen Shop-Seiten landet und Daten direkt bei der Eingabe abgreift.",
+      "sources": [
+        "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+      ],
+      "viral_score": 85,
+      "known_public": 9,
+      "viral_why": "Jeder, der online einkauft, ist potenziell betroffen und möchte sich schützen.",
+      "origin": "neu",
+      "total_score": 87,
+      "letter": "B"
+    },
+    {
+      "id": "supply-chain-service",
+      "title_de": "Dienstleister-Hacks: Warum ein Leck tausende Firmen trifft",
+      "title_en": "Service provider hacks: Why one leak hits thousands of firms",
+      "angle": "Erklärt am Beispiel von Yotpo oder CleverReach, wie Angriffe auf zentrale Cloud-Dienstleister zu massiven Datenabflüssen bei deren Kunden führen.",
+      "sources": [
+        "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
+        "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html"
+      ],
+      "viral_score": 78,
+      "known_public": 6,
+      "viral_why": "Erklärt das 'Warum' hinter plötzlichen Datenlecks bei bekannten Marken wie IKEA.",
+      "origin": "neu",
+      "total_score": 71,
+      "letter": "C"
+    },
+    {
+      "id": "backdoor-package-manager",
+      "title_de": "Backdoors im Paketmanager: Wenn Linux-Updates zur Falle werden",
+      "title_en": "Backdoors in package managers: When Linux updates become traps",
+      "angle": "Erklärt, wie Angreifer Schadcode direkt in offizielle Software-Repositories einschleusen, um Root-Rechte auf Millionen Systemen zu erlangen. Am Beispiel der Anacron-Lücke wird gezeigt, wie solche Hintertüren über ein Jahr unentdeckt bleiben können.",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      ],
+      "viral_score": 88,
+      "known_public": 4,
+      "viral_why": "Linux-Sicherheit betrifft die gesamte Internet-Infrastruktur und weckt Ängste vor unsichtbarer Überwachung.",
+      "origin": "vortag",
+      "total_score": 64,
+      "letter": "D"
+    },
+    {
+      "id": "ot-security-energy",
+      "title_de": "OT-Security: Warum Hacker gezielt unsere Energieversorgung angreifen",
+      "title_en": "OT security: Why hackers target our energy supply",
+      "angle": "Erklärt die Besonderheiten von Operational Technology (OT) in Kraftwerken und warum Angriffe auf polnische Energiefirmen Warnsignale für ganz Europa sind.",
+      "sources": [
+        "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+      ],
+      "viral_score": 70,
+      "known_public": 5,
+      "viral_why": "Kritische Infrastruktur ist ein emotionales Thema, das nationale Sicherheit berührt.",
+      "origin": "vortag",
+      "total_score": 57,
+      "letter": "E"
+    }
+  ],
+  "teil2": []
+}

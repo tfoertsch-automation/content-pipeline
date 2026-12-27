@@ -1,0 +1,558 @@
+[
+  {
+    "id": "in other news rsa quantum research polish energy firms hacke",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "Hacker News: Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "Hacker News: What makes a quantum programming language?"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+        "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+        "published": "2026-12-25T12:33:46+00:00"
+      }
+    ]
+  },
+  {
+    "id": "google finds year old anacron backdoor affecting debian ubun",
+    "kind": "event",
+    "score": 52.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "Hacker News: You Are Not Google",
+      "Hacker News: How Google builds a data center supply chain AI platform with ADK and MCP"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "published": "2026-12-25T15:21:32+00:00"
+      }
+    ]
+  },
+  {
+    "id": "coinbase confirms christmas day exploit after 80 million in ",
+    "kind": "event",
+    "score": 44.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "Hacker News: Ask HN: Christmas HN Edition?",
+      "Hacker News: Pope Leo's Christmas message: 'Wake-up call' needed on AI"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "published": "2026-12-26T15:32:34+00:00"
+      }
+    ]
+  },
+  {
+    "id": "nexi breach exposes card data from about 42 000 transactions",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Tell HN: Everyone is building something and no one is using anything",
+      "Hacker News: Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. I",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "published": "2026-12-26T08:47:44+00:00"
+      }
+    ]
+  },
+  {
+    "id": "kali linux 2026 4 released with 5 new tools gnome 51",
+    "kind": "event",
+    "score": 39.8,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "published": "2026-12-26T14:31:40+00:00"
+      }
+    ]
+  },
+  {
+    "id": "linux hintert r in debian und ubuntu nach einem jahr geschlo",
+    "kind": "event",
+    "score": 36.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+    ],
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
+        "summary": "Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit.",
+        "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html",
+        "published": "2026-12-25T13:38:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "webrtc skimmer may have stolen 32 000 supr customers credit ",
+    "kind": "event",
+    "score": 35.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: What fiction books have you been reading in 2026?",
+      "Hacker News: My blog does not have DNSSEC any more",
+      "Hacker News: Why does England have green belts?"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+        "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared wi",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "published": "2026-12-26T06:46:11+00:00"
+      }
+    ]
+  },
+  {
+    "id": "attacker abuses university s firewall in wordpress campaign ",
+    "kind": "event",
+    "score": 34.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Is buffer overflow detection already clean in Qwen3-32B?",
+      "Hacker News: Ask HN: How to use left over tokens of LLM subscriptions"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+        "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense fir",
+        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+        "published": "2026-12-25T18:28:52+00:00"
+      }
+    ]
+  },
+  {
+    "id": "charles county schools apptegy hack touched web forms used b",
+    "kind": "event",
+    "score": 33.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "Hacker News: Goodbye, Indie Hacking"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
+        "summary": "David M. Higgins II reports: Families and others who used certain contact or enrollment forms on Charles County Public Schools websites are learning that an outside party got into the forms section of the school system’s website platform. The school system reviewed 16 submissions and found that none contained personally identifiable information, ac",
+        "url": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+        "published": "2026-12-26T17:08:16+00:00"
+      }
+    ]
+  },
+  {
+    "id": "researcher finds 3 wolfssl client certificate bypasses all p",
+    "kind": "event",
+    "score": 30.3,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Roughly Here: Finds where you are from network delay alone",
+      "Hacker News: Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+        "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a",
+        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+        "published": "2026-12-25T09:15:38+00:00"
+      }
+    ]
+  },
+  {
+    "id": "hackers exploit coinbase deposit processing bug to steal cor",
+    "kind": "event",
+    "score": 30.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+        "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detecte",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+        "published": "2026-12-25T17:19:21+00:00"
+      }
+    ]
+  },
+  {
+    "id": "lazarus deploys rewritten blindingcan with tools to decrypt ",
+    "kind": "event",
+    "score": 30.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 k",
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "published": "2026-12-25T10:01:01+00:00"
+      }
+    ]
+  },
+  {
+    "id": "g webgpu und datenschutz wie die grafikkarte zum fingerabdru",
+    "kind": "event",
+    "score": 26.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "(g+) WebGPU und Datenschutz: Wie die Grafikkarte zum Fingerabdruck wird",
+        "summary": "GPU-Fingerprinting stellt bisherige Schutzmechanismen infrage. Wir zeigen, was Sicherheitsexperten darüber wissen sollten und testen Chrome und Brave. Eine Analyse von Oliver Jessner ( Datenschutz , Grafikkarten )",
+        "url": "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html",
+        "published": "2026-12-26T09:00:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "sicherheitsvorfall bei yotpo betrifft millionen onlinekunden",
+    "kind": "event",
+    "score": 22.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+        "summary": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
+        "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
+        "published": "2026-12-26T15:02:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "datenpanne newsletter versender cleverreach gehackt",
+    "kind": "event",
+    "score": 22.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Datenpanne: Newsletter-Versender CleverReach gehackt",
+        "summary": "Der Newsletter-Versender CleverReach ist Opfer eines Hackerangriffs geworden, wobei auch personenbezogene Daten abflossen. ( Datenschutz , Spam )",
+        "url": "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html",
+        "published": "2026-12-26T16:16:01+00:00"
+      }
+    ]
+  },
+  {
+    "id": "adminer fixes critical pre auth rce flaw but official docker",
+    "kind": "event",
+    "score": 22.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker ima",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "published": "2026-12-25T15:53:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "orlando health confirms disruption caused by ai powered arte",
+    "kind": "event",
+    "score": 18.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "published": "2026-12-26T16:49:38+00:00"
+      }
+    ]
+  },
+  {
+    "id": "jpn my number data from 300 000 accounts possibly leaked in ",
+    "kind": "event",
+    "score": 17.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+        "summary": "Ariana King reports: Personal information from approximately 300,000 people might have been leaked in a cyberattack on Mynaportal, Japan’s official online portal for personal administrative services authenticated with My Number personal identification cards, the Digital Agency announced Friday. The data is mainly related to electronic application s",
+        "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+        "published": "2026-12-26T17:13:17+00:00"
+      }
+    ]
+  },
+  {
+    "id": "the 2026 public breach census",
+    "kind": "event",
+    "score": 17.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "The 2026 Public Breach Census",
+        "summary": "Push Security writes: Read three breach reports and you&#8217;ll get at least three different answers. Each one tells you which techniques and tradecraft should be top of your list. Most of those conclusions are based on private datasets that can&#8217;t be checked. We took a different approach. We built a census of public breaches. We...",
+        "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+        "published": "2026-12-26T13:06:03+00:00"
+      }
+    ]
+  },
+  {
+    "id": "seoul national university hospital payment agency hacked som",
+    "kind": "event",
+    "score": 17.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
+        "summary": "Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients&#8217; personal information. According to a notice posted on the Seoul National University Hospital website on the 24th, an unauthorized outsider gained access to the merchant system of Korea Payment",
+        "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+        "published": "2026-12-25T15:39:06+00:00"
+      }
+    ]
+  },
+  {
+    "id": "blackboard takes its learning platform offline worldwide ove",
+    "kind": "event",
+    "score": 16.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Global Blackboard service outage due to security incident"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+        "summary": "CASRAI reports: Blackboard took its learning platform offline worldwide on 26 December 2026 while it investigates a security incident affecting Blackboard LMS. The shutdown cuts universities off from course materials held in the system. In Belgium it has hit students at KU Leuven, Antwerp and Hasselt in the study weeks before their exams. The compa",
+        "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+        "published": "2026-12-26T13:17:20+00:00"
+      }
+    ]
+  },
+  {
+    "id": "fehlwarnung vor 40c3 hamburg verlassen stammt von einem trol",
+    "kind": "event",
+    "score": 14.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
+        "summary": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen.",
+        "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html",
+        "published": "2026-12-26T00:39:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "datenklau bei kfc japan m glicherweise bis zu 17 45 millione",
+    "kind": "event",
+    "score": 14.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
+        "summary": "Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten.",
+        "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html",
+        "published": "2026-12-25T16:06:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "frauen berichten h ufiger von vorurteilen beim einstieg in d",
+    "kind": "event",
+    "score": 14.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Security-Insider",
+        "title": "Frauen berichten häufiger von Vorurteilen beim Einstieg in die IT",
+        "summary": "30 Prozent der Frauen erleben beim Einstieg in die IT geschlechtsbezogene Vorurteile, gegenüber vier Prozent der Männer. Das ist das Ergebnis einer Umfrage des Berufsverbands Isaca. Auch eine mögliche Lohnungleichheit beschäftigt Frauen häufiger.",
+        "url": "https://www.security-insider.de/isaca-studie-frauen-vorurteile-burnout-it-a-bf2d99a6487f3b3dd76b41247827ece9/",
+        "published": "2026-12-25T15:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "netzwerksicherheit im zeitalter k nstlicher intelligenz",
+    "kind": "event",
+    "score": 14.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Security-Insider",
+        "title": "Netzwerksicherheit im Zeitalter Künstlicher Intelligenz",
+        "summary": "Sicherheitsfragen im Zeitalter des Agentic Enterprise erfordern kein Wettrüsten der Cyber-Sicherheit, sondern eine nutzerfreundliche Identitätsarchitektur.",
+        "url": "https://www.security-insider.de/schatten-ki-agentic-enterprise-identitaetssicherheit-a-f347b2f466aba5bb1bfe99645487d77c/",
+        "published": "2026-12-25T11:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "cloud und ki workloads cancom kooperiert mit enclaive",
+    "kind": "event",
+    "score": 14.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "Security-Insider",
+        "title": "Cloud- und KI-Workloads: Cancom kooperiert mit Enclaive",
+        "summary": "Cancom und Enclaive bündeln ihre Kompetenzen für Confidential Computing. Ihr Managed Service soll Daten auch bei der Verarbeitung in Cloud-, Hybrid- und KI-Umgebungen schützen – samt Integration, Betrieb und Sicherheitsmanagement aus Deutschland.",
+        "url": "https://www.security-insider.de/cancom-enclaive-confidential-computing-a-6e70e8197f85350493e85ee2acdebcfd/",
+        "published": "2026-12-25T08:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "interpol led cyber fraud operation seizes 142 million identi",
+    "kind": "event",
+    "score": 10.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+        "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financia",
+        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+        "published": "2026-12-25T22:10:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "south korea says cyberattack may have exposed data of 860 00",
+    "kind": "event",
+    "score": 9.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
+        "summary": "SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed the personal information of approximately 860,000 travelers. The Korea Customs Service (KCS) detected suspicious activity on the website on Tuesday and immediately blocked una",
+        "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
+        "published": "2026-12-25T13:57:11+00:00"
+      }
+    ]
+  },
+  {
+    "id": "artex agents posed as an air force colonel to self register ",
+    "kind": "event",
+    "score": 9.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+        "summary": "From the nobody-could-have-possibly-foreseen-this-right? dept., Jessica Lyons reports: ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX campaign, uncovered by SOCRadar,",
+        "url": "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/",
+        "published": "2026-12-25T13:56:59+00:00"
+      }
+    ]
+  }
+]
