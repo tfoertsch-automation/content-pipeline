@@ -258,7 +258,10 @@ def _keys(item: str) -> list[str]:
     if vers:
         return [_nrm(v) for v in vers]
     stop = {"update", "updates", "auf", "nicht", "alle", "sofort", "prüfen", "umsetzen", "einspielen", "the", "and"}
-    return [_nrm(w) for w in re.split(r"[\s/–-]+", item) if len(_nrm(w)) >= 5 and _nrm(w) not in stop]
+    # kurze Kürzel mit Ziffer oder in Großbuchstaben („2FA“, „SMS“, „VPN“) zählen mit – 27.12.: „2FA per App oder
+    # Passkey“ erschien erst beim letzten langen Wort „Passkey“, 0,5 s vor Szenenende, und war nicht lesbar
+    return [_nrm(w) for w in re.split(r"[\s/–-]+", item)
+            if _nrm(w) not in stop and (len(_nrm(w)) >= 5 or (len(_nrm(w)) >= 3 and (re.search(r"\d", w) or w.isupper())))]
 
 
 def reveal_times(sc: dict, words: list[dict], items: list[str], sequential: bool) -> list[float]:

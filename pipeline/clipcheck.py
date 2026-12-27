@@ -140,13 +140,16 @@ def check(de: dict, en: dict, title: str, log=print) -> list[dict]:
                             f"Du siehst {len(cands)} Clip-Kandidaten mit je 3 Bildern (Bilder 1–3 = Kandidat 1, 4–6 = Kandidat 2 …).\n"
                             "Bewerte je Kandidat: passt er GENAU zum Satz (versteht ein Laie sofort den Zusammenhang)? Abzug für "
                             "Marken/Logos, Gesichter in Großaufnahme, Text im Bild, Kitsch, Verstörendes, unpassende Stimmung.\n"
-                            'JSON {"kandidaten": [{"nr": 1, "passung": 0-10, "ruhig": 0-10, "warum": "max. 12 Wörter"}]}',
+                            "Nur ECHTE Filmaufnahmen: Zeichentrick, flache Illustration, 3D-Animation oder Grafik → echt=false "
+                            "(27.12.: Bildprüfung verwarf ein Video wegen eines illustrierten Clips).\n"
+                            'JSON {"kandidaten": [{"nr": 1, "passung": 0-10, "ruhig": 0-10, "echt": true, "warum": "max. 12 Wörter"}]}',
                             images=imgs)
                         rated = {int(k.get("nr", 0)): k for k in (d.get("kandidaten") or []) if isinstance(k, dict)}
                         best = max(range(1, len(cands) + 1), key=lambda n: (rated.get(n, {}).get("passung", 0),
                                                                             rated.get(n, {}).get("ruhig", 0)))
                         r = rated.get(best, {})
-                        if int(r.get("passung", 0) or 0) >= FIT_MIN and int(r.get("ruhig", 0) or 0) >= 5:
+                        if (int(r.get("passung", 0) or 0) >= FIT_MIN and int(r.get("ruhig", 0) or 0) >= 5
+                                and r.get("echt", True) is not False):
                             c = cands[best - 1]
                             look = _look(c["m"])
                             sub = " ".join(s.get("text", "").split()[:4])
