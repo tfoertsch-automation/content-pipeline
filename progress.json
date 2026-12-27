@@ -8,12 +8,12 @@
  "2026-12-27:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 1: christmas tree living room",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-27T08:41:36.194368+00:00",
-  "updated": "2026-12-27T09:49:39.582988+00:00",
+  "updated": "2026-12-27T09:50:00.400616+00:00",
   "run": "52082808174"
  }
 }
