@@ -226,5 +226,25 @@
     },
     "nachtraege": [],
     "claimed_at": "2026-12-27T10:33:02.995146+00:00"
+  },
+  {
+    "day": "2026-12-27",
+    "kind": "threat",
+    "version": 3,
+    "text": "Automatische Abnahme (Video) nicht bestanden – selbst beheben: Ende ohne Rauschen: Rauschen nach dem letzten Wort",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-27T10:39:43.317137+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Ende ohne Rauschen: Rauschen nach dem letzten Wort",
+      "received": "2026-12-27T10:39:43.317015+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]

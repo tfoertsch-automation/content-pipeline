@@ -27,6 +27,20 @@
       ],
       "title_de": "Web-Skimming: So lesen Kriminelle deine Karte mit | Bitey erklärt",
       "title_en": "Web Skimming: How Criminals Steal Your Card | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-27T10:46:10.082560+00:00",
+      "held": false,
+      "feedback": "Claude-Redaktion: eigene Prüfung",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-27-v3",
+      "topic_id": "web-skimming-explained",
+      "improve": [
+        "Untertitel-Sync: max. 0.47 s Versatz",
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
+      ],
+      "title_de": "Web-Skimming: So lesen Kriminelle deine Karte mit | Bitey erklärt",
+      "title_en": "Web Skimming: How Criminals Steal Your Card | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
