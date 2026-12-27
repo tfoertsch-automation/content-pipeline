@@ -8,12 +8,12 @@
  "2026-12-27:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (8 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 1: „80 Millionen weg“ → „Coinbase verlor 80 Mio.“; EN Sz",
+  "n": 5,
   "of": 6,
   "started": "2026-12-27T08:41:36.194368+00:00",
-  "updated": "2026-12-27T09:21:03.028228+00:00",
+  "updated": "2026-12-27T09:37:43.731052+00:00",
   "run": "52082808174"
  }
 }
