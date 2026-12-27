@@ -476,6 +476,19 @@
         "published": "2026-12-26T21:29:17Z",
         "views": 24
       }
+    },
+    {
+      "key": "2026-12-27:threat",
+      "day": "2026-12-27",
+      "kind": "threat",
+      "version": 4,
+      "title_de": "Coinbase-Exploit an Weihnachten: Was Kunden jetzt tun sollten | Bitey",
+      "title_en": "Coinbase Christmas Exploit: What Customers Should Do Now | Bitey",
+      "topic_title": "Weihnachts-Exploit bei Coinbase: 80 Millionen Dollar gestohlen",
+      "topic_id": "",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-27-v4",
+      "handed_over": "2026-12-27T11:18:55.662814+00:00"
     }
   ],
   "youtube_sync": "2026-12-27T10:55:37.040390+00:00"
