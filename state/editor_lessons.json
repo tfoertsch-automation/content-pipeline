@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-25T09:10:09.141526+00:00",
+  "updated": "2026-12-27T10:11:02.019264+00:00",
   "lessons": [
+    {
+      "text": "Jede Szene außer der letzten endet mit Punkt oder Fragezeichen – Szenen nie mit „und“, „weshalb“ oder Komma verketten.",
+      "since": "2026-12-27",
+      "source": "Claude-Redaktion Feedback Erklärvideo"
+    },
+    {
+      "text": "Jahreszahlen als Ziffern („2018“), nie ausgeschrieben.",
+      "since": "2026-12-27",
+      "source": "Claude-Redaktion Feedback Erklärvideo"
+    },
+    {
+      "text": "Zahlen von Dritten (Analysten, Medien) mit Herkunft nennen („laut Analysten“), nie dem Unternehmen zuschreiben.",
+      "since": "2026-12-27",
+      "source": "Claude-Redaktion Feedback Bug des Tages"
+    },
+    {
+      "text": "Kein Patch für Nutzer? Dann 2–3 Schritte, die Kunden jetzt selbst tun können – „kein Update nötig“ ist keine Maßnahme.",
+      "since": "2026-12-27",
+      "source": "Claude-Redaktion Feedback Bug des Tages"
+    },
     {
       "text": "Doppelpunkt trennt keinen Satz: auch „Was du tun kannst: …“ zählt als ein Satz, max. 14 Wörter.",
       "since": "2026-12-25",

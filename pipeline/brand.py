@@ -192,7 +192,13 @@ def enforce(script: dict, kind: str, lang: str) -> list[str]:
             break
         title = t2
     if len(title) + len(tag) + 3 > 70:
-        title = title[: 70 - len(tag) - 3].rsplit(" ", 1)[0]
+        room = 70 - len(tag) - 3
+        # nie mitten im Satz kappen (27.12.: „Wie Kriminelle deine Kreditkarte | Bitey erklärt“ – das Verb fehlte):
+        # lieber am letzten Satzzeichen/Doppelpunkt/Gedankenstrich kürzen, das noch passt
+        cut = max((m.start() for m in re.finditer(r"\s*(?:[:?!.]\s|\s[–-]\s)", title + " ") if 12 <= m.start() <= room),
+                  default=None)
+        title = title[:cut].rstrip(" :–-") if cut else title[:room].rsplit(" ", 1)[0]
+        fixes.append("Titel zu lang – an der Satzgrenze gekürzt")
     new_title = f"{title} | {tag}"
     if new_title != script.get("title"):
         script["title"] = new_title

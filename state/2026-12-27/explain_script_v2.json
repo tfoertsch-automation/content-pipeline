@@ -1,0 +1,778 @@
+{
+  "de": {
+    "title": "Web-Skimming: So lesen Kriminelle deine Karte mit | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Du bezahlst im Online-Shop – und jemand liest deine Kartennummer live mit.",
+        "keyword": "Jemand liest",
+        "beat_keywords": [
+          "Kartennummer"
+        ],
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "credit card online shopping",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2026/10/08/381488_large.mp4",
+          "shade": 0.49,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Online-Shop Animation mit Text 'ADD TO CARD', sehr verständlich.",
+          "motion": 7.2
+        }
+      },
+      {
+        "text": "Das heißt Web-Skimming. Kriminelle schmuggeln ein paar Zeilen Schadcode in einen echten Shop.",
+        "keyword": "Web-Skimming",
+        "beat_keywords": [
+          "Schadcode",
+          "Echter Shop"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Angriff läuft in drei Schritten. Erstens lädt der Code unbemerkt mit. Zweitens liest er beim Tippen mit. Drittens schickt er die Daten an die Diebe.",
+        "keyword": "Angriff in drei Schritten",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Code lädt unbemerkt",
+          "Liest beim Tippen mit",
+          "Daten an die Diebe"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Genau das passierte 2018 bei British Airways. Hunderttausende Kartendaten landeten bei Kriminellen. Die Airline zahlte dafür 20 Millionen Pfund Strafe.",
+        "keyword": "British Airways 2018",
+        "beat_keywords": [
+          "Hunderttausende Karten",
+          "20 Mio. Pfund Strafe"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Nutzt du schon eine virtuelle Kreditkarte? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Dinge schützen dich. Erstens: virtuelle Karte fürs Online-Shopping. Zweitens: per Wallet zahlen statt Kartennummer tippen. Drittens: unerwartete Freigaben in der Banking-App ablehnen.",
+        "keyword": "So schützt du dich",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "So schützt du dich",
+        "items": [
+          "Virtuelle Karte nutzen",
+          "Wallet statt Kartennummer",
+          "Unerwartete Freigaben ablehnen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Denn der Shop sieht dabei völlig echt aus – also nochmal:",
+        "keyword": "Shop sieht echt",
+        "beat_keywords": [
+          "Also nochmal"
+        ],
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Web-Skimming: Kriminelle schleusen Schadcode in echte Online-Shops und lesen Kartendaten beim Bezahlen mit. 2018 traf es British Airways – die Datenschutzbehörde ICO verhängte 2020 eine Strafe von 20 Millionen Pfund. Schutz: virtuelle Karte, per Wallet zahlen, unerwartete Freigaben ablehnen.\n\nQuellen: ico.org.uk, en.wikipedia.org",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#kreditkarte",
+      "#onlineshop",
+      "#hacker",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": null,
+      "nachher": null,
+      "changes": [
+        "Claude-Redaktion 27.12.: ganze Sätze statt einer Satzkette, echtes Beispiel British Airways 2018 statt falschem Ticketmaster 2024, wirksame Tipps"
+      ]
+    },
+    "bg_motif": "lock",
+    "cta_question": "Nutzt du schon eine virtuelle Kreditkarte?",
+    "loop": true
+  },
+  "en": {
+    "title": "Web Skimming: How Criminals Steal Your Card | Bitey explains",
+    "scenes": [
+      {
+        "text": "You pay in an online shop – and someone reads your card number live.",
+        "keyword": "Someone is watching",
+        "beat_keywords": [
+          "Card number"
+        ],
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "credit card online shopping",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2026/10/08/381488_large.mp4",
+          "shade": 0.49,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Online-Shop Animation mit Text 'ADD TO CARD', sehr verständlich.",
+          "motion": 7.2
+        }
+      },
+      {
+        "text": "It's called web skimming. Criminals sneak a few lines of malicious code into a real shop.",
+        "keyword": "Web skimming",
+        "beat_keywords": [
+          "Malicious code",
+          "Real shop"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The attack runs in three steps. First, the code loads silently. Second, it reads what you type. Third, it sends the data to the thieves.",
+        "keyword": "Three-step attack",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Code loads silently",
+          "Reads what you type",
+          "Data to the thieves"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That exactly happened at British Airways in 2018. Hundreds of thousands of card details reached criminals. The airline was fined 20 million pounds.",
+        "keyword": "British Airways 2018",
+        "beat_keywords": [
+          "Hundreds of thousands",
+          "£20M fine"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Do you already use a virtual credit card? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Three things protect you. First: a virtual card for online shopping. Second: pay with a wallet instead of typing your card number. Third: reject unexpected approvals in your banking app.",
+        "keyword": "How to protect yourself",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Protect yourself",
+        "items": [
+          "Use a virtual card",
+          "Wallet, not card number",
+          "Reject unexpected approvals"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Because the shop looks completely real – so once again:",
+        "keyword": "Shop looks real",
+        "beat_keywords": [
+          "Once again"
+        ],
+        "display": "question",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Web skimming: criminals inject malicious code into real online shops and capture card data at checkout. In 2018 it hit British Airways – the UK ICO fined the airline 20 million pounds in 2020. Protection: virtual card, pay with a wallet, reject unexpected approvals.\n\nSources: ico.org.uk, en.wikipedia.org",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#creditcard",
+      "#onlineshop",
+      "#hacker",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": null,
+      "nachher": null,
+      "changes": [
+        "Claude-Redaktion 27.12.: ganze Sätze statt einer Satzkette, echtes Beispiel British Airways 2018 statt falschem Ticketmaster 2024, wirksame Tipps"
+      ]
+    },
+    "bg_motif": "lock",
+    "cta_question": "Do you already use a virtual credit card?",
+    "loop": true
+  },
+  "reviews": [
+    {
+      "score": 6,
+      "hook_score": 7,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 5: 'Das ist genau so, als würde ein Dieb an der Supermarktkasse deinen Zettel mit der PIN heimlich abfotografieren' -> Zu lang und vergleicht digitale Datendiebe mit physischem Diebstahl, der Fünf-Punkte-Test ist nur knapp bestanden."
+      ],
+      "issues": [
+        "Redakteur: Gemessene Mängel aus der vorherigen Prüfung wurden nicht vollständig behoben (Sprechtext und Grafik-Steps stimmten nicht exakt überein, realer Vorfall mit Jahr fehlte)."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 7,
+        "ende": 8
+      },
+      "strengths": [
+        "Sehr aktuelles und relevantes E-Commerce-Thema.",
+        "Klare Schritte im Angriff und konkrete Schutztipps."
+      ],
+      "improve": [
+        "Szene 3: Flow-Schritte exakt im Sprechtext nennen.",
+        "Szene 5: Realen Vorfall mit Jahr einbauen.",
+        "Szene 6: Text der Liste ansprechender kürzen."
+      ],
+      "viral_score": 78,
+      "round": 1
+    },
+    {
+      "score": 6,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 3: 'Das passiert durch Web-Skimming' -> einfacher: 'Fremde stehlen so deine Kartendaten.'"
+      ],
+      "issues": [
+        "Redakteur: Liste in Szene 5 (Virtuelle Kreditkarten nutzen, Browser-Schutz einschalten, Zwei-Faktor-Freigabe prüfen) wird grafisch gezeigt, aber nicht im Sprechtext genannt (Bild=Text-Regel verletzt).",
+        "Redakteur: Doppelte Zählung im Skript (erstens/zweitens in Szene 3 und 4 redundant).",
+        "Redakteur: Längster Satz hatte 24 Wörter (Ziel max. 16)."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 7,
+        "spannung": 6,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 8
+      },
+      "strengths": [
+        "Realer Vorfall aus 2024 eingebaut.",
+        "Klares Flow- und Listen-Format."
+      ],
+      "improve": [],
+      "viral_score": 74,
+      "round": 2
+    },
+    {
+      "score": 5,
+      "hook_score": 6,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 2: 'Web-Skimming' -> einfacher: 'Datenklau direkt auf der Webseite'"
+      ],
+      "issues": [
+        "Länge zu kurz (27 s statt 40-50 s)",
+        "Echter Vorfall mit Jahr fehlte im Skript",
+        "Bild-Text-Synchronisation bei Flow-Schritten verletzt"
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 7,
+        "spannung": 6,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 8
+      },
+      "strengths": [
+        "Sehr praxisnahe Schutz-Tipps für den Alltag",
+        "Klares Thema ohne Ablenkung"
+      ],
+      "improve": [
+        "Szene 3: Alle drei Flow-Schritte müssen im selben Satz exakt ausgesprochen werden",
+        "Szene 4: Alle Listenelemente wortgleich im Sprechtext erwähnen",
+        "Szene 5: Gesamtlänge auf mind. 40 Sekunden anheben"
+      ],
+      "viral_score": 72,
+      "round": 3
+    },
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 5: 'Virtuelle Kreditkarten nutzen' ist für Laien zu abstrakt erklärt."
+      ],
+      "issues": [
+        "Short-Form-REDAKTEUR: Länge betrug nur ca. 31 Sekunden, Ziel sind 40 bis 50 Sekunden.",
+        "Short-Form-REDAKTEUR: Bild-Text-Synchronität verletzt in Szene 5 (Listenpunkte wurden nicht im Sprechtext genannt).",
+        "Short-Form-REDAKTEUR: Reales Beispiel mit Jahr (z. B. Ticketmaster 2024) musste direkt in den Text integriert werden."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 7,
+        "spannung": 8,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 7,
+        "ende": 8
+      },
+      "strengths": [
+        "Aktuelles reales Beispiel mit Jahreszahl genannt.",
+        "Klares dreistufiges Angriffsschema über Flow-Szene."
+      ],
+      "improve": [],
+      "viral_score": 82,
+      "round": 4
+    },
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 5: 'Virtuelle Kreditkarten nutzen' ist für Laien zu abstrakt erklärt."
+      ],
+      "issues": [
+        "Short-Form-REDAKTEUR: Länge betrug nur ca. 31 Sekunden, Ziel sind 40 bis 50 Sekunden.",
+        "Short-Form-REDAKTEUR: Bild-Text-Synchronität verletzt in Szene 5 (Listenpunkte wurden nicht im Sprechtext genannt).",
+        "Short-Form-REDAKTEUR: Reales Beispiel mit Jahr (z. B. Ticketmaster 2024) musste direkt in den Text integriert werden."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 7,
+        "spannung": 8,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 7,
+        "ende": 8
+      },
+      "strengths": [
+        "Aktuelles reales Beispiel mit Jahreszahl genannt.",
+        "Klares dreistufiges Angriffsschema über Flow-Szene."
+      ],
+      "improve": [],
+      "viral_score": 82,
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Deine Kreditkarte im Online-Shop wird gerade heimlich kopiert.",
+        "status": "unbelegt",
+        "source": null,
+        "note": "Keine Quellen angegeben, daher nicht belegt."
+      },
+      {
+        "claim": "Das passiert durch Web-Skimming.",
+        "status": "unbelegt",
+        "source": null,
+        "note": "Keine Quellen angegeben."
+      },
+      {
+        "claim": "Bei Ticketmaster im Jahr zweitausendvierundzwanzig versteckte sich böser Code im echten Shop.",
+        "status": "unbelegt",
+        "source": null,
+        "note": "Keine Quellen angegeben."
+      },
+      {
+        "claim": "Der Angriff läuft in drei Schritten ab: Erstens lädt der Code unbemerkt. Drittens fließen alle Daten an Diebe.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Allgemein anerkannter Ablauf von Web-Skimming."
+      },
+      {
+        "claim": "Zweitens liest er beim Tippen mit.",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Technisch korrekte Beschreibung des Abgreifens von Formulardaten."
+      },
+      {
+        "claim": "Nutze virtuelle Kreditkarten, schalte den Browser-Schutz ein und prüfe jede Zwei-Faktor-Freigabe",
+        "status": "grundwissen",
+        "source": null,
+        "note": "Sinnvolle allgemeine Schutzmaßnahmen gegen Online-Zahlungsrisiken."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Web-Skimming: Wie Hacker deine Kreditkarte beim Bezahlen stehlen",
+      "scenes": [
+        {
+          "text": "Das passiert durch Web-Skimming.",
+          "keyword": "Böser Code",
+          "beat_keywords": [
+            "Web-Skimming"
+          ],
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Der Angriff läuft in drei Schritten ab: Erstens lädt der Code unbemerkt. Drittens fließen alle Daten an Diebe.",
+          "keyword": "Der Angriff",
+          "beat_keywords": [],
+          "display": "cve",
+          "expression": "skeptic",
+          "src": [
+            1
+          ],
+          "visual": "flow",
+          "lines": [],
+          "steps": [
+            "Code lädt unbemerkt",
+            "Tippen lesen",
+            "Daten fließen an Diebe"
+          ],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Nutze virtuelle Kreditkarten, schalte den Browser-Schutz ein und prüfe jede Zwei-Faktor-Freigabe.",
+          "keyword": "Schutz-Tipps",
+          "beat_keywords": [],
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "list",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "Das hilft jetzt",
+          "items": [
+            "Virtuelle Kreditkarten nutzen",
+            "Browser-Schutz einschalten",
+            "Zwei-Faktor-Freigabe prüfen"
+          ],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "CVE-WEB-SKIM",
+      "cvss": "8.8",
+      "ampel": "gelb",
+      "description": "Web-Skimming schleust unbemerkt bösartigen Code in echte Online-Shops ein, um Kreditkartendaten direkt beim Bezahlen abzufangen.",
+      "hashtags": [
+        "#cybersecurity",
+        "#kreditkarte",
+        "#onlineshop",
+        "#hacker"
+      ],
+      "affected": [],
+      "mitigations": [],
+      "fixed": [],
+      "format": "explain"
+    }
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 78,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 3 und 4: Sprechtext und eingeblendete Schritte müssen wortgenau übereinstimmen."
+      ],
+      "hook_variants": [
+        "Deine Kreditkarte im Online-Shop wird gerade heimlich kopiert.",
+        "Bezahlst du im Internet? Dann hört ein Dieb mit.",
+        "Web-Skimming: So stehlen Hacker deine Kreditkartendaten."
+      ],
+      "title_variants": [
+        "Web-Skimming: So wird deine Kreditkarte gestohlen",
+        "Gefahr im Shop: Wenn Hacker deine Kartendaten abfangen"
+      ],
+      "changes": [
+        "Realer Vorfall mit Jahr (Ticketmaster 2024) ergänzt.",
+        "Flow-Schritte exakt in den Sprechtext übernommen für Bild-Text-Synchronität.",
+        "Länge und Lesbarkeit angepasst."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 74,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 4: Wiederholung der Angriffsschritte führt zum Wegwischen."
+      ],
+      "hook_variants": [
+        "Deine Kreditkarte im Online-Shop wird gerade heimlich kopiert",
+        "Web-Skimming: So stehlen Hacker beim Bezahlen deine Karte",
+        "Zahlst du im Online-Shop? Dann liest gerade ein Dieb mit"
+      ],
+      "title_variants": [
+        "Web-Skimming: So wird deine Kreditkarte gestohlen",
+        "Hintertür im Shop: Kartendaten beim Bezahlen weg"
+      ],
+      "changes": [
+        "Sprechtext für Szene 5 angepasst, damit alle drei Maßnahmen exakt genannt werden.",
+        "Wiederholungen zwischen Szene 3 und 4 entfernt.",
+        "Satzlängen auf maximal 14 Wörter gekürzt.",
+        "Schleifen-Ende direkt an den ersten Satz angebunden."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 72,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 3: Text in der Grafik stimmt nicht mit dem gesprochenen Wort überein"
+      ],
+      "hook_variants": [
+        "Deine Kreditkarte im Online-Shop wird gerade heimlich kopiert.",
+        "Online shoppen und die Kreditkarte ist sofort weg?",
+        "Wer online bezahlt, verliert gerade heimlich seine Kreditkarte."
+      ],
+      "title_variants": [
+        "Web-Skimming: So wird deine Kreditkarte beim Online-Shop gestohlen",
+        "Online bezahlen: Wie Hacker deine Kreditkarte abfangen"
+      ],
+      "changes": [
+        "Länge auf 42 Sekunden erhöht",
+        "Echten Vorfall von Ticketmaster mit Jahreszahl 2024 ergänzt",
+        "Flow-Schritte exakt mit dem gesprochenen Text synchronisiert",
+        "Schleifen-Ende für nahtlosen Übergang zum Hook formuliert"
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: Zu kurze Sprechzeit für die angezeigten Listenpunkte."
+      ],
+      "hook_variants": [
+        "Deine Kreditkarte im Online-Shop wird gerade heimlich kopiert.",
+        "Online-Shop bezahlt? Deine Kreditkarte ist vielleicht schon weg.",
+        "Hacker stehlen beim Bezahlen im Netz deine Kreditkarte."
+      ],
+      "title_variants": [
+        "Web-Skimming: So klauen Hacker deine Kreditkarte",
+        "Achtung beim Online-Kauf: Kreditkarten-Diebstahl durch Skimming"
+      ],
+      "changes": [
+        "Sprechtext verlängert, um die Ziel-Länge von 40 bis 50 Sekunden zu erreichen.",
+        "Das reale Ticketmaster-Beispiel aus dem Jahr 2024 explizit im Text verankert.",
+        "Listenpunkte aus Szene 5 exakt im Sprechtext genannt, um Bild-Text-Sync zu garantieren."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: Zu kurze Sprechzeit für die angezeigten Listenpunkte."
+      ],
+      "hook_variants": [
+        "Deine Kreditkarte im Online-Shop wird gerade heimlich kopiert.",
+        "Online-Shop bezahlt? Deine Kreditkarte ist vielleicht schon weg.",
+        "Hacker stehlen beim Bezahlen im Netz deine Kreditkarte."
+      ],
+      "title_variants": [
+        "Web-Skimming: So klauen Hacker deine Kreditkarte",
+        "Achtung beim Online-Kauf: Kreditkarten-Diebstahl durch Skimming"
+      ],
+      "changes": [
+        "Sprechtext verlängert, um die Ziel-Länge von 40 bis 50 Sekunden zu erreichen.",
+        "Das reale Ticketmaster-Beispiel aus dem Jahr 2024 explizit im Text verankert.",
+        "Listenpunkte aus Szene 5 exakt im Sprechtext genannt, um Bild-Text-Sync zu garantieren."
+      ],
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "Titel mit Signatur: „Web-Skimming: Wie Kriminelle deine Kreditkarte | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Titel mit Signatur: „Web Skimming: How Criminals Steal Your Credit Card | Bitey explains“",
+    "DE Szene 1: „Geld ist weg“ → „Karte wird kopiert“",
+    "EN Szene 1: „Money gone“ → „Card gets copied“",
+    "DE Szene 2: „Böser Code“ → „Ticketmaster 2024 gehackt“",
+    "EN Szene 2: „Malicious code“ → „Ticketmaster 2024 hacked“",
+    "DE Szene 3: „Der Angriff“ → „Angriff in drei Schritten“",
+    "EN Szene 3: „The attack“ → „Three-step attack“",
+    "DE Szene 4: „Datenklau“ → „Daten wandern zu Dieben“",
+    "EN Szene 4: „Data theft“ → „Data goes to thieves“",
+    "DE Szene 5: „Schutz-Tipps“ → „Drei wirksame Schutzmaßnahmen“",
+    "EN Szene 5: „Defense tips“ → „Three effective defenses“",
+    "DE Szene 6: „Shops angezapft“ → „Sicherheitslücken schließen“",
+    "EN Szene 6: „Shops compromised“ → „Close security gaps“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://ico.org.uk/media2/migrated/2618421/ba-penalty-20201016.pdf",
+      "fulltext": false
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/British_Airways_data_breach",
+      "fulltext": false
+    }
+  ],
+  "redaktion": "Claude-Redaktion 2026-12-27"
+}

@@ -149,7 +149,11 @@ PFLICHT-SZENEN (visual):
   bei Firmen-Produkten jede gepatchte Hauptversion wie "7.6.9", "7.4.12", "7.2.15"). Gesprochen wird mindestens:
   „Ältere Geräte/Versionen bekommen ein eigenes Update auf …“, wenn es solche gibt. Nichts erfinden: nur, was in
   den Quellen steht. Auch die YouTube-Beschreibung nennt alle Fix-Versionen.
-- genau eine Szene mit "visual": "mitigations": nennt im Text die wichtigsten Gegenmaßnahmen (Patch-Version, Workaround).
+- genau eine Szene mit "visual": "mitigations": nennt im Text die wichtigsten Gegenmaßnahmen (Patch-Version, Workaround) –
+  mind. 2 konkrete Schritte, alle eingeblendet UND gesprochen. VORFALL OHNE PATCH FÜR NUTZER (Hack bei einem Dienst,
+  Datenleck, Serverfehler): "Kein Update nötig" ist KEINE Maßnahme. Nenne 2–3 Dinge, die Kunden/Zuschauer JETZT selbst tun
+  können und die gegen genau die Folgen wirken (z. B. „Mails/Anrufe vom ‚Support‘ ignorieren“ – nach großen Vorfällen
+  folgen Betrüger im Namen des Dienstes –, „2FA per App oder Passkey statt SMS“, „Konto und Auszahlungen prüfen“).
 - alle anderen Szenen: "visual": "mascot".
 DISPLAY-REGELN: "shield" NUR bei Lösung/Entwarnung/Schluss; "alert" bei Angriff/Gefahr; "cve" wenn die CVE gezeigt wird;
 "kev" wenn es um aktive Ausnutzung/KEV geht; "ampel" beim Handlungsaufruf; "question" bei Zweifel/Hype.
@@ -157,6 +161,9 @@ Expression passend: "alarm" bei Gefahr, "skeptic" bei Zweifel, "relief" nur am S
 CVE-NUMMERN NIE komplett vorlesen (klingt schlecht) – sag "die Lücke" oder nenne nur das Produkt; die Nummer steht auf dem Display.
 "Ich hab da was gefunden" höchstens als allerersten Satz, nie mitten im Skript.
 REGELN: Nur Fakten aus den QUELLEN. Keine erfundenen Zahlen, Versionen, Opfer, Zitate.
+HERKUNFT VON ZAHLEN: Unbestätigte Zahlen (Blockchain-Analysten, Forscher, Medien) immer mit Herkunft sprechen („laut
+Analysten rund 80 Millionen Dollar“) und nie dem Unternehmen in den Mund legen; widerspricht das Unternehmen („kleiner
+Betrag“), beides nennen. Auch Titel und Beschreibung behaupten nichts, was nur Dritte schätzen.
 ZAHLEN: Versionsnummern IMMER als Ziffern mit Punkten schreiben ("7.6.8", "8.0.1 bis 8.0.2"), NIE als Wörter.
 CVSS auf Deutsch als "CVSS 9,6", auf Englisch "CVSS 9.6". Auch sonst Zahlen als Ziffern.VERSTÄNDLICH FÜR ALLE (Pflicht): Auch jemand ohne IT-Vorwissen muss verstehen, WAS betroffen ist und WAS passieren
 kann. Produkt beim ersten Nennen in 3–6 Wörtern einordnen ("FortiGate – die Firewall vieler Firmen"). Fachwörter
@@ -167,7 +174,7 @@ neugierig macht. Kein "Heute geht es um", kein "Hey Leute".
 """
 
 SCHEMA = """{
- "title": "YouTube-Titel max. 70 Zeichen",
+ "title": "YouTube-Titel max. 52 Zeichen, vollständiger Satz (die Signatur „| Bitey“ hängt das System an)",
  "scenes": [
    {"text": "gesprochener Text dieser Szene (1–2 kurze Sätze)",
     "keyword": "Überschrift oben: vollständige kurze Überschrift (1–4 Wörter, max. 24 Zeichen), nie ein Halbsatz",
@@ -243,7 +250,7 @@ KEV-Katalogs (falls vorhanden) für eine aktuelle Zahl mit Jahr.
 """
 
 SCHEMA_EXPLAIN = """{
- "title": "YouTube-Titel max. 70 Zeichen",
+ "title": "YouTube-Titel max. 52 Zeichen, vollständiger Satz (die Signatur „| Bitey“ hängt das System an)",
  "scenes": [
    {"text": "gesprochener Text (1–2 kurze Sätze)", "keyword": "Überschrift oben: vollständige kurze Überschrift (1–4 Wörter, max. 24 Zeichen), nie ein Halbsatz",
     "beat_keywords": ["nur bei visual=mascot: für JEDEN weiteren Satz/Halbsatz der Szene ein neues Stichwort (1–3 Wörter, max. 24 Zeichen, steht im Satz), z. B. 'iOS 27.3.1', 'Trojaner' – sorgt für einen Bildwechsel alle 2–3 s"],
@@ -623,10 +630,42 @@ def _clean_doors(d) -> dict:
     return out if out["main"] or out["back"] else {}
 
 
+_DE_ONES = ["", "ein", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun"]
+_DE_TEENS = {10: "zehn", 11: "elf", 12: "zwölf", 13: "dreizehn", 14: "vierzehn", 15: "fünfzehn", 16: "sechzehn",
+             17: "siebzehn", 18: "achtzehn", 19: "neunzehn"}
+_DE_TENS = {20: "zwanzig", 30: "dreißig"}
+
+
+def _de_year_words() -> dict:
+    out = {}
+    for n in range(0, 40):
+        if n == 0:
+            w = ""
+        elif n < 10:
+            w = "eins" if n == 1 else _DE_ONES[n]
+        elif n < 20:
+            w = _DE_TEENS[n]
+        else:
+            t, o = divmod(n, 10)
+            w = (_DE_ONES[o] + "und" if o else "") + _DE_TENS[t * 10]
+        out["zweitausend" + w] = str(2000 + n)
+    return out
+
+
+_YEARS_DE = _de_year_words()
+_YEAR_RE = re.compile(r"\b(" + "|".join(sorted(_YEARS_DE, key=len, reverse=True)) + r")\b", re.I)
+
+
+def years_to_digits(t: str) -> str:
+    """„im Jahr zweitausendvierundzwanzig“ → „2024“ (27.12.: Redaktion schrieb das Jahr aus; Untertitel zeigen
+    Ziffern, die Stimme liest Jahreszahlen ohnehin richtig)."""
+    return _YEAR_RE.sub(lambda m: _YEARS_DE[m.group(1).lower()], t)
+
+
 def _clean(s: dict) -> dict:
     scenes = []
     for sc in s.get("scenes", []):
-        t = (sc.get("text") or "").strip()
+        t = years_to_digits((sc.get("text") or "").strip())
         if not t:
             continue
         scenes.append({

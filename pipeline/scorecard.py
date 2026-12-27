@@ -30,6 +30,34 @@ def spoken_words(text: str) -> int:
     return n
 
 
+YEAR_WORDS = re.compile(r"\b(neunzehnhundert|zweitausend)\w*|\b(nineteen|twenty)[- ]\w+\b", re.I)
+
+
+def chained_scenes(script: dict) -> list[int]:
+    """Szenen (1-basiert), die mitten im Satz enden (Komma, „und“, „weshalb“ …). Erlaubt ist das nur in der letzten
+    Szene (Schleifen-Brücke mit Doppelpunkt) und direkt vor der eingeschobenen CTA-Szene nie."""
+    scenes = script.get("scenes") or []
+    last = max((i for i, sc in enumerate(scenes) if sc.get("visual") != "cta"), default=-1)
+    out = []
+    for i, sc in enumerate(scenes):
+        if i == last or sc.get("visual") == "cta":
+            continue
+        t = (sc.get("text") or "").strip()
+        if t and not re.search(r"[.!?…\"“”»«)]$", t):
+            out.append(i + 1)
+    return out
+
+
+def has_year(text: str) -> bool:
+    """Jahreszahl als Ziffern – oder ausgeschrieben („zweitausendvierundzwanzig“, 27.12.)."""
+    return bool(re.search(r"\b(19|20)\d\d\b", text) or YEAR_WORDS.search(text))
+
+
+def concrete_mitigations(items: list) -> list:
+    """„Kein Nutzer-Update nötig“ o. ä. ist keine Maßnahme (27.12., Coinbase-Vorfall ohne Patch)."""
+    return [m for m in items or [] if not re.search(r"(?i)\b(kein|keine|nicht|no|not)\b.*\b(nötig|erforderlich|needed|required)\b", str(m))]
+
+
 def _icon(v: float, top: float = 10) -> str:
     r = v / top
     return "🟢" if r >= 0.85 else ("🟡" if r >= 0.7 else "🔴")
@@ -46,11 +74,17 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
         cta_words = sum(spoken_words(s.get("text", "")) for s in script.get("scenes", []) if s.get("visual") == "cta")
         dur = float(a["duration"]) - cta_words / WPS
     est = dur or words / WPS
-    sents = [x for t in texts for x in re.split(r"(?<=[.!?])\s+", t) if x.strip()]
+    # Sätze über Szenengrenzen hinweg messen (27.12.: jede Szene endete auf „und“/„weshalb“ – das ganze Erklärvideo
+    # war EIN Satz, gemessen wurden aber nur die Szenen-Bruchstücke); die Schleifen-Brücke am Ende zählt nicht mit
+    sents = [x for x in re.split(r"(?<=[.!?])\s+", " ".join(texts)) if x.strip()]
     longest = max((len(x.split()) for x in sents), default=0)
     out = [("Länge", f"{est:.0f} s{' (geschätzt)' if not dur else ''} · Ziel {lo}–{hi} s", lo - 3 <= est <= hi + 3),
            ("Längster Satz", f"{longest} Wörter · Ziel ≤ 16", longest <= 16),
            ("Szenen", f"{len(texts)} · je ~{est / max(len(texts), 1):.0f} s", 3 <= est / max(len(texts), 1) <= 9)]
+    chain = chained_scenes(script)
+    out.append(("Ganze Sätze", "jede Szene endet mit Punkt/Fragezeichen" if not chain else
+                f"Szene {', '.join(map(str, chain[:4]))} endet mitten im Satz – nur die letzte Szene darf offen enden",
+                not chain))
     out.extend(_abnahme(script, explain))
     from . import bildtext
     bt = bildtext.check(script)
@@ -160,14 +194,18 @@ def _abnahme(script: dict, explain: bool) -> list[tuple[str, str, bool]]:
     # 3) Pflichtinhalte
     txt = " ".join(sc.get("text", "") for sc in scenes)
     if explain:
-        ok = bool(re.search(r"\b(19|20)\d\d\b", txt))
+        ok = has_year(txt)
         out.append(("Echtes Beispiel", "realer Fall mit Jahr genannt" if ok else
                     "kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)", ok))
     else:
-        mit = script.get("mitigations") or []
+        mit = concrete_mitigations(script.get("mitigations"))
         ok = any(sc.get("visual") in ("mitigations", "list") for sc in scenes) and len(mit) >= 2
+        patch = bool([f for f in script.get("fixed") or [] if re.search(r"\d", str(f))])
         out.append(("Schutzmaßnahmen", f"{len(mit)} konkrete Maßnahmen" if ok else
-                    f"nur {len(mit)} Maßnahme(n) – mind. 2 konkrete Schritte (Update + Sofortmaßnahme)", ok))
+                    f"nur {len(mit)} Maßnahme(n) – mind. 2 konkrete Schritte " + (
+                        "(Update + Sofortmaßnahme)" if patch else
+                        "(kein Patch für Nutzer: 2–3 Schritte, die Zuschauer jetzt selbst tun können, z. B. Phishing "
+                        "im Namen des Dienstes erkennen, 2FA per App/Passkey; „kein Update nötig“ zählt nicht)"), ok))
     clips = [sc["broll_pick"]["url"] for sc in scenes if isinstance(sc.get("broll_pick"), dict)]
     if len(clips) != len(set(clips)):
         out.append(("Clips verschieden", "derselbe Clip kommt mehrfach vor", False))

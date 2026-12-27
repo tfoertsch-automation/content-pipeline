@@ -27,6 +27,8 @@ LOOP_RULE = ("ENDE ALS ENDLOSSCHLEIFE (wichtig, gilt vor jeder anderen Anweisung
              "Beispiel: letzter Satz „Und genau deshalb gilt:“ → Hook „Scann nie einen QR-Code am Parkautomaten …“. "
              "Der letzte Satz endet IMMER mit einer vollständigen Überleitung + Doppelpunkt („Und deshalb nochmal:“, „Also nochmal:“ – auf einen klingenden Laut enden, nicht auf t/s/ch), "
              "NIE mit einem einzelnen Bindewort („…, denn:“, „… und:“) – das klingt gesprochen abgehackt. "
+             "NUR die letzte Szene endet offen – JEDE andere Szene besteht aus vollständigen Sätzen mit Punkt oder Fragezeichen; "
+             "Szenen nie mit „und“, „weshalb“, „um“ oder Komma aneinanderketten (27.12.: ein ganzes Video wurde so zu EINEM 90-Wörter-Satz). "
              "Erste und letzte Szene zeigen Bitey groß mit gleicher Stimmung.")
 
 
