@@ -22,7 +22,7 @@
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 79
+        "views": 81
       }
     },
     {
@@ -114,7 +114,7 @@
       "youtube_de": {
         "id": "rptwPYUK1Uo",
         "published": "2026-12-19T09:01:03Z",
-        "views": 70
+        "views": 71
       },
       "youtube_en": {
         "id": "clGU32JuL8U",
@@ -162,7 +162,7 @@
       "youtube_de": {
         "id": "CEhpjRIVKHA",
         "published": "2026-12-20T08:44:43Z",
-        "views": 17
+        "views": 18
       },
       "youtube_en": {
         "id": "PUr8is3fEjE",
@@ -185,7 +185,7 @@
       "youtube_de": {
         "id": "tFbVdTE2F-Q",
         "published": "2026-12-20T16:41:50Z",
-        "views": 58
+        "views": 61
       },
       "youtube_en": {
         "id": "7bypd5EVWGs",
@@ -254,12 +254,12 @@
       "youtube_de": {
         "id": "epYeCUlDDsU",
         "published": "2026-12-22T16:25:07Z",
-        "views": 99
+        "views": 105
       },
       "youtube_en": {
         "id": "QYnFjzUNVVY",
         "published": "2026-12-22T16:27:10Z",
-        "views": 81
+        "views": 82
       }
     },
     {
@@ -302,7 +302,7 @@
       "youtube_de": {
         "id": "D7bE3dGOVQ8",
         "published": "2026-12-23T11:45:59Z",
-        "views": 129
+        "views": 131
       },
       "youtube_en": {
         "id": "yZJne62gtPc",
@@ -353,7 +353,7 @@
       "youtube_en": {
         "id": "7HVadn4zLLw",
         "published": "2026-12-24T07:01:02Z",
-        "views": 41
+        "views": 42
       }
     },
     {
@@ -399,7 +399,7 @@
       "youtube_en": {
         "id": "79WSdyh1puc",
         "published": "2026-12-25T09:33:34Z",
-        "views": 111
+        "views": 116
       }
     },
     {
@@ -424,7 +424,7 @@
       "youtube_en": {
         "id": "BeWc36iKXW0",
         "published": "2026-12-25T13:32:29Z",
-        "views": 51
+        "views": 53
       }
     },
     {
@@ -444,7 +444,7 @@
       "youtube_de": {
         "id": "_DL7ZDRdPiY",
         "published": "2026-12-26T19:22:51Z",
-        "views": 278
+        "views": 286
       },
       "youtube_en": {
         "id": "n4PiN-r0vDw",
@@ -469,12 +469,12 @@
       "youtube_de": {
         "id": "SFmjBxBHfqA",
         "published": "2026-12-26T21:27:28Z",
-        "views": 74
+        "views": 81
       },
       "youtube_en": {
         "id": "aiUz7LmPUUU",
         "published": "2026-12-26T21:29:17Z",
-        "views": 32
+        "views": 36
       }
     },
     {
@@ -492,12 +492,12 @@
       "youtube_de": {
         "id": "Y4StavG524s",
         "published": "2026-12-27T11:23:35Z",
-        "views": 24
+        "views": 34
       },
       "youtube_en": {
         "id": "ZgAadRXN090",
         "published": "2026-12-27T11:21:40Z",
-        "views": 4
+        "views": 5
       }
     },
     {
@@ -511,8 +511,18 @@
       "topic_id": "web-skimming-explained",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-27-v3",
-      "handed_over": "2026-12-27T11:20:48.294579+00:00"
+      "handed_over": "2026-12-27T11:20:48.294579+00:00",
+      "youtube_de": {
+        "id": "YFD4wS3AkS4",
+        "published": "2026-12-27T19:19:01Z",
+        "views": 32
+      },
+      "youtube_en": {
+        "id": "nmkShvMohro",
+        "published": "2026-12-27T19:16:50Z",
+        "views": 3
+      }
     }
   ],
-  "youtube_sync": "2026-12-27T16:55:39.503991+00:00"
+  "youtube_sync": "2026-12-27T23:05:36.276955+00:00"
 }
