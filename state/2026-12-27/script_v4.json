@@ -1,0 +1,648 @@
+{
+  "de": {
+    "title": "Coinbase-Exploit an Weihnachten: Was Kunden jetzt tun sollten | Bitey",
+    "scenes": [
+      {
+        "text": "Coinbase an Weihnachten: Ein Fehler bei Einzahlungen kostete die Börse Firmengeld.",
+        "keyword": "Coinbase verliert Geld",
+        "beat_keywords": [
+          "Weihnachten",
+          "Einzahlungs-Fehler"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "christmas tree living room",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2022/12/11/142554-780232278_large.mp4",
+          "shade": 0.27,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Passt perfekt zu Weihnachten, aber keine direkte Krypto-Referenz.",
+          "motion": 3.1
+        }
+      },
+      {
+        "text": "Angreifer nutzten am ersten Weihnachtstag einen Bug in der Einzahlungs-Verarbeitung aus.",
+        "keyword": "Bug bei Einzahlungen",
+        "beat_keywords": [
+          "Erster Weihnachtstag"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Laut Blockchain-Analysten flossen rund 80 Millionen Dollar auf 40 Wallets ab. Coinbase selbst spricht nur von einem kleinen Betrag.",
+        "keyword": "80 Mio. laut Analysten",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ chain-watch exchange.example.com",
+          "[!] outflow: ~80M USDC",
+          "[!] targets: 40 wallets",
+          "[i] swapped: ETH + DAI"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Kundengelder sind laut Coinbase nicht betroffen. Den Fehler hat die Börse inzwischen behoben.",
+        "keyword": "Kundengeld sicher",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du 2FA per App schon eingeschaltet? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Für Coinbase-Kunden heißt das: Erstens falschen Support ignorieren, echter fragt nie nach Codes. Zweitens 2FA per App oder Passkey statt SMS.",
+        "keyword": "Das tust du jetzt",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Das tust du jetzt",
+        "items": [
+          "Falschen Support ignorieren",
+          "2FA per App oder Passkey"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Nach solchen Schlagzeilen melden sich nämlich oft Betrüger als Support – also nochmal:",
+        "keyword": "Betrüger als Support",
+        "beat_keywords": [
+          "Also nochmal"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Coinbase Einzahlungs-System"
+    ],
+    "fixed": [
+      "Fehler serverseitig behoben"
+    ],
+    "mitigations": [
+      "Falschen Support ignorieren",
+      "2FA per App oder Passkey"
+    ],
+    "description": "Am ersten Weihnachtstag nutzten Angreifer einen Fehler in der Einzahlungs-Verarbeitung von Coinbase aus. Blockchain-Analysten zählen rund 80 Millionen Dollar Abfluss auf 40 Wallets; Coinbase spricht von einem kleinen Betrag an Firmengeld, Kundengelder seien nicht betroffen, der Fehler ist behoben. Für Kunden: falschen „Support“ ignorieren, 2FA per App oder Passkey.\n\nQuellen: bleepingcomputer.com, thehackernews.com",
+    "hashtags": [
+      "#Bitey",
+      "#Coinbase",
+      "#CyberSecurity",
+      "#CryptoHack",
+      "#Infosec",
+      "#itsicherheit"
+    ],
+    "editor": {
+      "vorher": null,
+      "nachher": null,
+      "changes": [
+        "Claude-Redaktion 27.12.: 2 konkrete Kundenmaßnahmen, Zahlen mit Herkunft, Frage/Antwort-Bruch entfernt"
+      ]
+    },
+    "format": null,
+    "cta_question": "Hast du 2FA per App schon eingeschaltet?",
+    "loop": true
+  },
+  "en": {
+    "title": "Coinbase Christmas Exploit: What Customers Should Do Now | Bitey",
+    "scenes": [
+      {
+        "text": "Coinbase on Christmas: a deposit bug cost the exchange corporate cash.",
+        "keyword": "Coinbase loses money",
+        "beat_keywords": [
+          "Christmas Day",
+          "Deposit bug"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "christmas tree living room",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2022/12/11/142554-780232278_large.mp4",
+          "shade": 0.27,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Passt perfekt zu Weihnachten, aber keine direkte Krypto-Referenz.",
+          "motion": 3.1
+        }
+      },
+      {
+        "text": "On Christmas Day, attackers exploited a bug in its deposit processing.",
+        "keyword": "Deposit bug",
+        "beat_keywords": [
+          "Christmas Day"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Blockchain analysts say about 80 million dollars flowed out to 40 wallets. Coinbase itself calls it a small amount.",
+        "keyword": "80M per analysts",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ chain-watch exchange.example.com",
+          "[!] outflow: ~80M USDC",
+          "[!] targets: 40 wallets",
+          "[i] swapped: ETH + DAI"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Coinbase says customer funds were not affected. The bug has already been fixed.",
+        "keyword": "Customer funds safe",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you switched on app-based 2FA yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "For Coinbase customers: first, ignore fake support, real support never asks for codes. Second, use 2FA with an app or passkey, not SMS.",
+        "keyword": "Do this now",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Do this now",
+        "items": [
+          "Ignore fake support",
+          "2FA via app or passkey"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Because after headlines like this, scammers often pose as support – so once again:",
+        "keyword": "Scammers pose as support",
+        "beat_keywords": [
+          "Once again"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Coinbase deposit system"
+    ],
+    "fixed": [
+      "Bug fixed server-side"
+    ],
+    "mitigations": [
+      "Ignore fake support",
+      "2FA via app or passkey"
+    ],
+    "description": "On Christmas Day, attackers exploited a deposit processing bug at Coinbase. Blockchain analysts count about $80 million flowing out to 40 wallets; Coinbase calls it a small amount of corporate cash, says customer funds were not affected and the bug is fixed. For customers: ignore fake \"support\", use 2FA via app or passkey.\n\nSources: bleepingcomputer.com, thehackernews.com",
+    "hashtags": [
+      "#Bitey",
+      "#Coinbase",
+      "#CyberSecurity",
+      "#CryptoHack",
+      "#Infosec",
+      "#ITSecurity"
+    ],
+    "editor": {
+      "vorher": null,
+      "nachher": null,
+      "changes": [
+        "Claude-Redaktion 27.12.: 2 konkrete Kundenmaßnahmen, Zahlen mit Herkunft, Frage/Antwort-Bruch entfernt"
+      ]
+    },
+    "format": null,
+    "cta_question": "Have you switched on app-based 2FA yet?",
+    "loop": true
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: In Szene 6 werden die eingeblendeten Punkte der Gegenmaßnahmen nicht wortwörtlich synchron gesprochen und fehlen im items-Array."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Klarer Hook mit sofortiger Nennung von Produkt und Schadenssumme.",
+        "Saubere Entwarnung für Kundenkonten ohne übertriebene Panikmache."
+      ],
+      "improve": [
+        "Szene 6: Gegenmaßnahmen 'Kein Nutzer-Update nötig' und 'Offizielle Kanäle prüfen' exakt einblenden und sprechen."
+      ],
+      "viral_score": 88,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 2: 'Einzahlungsverarbeitung' -> einfacher: 'Geld-Eingang'",
+        "Szene 4: 'Einzahlungs-Logik' -> einfacher: 'internes System'"
+      ],
+      "issues": [
+        "Redakteur: Die Fachbegriffe in Szene 2 und 4 sind für Laien zu sperrig.",
+        "Viral-Experte: Der Übergang in Szene 5 ist gut, aber die Sätze könnten noch aktiver sein."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 7,
+        "spannung": 8,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Hook",
+        "Perfekter Loop"
+      ],
+      "improve": [
+        "Szene 2: Wortungetüm 'Einzahlungsverarbeitung' streichen.",
+        "Szene 4: 'Einzahlungs-Logik' durch 'internes System' ersetzen."
+      ],
+      "viral_score": 85,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 8,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'digitalen Geld-Eingang' -> einfacher: 'Geld-Eingang der Börse'"
+      ],
+      "issues": [
+        "Redakteur: Hook mit 11 Wörtern zu lang (Limit 10).",
+        "Redakteur: Wortwahl am unteren Limit des Playbooks."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 8,
+        "nutzen": 7,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop-Abschluss",
+        "Klare Entwarnung für Nutzer"
+      ],
+      "improve": [
+        "Szene 1: Hook auf 10 Wörter kürzen.",
+        "Szene 2: Fachbegriff 'digitalen Geld-Eingang' glätten."
+      ],
+      "viral_score": 88,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Prägnanter und direkt treffender Hook ohne Füllwörter.",
+        "Nahtloser Übergang am Ende für die Endlosschleife."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 4
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Coinbase: Angreifer stehlen 80 Millionen Dollar.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 zitiert Blockchain-Forscher mit ca. 80 Mio. bis 86 Mio. USD. Coinbase bestätigt den Vorfall, nennt die Summe aber nur 'geringfügig'."
+      },
+      {
+        "claim": "Der Angriff geschah am ersten Weihnachtstag.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt 'Christmas Day exploit'."
+      },
+      {
+        "claim": "Die Lücke lag beim Geld-Eingang (Deposit) der Börse.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 und Q2 nennen explizit einen 'deposit processing bug'."
+      },
+      {
+        "claim": "Ein Software-Fehler leitete Firmengelder um.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt, dass 'corporate funds' (Firmengelder) durch einen Bug entwendet wurden."
+      },
+      {
+        "claim": "Betroffen ist nur das interne System, kein App-Update nötig.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 gibt an, dass kein Zugriff auf Konten stattfand und der Bug bereits serverseitig behoben ('patched') wurde."
+      },
+      {
+        "claim": "Kundenkonten und private Gelder sind nicht betroffen.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Coinbase bestätigt, dass Kundengelder nicht betroffen sind."
+      },
+      {
+        "claim": "Empfehlung: Offizielle Kanäle prüfen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Diese spezifische Empfehlung wird in den Quellen nicht als Handlungsanweisung von Coinbase aufgeführt."
+      },
+      {
+        "claim": "Empfehlung: Konto im Blick behalten.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Nicht in den Quellen enthalten; Coinbase betont stattdessen, dass keine Kundenkonten betroffen waren."
+      }
+    ],
+    "all_ok": false,
+    "corrected": true
+  },
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 6: Fehlende Synchronität zwischen Text-Overlay und Sprache schwächt die Informationsaufnahme."
+      ],
+      "hook_variants": [
+        "Coinbase verliert 80 Millionen Dollar durch einen fiesen Systemfehler.",
+        "80 Millionen Dollar weg: Coinbase wurde an Weihnachten gehackt.",
+        "Coinbase gehackt: 80 Millionen Dollar Firmenvermögen wurden heimlich gestohlen."
+      ],
+      "title_variants": [
+        "Coinbase Hack: 80 Mio. Dollar durch Bug weg",
+        "Weihnachts-Hack bei Coinbase: 80 Mio. futsch"
+      ],
+      "changes": [
+        "Szene 6 Sprechtext und items synchronisiert: 'Kein Nutzer-Update nötig' und 'Offizielle Kanäle prüfen' werden exakt so gezeigt und gesprochen."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 85,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 2: Das lange Wort 'Einzahlungsverarbeitung' könnte Zuschauer zum Abspringen bringen."
+      ],
+      "hook_variants": [
+        "Coinbase: Angreifer stehlen 80 Millionen Dollar – durch einen Bug.",
+        "Nutzt du Coinbase? 80 Millionen Dollar sind gerade verschwunden.",
+        "80 Millionen Dollar weg: Ein Weihnachts-Bug knackt Coinbase."
+      ],
+      "title_variants": [
+        "Coinbase: 80 Mio. Dollar weg",
+        "Bug klaut 80 Mio. bei Coinbase"
+      ],
+      "changes": [
+        "Fachbegriffe wie 'Einzahlungsverarbeitung' durch 'Geld-Eingang' ersetzt.",
+        "Satzbau in Szene 5 für mehr Spannung gestrafft.",
+        "Wortwahl in Szene 4 vereinfacht, um den 13-Jährigen-Test zu bestehen."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: Die Frage nach Kundenkonten könnte früher kommen, um Nutzerängste sofort zu nehmen."
+      ],
+      "hook_variants": [
+        "Coinbase: 80 Millionen Dollar weg – wegen eines Software-Fehlers.",
+        "Wer Coinbase nutzt, ist sicher – die Firma verlor Millionen.",
+        "80 Millionen Dollar Beute: Coinbase-Lücke an Weihnachten ausgenutzt."
+      ],
+      "title_variants": [
+        "80 Mio. $ Coinbase-Raub",
+        "Coinbase Bug: Geld weg"
+      ],
+      "changes": [
+        "Hook auf 9 Wörter gekürzt, um das Limit einzuhalten.",
+        "Wortwahl in Szene 2 für Laien vereinfacht.",
+        "Wortzahl für bessere Retention leicht optimiert (76 Wörter).",
+        "Zahlen als Ziffern formatiert (2 Dinge)."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Coinbase: Angreifer erbeuten 80 Millionen Dollar in Kryptowährungen.",
+        "Wer Coinbase nutzt, sollte jetzt diesen Sicherheitsvorfall kennen.",
+        "80 Millionen Dollar weg: Wie Hacker Coinbase am Feiertag angriffen."
+      ],
+      "title_variants": [
+        "Coinbase Hack: 80 Millionen Dollar gestohlen",
+        "Coinbase Sicherheitsvorfall: Das musst du wissen"
+      ],
+      "changes": [],
+      "round": 4
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "DE Szene 1: „80 Millionen weg“ → „Coinbase verlor 80 Mio.“",
+    "EN Szene 1: „80M Stolen“ → „Coinbase loses 80M“",
+    "DE Szene 4: „Systeme geschützt“ → „Nur Firmenkonto gehackt“",
+    "EN Szene 4: „Systems Protected“ → „Only company account hit“",
+    "DE Szene 5: „Kundengelder sicher“ → „Kundengelder unberührt“",
+    "EN Szene 5: „User Funds Safe“ → „User funds untouched“",
+    "DE Szene 6: „Schutz und Status“ → „Kein Update nötig“",
+    "EN Szene 6: „Status & Protection“ → „No update needed“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "fulltext": true
+    }
+  ],
+  "redaktion": "Claude-Redaktion 2026-12-27"
+}

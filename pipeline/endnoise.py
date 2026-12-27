@@ -193,7 +193,12 @@ def end_report(path: Path) -> dict:
         return {"abrupt": False, "isolated": False}
     last = voiced[-1]
     nxt = lv[last + 1] if last + 1 < len(lv) else -120
-    abrupt = lv[last] > -36 and nxt < -70          # von Sprachpegel direkt in Stille
+    # von Sprachpegel direkt in Stille – aber nur, wenn der Pegel davor NICHT abklingt. 27.12.: soften_tail blendet
+    # 0,1 s linear aus; der letzte 20-ms-Block lag dabei noch bei −30 dB und galt als „Abriss“, das Qualitäts-Tor
+    # hielt ein sauberes Video zurück. Ausgeblendet = mind. 6 dB unter den 100 ms davor.
+    prev = lv[max(0, last - 6):max(0, last - 1)]
+    ref = 10 * np.log10(np.mean([10 ** (v / 10) for v in prev]) + 1e-12) if prev else lv[last]
+    abrupt = lv[last] > -36 and nxt < -70 and (ref - lv[last]) < 6
     # einzelnes kurzes Wort nach langer Pause (z. B. „… Version, — denn.“)
     run_start = last
     while run_start > 0 and lv[run_start - 1] > -40:

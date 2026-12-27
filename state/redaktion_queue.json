@@ -237,7 +237,7 @@
       "layout"
     ],
     "queued": "2026-12-27T10:39:43.317137+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Nachbessern: Ende ohne Rauschen: Rauschen nach dem letzten Wort",
       "received": "2026-12-27T10:39:43.317015+00:00",
@@ -245,6 +245,7 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "nachtraege": []
+    "nachtraege": [],
+    "claimed_at": "2026-12-27T10:48:36.387561+00:00"
   }
 ]
