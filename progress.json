@@ -6,12 +6,12 @@
  "2026-12-27:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 1: credit card online shopping",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-27T09:50:11.034712+00:00",
-  "updated": "2026-12-27T09:51:55.068399+00:00",
+  "updated": "2026-12-27T09:52:16.215442+00:00",
   "run": "52082808174"
  }
 }
