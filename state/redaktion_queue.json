@@ -216,7 +216,7 @@
       "layout"
     ],
     "queued": "2026-12-27T10:32:02.446747+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Nachbessern: Bildprüfung: 1 Fehler: Hintergrund ist eine flache Illustration, kein 'echter Stock (3 Kleinigkeit(en))",
       "received": "2026-12-27T10:32:02.446577+00:00",
@@ -224,6 +224,7 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "nachtraege": []
+    "nachtraege": [],
+    "claimed_at": "2026-12-27T10:33:02.995146+00:00"
   }
 ]
