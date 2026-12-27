@@ -14,6 +14,19 @@
       ],
       "title_de": "Web-Skimming: Wie Kriminelle deine Kreditkarte | Bitey erklärt",
       "title_en": "Web Skimming: How Criminals Steal Your Credit Card | Bitey explains"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-27T10:32:02.869604+00:00",
+      "held": true,
+      "feedback": "Automatische Abnahme (Storyboard) nicht bestanden – selbst beheben: Längster Satz: 27 Wörter · Ziel ≤ 16; Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-27-v2",
+      "topic_id": "web-skimming-explained",
+      "improve": [
+        "Bildprüfung: 1 Fehler: Hintergrund ist eine flache Illustration, kein 'echter Stock (3 Kleinigkeit(en))"
+      ],
+      "title_de": "Web-Skimming: So lesen Kriminelle deine Karte mit | Bitey erklärt",
+      "title_en": "Web Skimming: How Criminals Steal Your Card | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

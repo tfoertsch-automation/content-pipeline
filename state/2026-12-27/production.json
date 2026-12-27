@@ -13,6 +13,17 @@
       ],
       "title_de": "Coinbase gehackt: 80 Millionen Dollar an Weihnachten futsch | Bitey",
       "title_en": "Coinbase Hack: 80M Dollars Gone on Christmas | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-27T10:27:16.714591+00:00",
+      "held": false,
+      "feedback": "Automatische Abnahme (Storyboard) nicht bestanden – selbst beheben: Schutzmaßnahmen: nur 1 Maßnahme(n) – mind. 2 konkrete Schritte (Update + Sofortmaßnahme)",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-27-v2",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "Coinbase-Exploit an Weihnachten: Was Kunden jetzt tun sollten | Bitey",
+      "title_en": "Coinbase Christmas Exploit: What Customers Should Do Now | Bitey"
     }
   ],
   "status": "awaiting_approval"
