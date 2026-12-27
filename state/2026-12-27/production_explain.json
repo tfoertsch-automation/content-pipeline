@@ -40,8 +40,14 @@
         "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
       ],
       "title_de": "Web-Skimming: So lesen Kriminelle deine Karte mit | Bitey erklärt",
-      "title_en": "Web Skimming: How Criminals Steal Your Card | Bitey explains"
+      "title_en": "Web Skimming: How Criminals Steal Your Card | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 3,
+    "received": "2026-12-27T11:19:50+00:00",
+    "note": "Freigegeben"
+  }
 }
