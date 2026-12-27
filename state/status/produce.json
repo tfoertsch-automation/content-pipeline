@@ -1,41 +1,31 @@
 {
   "stage": "produce",
-  "day": "2026-12-26",
-  "started": "2026-12-26T17:08:08.808887+00:00",
+  "day": "2026-12-27",
+  "started": "2026-12-27T08:41:34.286448+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 5,
-      "title": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-26-v5",
+      "version": 1,
+      "storyboard": true,
+      "title": "Coinbase gehackt: 80 Millionen Dollar an Weihnachten futsch | Bitey",
       "factcheck_ok": false,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 89%)"
-      },
-      "score": 9,
-      "viral": 92,
-      "qa": {
-        "de": true,
-        "en": true
-      }
+      "viral": 90
+    },
+    {
+      "kind": "explain",
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "Web-Skimming: Wie Kriminelle deine Kreditkarte | Bitey erklärt",
+      "factcheck_ok": false,
+      "viral": 82
     }
   ],
-  "finished": "2026-12-26T17:13:39.126225+00:00",
-  "version": 5,
-  "title": "iPhone: AirDrop öffnet PDFs von allein | Bitey",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-26-v5",
+  "finished": "2026-12-27T09:52:28.364457+00:00",
+  "version": 1,
+  "title": "Web-Skimming: Wie Kriminelle deine Kreditkarte | Bitey erklärt",
   "factcheck_ok": false,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 88%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 89%)"
-  },
-  "score": 9,
-  "viral": 92,
-  "qa": {
-    "de": true,
-    "en": true
-  }
+  "viral": 82
 }

@@ -1,0 +1,20 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": true,
+      "created": "2026-12-27T09:52:26.227812+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "web-skimming-explained",
+      "improve": [
+        "Längster Satz: 27 Wörter · Ziel ≤ 16",
+        "Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)"
+      ],
+      "title_de": "Web-Skimming: Wie Kriminelle deine Kreditkarte | Bitey erklärt",
+      "title_en": "Web Skimming: How Criminals Steal Your Credit Card | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

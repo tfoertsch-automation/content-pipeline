@@ -163,5 +163,45 @@
     "claimed_at": "2026-12-26T17:02:36+00:00",
     "done": "2026-12-26T17:14:58+00:00",
     "note": "v5 produziert und an Tobias: Ursache des abgesetzten „nochmal“ war die Lesezeit-Pause mitten im Wort (Szenenende lag im Wort) – Pausen jetzt nur in echten Sprechpausen, nie am Schleifen-Ende, alte Pausen bei übernommener Stimme entfernt. Bildfehler waren Fehlalarme (Prüfer kannte Takt-Überschriften nicht) – behoben; Bitey 36 px unter dem CVE-Schild. Prüfung v5: kein abgesetztes Wort, längste Pause 1,0/1,1 s, −14,3 LUFS, Sync 0,0 s, Ende sauber, Bildprüfung ohne Befund, Untertitel ok. Für künftige Videos: Gedankenstrich vor der Schluss-Brücke wird für die Stimme zum Komma."
+  },
+  {
+    "day": "2026-12-27",
+    "kind": "threat",
+    "version": 1,
+    "text": "Automatische Abnahme (Storyboard) nicht bestanden – selbst beheben: Schutzmaßnahmen: nur 1 Maßnahme(n) – mind. 2 konkrete Schritte (Update + Sofortmaßnahme)",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-27T09:50:06.415504+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Schutzmaßnahmen: nur 1 Maßnahme(n) – mind. 2 konkrete Schritte (Update + Sofortmaßnahme)",
+      "received": "2026-12-27T09:50:06.415381+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
+  },
+  {
+    "day": "2026-12-27",
+    "kind": "explain",
+    "version": 1,
+    "text": "Automatische Abnahme (Storyboard) nicht bestanden – selbst beheben: Längster Satz: 27 Wörter · Ziel ≤ 16; Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-27T09:52:25.577502+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Längster Satz: 27 Wörter · Ziel ≤ 16; Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+      "received": "2026-12-27T09:52:25.577347+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]

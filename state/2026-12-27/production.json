@@ -1,0 +1,19 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": true,
+      "created": "2026-12-27T09:50:07.011934+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "improve": [
+        "Schutzmaßnahmen: nur 1 Maßnahme(n) – mind. 2 konkrete Schritte (Update + Sofortmaßnahme)"
+      ],
+      "title_de": "Coinbase gehackt: 80 Millionen Dollar an Weihnachten futsch | Bitey",
+      "title_en": "Coinbase Hack: 80M Dollars Gone on Christmas | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}
