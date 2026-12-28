@@ -14,6 +14,21 @@
       ],
       "title_de": "PS5-Hack: KI knackt Konsole in Rekordzeit | Bitey",
       "title_en": "PS5 Hack: AI Cracks Console in Record Time | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-28T10:36:55.169176+00:00",
+      "held": true,
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-28-v2",
+      "topic_id": null,
+      "improve": [
+        "Szene 1: Hook-Typ wechseln, um Abnutzungseffekte zu vermeiden.",
+        "Szene 6: Mitigations vorziehen und mit Mascot-Szene für perfekten Loop abschließen.",
+        "Länge: 25 s · Ziel 30–42 s"
+      ],
+      "title_de": "PS5-Hack: KI knackt Konsole in Rekordzeit | Bitey",
+      "title_en": "PS5 Hack: AI Cracks Console in Record Time | Bitey"
     }
   ],
   "status": "awaiting_approval"

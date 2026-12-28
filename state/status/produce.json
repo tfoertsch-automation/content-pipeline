@@ -1,31 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-28",
-  "started": "2026-12-28T09:41:26.996127+00:00",
+  "started": "2026-12-28T10:32:53.791491+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 1,
-      "storyboard": true,
+      "version": 2,
       "title": "PS5-Hack: KI knackt Konsole in Rekordzeit | Bitey",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-28-v2",
       "factcheck_ok": false,
-      "viral": 74
-    },
-    {
-      "kind": "explain",
-      "ok": true,
-      "version": 1,
-      "storyboard": true,
-      "title": "KI-Hacker: Wenn Software Krankenhäuser lahmlegt | Bitey erklärt",
-      "factcheck_ok": true,
-      "viral": 88
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 94%)"
+      },
+      "score": 7,
+      "viral": 74,
+      "qa": {
+        "de": false,
+        "en": true
+      }
     }
   ],
-  "finished": "2026-12-28T10:27:05.118124+00:00",
-  "version": 1,
-  "title": "KI-Hacker: Wenn Software Krankenhäuser lahmlegt | Bitey erklärt",
-  "factcheck_ok": true,
-  "viral": 88
+  "finished": "2026-12-28T10:36:57.142673+00:00",
+  "version": 2,
+  "title": "PS5-Hack: KI knackt Konsole in Rekordzeit | Bitey",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-28-v2",
+  "factcheck_ok": false,
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 94%)"
+  },
+  "score": 7,
+  "viral": 74,
+  "qa": {
+    "de": false,
+    "en": true
+  }
 }

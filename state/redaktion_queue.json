@@ -247,5 +247,25 @@
     },
     "nachtraege": [],
     "claimed_at": "2026-12-27T10:48:36.387561+00:00"
+  },
+  {
+    "day": "2026-12-28",
+    "kind": "threat",
+    "version": 2,
+    "text": "Automatische Abnahme (Video) nicht bestanden – selbst beheben: Länge: 25 s · Ziel 30–42 s",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-28T10:36:54.697583+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Länge: 25 s · Ziel 30–42 s",
+      "received": "2026-12-28T10:36:54.697439+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]
