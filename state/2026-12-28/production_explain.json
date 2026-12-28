@@ -31,6 +31,20 @@
       ],
       "title_de": "KI-Hacker: Wenn Software Krankenhäuser lahmlegt | Bitey erklärt",
       "title_en": "AI Hackers: When Software Paralyzes Hospitals | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-28T13:44:13.115029+00:00",
+      "held": true,
+      "feedback": "Nachbessern: Bildprüfung: 1 Fehler: Der Untertitel 'und folg Bitey.' überdeckt das Maskottchen i",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-28-v3",
+      "topic_id": "ai-powered-attacks",
+      "improve": [
+        "Länge: 35 s · Ziel 40–50 s",
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-3.5-flash-lite, gemini-flash-lite-latest)"
+      ],
+      "title_de": "KI-Hacker attackieren Krankenhäuser | Bitey erklärt",
+      "title_en": "AI Hackers Target Hospitals | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

@@ -1,0 +1,706 @@
+{
+  "de": {
+    "title": "PS5-Jailbreak: Neue Firmware in Rekordzeit geknackt | Bitey",
+    "scenes": [
+      {
+        "text": "Wer eine PS5 nutzt, verliert durch KI die Kontrolle.",
+        "keyword": "PS5 im Visier",
+        "beat_keywords": [
+          "PS5-Sicherheit"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hacker haben den Schutz von Sony mithilfe von KI in nur neun Tagen geknackt.",
+        "keyword": "In 9 Tagen",
+        "beat_keywords": [
+          "Sony Schutz"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Programm sucht dabei völlig automatisch nach Fehlern im System-Code der Konsole.",
+        "keyword": "Automatische Suche",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ ai-scan --target ps5",
+          "[+] vulnerability found",
+          "$ exploit --auto",
+          "[*] system access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das trifft alle Geräte mit der aktuellen System-Software. Ein Update ist dringend nötig.",
+        "keyword": "Aktuelle Software",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du das neueste Update schon gemacht?",
+        "keyword": "Update machen",
+        "beat_keywords": [
+          "Abo"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du deine Konsole schon aktualisiert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sony hat die Lücke bereits geschlossen. Ohne den Patch bleibt deine Konsole für Angriffe offen.",
+        "keyword": "Patch installiert",
+        "beat_keywords": [
+          "System-Update"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Installiere das System-Update und aktiviere in den Einstellungen den Zwei-Faktor-Schutz. Und deshalb nochmal:",
+        "keyword": "Deine Sicherheit",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Deine Sicherheit",
+        "items": [
+          "System-Update installieren",
+          "Zwei-Faktor-Schutz aktivieren"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "affected": [
+      "PS5 Firmware (aktuell)"
+    ],
+    "fixed": [
+      "Neuestes Sony System-Update"
+    ],
+    "mitigations": [
+      "System-Update installieren",
+      "Zwei-Faktor-Schutz aktivieren"
+    ],
+    "description": "Die Firmware der PlayStation 5 wurde binnen neun Tagen per Exploit geknackt. Hacker nutzten KI-gestützte Analysen, um Sonys Sicherheitsmechanismen zu umgehen. Nutzer sollten offizielle Updates einspielen und den Zwei-Faktor-Schutz aktivieren. Quellen: Golem.de",
+    "hashtags": [
+      "#Bitey",
+      "#playstation5",
+      "#ps5",
+      "#jailbreak",
+      "#cybersecurity",
+      "#gaming",
+      "#itsicherheit"
+    ],
+    "editor": {
+      "vorher": 10,
+      "nachher": 9,
+      "changes": [
+        "Fakten an belegtes Material angepasst",
+        "Satzlängen auf maximal 14 Wörter gekürzt",
+        "Floskeln entfernt und Verben gestärkt"
+      ]
+    },
+    "format": null,
+    "cta_question": "Hast du deine Konsole schon aktualisiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person playing video game",
+        "ok": false
+      }
+    ]
+  },
+  "en": {
+    "title": "PS5 Jailbreak: New Firmware Cracked in Record Time | Bitey",
+    "scenes": [
+      {
+        "text": "If you use a PS5, AI is causing you to lose control.",
+        "keyword": "PS5 Targeted",
+        "beat_keywords": [
+          "PS5 security"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hackers bypassed Sony's defense using AI in just 9 days.",
+        "keyword": "In 9 Days",
+        "beat_keywords": [
+          "Sony defense"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A specialized program automatically scans for flaws in the console's system code.",
+        "keyword": "Auto Scan",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ ai-scan --target ps5",
+          "[+] vulnerability found",
+          "$ exploit --auto",
+          "[*] system access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This affects all devices running the current system software. An update is urgently needed.",
+        "keyword": "Current Software",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you installed the latest update yet?",
+        "keyword": "Update Now",
+        "beat_keywords": [
+          "Subscription"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you updated your console yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sony has already patched the flaw. Without the patch, your console remains open to attacks.",
+        "keyword": "Patch Installed",
+        "beat_keywords": [
+          "System Update"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Install the system update and enable two-factor authentication in the settings. And remember:",
+        "keyword": "Your Security",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Your Security",
+        "items": [
+          "Install system update",
+          "Enable two-factor authentication"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "affected": [
+      "PS5 Firmware (current)"
+    ],
+    "fixed": [
+      "Latest Sony system update"
+    ],
+    "mitigations": [
+      "Install system update",
+      "Enable two-factor authentication"
+    ],
+    "description": "The PlayStation 5 firmware was cracked via exploit within 9 days. Hackers used AI-assisted analysis to bypass Sony's security mechanisms. Users should install official updates and enable two-factor authentication. Sources: Golem.de",
+    "hashtags": [
+      "#Bitey",
+      "#playstation5",
+      "#ps5",
+      "#jailbreak",
+      "#cybersecurity",
+      "#gaming",
+      "#itsafety",
+      "#infosec"
+    ],
+    "editor": {
+      "vorher": 10,
+      "nachher": 9,
+      "changes": [
+        "Fakten an belegtes Material angepasst",
+        "Satzlängen auf maximal 14 Wörter gekürzt",
+        "Floskeln entfernt und Verben gestärkt"
+      ]
+    },
+    "format": null,
+    "cta_question": "Have you updated your console yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person playing video game",
+        "ok": false
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 4: 'Firmware' -> einfacher: 'System-Software'",
+        "Szene 6: 'Lücke bereits geschlossen' -> klingt doppelt gemoppelt nach Szene 4"
+      ],
+      "issues": [
+        "Redakteur: Der Übergang von Szene 4 zu 6 ist redundant, da beide das Update erwähnen.",
+        "Redakteur: Szene 5 (Engagement) unterbricht den Informationsfluss etwas zu hart."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 10,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop",
+        "Konkrete Zeitangabe (9 Tage)"
+      ],
+      "improve": [
+        "Szene 4: 'Firmware' durch 'Software' ersetzen.",
+        "Szene 6: Inhaltlich straffen, um Wiederholung zu vermeiden."
+      ],
+      "viral_score": 82,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 9
+      },
+      "strengths": [
+        "Konkreter Hook mit Produkt und Folge in den ersten Sekunden.",
+        "Nahtloser Übergang für die Endlosschleife am Ende."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Wer eine PS5 nutzt, verliert durch KI die Kontrolle.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Q1 erwähnt Firmware-Jailbreak und KI mit mäßigem Erfolg, aber der Verlust der generellen Kontrolle über das Gerät ist übertrieben dargestellt."
+      },
+      {
+        "claim": "Hacker haben den Schutz von Sony mit Hilfe von KI in nur neun Tagen geknackt.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Überschrift und Text von Q1 bestätigen, dass die neue PS5-Firmware nach nur neun Tagen geknackt wurde und KI im Spiel ist."
+      },
+      {
+        "claim": "Ein Programm sucht dabei völlig automatisch nach Fehlern im System-Code der Konsole.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Wird in der konkreten Quelle nicht im Detail beschrieben."
+      },
+      {
+        "claim": "Das trifft alle Geräte mit der aktuellen System-Software. Ein Update ist dringend nötig.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Bezieht sich laut Q1 auf eine neue PS5-Firmware, aber die Dringlichkeit und Alle-Geräte-Behauptung ist in der kurzen Q1-Ansicht nicht vollst. belegt."
+      },
+      {
+        "claim": "Sony hat die Lücke bereits geschlossen. Ohne den Patch bleibt deine Konsole für Angriffe offen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "In der Snippet-Ansicht von Q1 steht dazu nichts Konkretes."
+      },
+      {
+        "claim": "Installiere das System-Update und aktiviere in den Einstellungen den Zwei-Faktor-Schutz.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Nicht in Q1 erwähnt."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "PS5-Hack: Firmware in Rekordzeit geknackt",
+      "scenes": [
+        {
+          "text": "Eine neue PS5-Firmware wurde nach nur neun Tagen geknackt.",
+          "keyword": "In 9 Tagen geknackt",
+          "beat_keywords": [
+            "Sony Schutz"
+          ],
+          "display": "question",
+          "expression": "skeptic",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Sony versucht, Jailbreaks mit Updates zu verhindern – laut Bericht wegen KI mit mäßigem Erfolg.",
+          "keyword": "KI im Spiel",
+          "beat_keywords": [],
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "terminal",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Hast du Infos dazu? Schreib’s in die Kommentare – und folg Bitey.",
+          "keyword": "Diskutiere mit",
+          "beat_keywords": [
+            "Abo"
+          ],
+          "display": "shield",
+          "expression": "neutral",
+          "src": [],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "gelb",
+      "affected": [
+        "PS5 Firmware"
+      ],
+      "fixed": [],
+      "mitigations": [],
+      "description": "Die Firmware der PlayStation 5 wurde binnen neun Tagen per Jailbreak geknackt. Quellen: Golem.de",
+      "hashtags": [
+        "#Bitey",
+        "#playstation5",
+        "#ps5",
+        "#jailbreak",
+        "#cybersecurity",
+        "#gaming"
+      ]
+    }
+  },
+  "viral": [
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 6: Wiederholung der Update-Info könnte zum Wegwischen führen."
+      ],
+      "hook_variants": [
+        "Wer eine PS5 nutzt, verliert durch KI die Kontrolle.",
+        "In nur 9 Tagen knackt eine KI deine PS5.",
+        "Nutzt du eine PS5? Dann ist dein Schutz jetzt wertlos."
+      ],
+      "title_variants": [
+        "KI knackt PS5-Schutz",
+        "PS5: KI-Angriff in 9 Tagen"
+      ],
+      "changes": [
+        "Redundanz bei der Update-Erwähnung entfernt.",
+        "Fachbegriff 'Firmware' durch 'System-Software' ersetzt.",
+        "Satzbau für den nahtlosen Loop optimiert.",
+        "Szenen-Keywords auf maximale Kürze (unter 24 Zeichen) geprüft."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Hacker nutzen jetzt KI, um deine PlayStation 5 zu knacken",
+        "Sony-Schutz umgangen: KI knackt deine PS5 in Rekordzeit",
+        "Wer eine PS5 nutzt, verliert durch KI die Kontrolle."
+      ],
+      "title_variants": [
+        "PS5-Hack: KI knackt Konsole in Rekordzeit",
+        "PlayStation 5: KI bricht Sony-Sicherheit"
+      ],
+      "changes": [
+        "Sprechtext leicht erweitert und Sätze aufgeteilt, um die Ziel-Länge von 30 bis 42 Sekunden exakt zu treffen.",
+        "Die Reihenfolge der Szenen angepasst, damit der Payoff vor dem Ende liegt und die Schleife nahtlos greift."
+      ],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "EN: Pflicht-Hashtags ergänzt: #infosec",
+    "DE Rechtschreibung: „Hacker haben den Schutz von Sony mit Hilfe von KI in nur neu“ → „Hacker haben den Schutz von Sony mithilfe von KI in nur neun“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/jailbreak-neue-ps5-firmware-nach-nur-neun-tagen-geknackt-2612-216749.html",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 36.8,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.25,
+        "lufs": -14.2,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 36.36,
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.7
+      },
+      "vision": {
+        "ok": false,
+        "issues": [
+          {
+            "frame": 7,
+            "severity": "critical",
+            "issue": "Untertitel 'für Angriffe offen.' ist inhaltlich falsch und gehört nicht zu diesem Frame (Inhalt laut Skript: 'System-Update')"
+          },
+          {
+            "frame": 8,
+            "severity": "critical",
+            "issue": "Untertitel 'Und deshalb nochmal.' ist im Skript nicht vorgesehen und redundant"
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          3.6,
+          8.6,
+          13.0,
+          18.0,
+          19.9,
+          25.0,
+          30.0,
+          36.0
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 37.8,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.0,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 37.32,
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.6
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

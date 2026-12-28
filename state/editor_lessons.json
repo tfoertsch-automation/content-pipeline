@@ -1,105 +1,110 @@
 {
-  "updated": "2026-12-27T10:11:02.019264+00:00",
-  "lessons": [
-    {
-      "text": "Jede Szene außer der letzten endet mit Punkt oder Fragezeichen – Szenen nie mit „und“, „weshalb“ oder Komma verketten.",
-      "since": "2026-12-27",
-      "source": "Claude-Redaktion Feedback Erklärvideo"
-    },
-    {
-      "text": "Jahreszahlen als Ziffern („2018“), nie ausgeschrieben.",
-      "since": "2026-12-27",
-      "source": "Claude-Redaktion Feedback Erklärvideo"
-    },
-    {
-      "text": "Zahlen von Dritten (Analysten, Medien) mit Herkunft nennen („laut Analysten“), nie dem Unternehmen zuschreiben.",
-      "since": "2026-12-27",
-      "source": "Claude-Redaktion Feedback Bug des Tages"
-    },
-    {
-      "text": "Kein Patch für Nutzer? Dann 2–3 Schritte, die Kunden jetzt selbst tun können – „kein Update nötig“ ist keine Maßnahme.",
-      "since": "2026-12-27",
-      "source": "Claude-Redaktion Feedback Bug des Tages"
-    },
-    {
-      "text": "Doppelpunkt trennt keinen Satz: auch „Was du tun kannst: …“ zählt als ein Satz, max. 14 Wörter.",
-      "since": "2026-12-25",
-      "source": "Claude-Redaktion Feedback Erklärvideo"
-    },
-    {
-      "text": "Maßnahmen-Grafik und Sprechtext gemeinsam ändern: jeder eingeblendete Punkt wird in derselben Szene gesprochen.",
-      "since": "2026-12-25",
-      "source": "Claude-Redaktion Feedback Bug des Tages"
-    },
-    {
-      "text": "Jahreszahl nur als datierter echter Vorfall aus den Quellen (wer, was, wie viele) – nie ein Jahr bloß „hörbar einbauen“.",
-      "since": "2026-12-24",
-      "source": "Claude-Redaktion Feedback Erklärvideo"
-    },
-    {
-      "text": "Hook als vollständigen, konkreten Satz mit Bild und Folge schreiben – keine kryptischen Kurzsätze.",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Jeder Satz trägt genau eine Information; max. 14 Wörter; Verben statt Substantive.",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Keine Behörden- und Nominalsprache („im Fokus“, „vorerst“) – aktive Verben nutzen: Wer tut was womit?",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Keine leeren Appelle („handle jetzt“) – immer die konkrete Handlung in wenigen Wörtern nennen.",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Keine Pauschalurteile („lokal ist sicher“) – vorsichtig und präzise formulieren („schwerer angreifbar“).",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Zahlen, Firmen und Fakten nur nennen, wenn sie explizit in den Quellen belegt sind.",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Letzte Sätze kurz halten und Puffer einplanen, damit wichtige Begriffe am Ende nicht abgeschnitten werden.",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Text und Grafiken synchronisieren: Fachbegriffe so platzieren, dass sie exakt zur visuellen Einblendung passen.",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Schleifen-Ende und Hook laut hintereinander lesen: Sie müssen einen natürlichen Satz ergeben.",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Erklärvideo bleibt beim Oberthema; Beispiele illustrieren nur, statt das Thema zu ersetzen.",
-      "since": "2026-12-23",
-      "source": "Feedback Bug des Tages"
-    },
-    {
-      "text": "Vor- und Nachteile langsamer präsentieren und mit spürbaren Sprechpausen versehen, damit das Auge mitkommt.",
-      "since": "2026-12-23",
-      "source": "Feedback Erklärvideo"
-    },
-    {
-      "text": "Keine Fakten ausschmücken: „Millionen Geräte weltweit“ oder „unerwartet hart“ nur, wenn eine Quelle das belegt.",
-      "since": "2026-12-26",
-      "source": "Redaktion Erklärvideo"
-    },
-    {
-      "text": "Grafiken bekommen Zeit durch ausführlicheres Sprechen oder weniger Text in der Grafik – nie durch lange Stille (max. ca. 1 s Pause).",
-      "since": "2026-12-26",
-      "source": "Feedback Bug des Tages"
-    }
-  ]
+ "updated": "2026-12-28T13:39:21.877861+00:00",
+ "lessons": [
+  {
+   "text": "Jeder Satz trägt genau eine Information; max. 14 Wörter; Verben statt Substantive.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Keine Behörden- und Nominalsprache („im Fokus“, „vorerst“) – aktive Verben nutzen: Wer tut was womit?",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Hook als vollständigen, konkreten Satz mit Bild und Folge schreiben – keine kryptischen Kurzsätze.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Keine leeren Appelle („handle jetzt“) – immer die konkrete Handlung in wenigen Wörtern nennen.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Zielzeit (30–50 s) strikt einhalten: Bei zu kurzem Skript relevante Quellendetails ergänzen, nie Pausen künstlich dehnen.",
+   "since": "2026-12-28",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Doppelpunkt trennt keinen Satz: auch „Was du tun kannst: …“ zählt als ein Satz, max. 14 Wörter.",
+   "since": "2026-12-25",
+   "source": "Claude-Redaktion Feedback Erklärvideo"
+  },
+  {
+   "text": "Jede Szene außer der letzten endet mit Punkt oder Fragezeichen – Szenen nie mit „und“, „weshalb“ oder Komma verketten.",
+   "since": "2026-12-27",
+   "source": "Claude-Redaktion Feedback Erklärvideo"
+  },
+  {
+   "text": "Maßnahmen-Grafik und Sprechtext gemeinsam ändern: jeder eingeblendete Punkt wird in derselben Szene gesprochen.",
+   "since": "2026-12-25",
+   "source": "Claude-Redaktion Feedback Bug des Tages"
+  },
+  {
+   "text": "Text und Grafiken synchronisieren: Fachbegriffe so platzieren, dass sie exakt zur visuellen Einblendung passen.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Kein Patch für Nutzer? Dann 2–3 Schritte, die Kunden jetzt selbst tun können – „kein Update nötig“ ist keine Maßnahme.",
+   "since": "2026-12-27",
+   "source": "Claude-Redaktion Feedback Bug des Tages"
+  },
+  {
+   "text": "Keine Pauschalurteile („lokal ist sicher“) – vorsichtig und präzise formulieren („schwerer angreifbar“).",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Zahlen, Firmen und Fakten nur nennen, wenn sie explizit in den Quellen belegt sind.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Jahreszahl nur als datierter echter Vorfall aus den Quellen (wer, was, wie viele) – nie ein Jahr bloß „hörbar einbauen“.",
+   "since": "2026-12-24",
+   "source": "Claude-Redaktion Feedback Erklärvideo"
+  },
+  {
+   "text": "Jahreszahlen als Ziffern („2018“), nie ausgeschrieben.",
+   "since": "2026-12-27",
+   "source": "Claude-Redaktion Feedback Erklärvideo"
+  },
+  {
+   "text": "Zahlen von Dritten (Analysten, Medien) mit Herkunft nennen („laut Analysten“), nie dem Unternehmen zuschreiben.",
+   "since": "2026-12-27",
+   "source": "Claude-Redaktion Feedback Bug des Tages"
+  },
+  {
+   "text": "Keine Fakten ausschmücken: „Millionen Geräte weltweit“ oder „unerwartet hart“ nur, wenn eine Quelle das belegt.",
+   "since": "2026-12-26",
+   "source": "Redaktion Erklärvideo"
+  },
+  {
+   "text": "Erklärvideo bleibt beim Oberthema; Beispiele illustrieren nur, statt das Thema zu ersetzen.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Schleifen-Ende und Hook laut hintereinander lesen: Sie müssen einen natürlichen Satz ergeben.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Letzte Sätze kurz halten und Puffer einplanen, damit wichtige Begriffe am Ende nicht abgeschnitten werden.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Vor- und Nachteile langsamer präsentieren und mit spürbaren Sprechpausen versehen, damit das Auge mitkommt.",
+   "since": "2026-12-23",
+   "source": "Feedback Erklärvideo"
+  },
+  {
+   "text": "Grafiken bekommen Zeit durch ausführlicheres Sprechen oder weniger Text in der Grafik – nie durch lange Stille (max. ca. 1 s Pause).",
+   "since": "2026-12-26",
+   "source": "Feedback Bug des Tages"
+  }
+ ]
 }

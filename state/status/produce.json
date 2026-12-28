@@ -1,41 +1,59 @@
 {
   "stage": "produce",
   "day": "2026-12-28",
-  "started": "2026-12-28T10:40:29.317318+00:00",
+  "started": "2026-12-28T13:28:29.711182+00:00",
   "ok": true,
   "jobs": [
     {
-      "kind": "explain",
+      "kind": "threat",
       "ok": true,
-      "version": 2,
-      "title": "KI-Hacker: Wenn Software Krankenhäuser lahmlegt | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-28-v2",
-      "factcheck_ok": true,
+      "version": 3,
+      "title": "PS5-Jailbreak: Neue Firmware in Rekordzeit geknackt | Bitey",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-28-v3",
+      "factcheck_ok": false,
       "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 89%)",
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 90%)",
         "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
       },
       "score": 9,
-      "viral": 88,
+      "viral": 92,
       "qa": {
         "de": false,
+        "en": true
+      }
+    },
+    {
+      "kind": "explain",
+      "ok": true,
+      "version": 3,
+      "title": "KI-Hacker attackieren Krankenhäuser | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-28-v3",
+      "factcheck_ok": true,
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
+      },
+      "score": 9,
+      "viral": 92,
+      "qa": {
+        "de": true,
         "en": false
       }
     }
   ],
-  "finished": "2026-12-28T10:47:10.705111+00:00",
-  "version": 2,
-  "title": "KI-Hacker: Wenn Software Krankenhäuser lahmlegt | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-28-v2",
+  "finished": "2026-12-28T13:44:14.757914+00:00",
+  "version": 3,
+  "title": "KI-Hacker attackieren Krankenhäuser | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-28-v3",
   "factcheck_ok": true,
   "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 89%)",
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 84%)",
     "en": "gemini-3.8-flash-tts / Charon (Abgleich 96%)"
   },
   "score": 9,
-  "viral": 88,
+  "viral": 92,
   "qa": {
-    "de": false,
+    "de": true,
     "en": false
   }
 }

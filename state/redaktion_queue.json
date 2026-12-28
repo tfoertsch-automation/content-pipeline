@@ -287,5 +287,45 @@
       "from_storyboard": false
     },
     "nachtraege": []
+  },
+  {
+    "day": "2026-12-28",
+    "kind": "threat",
+    "version": 3,
+    "text": "Automatische Abnahme (Video) nicht bestanden – selbst beheben: KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-3.5-flash-lite, gemini-flash-lite-latest); Bildprüfung: 2 Fehler: Untertitel 'für Angriffe offen.' ist inhaltlich falsch und g; Untertitel 'Und deshalb nochmal.' ist im Skript nicht vorges",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-28T13:38:45.950141+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-3.5-flash-lite, gemini-flash-lite-latest); Bildprüfung: 2 Fehler: Untertitel 'für Angriffe offen.' ist inhaltlich falsch und g; Untertitel 'Und deshalb nochmal.' ist im Skript nicht vorges",
+      "received": "2026-12-28T13:38:45.949982+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
+  },
+  {
+    "day": "2026-12-28",
+    "kind": "explain",
+    "version": 3,
+    "text": "Automatische Abnahme (Video) nicht bestanden – selbst beheben: Länge: 35 s · Ziel 40–50 s; KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-3.5-flash-lite, gemini-flash-lite-latest)",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-28T13:44:12.716928+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Länge: 35 s · Ziel 40–50 s; KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-3.5-flash-lite, gemini-flash-lite-latest)",
+      "received": "2026-12-28T13:44:12.716689+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]

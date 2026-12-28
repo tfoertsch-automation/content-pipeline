@@ -29,6 +29,20 @@
       ],
       "title_de": "PS5-Hack: KI knackt Konsole in Rekordzeit | Bitey",
       "title_en": "PS5 Hack: AI Cracks Console in Record Time | Bitey"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-28T13:38:46.299135+00:00",
+      "held": true,
+      "feedback": "Nachbessern: Länge: 25 s · Ziel 30–42 s",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-28-v3",
+      "topic_id": null,
+      "improve": [
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-3.5-flash-lite, gemini-flash-lite-latest)",
+        "Bildprüfung: 2 Fehler: Untertitel 'für Angriffe offen.' ist inhaltlich falsch und g; Untertitel 'Und deshalb nochmal.' ist im Skript nicht vorges"
+      ],
+      "title_de": "PS5-Jailbreak: Neue Firmware in Rekordzeit geknackt | Bitey",
+      "title_en": "PS5 Jailbreak: New Firmware Cracked in Record Time | Bitey"
     }
   ],
   "status": "awaiting_approval"

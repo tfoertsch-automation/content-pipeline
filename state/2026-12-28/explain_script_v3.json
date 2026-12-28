@@ -1,0 +1,735 @@
+{
+  "de": {
+    "title": "KI-Hacker attackieren Krankenhäuser | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Hacker greifen mit KI dein Krankenhaus an und legen alles lahm.",
+        "keyword": "Klinik-Hack durch KI",
+        "beat_keywords": [
+          "Krankenhaus"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "In Florida arbeiteten Ärzte 2026 deshalb wieder mit Stift und Papier.",
+        "keyword": "Rückfall auf Papier",
+        "beat_keywords": [
+          "Dezember 2026"
+        ],
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Software ARTEX sucht dabei völlig automatisch nach offenen digitalen Türen.",
+        "keyword": "Software ARTEX sucht",
+        "beat_keywords": [
+          "Software"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Haupteingang",
+          "check": "Personal-Ausweis",
+          "back": "Hintertür",
+          "inside": "Patientenakte"
+        }
+      },
+      {
+        "text": "Das Programm geht in drei Schritten vor: Lücken finden, Rechte stehlen, Daten kopieren.",
+        "keyword": "Drei Angriffsschritte",
+        "beat_keywords": [],
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lücken finden",
+          "Rechte stehlen",
+          "Daten kopieren"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Mensch braucht Pausen. Die KI ist extrem schnell und schafft Tausende Angriffe.",
+        "keyword": "KI greift massenhaft",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Mensch",
+            "subtitle": "Langsam",
+            "points": [
+              "Braucht Pausen"
+            ]
+          },
+          {
+            "title": "KI",
+            "subtitle": "Extrem schnell",
+            "points": [
+              "Tausende Angriffe"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Welches Passwort nutzt du noch doppelt? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Firma ThreatLocker meldete 2026 deshalb dreißigmal mehr Angriffe als früher.",
+        "keyword": "Massiver Anstieg 2026",
+        "beat_keywords": [
+          "ThreatLocker"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Kliniken müssen jetzt den Fernzugriff prüfen und alle Passwörter ändern.",
+        "keyword": "Fernzugriff jetzt prüfen",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutzmaßnahmen",
+        "items": [
+          "Fernzugriff prüfen",
+          "Passwörter ändern"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Solche Angriffe starten vollautomatisch in Sekunden — und deshalb nochmal:",
+        "keyword": "Angriffe in Sekunden",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "description": "KI-Agenten wie ARTEX automatisieren Cyberangriffe auf Krankenhäuser und Behörden. Die Geschwindigkeit der Angriffe hat sich laut Experten im Jahr 2026 vervielfacht. Quellen: BleepingComputer / Orlando Health Report 2026.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#ki",
+      "#hacker",
+      "#krankenhaus",
+      "#artex",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 8,
+      "nachher": 10,
+      "changes": [
+        "Sätze auf maximal 14 Wörter gekürzt.",
+        "Fakten exakt aus den Orlando-Health-Quellen übernommen.",
+        "Jahre als Ziffern integriert.",
+        "Schleifen-Brücke nahtlos an den ersten Satz angepasst.",
+        "Keine unbelegten Behauptungen oder Füllwörter genutzt."
+      ]
+    },
+    "bg_motif": "shield",
+    "cta_question": "Welches Passwort nutzt du noch doppelt?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "busy hospital hallway",
+        "ok": false
+      },
+      {
+        "scene": 2,
+        "query": "doctor writing prescription",
+        "ok": false
+      }
+    ]
+  },
+  "en": {
+    "title": "AI Hackers Target Hospitals | Bitey explains",
+    "scenes": [
+      {
+        "text": "AI hackers are targeting your hospital and shutting everything down.",
+        "keyword": "AI hospital hack",
+        "beat_keywords": [
+          "Hospital"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "In Florida in 2026, doctors had to switch back to pen and paper.",
+        "keyword": "Back to paper",
+        "beat_keywords": [
+          "December 2026"
+        ],
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The ARTEX software scans completely automatically for open digital doors.",
+        "keyword": "ARTEX software scans",
+        "beat_keywords": [
+          "Software"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Main entrance",
+          "check": "ID badge",
+          "back": "Backdoor",
+          "inside": "Patient record"
+        }
+      },
+      {
+        "text": "The program runs in three steps: find vulnerabilities, steal privileges, copy data.",
+        "keyword": "Three attack steps",
+        "beat_keywords": [],
+        "display": "kev",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find vulnerabilities",
+          "Steal privileges",
+          "Copy data"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Humans need breaks. AI is extremely fast and launches thousands of attacks.",
+        "keyword": "AI attacks massively",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Human",
+            "subtitle": "Slow",
+            "points": [
+              "Needs breaks"
+            ]
+          },
+          {
+            "title": "AI",
+            "subtitle": "Extremely fast",
+            "points": [
+              "Thousands of attacks"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Which password do you still reuse? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "ThreatLocker reported 30 times more attacks in 2026 than ever before.",
+        "keyword": "Massive surge in 2026",
+        "beat_keywords": [
+          "ThreatLocker"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hospitals must now audit remote access and change all passwords.",
+        "keyword": "Audit remote access",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Mitigations",
+        "items": [
+          "Audit remote access",
+          "Change passwords"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Such attacks launch fully automated in seconds — that's why:",
+        "keyword": "Attacks in seconds",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "description": "AI agents like ARTEX automate cyberattacks on hospitals and public authorities. According to experts, attack speeds multiplied in 2026. Sources: BleepingComputer / Orlando Health Report 2026.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#ai",
+      "#hacker",
+      "#hospital",
+      "#artex",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 8,
+      "nachher": 10,
+      "changes": [
+        "Translated all fields to English.",
+        "Kept exact scene count and metrics.",
+        "Ensured natural international IT tone."
+      ]
+    },
+    "bg_motif": "shield",
+    "cta_question": "Which password do you still reuse?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "busy hospital hallway",
+        "ok": false
+      },
+      {
+        "scene": 2,
+        "query": "doctor writing prescription",
+        "ok": false
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 5,
+      "hook_score": 6,
+      "laien_score": 5,
+      "laien_issues": [
+        "Szene 3: '<Zitat>' -> einfacher: '...'"
+      ],
+      "issues": [
+        "Redakteur: Falsche Reihenfolge der Szenen, fehlende Schleife am Ende, CTA-Aufruf am Ende war nicht erlaubt."
+      ],
+      "scorecard": {
+        "hook": 6,
+        "verstaendlich": 5,
+        "spannung": 6,
+        "nutzen": 5,
+        "emotion": 6,
+        "bildsprache": 6,
+        "ende": 4
+      },
+      "strengths": [
+        "Aktuelles Thema",
+        "Klare Maßnahmen"
+      ],
+      "improve": [],
+      "viral_score": 65,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Sofort greifbarer Einstieg mit hohem Alltagsbezug.",
+        "Klare Struktur mit Flow und konkreten Maßnahmen."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Hacker greifen mit KI dein Krankenhaus an und legen alles lahm.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "AI-powered ARTEX cyberattack forced Orlando Health to take IT systems offline."
+      },
+      {
+        "claim": "In Florida arbeiteten Ärzte 2026 deshalb wieder mit Stift und Papier.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Florida healthcare system Orlando Health... outage has forced healthcare workers to switch to pen and paper. ARTEX launched July 2026."
+      },
+      {
+        "claim": "Die Software ARTEX sucht dabei völlig automatisch nach offenen digitalen Türen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "ARTEX is an AI-powered penetration testing framework... uses AI agents to automate various stages of a cyberattack, including discovering and exploiting vulnerabilities."
+      },
+      {
+        "claim": "Das Programm geht in drei Schritten vor: Lücken finden, Rechte stehlen, Daten kopieren.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "discovering and exploiting vulnerabilities, escalating privileges, and translating/stealing data."
+      },
+      {
+        "claim": "Ein Mensch braucht Pausen. Die KI ist extrem schnell und schafft Tausende Angriffe.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Danny Jenkins noted speed with thousands of attempts in minutes."
+      },
+      {
+        "claim": "Die Firma ThreatLocker meldete 2026 deshalb dreißigmal mehr Angriffe als früher.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Danny Jenkins, CEO of ThreatLocker... seeing an approximately thirty-fold alerts of exploits being ringfenced on servers."
+      },
+      {
+        "claim": "Kliniken müssen jetzt den Fernzugriff prüfen und alle Passwörter ändern.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Orlando Health requiring password resets; general hardening/restricting access recommended."
+      },
+      {
+        "claim": "Solche Angriffe starten vollautomatisch in Sekunden — und deshalb nochmal:",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Automated framework operating at high speed (thousands of attempts in minutes)."
+      }
+    ],
+    "all_ok": true,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 65,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 5: Text zu abstrakt."
+      ],
+      "hook_variants": [
+        "Hacker greifen dein Krankenhaus an und legen alles lahm."
+      ],
+      "title_variants": [
+        "KI-Hacker im Krankenhaus | Bitey erklärt"
+      ],
+      "changes": [
+        "Szenenreihenfolge korrigiert",
+        "Endlosschleife eingebaut",
+        "unerlaubten CTA entfernt"
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Hacker greifen mit KI dein Krankenhaus an.",
+        "Krankenhäuser unter KI-Beschuss: Was Patienten jetzt wissen müssen",
+        "Wenn die Klinik-Software plötzlich streikt"
+      ],
+      "title_variants": [
+        "KI-Hacker im Krankenhaus | Bitey erklärt",
+        "Wenn Künstliche Intelligenz Kliniken lahmlegt"
+      ],
+      "changes": [],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Titel mit Signatur: „AI Hackers Target Hospitals | Bitey explains“",
+    "DE Szene 1: „Krankenhaus bedroht“ → „Klinik-Hack durch KI“",
+    "EN Szene 1: „Hospital under attack“ → „AI hospital hack“",
+    "DE Szene 2: „Stift und Papier“ → „Rückfall auf Papier“",
+    "EN Szene 2: „Pen and paper“ → „Back to paper“",
+    "DE Szene 3: „ARTEX sucht Türen“ → „Software ARTEX sucht“",
+    "EN Szene 3: „ARTEX scans doors“ → „ARTEX software scans“",
+    "DE Szene 4: „Drei Schritte“ → „Drei Angriffs-Schritte“",
+    "EN Szene 4: „Three steps“ → „Three attack steps“",
+    "DE Szene 5: „KI ist schneller“ → „KI greift massenhaft an“",
+    "EN Szene 5: „AI is faster“ → „AI attacks massively“",
+    "DE Szene 6: „Dreißigmal mehr Angriffe“ → „Massiver Anstieg 2026“",
+    "EN Szene 6: „30x more attacks“ → „Massive surge in 2026“",
+    "DE Szene 7: „Schutzmaßnahmen“ → „Fernzugriff jetzt prüfen“",
+    "EN Szene 7: „Mitigations“ → „Audit remote access“",
+    "DE Szene 5: Halbsatz-Ende entfernt → „KI greift massenhaft“",
+    "DE Rechtschreibung: „Drei Angriffs-Schritte“ → „Drei Angriffsschritte“",
+    "EN Rechtschreibung: „Such attacks launch fully automated in seconds —. That's why“ → „Such attacks launch fully automated in seconds — that's why:“"
+  ],
+  "art": [
+    "Szene 3: doors (bypass) – Die Analogie 'doors' visualisiert die digitalen Zugänge und das Umgehen von Kontrollen durch die KI im Krankenhaus.",
+    "Hintergrund-Motiv: shield"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 40.1,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.01,
+        "lufs": -14.4,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 39.64,
+        "fixed": [
+          "Lautheit -18.0 LUFS (Ziel -14)"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.8
+      },
+      "vision": {
+        "ok": true,
+        "issues": [
+          {
+            "frame": 1,
+            "severity": "minor",
+            "issue": "Kopfzeile zeigt 'BITEY · ERKLÄRT' statt nur 'BITEY' und das Datum weicht vom Skript ab."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          3.8,
+          8.8,
+          13.1,
+          18.2,
+          23.0,
+          26.9,
+          31.5,
+          35.4,
+          39.3
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 42.7,
+        "critical": [
+          "Bild/Ton versetzt: Szenenwechsel bis 0.48 s neben dem Stimmeinsatz"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.48,
+        "lufs": -14.2,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 42.33,
+        "fixed": [
+          "Lautheit -17.1 LUFS (Ziel -14)"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.1
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
