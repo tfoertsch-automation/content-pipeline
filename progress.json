@@ -8,12 +8,12 @@
  "2026-12-28:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Korrektur des Faktenprüfers verworfen (hätte Pflicht-Szenen/Länge entfernt) – Hi",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 1: „PS5 in Gefahr“ → „KI knackt deine PS5“; EN Szene 1: ",
+  "n": 5,
   "of": 6,
   "started": "2026-12-28T09:41:28.994669+00:00",
-  "updated": "2026-12-28T09:51:49.214058+00:00",
+  "updated": "2026-12-28T10:09:35.744355+00:00",
   "run": "52268238659"
  }
 }
