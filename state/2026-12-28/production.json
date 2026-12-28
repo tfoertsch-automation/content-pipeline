@@ -1,0 +1,20 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": false,
+      "created": "2026-12-28T10:18:24.790556+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "improve": [
+        "Szene 1: Hook-Typ wechseln, um Abnutzungseffekte zu vermeiden.",
+        "Szene 6: Mitigations vorziehen und mit Mascot-Szene für perfekten Loop abschließen."
+      ],
+      "title_de": "PS5-Hack: KI knackt Konsole in Rekordzeit | Bitey",
+      "title_en": "PS5 Hack: AI Cracks Console in Record Time | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}

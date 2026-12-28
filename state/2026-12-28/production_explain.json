@@ -1,0 +1,21 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": false,
+      "created": "2026-12-28T10:27:03.378579+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "ai-powered-attacks",
+      "improve": [
+        "Szene 3: Sätze kürzen.",
+        "Szene 5: Sprechpause einbauen.",
+        "Szene 7: Listen-Anzahl nennen."
+      ],
+      "title_de": "KI-Hacker: Wenn Software Krankenhäuser lahmlegt | Bitey erklärt",
+      "title_en": "AI Hackers: When Software Paralyzes Hospitals | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

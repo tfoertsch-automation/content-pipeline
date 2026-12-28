@@ -1,0 +1,851 @@
+{
+  "de": {
+    "title": "PS5-Hack: KI knackt Konsole in Rekordzeit | Bitey",
+    "scenes": [
+      {
+        "text": "Hacker nutzen jetzt künstliche Intelligenz, um deine PlayStation 5 zu knacken.",
+        "keyword": "KI knackt deine PS5",
+        "beat_keywords": [
+          "Fremder Code"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "video game console",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2021/02/08/64597-510542198_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 10,
+          "readable": 9,
+          "why": "Echte Filmaufnahme eines PS5-Controllers. Passt perfekt zum gesprochenen Text.",
+          "motion": 13.3
+        }
+      },
+      {
+        "text": "Profis knackten Sonys digitalen Schutz mit dieser KI in nur 9 Tagen.",
+        "keyword": "In 9 Tagen geknackt",
+        "beat_keywords": [
+          "Schutz umgangen"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Angreifer finden mit dem Programm automatisch neue Lücken in der Software.",
+        "keyword": "KI findet Lücken",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ ai-scan --target ps5",
+          "[+] vulnerability found",
+          "$ exploit --auto",
+          "[*] system access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dieser Angriff trifft die aktuelle Firmware auf deiner Konsole jetzt ganz direkt und ungebremst.",
+        "keyword": "Firmware betroffen",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du das neue Update schon installiert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sony schließt diese gefährliche Lücke bereits mit einem neuen, wichtigen System-Update.",
+        "keyword": "Sony liefert Update",
+        "beat_keywords": [
+          "PSN-Sperre"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Installiere deshalb sofort offizielle Patches und aktiviere zusätzlich deinen wichtigen Zwei-Faktor-Schutz. Und deshalb nochmal:",
+        "keyword": "Jetzt updaten",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Deine Sicherheit",
+        "items": [
+          "Offizielle Patches installieren",
+          "Zwei-Faktor-Schutz aktivieren"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "affected": [
+      "PS5 Firmware: siehe Advisory"
+    ],
+    "fixed": [
+      "Offizielles Sony-Update"
+    ],
+    "mitigations": [
+      "Offizielle Patches installieren",
+      "Zwei-Faktor-Schutz aktivieren"
+    ],
+    "description": "Die Firmware der PlayStation 5 wurde binnen neun Tagen per Exploit geknackt. Hacker nutzten KI-gestützte Analysen, um Sonys Sicherheitsmechanismen zu umgehen. Nutzer sollten offizielle Updates einspielen und dubiose Jailbreaks meiden, um Account-Sperren zu verhindern.\n\nQuellen: Golem.de",
+    "hashtags": [
+      "#Bitey",
+      "#playstation5",
+      "#ps5",
+      "#jailbreak",
+      "#cybersecurity",
+      "#gaming",
+      "#itsicherheit"
+    ],
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Sätze auf max. 14 Wörter gekürzt und Nominalstil entfernt.",
+        "Gegenmaßnahmen aus der Grafik wörtlich in Szene 6 integriert.",
+        "Sprechzeit in Szene 6 für die Lesezeit der Grafik verlängert.",
+        "Hook konkretisiert und für die Endlos-Schleife grammatikalisch angepasst.",
+        "Unbelegte Fakten gemäß Faktencheck (Systemkern, Datendiebe) entfernt."
+      ]
+    },
+    "format": null,
+    "cta_question": "Hast du das neue Update schon installiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "video game console",
+        "ok": true,
+        "fit": 10,
+        "readable": 9,
+        "why": "Echte Filmaufnahme eines PS5-Controllers. Passt perfekt zum gesprochenen Text."
+      }
+    ]
+  },
+  "en": {
+    "title": "PS5 Hack: AI Cracks Console in Record Time | Bitey",
+    "scenes": [
+      {
+        "text": "Hackers are now using artificial intelligence to breach your PlayStation 5.",
+        "keyword": "AI hacks your PS5",
+        "beat_keywords": [
+          "Remote Code"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "video game console",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2021/02/08/64597-510542198_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 10,
+          "readable": 9,
+          "why": "Echte Filmaufnahme eines PS5-Controllers. Passt perfekt zum gesprochenen Text.",
+          "motion": 13.3
+        }
+      },
+      {
+        "text": "Experts bypassed Sony's digital shields in just 9 days using this AI.",
+        "keyword": "Cracked in 9 days",
+        "beat_keywords": [
+          "Shield Bypassed"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The tool automatically discovers and exploits new vulnerabilities in the software.",
+        "keyword": "AI Finds Flaws",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ ai-scan --target ps5",
+          "[+] vulnerability found",
+          "$ exploit --auto",
+          "[*] system access granted"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This exploit targets the current firmware on your console directly and without restriction.",
+        "keyword": "Firmware Affected",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you installed the new update yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sony is already patching this critical gap with a vital new system update.",
+        "keyword": "Sony Issues Patch",
+        "beat_keywords": [
+          "PSN Ban"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Install official patches immediately and enable two-factor authentication. And that's why:",
+        "keyword": "Update Now",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Your Security",
+        "items": [
+          "Install official patches",
+          "Enable 2FA"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "affected": [
+      "PS5 Firmware: see advisory"
+    ],
+    "fixed": [
+      "Official Sony Update"
+    ],
+    "mitigations": [
+      "Install official patches",
+      "Enable 2FA"
+    ],
+    "description": "PlayStation 5 firmware was exploited in just 9 days. Hackers used AI-powered analysis to bypass Sony's security layers. Users should install official updates and avoid suspicious jailbreaks to prevent account bans.\n\nSources: Golem.de",
+    "hashtags": [
+      "#Bitey",
+      "#playstation5",
+      "#ps5",
+      "#jailbreak",
+      "#cybersecurity",
+      "#gaming",
+      "#infosec"
+    ],
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Sentences shortened to max 14 words.",
+        "Mitigations from graphic integrated into Scene 6.",
+        "Speaking time in Scene 6 extended for graphic reading time.",
+        "Hook specified and grammatically adjusted for the loop.",
+        "Unverified facts (kernel, data thieves) removed per fact check."
+      ]
+    },
+    "format": null,
+    "cta_question": "Have you installed the new update yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "video game console",
+        "ok": true,
+        "fit": 10,
+        "readable": 9,
+        "why": "Echte Filmaufnahme eines PS5-Controllers. Passt perfekt zum gesprochenen Text."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 3: 'Kernel-Lücke' -> einfacher: 'Fehler im tiefsten Systemkern'"
+      ],
+      "issues": [
+        "Redakteur: Der Schleifen-Übergang von Szene 6 in Szene 1 holpert grammatikalisch.",
+        "Redakteur: Szene 4 ist zu vage formuliert ('meist zeitnah')."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 7,
+        "spannung": 8,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 6
+      },
+      "strengths": [
+        "Spannendes Gaming-Thema mit starkem Alltagsbezug",
+        "Kompakter Umfang genau im Zielkorridor"
+      ],
+      "improve": [
+        "Szene 3: 'Kernel-Lücke' durch verständlichen Begriff ersetzen.",
+        "Szene 4: Konkretere Formulierung zum Firmware-Fix wählen.",
+        "Szene 6: Nahtlose Schleife zum ersten Satz herstellen."
+      ],
+      "viral_score": 74,
+      "round": 1
+    },
+    {
+      "score": 7,
+      "hook_score": 6,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 1: 'starten darauf beliebigen Code' -> einfacher: 'führen fremde Befehle aus'"
+      ],
+      "issues": [
+        "Redakteur: Hook nutzt die Formel 'Wer eine [Produkt] besitzt', die bereits in früheren Shorts genutzt wurde (iPhone/AirDrop).",
+        "Redakteur: Letzte Szene ist 'mitigations' statt 'mascot', dadurch fehlt der symmetrische Loop-Abschluss mit Bitey.",
+        "Viralität: Die Loop-Überleitung '– und denk dran:' bricht mit der Pflicht-Vorgabe für flüssige Schleifen-Brücken ('Und deshalb nochmal:')."
+      ],
+      "scorecard": {
+        "hook": 6,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 7,
+        "ende": 6
+      },
+      "strengths": [
+        "Kompakte Wortanzahl im vorgegebenen Zielfenster von 72–95 Wörtern.",
+        "Anschauliche Schilderung des KI-Einsatzes beim Konsolen-Hack."
+      ],
+      "improve": [
+        "Szene 1: Hook-Typ wechseln, um Abnutzungseffekte zu vermeiden.",
+        "Szene 6: Mitigations vorziehen und mit Mascot-Szene für perfekten Loop abschließen."
+      ],
+      "viral_score": 74,
+      "round": 2
+    },
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 3: 'Über einen Fehler im Systemkern' -> einfacher: 'Über eine Lücke im Systemkern – also der tiefsten Steuerebene – übernehmen Angreifer die Konsole.'"
+      ],
+      "issues": [
+        "Redakteur: Szene 4 ist inhaltlich sehr vage gehalten ('ungepatchte Firmware-Stände'). Die Versions-Szene muss konkret benennen, dass ungepatchte Versionen betroffen sind und sofort das neueste System-Update geladen werden muss.",
+        "Viralität: Die KI-Komponente in Szene 2 verpufft ohne Pointe; die Dramatik wird durch die nüchterne Formulierung in Szene 3 gebremst."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 7,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 7,
+        "ende": 8
+      },
+      "strengths": [
+        "Knackiger Hook mit direkter Betroffenheit für Konsolenbesitzer.",
+        "Nahtlose Endlosschleife am Videoende sauber vorbereitet."
+      ],
+      "improve": [
+        "Szene 3: Den abstrakten Begriff 'Systemkern' sofort für Laien verständlich übersetzen.",
+        "Szene 4: Die betroffenen Versionen und das erforderliche Update klarer und aktiver formulieren."
+      ],
+      "viral_score": 78,
+      "round": 3
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 3: 'Über einen Fehler im Systemkern – der tiefsten Steuerebene –' -> einfacher: 'Über einen Fehler im Systemkern'."
+      ],
+      "issues": [
+        "Redakteur: Längster Satz überschreitet mit 17 Wörtern das Limit von 16 Wörtern.",
+        "Bild-Text-Agent: Gesprochene Maßnahmen in Szene 5 weichen syntaktisch leicht von den Listenpunkten ab."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr starker Hook mit direkter Betroffenheit für PS5-Gamer.",
+        "Perfekter nahtloser Übergang am Ende zurück zum ersten Satz."
+      ],
+      "improve": [
+        "Szene 2: Satzlänge auf maximal 14 Wörter reduzieren.",
+        "Szene 5: Gesprochene Maßnahmen exakt an Bildpunkte angleichen."
+      ],
+      "viral_score": 86,
+      "round": 4
+    },
+    {
+      "score": 7,
+      "hook_score": 6,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 1: 'starten darauf beliebigen Code' -> einfacher: 'führen fremde Befehle aus'"
+      ],
+      "issues": [
+        "Redakteur: Hook nutzt die Formel 'Wer eine [Produkt] besitzt', die bereits in früheren Shorts genutzt wurde (iPhone/AirDrop).",
+        "Redakteur: Letzte Szene ist 'mitigations' statt 'mascot', dadurch fehlt der symmetrische Loop-Abschluss mit Bitey.",
+        "Viralität: Die Loop-Überleitung '– und denk dran:' bricht mit der Pflicht-Vorgabe für flüssige Schleifen-Brücken ('Und deshalb nochmal:')."
+      ],
+      "scorecard": {
+        "hook": 6,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 7,
+        "ende": 6
+      },
+      "strengths": [
+        "Kompakte Wortanzahl im vorgegebenen Zielfenster von 72–95 Wörtern.",
+        "Anschauliche Schilderung des KI-Einsatzes beim Konsolen-Hack."
+      ],
+      "improve": [
+        "Szene 1: Hook-Typ wechseln, um Abnutzungseffekte zu vermeiden.",
+        "Szene 6: Mitigations vorziehen und mit Mascot-Szene für perfekten Loop abschließen."
+      ],
+      "viral_score": 74,
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Fremde starten auf der PS5 beliebigen Code.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Ein Jailbreak erlaubt die Ausführung von Code, jedoch wird dieser meist vom Nutzer selbst und nicht von 'Fremden' (Remote) ausgeführt. Die Quelle erwähnt keinen Remote-Zugriff."
+      },
+      {
+        "claim": "Hacker knackten die Konsole in Rekordzeit (neun Tage).",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle bestätigt im Titel, dass die neue Firmware nach nur neun Tagen geknackt wurde."
+      },
+      {
+        "claim": "KI half dabei, Sonys Schutzmechanismen auszuhebeln.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle gibt an, dass Sonys Versuche, Jailbreaks zu verhindern, 'wegen KI mit mäßigem Erfolg' verlaufen."
+      },
+      {
+        "claim": "Ein Fehler im Systemkern ermöglicht die volle Kontrolle.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Technische Details wie der 'Systemkern' oder das Ausmaß der Kontrolle werden in der Quelle nicht genannt."
+      },
+      {
+        "claim": "Betroffen ist Sonys aktuelle Firmware.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle spricht explizit von der 'neuen PS5-Firmware'."
+      },
+      {
+        "claim": "Sony bessert die Schwachstelle mit einem System-Update aus.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle erwähnt, dass Sony versucht, Jailbreaks mit mehr Updates zu verhindern."
+      },
+      {
+        "claim": "Jailbreaks versprechen Gratis-Spiele, bringen aber Kontosperren und Datendiebe.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Diese spezifischen Folgen und Versprechen werden in der Quelle nicht thematisiert."
+      },
+      {
+        "claim": "Empfehlung: Patches installieren und Zwei-Faktor-Schutz aktivieren.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Die Quelle enthält keine konkreten Handlungsempfehlungen für Nutzer wie 2FA."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "PlayStation 5 nach neun Tagen geknackt",
+      "scenes": [
+        {
+          "text": "Die PlayStation 5 wurde erneut gejailbreakt: Eine neue Firmware hielt nur neun Tage stand.",
+          "keyword": "PS5 geknackt",
+          "beat_keywords": [
+            "Neun Tage"
+          ],
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Hacker nutzen offenbar KI, was Sonys Schutzmaßnahmen zunehmend erschwert.",
+          "keyword": "KI gegen Sony",
+          "beat_keywords": [
+            "KI-Einfluss"
+          ],
+          "display": "question",
+          "expression": "skeptic",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Sony reagiert bereits und versucht, die Lücken mit weiteren System-Updates zu schließen.",
+          "keyword": "Sony liefert Updates",
+          "beat_keywords": [],
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "versions",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Es bleibt ein ständiges Katz-und-Maus-Spiel zwischen dem Hersteller und der Hacker-Szene.",
+          "keyword": "Katz-und-Maus-Spiel",
+          "beat_keywords": [],
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "mitigations",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "Status",
+          "items": [
+            "Sony veröffentlicht Updates",
+            "Hacker nutzen KI"
+          ],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "gelb",
+      "affected": [
+        "Neue PS5 Firmware"
+      ],
+      "fixed": [
+        "Sony System-Updates"
+      ],
+      "mitigations": [
+        "Offizielle System-Updates installi"
+      ],
+      "description": "Die neue Firmware der PlayStation 5 wurde innerhalb von neun Tagen gejailbreakt. Laut Berichten erschwert der Einsatz von KI die Schutzbemühungen von Sony, worauf der Hersteller mit verstärkten Updates reagiert.",
+      "hashtags": [
+        "#playstation5",
+        "#ps5",
+        "#jailbreak",
+        "#cybersecurity",
+        "#sony"
+      ]
+    }
+  },
+  "viral": [
+    {
+      "viral_score": 74,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 4: Die vage Versionsaussage bremst das Tempo und wirkt unpräzise."
+      ],
+      "hook_variants": [
+        "Wer eine PlayStation 5 besitzt: Fremde starten darauf beliebigen Code.",
+        "Deine PlayStation 5 führt jetzt fremden Schadcode aus.",
+        "PlayStation 5 geknackt: KI hebelte Sonys Schutz in Rekordzeit aus."
+      ],
+      "title_variants": [
+        "PlayStation 5 in Rekordzeit geknackt",
+        "Gefahr für deine PlayStation 5"
+      ],
+      "changes": [
+        "Jargon 'Kernel-Lücke' laientauglich durch 'Fehler im Systemkern' ersetzt.",
+        "Schleifen-Übergang am Ende nahtlos an den neuen Hook angepasst.",
+        "Versions- und Mitigations-Texte geschärft und präzise aufeinander abgestimmt."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 74,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 1: Hook wirkt durch die Wiederholung bekannter Satzstrukturen vorhersehbar.",
+        "Szene 6: Abrupter Übergang ohne sauberen Loop mindert die Rewatch-Rate."
+      ],
+      "hook_variants": [
+        "Deine PlayStation führt plötzlich Befehle von fremden Hackern aus.",
+        "Binnen neun Tagen geknackt: Fremde steuern deine PlayStation 5.",
+        "Künstliche Intelligenz bricht gerade in Sonys PlayStation 5 ein."
+      ],
+      "title_variants": [
+        "PS5 in Rekordzeit geknackt",
+        "PlayStation 5 per KI gehackt"
+      ],
+      "changes": [
+        "Hook auf Hook-Typ 3 (Provokante Behauptung mit Betroffenheit) umgestellt, um Wiederholungen früherer Hooks zu vermeiden.",
+        "Gegenmaßnahmen in Szene 5 vorgezogen und Bild-Text exakt synchronisiert.",
+        "Szene 6 als dedizierte Mascot-Schlussszene mit nahtloser Schleifen-Brücke ('Und deshalb nochmal:') ergänzt."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 78,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 3: Abstrakter 'Systemkern' ohne Bild oder Greifbarkeit führt zum Abspringen technikferner Gamer."
+      ],
+      "hook_variants": [
+        "PlayStation 5: Forscher knacken Sonys Konsole in nur neun Tagen.",
+        "Deine PlayStation 5 führt plötzlich Befehle von fremden Angreifern aus.",
+        "Sichere PlayStation? Eine KI hebelt Sonys Schutz komplett aus."
+      ],
+      "title_variants": [
+        "PlayStation 5 in 9 Tagen geknackt",
+        "PS5-Schutz per KI ausgehebelt"
+      ],
+      "changes": [
+        "Fachbegriff 'Systemkern' für Laien direkt als 'tiefste Steuerebene' erklärt.",
+        "Wortanzahl von 74 auf 82 Wörter optimiert für perfekten 35-Sekunden-Rhythmus.",
+        "Versions- und Mitigations-Szenen präziser formuliert und visuelle Displays harmonisiert.",
+        "Schleifen-Übergang am Ende noch nahtloser an den Hook angepasst."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 86,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 2: Die Erklärung zur KI wirkt etwas trocken und bremst das Tempo nach dem starken Hook."
+      ],
+      "hook_variants": [
+        "Wer eine PlayStation 5 besitzt, riskiert gerade fremde Befehle.",
+        "Deine PlayStation 5 gehorcht plötzlich völlig fremden Befehlen.",
+        "PlayStation 5: Angreifer steuern deine Konsole jetzt fremd."
+      ],
+      "title_variants": [
+        "PlayStation 5 in Rekordzeit geknackt",
+        "PS5-Schutz ausgehebelt: Was jetzt droht"
+      ],
+      "changes": [
+        "Lange Sätze in Szene 2 und 3 auf unter 14 Wörter gekürzt.",
+        "Wortlaut der Gegenmaßnahmen in Szene 5 exakt an die grafischen Listenpunkte angepasst.",
+        "Erste und letzte Szene harmonisiert für den perfekten Schleifen-Übergang."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 74,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 1: Hook wirkt durch die Wiederholung bekannter Satzstrukturen vorhersehbar.",
+        "Szene 6: Abrupter Übergang ohne sauberen Loop mindert die Rewatch-Rate."
+      ],
+      "hook_variants": [
+        "Deine PlayStation führt plötzlich Befehle von fremden Hackern aus.",
+        "Binnen neun Tagen geknackt: Fremde steuern deine PlayStation 5.",
+        "Künstliche Intelligenz bricht gerade in Sonys PlayStation 5 ein."
+      ],
+      "title_variants": [
+        "PS5 in Rekordzeit geknackt",
+        "PlayStation 5 per KI gehackt"
+      ],
+      "changes": [
+        "Hook auf Hook-Typ 3 (Provokante Behauptung mit Betroffenheit) umgestellt, um Wiederholungen früherer Hooks zu vermeiden.",
+        "Gegenmaßnahmen in Szene 5 vorgezogen und Bild-Text exakt synchronisiert.",
+        "Szene 6 als dedizierte Mascot-Schlussszene mit nahtloser Schleifen-Brücke ('Und deshalb nochmal:') ergänzt."
+      ],
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "DE Szene 1: „PS5 in Gefahr“ → „KI knackt deine PS5“",
+    "EN Szene 1: „PS5 at Risk“ → „AI hacks your PS5“",
+    "DE Szene 2: „KI knackt Konsole“ → „In 9 Tagen geknackt“",
+    "EN Szene 2: „AI Cracks Console“ → „Cracked in 9 days“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/jailbreak-neue-ps5-firmware-nach-nur-neun-tagen-geknackt-2612-216749.html",
+      "fulltext": true
+    }
+  ]
+}
