@@ -17,12 +17,12 @@
       "youtube_de": {
         "id": "keLyjr1cxSE",
         "published": "2026-12-19T22:35:44Z",
-        "views": 87
+        "views": 88
       },
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 82
+        "views": 84
       }
     },
     {
@@ -40,7 +40,7 @@
       "youtube_de": {
         "id": "9vo74B6iM0Q",
         "published": "2026-12-19T22:57:06Z",
-        "views": 15
+        "views": 16
       },
       "youtube_en": {
         "id": "UagogHT6hT8",
@@ -208,7 +208,7 @@
       "youtube_de": {
         "id": "bEBRYAaKy8I",
         "published": "2026-12-21T06:02:06Z",
-        "views": 67
+        "views": 68
       },
       "youtube_en": {
         "id": "w5JAaU4dktI",
@@ -259,7 +259,7 @@
       "youtube_en": {
         "id": "QYnFjzUNVVY",
         "published": "2026-12-22T16:27:10Z",
-        "views": 83
+        "views": 84
       }
     },
     {
@@ -348,12 +348,12 @@
       "youtube_de": {
         "id": "1oZUcvrG_6Y",
         "published": "2026-12-24T07:03:14Z",
-        "views": 201
+        "views": 202
       },
       "youtube_en": {
         "id": "7HVadn4zLLw",
         "published": "2026-12-24T07:01:02Z",
-        "views": 44
+        "views": 45
       }
     },
     {
@@ -394,12 +394,12 @@
       "youtube_de": {
         "id": "9FNNSUZ8wFU",
         "published": "2026-12-25T09:31:19Z",
-        "views": 197
+        "views": 198
       },
       "youtube_en": {
         "id": "79WSdyh1puc",
         "published": "2026-12-25T09:33:34Z",
-        "views": 124
+        "views": 128
       }
     },
     {
@@ -424,7 +424,7 @@
       "youtube_en": {
         "id": "BeWc36iKXW0",
         "published": "2026-12-25T13:32:29Z",
-        "views": 60
+        "views": 61
       }
     },
     {
@@ -449,7 +449,7 @@
       "youtube_en": {
         "id": "n4PiN-r0vDw",
         "published": "2026-12-26T19:18:34Z",
-        "views": 24
+        "views": 25
       }
     },
     {
@@ -469,7 +469,7 @@
       "youtube_de": {
         "id": "SFmjBxBHfqA",
         "published": "2026-12-26T21:27:28Z",
-        "views": 82
+        "views": 84
       },
       "youtube_en": {
         "id": "aiUz7LmPUUU",
@@ -492,12 +492,12 @@
       "youtube_de": {
         "id": "Y4StavG524s",
         "published": "2026-12-27T11:23:35Z",
-        "views": 41
+        "views": 48
       },
       "youtube_en": {
         "id": "ZgAadRXN090",
         "published": "2026-12-27T11:21:40Z",
-        "views": 8
+        "views": 9
       }
     },
     {
@@ -515,12 +515,12 @@
       "youtube_de": {
         "id": "YFD4wS3AkS4",
         "published": "2026-12-27T19:19:01Z",
-        "views": 46
+        "views": 49
       },
       "youtube_en": {
         "id": "nmkShvMohro",
         "published": "2026-12-27T19:16:50Z",
-        "views": 13
+        "views": 15
       }
     },
     {
@@ -534,7 +534,17 @@
       "topic_id": "",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-28-v4",
-      "handed_over": "2026-12-28T22:41:06.388392+00:00"
+      "handed_over": "2026-12-28T22:41:06.388392+00:00",
+      "youtube_de": {
+        "id": "Xba6q8XlkuE",
+        "published": "2026-12-28T22:46:53Z",
+        "views": 29
+      },
+      "youtube_en": {
+        "id": "9VFUZSk9Uxs",
+        "published": "2026-12-28T22:44:58Z",
+        "views": 10
+      }
     },
     {
       "key": "2026-12-28:explain",
@@ -550,5 +560,5 @@
       "handed_over": "2026-12-28T22:41:26.152398+00:00"
     }
   ],
-  "youtube_sync": "2026-12-28T16:55:39.768697+00:00"
+  "youtube_sync": "2026-12-28T23:05:40.914122+00:00"
 }
