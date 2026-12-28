@@ -7,11 +7,11 @@
   "version": 3,
   "stage": "video",
   "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 1: busy hospital hallway",
+  "detail": "Clip-Agent prüft Szene 2: doctor writing prescription",
   "n": null,
   "of": 6,
   "started": "2026-12-28T13:38:49.988814+00:00",
-  "updated": "2026-12-28T13:40:21.055048+00:00",
+  "updated": "2026-12-28T13:40:39.433998+00:00",
   "run": "52304777334"
  }
 }
