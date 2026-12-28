@@ -258,7 +258,7 @@
       "layout"
     ],
     "queued": "2026-12-28T10:36:54.697583+00:00",
-    "status": "open",
+    "status": "fallback",
     "fallback_fb": {
       "text": "Nachbessern: Länge: 25 s · Ziel 30–42 s",
       "received": "2026-12-28T10:36:54.697439+00:00",
@@ -278,7 +278,7 @@
       "layout"
     ],
     "queued": "2026-12-28T10:47:07.523060+00:00",
-    "status": "open",
+    "status": "fallback",
     "fallback_fb": {
       "text": "Nachbessern: Bildprüfung: 1 Fehler: Der Untertitel 'und folg Bitey.' überdeckt das Maskottchen i",
       "received": "2026-12-28T10:47:07.522900+00:00",
