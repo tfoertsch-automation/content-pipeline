@@ -6,12 +6,12 @@
  "2026-12-28:explain": {
   "version": 4,
   "stage": "video",
-  "step": "Skript übernehmen/überarbeiten",
-  "detail": "",
-  "n": 1,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Clip-Agent prüft Szene 1: hospital hallway",
+  "n": null,
   "of": 6,
   "started": "2026-12-28T20:12:32.344605+00:00",
-  "updated": "2026-12-28T20:12:35.127464+00:00",
+  "updated": "2026-12-28T20:14:33.429731+00:00",
   "run": "52374448158"
  }
 }
