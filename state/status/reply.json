@@ -1,18 +1,9 @@
 {
-  "time": "2026-12-28T09:40:38.882641+00:00",
+  "time": "2026-12-28T10:30:37.052525+00:00",
   "replies": [
     {
-      "kind": "topic",
-      "first_line": "1 B",
-      "parsed": {
-        "skip": false,
-        "ranks": [
-          1
-        ],
-        "note": "",
-        "explainer": "B",
-        "received": "Mon, 28 Dec 2026 10:01:52 +0100"
-      }
+      "kind": "threat",
+      "first_line": "Freigegeben"
     }
   ],
   "token": "[BITEY-2026-12-28]"
