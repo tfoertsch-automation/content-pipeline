@@ -8,12 +8,12 @@
  "2026-12-28:threat": {
   "version": 4,
   "stage": "video",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 1: person playing video game",
-  "n": null,
+  "step": "Stimme DE & EN",
+  "detail": "",
+  "n": 2,
   "of": 6,
   "started": "2026-12-28T20:02:23.732913+00:00",
-  "updated": "2026-12-28T20:10:13.928522+00:00",
+  "updated": "2026-12-28T20:10:25.656565+00:00",
   "run": "52374448158"
  }
 }
