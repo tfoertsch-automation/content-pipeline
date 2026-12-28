@@ -4,5 +4,16 @@
    "2026-12-28 Erklärvideo"
   ],
   "updated": "2026-12-28T13:28:29.711270+00:00"
+ },
+ "2026-12-28:threat": {
+  "version": 3,
+  "stage": "video",
+  "step": "Skript übernehmen/überarbeiten",
+  "detail": "",
+  "n": 1,
+  "of": 6,
+  "started": "2026-12-28T13:28:31.617507+00:00",
+  "updated": "2026-12-28T13:28:31.617535+00:00",
+  "run": "52304777334"
  }
 }
