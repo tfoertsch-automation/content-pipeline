@@ -6,12 +6,12 @@
  "2026-12-28:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 1: hospital emergency entrance",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-28T10:18:28.447382+00:00",
-  "updated": "2026-12-28T10:26:44.264328+00:00",
+  "updated": "2026-12-28T10:26:58.219163+00:00",
   "run": "52268238659"
  }
 }
