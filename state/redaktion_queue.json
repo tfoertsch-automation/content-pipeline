@@ -267,5 +267,25 @@
       "from_storyboard": false
     },
     "nachtraege": []
+  },
+  {
+    "day": "2026-12-28",
+    "kind": "explain",
+    "version": 2,
+    "text": "Automatische Abnahme (Video) nicht bestanden – selbst beheben: Bildprüfung: 1 Fehler: Der Untertitel 'und folg Bitey.' überdeckt das Maskottchen i",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-28T10:47:07.523060+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Bildprüfung: 1 Fehler: Der Untertitel 'und folg Bitey.' überdeckt das Maskottchen i",
+      "received": "2026-12-28T10:47:07.522900+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]

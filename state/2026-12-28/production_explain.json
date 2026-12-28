@@ -15,6 +15,22 @@
       ],
       "title_de": "KI-Hacker: Wenn Software Krankenhäuser lahmlegt | Bitey erklärt",
       "title_en": "AI Hackers: When Software Paralyzes Hospitals | Bitey explains"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-28T10:47:08.993729+00:00",
+      "held": true,
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-28-v2",
+      "topic_id": "ai-powered-attacks",
+      "improve": [
+        "Szene 3: Sätze kürzen.",
+        "Szene 5: Sprechpause einbauen.",
+        "Szene 7: Listen-Anzahl nennen.",
+        "Bildprüfung: 1 Fehler: Der Untertitel 'und folg Bitey.' überdeckt das Maskottchen i"
+      ],
+      "title_de": "KI-Hacker: Wenn Software Krankenhäuser lahmlegt | Bitey erklärt",
+      "title_en": "AI Hackers: When Software Paralyzes Hospitals | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
