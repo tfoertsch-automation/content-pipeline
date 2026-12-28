@@ -45,6 +45,22 @@
       ],
       "title_de": "KI-Hacker attackieren Krankenhäuser | Bitey erklärt",
       "title_en": "AI Hackers Target Hospitals | Bitey explains"
+    },
+    {
+      "version": 4,
+      "created": "2026-12-28T20:19:04.224474+00:00",
+      "held": false,
+      "feedback": "Nachbessern: Länge: 35 s · Ziel 40–50 s; KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-3.5-flash-lite, gemini-flash-lite-latest)",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-28-v4",
+      "topic_id": "ai-powered-attacks",
+      "improve": [
+        "Grafik lesbar: Szene 5 braucht 6 s Lesezeit, gesprochen nur 4 s – Text in der Grafik kürzen oder ausführlicher sprechen",
+        "Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+        "Bild = Text: Szene 5: Spalte „Mensch“ wird eingeblendet, aber nicht gesprochen – im Sprechtext dieser Szene nennen",
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-3.5-flash-lite, gemini-flash-lite-latest)"
+      ],
+      "title_de": "KI-Hacker greifen Krankenhäuser an | Bitey erklärt",
+      "title_en": "AI hackers attack hospitals | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

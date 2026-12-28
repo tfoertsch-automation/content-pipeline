@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:39:21.877861+00:00",
+ "updated": "2026-12-28T20:13:07.313766+00:00",
  "lessons": [
   {
    "text": "Jeder Satz trägt genau eine Information; max. 14 Wörter; Verben statt Substantive.",
@@ -104,6 +104,11 @@
   {
    "text": "Grafiken bekommen Zeit durch ausführlicheres Sprechen oder weniger Text in der Grafik – nie durch lange Stille (max. ca. 1 s Pause).",
    "since": "2026-12-26",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Untertitel exakt auf den geprüften Sprechtext abstimmen, damit keine falschen oder erfundenen Aussagen entstehen.",
+   "since": "2026-12-28",
    "source": "Feedback Bug des Tages"
   }
  ]
