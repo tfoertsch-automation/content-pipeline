@@ -56,8 +56,14 @@
         "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
       ],
       "title_de": "PS5-Jailbreak: KI knackt Sonys Schutz | Bitey",
-      "title_en": "PS5 Jailbreak: AI Cracks Sony Security | Bitey"
+      "title_en": "PS5 Jailbreak: AI Cracks Sony Security | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 4,
+    "received": "2026-12-28T22:39:48+00:00",
+    "note": "Ok"
+  }
 }

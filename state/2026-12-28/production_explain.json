@@ -60,8 +60,14 @@
         "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-3.5-flash-lite, gemini-flash-lite-latest)"
       ],
       "title_de": "KI-Hacker greifen Krankenhäuser an | Bitey erklärt",
-      "title_en": "AI hackers attack hospitals | Bitey explains"
+      "title_en": "AI hackers attack hospitals | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 4,
+    "received": "2026-12-28T22:39:58+00:00",
+    "note": "Ok"
+  }
 }

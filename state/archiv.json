@@ -522,6 +522,32 @@
         "published": "2026-12-27T19:16:50Z",
         "views": 13
       }
+    },
+    {
+      "key": "2026-12-28:threat",
+      "day": "2026-12-28",
+      "kind": "threat",
+      "version": 4,
+      "title_de": "PS5-Jailbreak: KI knackt Sonys Schutz | Bitey",
+      "title_en": "PS5 Jailbreak: AI Cracks Sony Security | Bitey",
+      "topic_title": "PS5-Jailbreak: Neue Firmware in Rekordzeit geknackt",
+      "topic_id": "",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-28-v4",
+      "handed_over": "2026-12-28T22:41:06.388392+00:00"
+    },
+    {
+      "key": "2026-12-28:explain",
+      "day": "2026-12-28",
+      "kind": "explain",
+      "version": 4,
+      "title_de": "KI-Hacker greifen Krankenhäuser an | Bitey erklärt",
+      "title_en": "AI hackers attack hospitals | Bitey explains",
+      "topic_title": "KI-Hacker: Wie künstliche Intelligenz jetzt Krankenhäuser angreift",
+      "topic_id": "ai-powered-attacks",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-28-v4",
+      "handed_over": "2026-12-28T22:41:26.152398+00:00"
     }
   ],
   "youtube_sync": "2026-12-28T16:55:39.768697+00:00"
