@@ -8,12 +8,12 @@
  "2026-12-28:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 1: video game console",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-28T09:41:28.994669+00:00",
-  "updated": "2026-12-28T10:17:47.262918+00:00",
+  "updated": "2026-12-28T10:18:11.586020+00:00",
   "run": "52268238659"
  }
 }
