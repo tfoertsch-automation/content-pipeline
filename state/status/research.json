@@ -1,20 +1,20 @@
 {
   "stage": "research",
-  "day": "2026-12-27",
-  "started": "2026-12-27T03:40:53.361255+00:00",
+  "day": "2026-12-28",
+  "started": "2026-12-28T03:40:51.756019+00:00",
   "ok": true,
   "kev": 0,
   "items": 29,
-  "candidates": 29,
+  "candidates": 28,
   "topics": [
-    "Datenleck bei IKEA und Flaconi: Millionen Kunden betroffen",
-    "KI-Hacker ARTEX greifen US-Militär und Kliniken an",
-    "Weihnachts-Exploit bei Coinbase: 80 Millionen Dollar gestohlen",
-    "Blackboard-GAU: Lernplattform weltweit wegen Angriff offline",
-    "Google findet jahrelange Hintertür in Debian und Ubuntu",
-    "CleverReach gehackt: Datenleck bei deutschem Newsletter-Profi",
-    "Hacker-Angriffe auf polnische Energieversorger",
-    "Kritische Lücke in Adminer: Docker-Nutzer weiter in Gefahr"
+    "PS5-Jailbreak: Neue Firmware in Rekordzeit geknackt",
+    "Millionen-Datenleck bei IKEA und Flaconi",
+    "EUDI-Wallet: Identitätsdiebstahl per App möglich",
+    "40C3: WhatsApp-Gruppenchats manipulierbar",
+    "KI-Agenten legen US-Krankenhäuser lahm",
+    "Adesso und CleverReach gehackt: Kundendaten im Visier",
+    "Blackboard und Nature.com weltweit offline",
+    "Vim-Lücke: Code-Ausführung beim Öffnen von Textdateien"
   ],
   "model": "gemini-3-flash-preview",
   "source_errors": [
@@ -22,5 +22,5 @@
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-27T03:44:52.278878+00:00"
+  "finished": "2026-12-28T03:41:36.962551+00:00"
 }

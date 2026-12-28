@@ -1,0 +1,688 @@
+{
+  "token": "[BITEY-2026-12-28]",
+  "model": "gemini-3-flash-preview",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "event",
+      "ot": false,
+      "title_de": "PS5-Jailbreak: Neue Firmware in Rekordzeit geknackt",
+      "title_en": "PS5 Jailbreak: New firmware cracked in record time",
+      "yt_query": "PS5 Jailbreak Firmware Crack",
+      "vendor": "Sony",
+      "fix_version": "",
+      "hook_de": "Sonys Katz-und-Maus-Spiel scheitert: Die PS5 wurde nach neun Tagen geknackt.",
+      "hook_en": "Sony's cat-and-mouse game fails: The PS5 was cracked after nine days.",
+      "summary_de": "Nur neun Tage nach Veröffentlichung wurde die neueste PS5-Firmware per Jailbreak überwunden. Hacker nutzten dabei offenbar KI-Unterstützung, um Schutzmechanismen zu umgehen.",
+      "action_de": "Konsolen-Nutzer sollten offizielle Updates installieren, um ihre Accounts nicht zu gefährden.",
+      "why": "Hohes Interesse in der Gaming-Community und technisches Kuriosum.",
+      "ampel": "gruen",
+      "display": "shield",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/jailbreak-neue-ps5-firmware-nach-nur-neun-tagen-geknackt-2612-216749.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Millionen PS5-Besitzer weltweit und technikaffine Gamer.",
+      "known_public": 8,
+      "known_it": 7,
+      "viral_score": 90,
+      "viral_why": "Jailbreaks sind in der Tech-Szene extrem populäre News.",
+      "news_score": 8,
+      "viewer_impact": 7,
+      "story_score": 8,
+      "visual_score": 9,
+      "action_score": 4,
+      "strength_de": "Sehr visuell und emotional für Gamer.",
+      "weakness_de": "Keine kritische Sicherheitslücke für die Allgemeinheit.",
+      "demand": {
+        "query": "PS5 Jailbreak Firmware Crack",
+        "views_top": 395390,
+        "outlier": 13.0,
+        "demand_score": 96,
+        "examples": [
+          {
+            "title": "Your PlayStation Portal Just Got EVEN Better – Here’s How!",
+            "channel": "PURE PSX",
+            "views": 345604,
+            "subs": 26500,
+            "ratio": 13.0,
+            "url": "https://youtu.be/OKrKtMsNsyw"
+          },
+          {
+            "title": "GTA-VI PS5 Jailbreak Patches: 60 FPS, First Person, Game Fixes & More!",
+            "channel": "MODDED WARFARE",
+            "views": 395390,
+            "subs": 621000,
+            "ratio": 0.6,
+            "url": "https://youtu.be/IKNxrBd96D0"
+          },
+          {
+            "title": "PS5 14.42 Jailbreak Released! (Early Setup Guide)",
+            "channel": "MODDED WARFARE",
+            "views": 319786,
+            "subs": 621000,
+            "ratio": 0.5,
+            "url": "https://youtu.be/qxRRbUnSt74"
+          }
+        ]
+      },
+      "demand_score": 96,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 75
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Millionen-Datenleck bei IKEA und Flaconi",
+      "title_en": "Millions affected by IKEA and Flaconi data leak",
+      "yt_query": "IKEA Flaconi Datenleck Yotpo",
+      "vendor": "Yotpo",
+      "fix_version": "",
+      "hook_de": "Millionen Online-Kunden betroffen: Ein gehackter Dienstleister reißt IKEA und Flaconi mit.",
+      "hook_en": "Millions of online customers affected: A hacked service provider hits IKEA and Flaconi.",
+      "summary_de": "Ein Sicherheitsvorfall beim globalen Dienstleister Yotpo führt zum Abfluss von Kundendaten bei großen Marken wie IKEA, Flaconi und Patagonia. Betroffen sind weltweit Millionen von Datensätzen.",
+      "action_de": "Achten Sie verstärkt auf Phishing-Mails und ändern Sie vorsorglich Passwörter bei betroffenen Shops.",
+      "why": "Massive Betroffenheit bekannter Marken macht dies zum Top-Verbraucherthema heute.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Betrifft Millionen Kunden großer Marken wie IKEA und Flaconi im DACH-Raum.",
+      "known_public": 9,
+      "known_it": 6,
+      "viral_score": 88,
+      "viral_why": "Jeder kennt IKEA; die persönliche Betroffenheit sorgt für hohe Klickzahlen.",
+      "news_score": 9,
+      "viewer_impact": 9,
+      "story_score": 7,
+      "visual_score": 8,
+      "action_score": 7,
+      "strength_de": "Enorme Reichweite durch bekannte Markennamen.",
+      "weakness_de": "Technischer Hintergrund des Leaks ist für Laien schwer greifbar.",
+      "demand": {
+        "query": "IKEA Flaconi Datenleck Yotpo",
+        "views_top": 9998,
+        "outlier": 1.8,
+        "demand_score": 50,
+        "examples": [
+          {
+            "title": "Yotpo-Datenleck: IKEA, Flaconi & Co. betroffen 🛑 Das musst du JETZT tun!",
+            "channel": "Pauls Technikwelt",
+            "views": 9998,
+            "subs": 5540,
+            "ratio": 1.8,
+            "url": "https://youtu.be/v2oKaKsT7NI"
+          },
+          {
+            "title": "Yotpo-Datenleck: IKEA, Flaconi & viele mehr ⭐ #datenleck #cybersecurity #itsecurity",
+            "channel": "ITwissen exe",
+            "views": 528,
+            "subs": 85,
+            "ratio": 1.1,
+            "url": "https://youtu.be/AFKRDtonkxo"
+          },
+          {
+            "title": "Yotpo: Datenleck trifft auch Kunden von IKEA und Flaconi",
+            "channel": "Mittagslaterne LIVE",
+            "views": 4,
+            "subs": 16,
+            "ratio": 0.0,
+            "url": "https://youtu.be/XNXD9eNsJJk"
+          }
+        ]
+      },
+      "demand_score": 50,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 74
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": false,
+      "title_de": "EUDI-Wallet: Identitätsdiebstahl per App möglich",
+      "title_en": "EUDI Wallet: Identity theft possible via app",
+      "yt_query": "EUDI Wallet D-You Sicherheitslücke",
+      "vendor": "Bundesregierung",
+      "fix_version": "",
+      "hook_de": "Deine digitale Identität ist in Gefahr, bevor die App überhaupt startet.",
+      "hook_en": "Your digital identity is at risk before the app even launches.",
+      "summary_de": "Kurz vor dem Start der deutschen EUDI-Wallet 'D-You' warnt der CCC vor massiven Mängeln. Angreifer könnten digitale Identitäten mit geringem Aufwand übernehmen.",
+      "action_de": "Warten Sie mit der Nutzung staatlicher Identitäts-Apps, bis unabhängige Audits vorliegen.",
+      "why": "Wichtiges DACH-Thema zur Digitalisierung und zum Datenschutz.",
+      "ampel": "gelb",
+      "display": "question",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/eudi-wallet-d-you-wie-sich-digitale-identitaeten-stehlen-lassen-2612-216754.html",
+        "https://www.golem.de/news/eudi-wallet-d-you-vorerst-einfach-nur-eine-teure-app-2612-216750.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Potenziell alle deutschen Staatsbürger mit Personalausweis.",
+      "known_public": 7,
+      "known_it": 8,
+      "viral_score": 75,
+      "viral_why": "Kritik an staatlichen IT-Projekten sorgt in Deutschland für viel Resonanz.",
+      "news_score": 9,
+      "viewer_impact": 8,
+      "story_score": 6,
+      "visual_score": 5,
+      "action_score": 6,
+      "strength_de": "Hohe Relevanz für den deutschen Zuschauer.",
+      "weakness_de": "Abstrakte Bedrohung, da App noch nicht breit genutzt wird.",
+      "demand": {
+        "query": "EUDI Wallet D-You Sicherheitslücke",
+        "views_top": 54842,
+        "outlier": 14.4,
+        "demand_score": 86,
+        "examples": [
+          {
+            "title": "The EU Puts Your ID on Your Phone This Christmas. Can You Say No?",
+            "channel": "European Perspective",
+            "views": 40877,
+            "subs": 2830,
+            "ratio": 14.4,
+            "url": "https://youtu.be/xMHqt1JI_5U"
+          },
+          {
+            "title": "Warum du dich unbedingt vor der digitalen ID (EUDI-Wallet /„d-you“) schützen musst!",
+            "channel": "AnjasKanal",
+            "views": 54842,
+            "subs": 4360,
+            "ratio": 12.6,
+            "url": "https://youtu.be/XNEtMTZ_vVo"
+          },
+          {
+            "title": "EUDI Wallet | Od obowiązku regulacyjnego banku do przewagi konkurencyjnej",
+            "channel": "Mellon Poland",
+            "views": 2589,
+            "subs": 2,
+            "ratio": 5.2,
+            "url": "https://youtu.be/KasN4ry4QK0"
+          }
+        ]
+      },
+      "demand_score": 86,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 72
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "40C3: WhatsApp-Gruppenchats manipulierbar",
+      "title_en": "40C3: WhatsApp group chats manipulatable",
+      "yt_query": "40C3 Gruppenchats Verschlüsselung Manipulation",
+      "vendor": "WhatsApp",
+      "fix_version": "",
+      "hook_de": "Verschlüsselte Gruppenchats sind unsicherer, als WhatsApp und Co. uns weismachen wollen.",
+      "hook_en": "Encrypted group chats are less secure than WhatsApp and Co. want us to believe.",
+      "summary_de": "Forscher zeigten auf dem 40C3, dass Ende-zu-Ende-Verschlüsselung in Gruppenchats nicht vor der Manipulation von Teilnehmerlisten oder Nachrichten schützt.",
+      "action_de": "Verlassen Sie sich bei hochsensiblen Informationen nicht allein auf die Verschlüsselung großer Messenger.",
+      "why": "Hinterfragt ein fundamentales Sicherheitsversprechen von Milliarden-Apps.",
+      "ampel": "gelb",
+      "display": "shield",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Praktisch jeder Smartphone-Nutzer verwendet verschlüsselte Messenger.",
+      "known_public": 10,
+      "known_it": 9,
+      "viral_score": 82,
+      "viral_why": "Ein 'Aha-Moment' für fast jeden Zuschauer.",
+      "news_score": 8,
+      "viewer_impact": 10,
+      "story_score": 7,
+      "visual_score": 6,
+      "action_score": 5,
+      "strength_de": "Extrem hohe Relevanz für die Privatsphäre.",
+      "weakness_de": "Technisch komplex zu erklären in 15 Sekunden.",
+      "demand": {
+        "query": "40C3 Gruppenchats Verschlüsselung Manipulation",
+        "views_top": 624,
+        "outlier": 1.2,
+        "demand_score": 34,
+        "examples": [
+          {
+            "title": "WhatsApp, Signal, Threema: Forscher zeigen Schwäche in Gruppenchats",
+            "channel": "Mittagslaterne LIVE",
+            "views": 624,
+            "subs": 16,
+            "ratio": 1.2,
+            "url": "https://youtu.be/gQbU94xptfc"
+          }
+        ]
+      },
+      "demand_score": 34,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 72
+    },
+    {
+      "rank": 5,
+      "kind": "event",
+      "ot": true,
+      "title_de": "KI-Agenten legen US-Krankenhäuser lahm",
+      "title_en": "AI agents paralyze US hospitals",
+      "yt_query": "Orlando Health AI Cyberattack ARTEX",
+      "vendor": "OrlandoHealth",
+      "fix_version": "",
+      "hook_de": "Künstliche Intelligenz greift jetzt autonom Krankenhäuser an und legt alles lahm.",
+      "hook_en": "Artificial intelligence is now autonomously attacking hospitals and paralyzing everything.",
+      "summary_de": "Das Gesundheitssystem Orlando Health wurde Opfer eines ARTEX-Angriffs, bei dem KI-Agenten autonom Systeme infiltrierten. Kritische IT-Systeme mussten zur Sicherheit abgeschaltet werden.",
+      "action_de": "Klinik-IT-Teams sollten ihre Identitätsprüfung gegen automatisierte KI-Angriffe härten.",
+      "why": "Erster prominenter Fall eines bestätigten KI-gesteuerten Angriffs auf kritische Infrastruktur.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Kritische Infrastruktur im Gesundheitswesen; zeigt neue Qualität der Bedrohung.",
+      "known_public": 6,
+      "known_it": 9,
+      "viral_score": 85,
+      "viral_why": "Das Thema 'KI-Hacker' triggert Urängste und aktuelles Interesse.",
+      "news_score": 10,
+      "viewer_impact": 4,
+      "story_score": 9,
+      "visual_score": 8,
+      "action_score": 3,
+      "strength_de": "Hoher Neuigkeitswert und gruseliges Story-Potenzial.",
+      "weakness_de": "Wenig direkter Handlungsbedarf für Privatpersonen.",
+      "demand": {
+        "query": "Orlando Health AI Cyberattack ARTEX",
+        "views_top": 87868,
+        "outlier": 0.2,
+        "demand_score": 54,
+        "examples": [
+          {
+            "title": "AI cyberattack hits Orlando Health, hospital says after days of outages",
+            "channel": "WESH 2 News",
+            "views": 87868,
+            "subs": 380000,
+            "ratio": 0.2,
+            "url": "https://youtu.be/DLmSEnhwwjY"
+          },
+          {
+            "title": "Orlando Health confirms cyberattack, battles A.I.-powered hacking tool",
+            "channel": "WKMG News 6 ClickOrlando",
+            "views": 9949,
+            "subs": 574000,
+            "ratio": 0.0,
+            "url": "https://youtu.be/2WaWQeoJvhI"
+          },
+          {
+            "title": "Orlando Health says cyberattack contained",
+            "channel": "WKMG News 6 ClickOrlando",
+            "views": 6191,
+            "subs": 574000,
+            "ratio": 0.0,
+            "url": "https://youtu.be/l62_sXPbTNE"
+          }
+        ]
+      },
+      "demand_score": 54,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 61,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Adesso und CleverReach gehackt: Kundendaten im Visier",
+      "title_en": "Adesso and CleverReach hacked: Customer data targeted",
+      "yt_query": "Adesso CleverReach Hackerangriff",
+      "vendor": "Adesso",
+      "fix_version": "",
+      "hook_de": "Deutsche IT-Dienstleister unter Beschuss: Kundendaten bei Adesso und CleverReach abgeflossen.",
+      "hook_en": "German IT service providers under fire: Customer data leaked at Adesso and CleverReach.",
+      "summary_de": "Die IT-Beratung Adesso und der Newsletter-Dienst CleverReach melden Cyberangriffe. In beiden Fällen sind personenbezogene Daten von Kunden bzw. Projektbeteiligten betroffen.",
+      "action_de": "Kunden beider Unternehmen sollten ihre Postfächer auf gezieltes Phishing prüfen.",
+      "why": "Zwei bedeutende deutsche IT-Dienstleister gleichzeitig betroffen.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+        "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Große Reichweite im deutschen B2B-Sektor und E-Mail-Marketing.",
+      "known_public": 4,
+      "known_it": 8,
+      "viral_score": 70,
+      "viral_why": "Lokale Relevanz für die deutsche IT-Wirtschaft.",
+      "news_score": 9,
+      "viewer_impact": 5,
+      "story_score": 6,
+      "visual_score": 4,
+      "action_score": 7,
+      "strength_de": "Starker DACH-Bezug.",
+      "weakness_de": "Wenig Bildmaterial zu den Vorfällen vorhanden.",
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 57,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Blackboard und Nature.com weltweit offline",
+      "title_en": "Blackboard and Nature.com offline worldwide",
+      "yt_query": "Blackboard outage Nature.com cyberattack",
+      "vendor": "Blackboard",
+      "fix_version": "",
+      "hook_de": "Weltweite Ausfälle an Unis: Hacker legen Blackboard und Nature.com komplett lahm.",
+      "hook_en": "Global university outages: Hackers completely paralyze Blackboard and Nature.com.",
+      "summary_de": "Die Lernplattform Blackboard und das Wissenschaftsportal Nature.com sind nach Sicherheitsvorfällen weltweit offline. Studenten und Forscher haben keinen Zugriff auf Materialien.",
+      "action_de": "Nutzer sollten auf offizielle Statusmeldungen der Verlage und Unis achten.",
+      "why": "Massive Störung des akademischen Betriebs weltweit.",
+      "ampel": "gelb",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+        "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Millionen Studenten und Wissenschaftler weltweit betroffen.",
+      "known_public": 5,
+      "known_it": 6,
+      "viral_score": 74,
+      "viral_why": "Betrifft eine große, junge Zielgruppe direkt in der Prüfungsphase.",
+      "news_score": 9,
+      "viewer_impact": 6,
+      "story_score": 7,
+      "visual_score": 5,
+      "action_score": 2,
+      "strength_de": "Hohe Betroffenheit bei Studenten.",
+      "weakness_de": "Wenig 'Action' möglich, außer abzuwarten.",
+      "demand": {
+        "query": "Blackboard outage Nature.com cyberattack",
+        "views_top": 1475,
+        "outlier": 3.0,
+        "demand_score": 45,
+        "examples": [
+          {
+            "title": "He Was Late to Class. He Solved 2 Unsolved Problems #shorts",
+            "channel": "Riddle Tron Gen V",
+            "views": 1475,
+            "subs": 68,
+            "ratio": 3.0,
+            "url": "https://youtu.be/fk0u6Ab9AsU"
+          },
+          {
+            "title": "He Solved 2 Unsolved Problems Thinking They Were Homework #shorts",
+            "channel": "AurelX",
+            "views": 1170,
+            "subs": 43,
+            "ratio": 2.3,
+            "url": "https://youtu.be/6aTUAHz0NtE"
+          },
+          {
+            "title": "Blackboard Offline Worldwide After Security Incident #Shorts",
+            "channel": "Liberation Technology Services",
+            "views": 1164,
+            "subs": 76,
+            "ratio": 2.3,
+            "url": "https://youtu.be/T8cjQ-tf9Tg"
+          }
+        ]
+      },
+      "demand_score": 45,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 56,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Vim-Lücke: Code-Ausführung beim Öffnen von Textdateien",
+      "title_en": "Vim flaw: Code execution when opening text files",
+      "yt_query": "Vim CVE-2026-160591 exploit",
+      "vendor": "Vim",
+      "fix_version": "9.2.1608",
+      "hook_de": "Vorsicht beim Öffnen von Textdateien: Eine Vim-Lücke übernimmt sofort deinen Rechner.",
+      "hook_en": "Careful opening text files: A Vim flaw takes over your computer instantly.",
+      "summary_de": "Eine Schwachstelle in Vim erlaubt es, beim bloßen Öffnen einer präparierten Datei Systembefehle auszuführen. Selbst strikte Modeline-Einstellungen schützen nicht davor.",
+      "action_de": "Aktualisieren Sie Vim umgehend auf Version 9.2.1608 oder höher.",
+      "why": "Kritische Lücke in einem Basis-Tool fast jedes Linux-Systems.",
+      "ampel": "rot",
+      "display": "cve",
+      "cves": [
+        "CVE-2026-160591"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Standard-Editor auf fast allen Linux-Servern und Macs weltweit.",
+      "known_public": 2,
+      "known_it": 10,
+      "viral_score": 68,
+      "viral_why": "Vim-Nutzer sind eine sehr aktive und diskussionsfreudige IT-Zielgruppe.",
+      "news_score": 9,
+      "viewer_impact": 2,
+      "story_score": 5,
+      "visual_score": 6,
+      "action_score": 10,
+      "strength_de": "Extremer Handlungsbedarf für IT-Profis.",
+      "weakness_de": "Für Nicht-ITler völlig irrelevant.",
+      "demand": {
+        "query": "Vim CVE-2026-160591 exploit",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 0,
+        "examples": [
+          {
+            "title": "One Booby-Trapped Text File Can Run Commands Through Vim",
+            "channel": "Zero Day Briefing",
+            "views": 0,
+            "subs": 83,
+            "ratio": 0.0,
+            "url": "https://youtu.be/J9kjuD-BpKs"
+          },
+          {
+            "title": "Vim 8.5: Opening A Crafted File Runs Commands CVE-2026-160591",
+            "channel": "I’m Ahian",
+            "views": 0,
+            "subs": 136,
+            "ratio": 0.0,
+            "url": "https://youtu.be/Un9Cud_vX3w"
+          }
+        ]
+      },
+      "demand_score": 0,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 45,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die Nachweihnachtszeit wird von massiven Ausfällen bei Bildungsplattformen und wissenschaftlichen Verlagen sowie KI-gestützten Angriffen auf Krankenhäuser dominiert. Zudem treffen Datenlecks bei zentralen Dienstleistern Millionen von Endkunden namhafter Marken.",
+    "incidents": [
+      {
+        "company": "Coinbase",
+        "what_de": "Exploit am ersten Weihnachtstag führte zu Diebstahl von Firmenkapital.",
+        "impact_de": "Rund 86 Millionen US-Dollar in Kryptowährungen wurden unbefugt entwendet.",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "ampel": "rot"
+      },
+      {
+        "company": "Orlando Health",
+        "what_de": "KI-gestützter ARTEX-Cyberangriff zwang das Gesundheitssystem zur Abschaltung der IT.",
+        "impact_de": "Krankenhaussysteme in Florida mussten seit dem 20. Dezember offline gehen.",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "ampel": "rot"
+      },
+      {
+        "company": "Adesso",
+        "what_de": "Angriff auf Projektmanagement-Tools der IT-Beratung; Kundendaten sind betroffen.",
+        "impact_de": "Kunden und Behörden wurden über den Abfluss von Projektdaten informiert.",
+        "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Vodafone UK",
+        "what_de": "Datenpanne legte Bankverbindungen und persönliche Informationen von Kunden offen.",
+        "impact_de": "Knapp 25.000 britische Kunden sind von dem Datenabfluss betroffen.",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Nexi",
+        "what_de": "Unbefugter Zugriff auf Zahlungssysteme ermöglichte Ernte von Transaktionsdaten.",
+        "impact_de": "Daten von 42.000 Transaktionen inklusive einiger CVV-Nummern wurden gestohlen.",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "ampel": "rot"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Kali Linux 2026.4 veröffentlicht",
+        "note_de": "Letztes Update des Jahres bringt GNOME 51 und neue Hacking-Tools.",
+        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "ampel": "gruen"
+      },
+      {
+        "title_de": "Rajasthan: 120 Regierungsseiten abgeschaltet",
+        "note_de": "Vorsichtsmaßnahme nach massiven Cyberangriffen auf die staatliche Infrastruktur in Indien.",
+        "url": "https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "WebGPU-Fingerprinting gefährdet Privatsphäre",
+        "note_de": "Grafikkarten-Daten ermöglichen präzises Tracking ohne Cookies in Chrome und Brave.",
+        "url": "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Computer-Kriminalität: Strafen im Vergleich",
+        "note_de": "Neue Analyse zeigt extreme Unterschiede bei Haftstrafen für Hacking weltweit.",
+        "url": "https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/",
+        "ampel": "gruen"
+      }
+    ]
+  },
+  "kev": [],
+  "explainers": [
+    {
+      "id": "e2ee-manipulation",
+      "title_de": "Trügerische Sicherheit: Warum Gruppenchats trotz Verschlüsselung manipulierbar sind",
+      "title_en": "Deceptive Security: Why group chats are manipulatable despite encryption",
+      "angle": "Erklärt die Erkenntnisse vom 40C3, warum Ende-zu-Ende-Verschlüsselung allein nicht vor Manipulationen in Gruppen schützt.",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html"
+      ],
+      "viral_score": 85,
+      "known_public": 9,
+      "viral_why": "Jeder nutzt WhatsApp oder Signal; das Sicherheitsversprechen zu hinterfragen, generiert enorme Klicks.",
+      "origin": "neu",
+      "total_score": 87,
+      "letter": "A"
+    },
+    {
+      "id": "ai-powered-attacks",
+      "title_de": "KI-Hacker: Wie künstliche Intelligenz jetzt Krankenhäuser angreift",
+      "title_en": "AI Hackers: How artificial intelligence is now attacking hospitals",
+      "angle": "Erklärt das Konzept von 'Agentic AI' Angriffen wie ARTEX, bei denen KI-Agenten autonom Identitäten fälschen und Systeme infiltrieren.",
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/"
+      ],
+      "viral_score": 92,
+      "known_public": 7,
+      "viral_why": "KI-Angriffe auf Krankenhäuser klingen nach Science-Fiction, sind aber heute bittere Realität.",
+      "origin": "vortag",
+      "total_score": 78,
+      "letter": "B"
+    },
+    {
+      "id": "supply-chain-service",
+      "title_de": "Dienstleister-Hacks: Warum ein Leck tausende Firmen trifft",
+      "title_en": "Service provider hacks: Why one leak hits thousands of firms",
+      "angle": "Erklärt am Beispiel von Yotpo oder CleverReach, wie Angriffe auf zentrale Cloud-Dienstleister zu massiven Datenabflüssen bei deren Kunden führen.",
+      "sources": [
+        "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
+        "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html"
+      ],
+      "viral_score": 78,
+      "known_public": 6,
+      "viral_why": "Erklärt, warum man trotz Vorsicht Opfer eines Leaks bei IKEA oder Flaconi wird.",
+      "origin": "vortag",
+      "total_score": 66,
+      "letter": "C"
+    },
+    {
+      "id": "gpu-fingerprinting",
+      "title_de": "WebGPU: Wie deine Grafikkarte dich im Netz verrät",
+      "title_en": "WebGPU: How your graphics card betrays you online",
+      "angle": "Erklärt, wie Webseiten über die Grafikkarte einen eindeutigen Fingerabdruck erstellen, der Tracking ohne Cookies ermöglicht.",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html"
+      ],
+      "viral_score": 72,
+      "known_public": 5,
+      "viral_why": "Tracking-Methoden ohne Cookies sind ein Dauerbrenner-Thema für Datenschutz-Interessierte.",
+      "origin": "neu",
+      "total_score": 63,
+      "letter": "D"
+    },
+    {
+      "id": "iec62443-zones",
+      "scholar_query": "IEC 62443",
+      "title_de": "OT-Security: Zonen und Conduits nach IEC 62443",
+      "title_en": "OT security: zones and conduits (IEC 62443)",
+      "angle": "Warum Industrienetze in Zonen mit Sicherheitsstufen aufgeteilt werden und Verbindungen (Conduits) kontrolliert sein müssen; einfaches Beispiel Büro → Leitstand → Steuerung.",
+      "sources": [
+        "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
+        "https://www.cisa.gov/topics/industrial-control-systems",
+        "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/ICS/ics_node.html"
+      ],
+      "viral_score": 60,
+      "known_public": 2,
+      "viral_why": "Wichtiges Grundwissen für die zunehmend angegriffene kritische Infrastruktur.",
+      "origin": "backlog",
+      "total_score": 44,
+      "letter": "E"
+    }
+  ],
+  "teil2": []
+}
