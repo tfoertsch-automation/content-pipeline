@@ -56,8 +56,8 @@
   "2026-12-14:explain": "#Termin6",
   "2026-12-18:explain": "#Termin7"
  },
- "pin_id": 1231,
- "hash": "bf102d65b0179824d7f30224944a464a106acd27dbfb9d",
+ "pin_id": 1278,
+ "hash": "ac82727d0bb4fba7cec08c608db2a3485161df715fd6ae",
  "commands_set": true,
  "reminded": {
   "2026-12-13:explain|ig|08:00": "2026-12-27T07:55:35.124687+01:00",
