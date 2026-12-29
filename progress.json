@@ -2,12 +2,12 @@
  "2026-12-29:explain": {
   "version": 3,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (8 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Hintergrund-Motiv: gear",
+  "n": 5,
   "of": 6,
   "started": "2026-12-29T11:02:04.177919+00:00",
-  "updated": "2026-12-29T11:05:55.995076+00:00",
+  "updated": "2026-12-29T11:08:56.238496+00:00",
   "run": "52506348207"
  }
 }
