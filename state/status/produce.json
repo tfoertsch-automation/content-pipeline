@@ -1,22 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-29",
-  "started": "2026-12-29T11:02:04.175246+00:00",
+  "started": "2026-12-29T14:44:22.441632+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 3,
-      "storyboard": true,
+      "version": 4,
       "title": "Datenschutz bei Golem: Tracking und Pur-Abo | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-29-v4",
       "factcheck_ok": false,
-      "viral": 92
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 91%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 91%)"
+      },
+      "score": 9,
+      "viral": 92,
+      "qa": {
+        "de": true,
+        "en": true
+      }
     }
   ],
-  "finished": "2026-12-29T11:11:04.326827+00:00",
-  "version": 3,
+  "finished": "2026-12-29T14:49:10.433731+00:00",
+  "version": 4,
   "title": "Datenschutz bei Golem: Tracking und Pur-Abo | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-29-v4",
   "factcheck_ok": false,
-  "viral": 92
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 91%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 91%)"
+  },
+  "score": 9,
+  "viral": 92,
+  "qa": {
+    "de": true,
+    "en": true
+  }
 }
