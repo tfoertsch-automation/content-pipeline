@@ -55,8 +55,14 @@
       "topic_id": "trojaner-desktop-apps",
       "improve": [],
       "title_de": "Datenschutz bei Golem: Tracking und Pur-Abo | Bitey erklärt",
-      "title_en": "Data Privacy on Golem | Bitey explains"
+      "title_en": "Data Privacy on Golem | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 4,
+    "received": "2026-12-29T20:39:43+00:00",
+    "note": "Ok"
+  }
 }

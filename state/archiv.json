@@ -591,6 +591,19 @@
         "published": "2026-12-29T12:35:14Z",
         "views": 16
       }
+    },
+    {
+      "key": "2026-12-29:explain",
+      "day": "2026-12-29",
+      "kind": "explain",
+      "version": 4,
+      "title_de": "Datenschutz bei Golem: Tracking und Pur-Abo | Bitey erklärt",
+      "title_en": "Data Privacy on Golem | Bitey explains",
+      "topic_title": "Getarnte Datensammler: Wenn offizielle Desktop-Apps heimlich schnüffeln",
+      "topic_id": "trojaner-desktop-apps",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-29-v4",
+      "handed_over": "2026-12-29T20:40:56.652467+00:00"
     }
   ],
   "youtube_sync": "2026-12-29T16:55:38.043924+00:00"
