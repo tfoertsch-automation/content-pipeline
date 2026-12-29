@@ -208,7 +208,7 @@
       "youtube_de": {
         "id": "bEBRYAaKy8I",
         "published": "2026-12-21T06:02:06Z",
-        "views": 68
+        "views": 69
       },
       "youtube_en": {
         "id": "w5JAaU4dktI",
@@ -302,7 +302,7 @@
       "youtube_de": {
         "id": "D7bE3dGOVQ8",
         "published": "2026-12-23T11:45:59Z",
-        "views": 132
+        "views": 131
       },
       "youtube_en": {
         "id": "yZJne62gtPc",
@@ -419,12 +419,12 @@
       "youtube_de": {
         "id": "PTfm_a2BHRU",
         "published": "2026-12-25T13:45:31Z",
-        "views": 161
+        "views": 162
       },
       "youtube_en": {
         "id": "BeWc36iKXW0",
         "published": "2026-12-25T13:32:29Z",
-        "views": 63
+        "views": 64
       }
     },
     {
@@ -538,12 +538,12 @@
       "youtube_de": {
         "id": "Xba6q8XlkuE",
         "published": "2026-12-28T22:46:53Z",
-        "views": 212
+        "views": 235
       },
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
         "published": "2026-12-28T22:44:58Z",
-        "views": 162
+        "views": 202
       }
     },
     {
@@ -561,7 +561,7 @@
       "youtube_de": {
         "id": "GkNQtWyRRfo",
         "published": "2026-12-29T06:12:44Z",
-        "views": 23
+        "views": 25
       },
       "youtube_en": {
         "id": "llidwN1F2z8",
@@ -580,8 +580,18 @@
       "topic_id": "",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-29-v2",
-      "handed_over": "2026-12-29T08:00:52.070037+00:00"
+      "handed_over": "2026-12-29T08:00:52.070037+00:00",
+      "youtube_de": {
+        "id": "1jfelZs31t4",
+        "published": "2026-12-29T12:41:06Z",
+        "views": 21
+      },
+      "youtube_en": {
+        "id": "KCD2-Ljk_N4",
+        "published": "2026-12-29T12:35:14Z",
+        "views": 5
+      }
     }
   ],
-  "youtube_sync": "2026-12-29T10:55:46.485460+00:00"
+  "youtube_sync": "2026-12-29T14:55:40.783273+00:00"
 }
