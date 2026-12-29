@@ -1,22 +1,22 @@
 {
   "stage": "produce",
   "day": "2026-12-29",
-  "started": "2026-12-29T08:01:42.972680+00:00",
+  "started": "2026-12-29T11:02:04.175246+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 2,
+      "version": 3,
       "storyboard": true,
-      "title": "Heimliche Scanner in Apps | Bitey erklärt",
+      "title": "Datenschutz bei Golem: Tracking und Pur-Abo | Bitey erklärt",
       "factcheck_ok": false,
-      "viral": 88
+      "viral": 92
     }
   ],
-  "finished": "2026-12-29T08:31:02.279817+00:00",
-  "version": 2,
-  "title": "Heimliche Scanner in Apps | Bitey erklärt",
+  "finished": "2026-12-29T11:11:04.326827+00:00",
+  "version": 3,
+  "title": "Datenschutz bei Golem: Tracking und Pur-Abo | Bitey erklärt",
   "factcheck_ok": false,
-  "viral": 88
+  "viral": 92
 }

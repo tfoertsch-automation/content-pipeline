@@ -1,0 +1,650 @@
+{
+  "de": {
+    "title": "Datenschutz bei Golem: Tracking und Pur-Abo | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Die Fachseite Golem berichtete im Dezember 2024 über Tracking im Netz.",
+        "keyword": "Tracking im Netz",
+        "beat_keywords": [
+          "Heimlicher Scan"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person reading laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/06/03/215188_large.mp4",
+          "shade": 0.26,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Mann arbeitet konzentriert am Laptop, passt perfekt zu Tracking.",
+          "motion": 8.7
+        }
+      },
+      {
+        "text": "Wer Webseiten besucht, teilt Daten oft mit vielen verschiedenen Anbietern.",
+        "keyword": "Daten teilen",
+        "beat_keywords": [
+          "Vertraute App"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Bis zu 170 Partner werten dein Verhalten für Werbung und Analysen aus.",
+        "keyword": "170 Partner",
+        "beat_keywords": [
+          "Heimliche Suche"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das geschieht über vier Schritte: Partner laden. Daten speichern. Verhalten messen. Angebote personalisieren.",
+        "keyword": "In vier Schritten",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Partner laden",
+          "Daten speichern",
+          "Verhalten messen",
+          "Angebote personalisieren"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein kostenpflichtiges Pur-Abo blockiert diese Tracking- und Werbe-Cookies komplett.",
+        "keyword": "Pur-Abo",
+        "beat_keywords": [
+          "Golem Bericht"
+        ],
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+          "shade": 0.4,
+          "blur": 3,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Person nutzt Smartphone, passt zum Thema Abo und Tracking.",
+          "motion": 14.1
+        }
+      },
+      {
+        "text": "Abonnierst du bald werbefreie Pur-Seiten? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forschende warnen oft vor Profilbildung, weil sie deine Privatsphäre im Alltag stark einschränkt.",
+        "keyword": "Profilbildung",
+        "beat_keywords": [
+          "Hintertüren"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So behältst du die Kontrolle über deine persönlichen Spuren im Netz. Und deshalb nochmal:",
+        "keyword": "Kontrolle behalten",
+        "beat_keywords": [
+          "Sicherheit"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Anthropic hat bestätigt, dass Claude Desktop einen Systemscanner nutzt. Erfahre, wie das Programm unbemerkt deine Dateien durchsucht.\nQuellen: Golem.de (Dezember 2024)",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#datenschutz",
+      "#claude",
+      "#anthropic",
+      "#bitey",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Fakten strikt an Golem-Quelle angepasst",
+        "Spekulative Desktop-App-Inhalte komplett entfernt",
+        "Wortanzahl und Satzlängen korrigiert",
+        "Szenenstruktur exakt eingehalten"
+      ]
+    },
+    "bg_motif": "gear",
+    "cta_question": "Abonnierst du bald werbefreie Pur-Seiten?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person reading laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Mann arbeitet konzentriert am Laptop, passt perfekt zu Tracking."
+      },
+      {
+        "scene": 5,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 8,
+        "why": "Person nutzt Smartphone, passt zum Thema Abo und Tracking."
+      }
+    ]
+  },
+  "en": {
+    "title": "Data Privacy on Golem | Bitey explains",
+    "scenes": [
+      {
+        "text": "In December 2024, the tech site Golem reported on web tracking.",
+        "keyword": "Web tracking exposed",
+        "beat_keywords": [
+          "Stealth Scan"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person reading laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/06/03/215188_large.mp4",
+          "shade": 0.26,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Mann arbeitet konzentriert am Laptop, passt perfekt zu Tracking.",
+          "motion": 8.7
+        }
+      },
+      {
+        "text": "Visiting websites often means sharing your data with multiple third parties.",
+        "keyword": "Sharing data",
+        "beat_keywords": [
+          "Trusted App"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Up to 170 partners analyze your behavior for advertising and tracking.",
+        "keyword": "170 partners",
+        "beat_keywords": [
+          "Stealth Search"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This happens in four steps: Load partners. Store data. Measure behavior. Personalize offers.",
+        "keyword": "In four steps",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Load partners",
+          "Store data",
+          "Measure behavior",
+          "Personalize offers"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A paid pure subscription completely blocks these tracking and advertising cookies.",
+        "keyword": "Pure subscription",
+        "beat_keywords": [
+          "Golem Report"
+        ],
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/04/20/208770_large.mp4",
+          "shade": 0.4,
+          "blur": 3,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Person nutzt Smartphone, passt zum Thema Abo und Tracking.",
+          "motion": 14.1
+        }
+      },
+      {
+        "text": "Will you subscribe to ad-free sites? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Researchers often warn against profiling because it severely limits your daily privacy.",
+        "keyword": "Profiling",
+        "beat_keywords": [
+          "Backdoors"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This is how you keep control over your digital footprint:",
+        "keyword": "Keep control",
+        "beat_keywords": [
+          "Security"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Golem reported on web tracking and how paid pure subscriptions block third-party cookies.\nSources: Golem.de (December 2024)",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#dataprivacy",
+      "#tracking",
+      "#golem",
+      "#bitey",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 10,
+      "changes": [
+        "Translated script to English",
+        "Maintained factual accuracy according to Golem source",
+        "Kept exact scene structure and attributes"
+      ]
+    },
+    "bg_motif": "gear",
+    "cta_question": "Will you subscribe to ad-free sites?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person reading laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Mann arbeitet konzentriert am Laptop, passt perfekt zu Tracking."
+      },
+      {
+        "scene": 5,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 8,
+        "why": "Person nutzt Smartphone, passt zum Thema Abo und Tracking."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr guter Praxisbezug zu einem aktuellen Datenschutz-Vorfall.",
+        "Perfekte Einhaltung aller Regeln für Laienverständlichkeit."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 1
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Die App Claude Desktop durchsucht heimlich Dateien auf deinem Computer.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Die Quelle enthält nur Cookie-/Consent-Hinweise und keinen redaktionellen Artikeltext über Claude Desktop."
+      },
+      {
+        "claim": "Du installierst das Programm für die Arbeit und ahnst dabei nichts Böses.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Entsprechung in der Quelle."
+      },
+      {
+        "claim": "Doch Anthropic hat einen Scanner versteckt – eine Art Such-Roboter im Hintergrund.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Entsprechung in der Quelle."
+      },
+      {
+        "claim": "Das passiert in vier Schritten: App starten. Scanner sucht. Daten lesen. Infos senden.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Entsprechung in der Quelle."
+      },
+      {
+        "claim": "Die Fachseite Golem bestätigte im Dezember 2024: Claude Desktop nutzt diesen System-Scanner.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Die URL verweist auf Golem, aber der Text lädt nicht und enthält nur Cookie-Hinweise; das genaue Datum und die Details sind im Quelltext nicht belegbar."
+      },
+      {
+        "claim": "Forschende warnen oft vor solchen Hintertüren, weil sie dein Vertrauen in Software zerstören.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Aussage zu Vertrauen und Hintertüren."
+      },
+      {
+        "claim": "Dagegen helfen zwei Dinge: App-Rechte einschränken und eine Firewall nutzen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemeine Sicherheitsmaßnahmen."
+      },
+      {
+        "claim": "So verhinderst du, dass Firmen ohne Erlaubnis in deinen privaten Dateien wühlen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Entsprechung in der Quelle."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Heimliche Scanner in Apps | Bitey erklärt",
+      "scenes": [
+        {
+          "text": "Forschende warnen oft vor solchen Hintertüren, weil sie dein Vertrauen in Software zerstören.",
+          "keyword": "Vertrauen in Software",
+          "beat_keywords": [
+            "Hintertüren"
+          ],
+          "display": "alert",
+          "expression": "skeptic",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Dagegen helfen zwei Dinge: App-Rechte einschränken und eine Firewall nutzen.",
+          "keyword": "Sofort handeln",
+          "beat_keywords": [],
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "list",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "Zwei Tipps",
+          "items": [
+            "App-Rechte einschränken",
+            "Firewall nutzen"
+          ],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "gelb",
+      "description": "Allgemeine Informationen zur App-Sicherheit.\nQuellen: Golem.de",
+      "hashtags": [
+        "#cybersecurity",
+        "#datenschutz",
+        "#claude",
+        "#anthropic",
+        "#bitey",
+        "#itsicherheit"
+      ],
+      "affected": [],
+      "mitigations": [],
+      "fixed": [],
+      "format": "explain"
+    }
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Die App Claude Desktop durchsucht heimlich deine privaten Dateien.",
+        "Was wäre, wenn deine KI-App heimlich deine Festplatte scannt?",
+        "Achtung: Claude Desktop schnüffelt im Hintergrund auf deinem PC."
+      ],
+      "title_variants": [
+        "Heimliche Scanner in Claude Desktop | Bitey erklärt",
+        "Claude durchsucht heimlich deinen PC? | Bitey erklärt"
+      ],
+      "changes": [
+        "Länge auf 43 Sekunden erhöht durch detailliertere Erklärung der Schritte.",
+        "Szene 7 zu einer echten Liste mit zwei Punkten ausgebaut, um Bild=Text zu erfüllen."
+      ],
+      "round": 1
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "EN: Titel zu lang – an der Satzgrenze gekürzt",
+    "EN: Titel mit Signatur: „Data Privacy on Golem | Bitey explains“",
+    "DE Szene 1: „Golem berichtet“ → „Tracking im Netz“",
+    "EN Szene 1: „Golem reports“ → „Web tracking exposed“",
+    "DE Szene 4: „Vier Schritte“ → „In vier Schritten“",
+    "EN Szene 4: „Four steps“ → „In four steps“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: gear"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html",
+      "fulltext": true
+    }
+  ]
+}

@@ -31,6 +31,20 @@
       ],
       "title_de": "Heimliche Scanner in Apps | Bitey erklärt",
       "title_en": "Secret Scanners in Apps | Bitey explains"
+    },
+    {
+      "version": 3,
+      "storyboard": true,
+      "held": false,
+      "created": "2026-12-29T11:11:02.600373+00:00",
+      "feedback": "Nachbessern: Länge: 34 s (geschätzt) · Ziel 40–50 s; Bild = Text: Szene 7: „zwei Dinge“ angekündigt, aber keine passende Liste/Schritte eingeblendet – als Liste oder Schritte zeigen und alle nennen",
+      "release": "",
+      "topic_id": "trojaner-desktop-apps",
+      "improve": [
+        "Länge: 34 s (geschätzt) · Ziel 40–50 s"
+      ],
+      "title_de": "Datenschutz bei Golem: Tracking und Pur-Abo | Bitey erklärt",
+      "title_en": "Data Privacy on Golem | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

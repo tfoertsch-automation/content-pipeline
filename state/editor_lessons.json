@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:23:46.073592+00:00",
+ "updated": "2026-12-29T11:06:00.211542+00:00",
  "lessons": [
   {
    "text": "Jeder Satz trägt genau eine Information; max. 14 Wörter; Verben statt Substantive.",
@@ -113,6 +113,11 @@
   },
   {
    "text": "Jeder eingeblendete Grafik-Punkt muss im selben Sprechtext wörtlich oder sinngleich vorkommen (maximale Satzlänge 16 Wörter einhalten).",
+   "since": "2026-12-29",
+   "source": "Feedback Erklärvideo"
+  },
+  {
+   "text": "Kündigst du im Text eine Aufzählung an, binde exakt diese Punkte sofort als vollständige Liste oder Schritte ein.",
    "since": "2026-12-29",
    "source": "Feedback Erklärvideo"
   }
