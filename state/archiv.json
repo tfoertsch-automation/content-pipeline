@@ -330,7 +330,7 @@
       "youtube_en": {
         "id": "AyP7QkTsAH4",
         "published": "2026-12-23T14:58:50Z",
-        "views": 60
+        "views": 62
       }
     },
     {
@@ -376,7 +376,7 @@
       "youtube_en": {
         "id": "TtYpEp1Hmvo",
         "published": "2026-12-24T16:18:19Z",
-        "views": 19
+        "views": 20
       }
     },
     {
@@ -394,7 +394,7 @@
       "youtube_de": {
         "id": "9FNNSUZ8wFU",
         "published": "2026-12-25T09:31:19Z",
-        "views": 202
+        "views": 203
       },
       "youtube_en": {
         "id": "79WSdyh1puc",
@@ -424,7 +424,7 @@
       "youtube_en": {
         "id": "BeWc36iKXW0",
         "published": "2026-12-25T13:32:29Z",
-        "views": 62
+        "views": 63
       }
     },
     {
@@ -492,7 +492,7 @@
       "youtube_de": {
         "id": "Y4StavG524s",
         "published": "2026-12-27T11:23:35Z",
-        "views": 50
+        "views": 51
       },
       "youtube_en": {
         "id": "ZgAadRXN090",
@@ -520,7 +520,7 @@
       "youtube_en": {
         "id": "nmkShvMohro",
         "published": "2026-12-27T19:16:50Z",
-        "views": 18
+        "views": 21
       }
     },
     {
@@ -538,12 +538,12 @@
       "youtube_de": {
         "id": "Xba6q8XlkuE",
         "published": "2026-12-28T22:46:53Z",
-        "views": 189
+        "views": 212
       },
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
         "published": "2026-12-28T22:44:58Z",
-        "views": 99
+        "views": 162
       }
     },
     {
@@ -561,12 +561,12 @@
       "youtube_de": {
         "id": "GkNQtWyRRfo",
         "published": "2026-12-29T06:12:44Z",
-        "views": 5
+        "views": 23
       },
       "youtube_en": {
         "id": "llidwN1F2z8",
         "published": "2026-12-29T06:15:10Z",
-        "views": 1
+        "views": 10
       }
     },
     {
@@ -583,5 +583,5 @@
       "handed_over": "2026-12-29T08:00:52.070037+00:00"
     }
   ],
-  "youtube_sync": "2026-12-29T06:55:36.721715+00:00"
+  "youtube_sync": "2026-12-29T10:55:46.485460+00:00"
 }
