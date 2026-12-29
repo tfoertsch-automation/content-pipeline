@@ -6,12 +6,12 @@
  "2026-12-29:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (2 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Szene 3: conveyor (poisoned) – Die Lieferkanten-Analogie verdeutlich",
+  "n": 5,
   "of": 6,
   "started": "2026-12-29T06:28:53.851227+00:00",
-  "updated": "2026-12-29T06:30:04.632518+00:00",
+  "updated": "2026-12-29T06:30:44.667192+00:00",
   "run": "52463658230"
  }
 }
