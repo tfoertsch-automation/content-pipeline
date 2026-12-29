@@ -538,12 +538,12 @@
       "youtube_de": {
         "id": "Xba6q8XlkuE",
         "published": "2026-12-28T22:46:53Z",
-        "views": 175
+        "views": 189
       },
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
         "published": "2026-12-28T22:44:58Z",
-        "views": 100
+        "views": 99
       }
     },
     {
@@ -557,8 +557,18 @@
       "topic_id": "ai-powered-attacks",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-28-v4",
-      "handed_over": "2026-12-28T22:41:26.152398+00:00"
+      "handed_over": "2026-12-28T22:41:26.152398+00:00",
+      "youtube_de": {
+        "id": "GkNQtWyRRfo",
+        "published": "2026-12-29T06:12:44Z",
+        "views": 4
+      },
+      "youtube_en": {
+        "id": "llidwN1F2z8",
+        "published": "2026-12-29T06:15:10Z",
+        "views": 1
+      }
     }
   ],
-  "youtube_sync": "2026-12-29T05:40:44.021894+00:00"
+  "youtube_sync": "2026-12-29T06:25:39.653130+00:00"
 }
