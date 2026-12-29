@@ -88,7 +88,7 @@
       "youtube_de": {
         "id": "HU9tWnR2aaA",
         "published": "2026-12-18T12:36:47Z",
-        "views": 23
+        "views": 24
       },
       "youtube_en": {
         "id": "3iuVyC2jR00",
@@ -259,7 +259,7 @@
       "youtube_en": {
         "id": "QYnFjzUNVVY",
         "published": "2026-12-22T16:27:10Z",
-        "views": 84
+        "views": 88
       }
     },
     {
@@ -353,7 +353,7 @@
       "youtube_en": {
         "id": "7HVadn4zLLw",
         "published": "2026-12-24T07:01:02Z",
-        "views": 45
+        "views": 46
       }
     },
     {
@@ -394,12 +394,12 @@
       "youtube_de": {
         "id": "9FNNSUZ8wFU",
         "published": "2026-12-25T09:31:19Z",
-        "views": 198
+        "views": 202
       },
       "youtube_en": {
         "id": "79WSdyh1puc",
         "published": "2026-12-25T09:33:34Z",
-        "views": 128
+        "views": 129
       }
     },
     {
@@ -424,7 +424,7 @@
       "youtube_en": {
         "id": "BeWc36iKXW0",
         "published": "2026-12-25T13:32:29Z",
-        "views": 61
+        "views": 62
       }
     },
     {
@@ -474,7 +474,7 @@
       "youtube_en": {
         "id": "aiUz7LmPUUU",
         "published": "2026-12-26T21:29:17Z",
-        "views": 51
+        "views": 53
       }
     },
     {
@@ -492,7 +492,7 @@
       "youtube_de": {
         "id": "Y4StavG524s",
         "published": "2026-12-27T11:23:35Z",
-        "views": 48
+        "views": 50
       },
       "youtube_en": {
         "id": "ZgAadRXN090",
@@ -515,12 +515,12 @@
       "youtube_de": {
         "id": "YFD4wS3AkS4",
         "published": "2026-12-27T19:19:01Z",
-        "views": 49
+        "views": 50
       },
       "youtube_en": {
         "id": "nmkShvMohro",
         "published": "2026-12-27T19:16:50Z",
-        "views": 15
+        "views": 18
       }
     },
     {
@@ -538,12 +538,12 @@
       "youtube_de": {
         "id": "Xba6q8XlkuE",
         "published": "2026-12-28T22:46:53Z",
-        "views": 29
+        "views": 175
       },
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
         "published": "2026-12-28T22:44:58Z",
-        "views": 10
+        "views": 100
       }
     },
     {
@@ -560,5 +560,5 @@
       "handed_over": "2026-12-28T22:41:26.152398+00:00"
     }
   ],
-  "youtube_sync": "2026-12-28T23:05:40.914122+00:00"
+  "youtube_sync": "2026-12-29T05:40:44.021894+00:00"
 }
