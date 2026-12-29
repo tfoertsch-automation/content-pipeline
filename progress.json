@@ -2,12 +2,12 @@
  "2026-12-29:explain": {
   "version": 4,
   "stage": "video",
-  "step": "Skript übernehmen/überarbeiten",
+  "step": "Stimme DE & EN",
   "detail": "",
-  "n": 1,
+  "n": 2,
   "of": 6,
   "started": "2026-12-29T14:44:22.443866+00:00",
-  "updated": "2026-12-29T14:44:24.263077+00:00",
+  "updated": "2026-12-29T14:44:26.220913+00:00",
   "run": "52544204516"
  }
 }
