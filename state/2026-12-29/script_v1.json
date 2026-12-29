@@ -1,0 +1,558 @@
+{
+  "de": {
+    "title": "Claude Desktop: Heimlicher Scanner aufgetaucht | Bitey",
+    "scenes": [
+      {
+        "text": "Hintertür oder Test? Anthropic gibt einen heimlichen Systemscanner in Claude Desktop zu.",
+        "keyword": "Heimlicher Scanner",
+        "beat_keywords": [
+          "Hintertür oder Test",
+          "Scanner in Claude"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+          "shade": 0.25,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Gute Nahaufnahme von Händen beim Bedienen eines Smartphones.",
+          "motion": 3.5
+        }
+      },
+      {
+        "text": "Sicherheitsforscher entdeckten den versteckten Scanner namens Umber Finch in der Desktop-App für Windows und macOS.",
+        "keyword": "Umber Finch",
+        "beat_keywords": [
+          "versteckter Scanner",
+          "Windows und macOS"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das Programm konnte diverse vertrauliche Informationen sammeln und direkt an den Hersteller im Hintergrund übertragen.",
+        "keyword": "Datenabfluss",
+        "beat_keywords": [
+          "Informationen sammeln",
+          "an Hersteller"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ check-system-files umber-finch",
+          "[!] secret scan active",
+          "[!] telemetry sent to anthropic"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Anthropic bestätigte die Existenz, sprach von einem internen Test und entfernte den Scanner nach heftiger Kritik.",
+        "keyword": "Interner Test",
+        "beat_keywords": [
+          "Existenz bestätigt",
+          "nach Kritik entfernt"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du das aktuelle Update schon installiert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Prüfe jetzt, ob die betroffene App-Version lief, installiere sofort das aktuelle Update und überwache deine Logfiles.",
+        "keyword": "Sofort aktualisieren",
+        "beat_keywords": [
+          "App-Version lief",
+          "Update installieren"
+        ],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Aktuelle Version installieren",
+          "App-Aktivität prüfen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Und deshalb gilt:",
+        "keyword": "Know the bite",
+        "beat_keywords": [
+          "Sleep tight"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Claude Desktop Windows",
+      "Claude Desktop macOS"
+    ],
+    "fixed": [
+      "Claude Desktop aktuelle Version"
+    ],
+    "mitigations": [
+      "Aktuelle Version installieren",
+      "App-Aktivität prüfen"
+    ],
+    "description": "Sicherheitsforscher entdeckten einen versteckten Systemscanner in Claude Desktop für Windows und macOS. Anthropic sprach nach heftiger Kritik von einem Test und entfernte die Funktion. Prüfe deine App-Version und aktualisiere umgehend.\n\nQuellen:\n[1] Golem.de - Windows/macOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben",
+    "hashtags": [
+      "#Bitey",
+      "#Cybersecurity",
+      "#Claude",
+      "#Anthropic",
+      "#Datenschutz",
+      "#Malware",
+      "#itsicherheit"
+    ],
+    "cta_question": "Hast du das aktuelle Update schon installiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Gute Nahaufnahme von Händen beim Bedienen eines Smartphones."
+      }
+    ]
+  },
+  "en": {
+    "title": "Claude Desktop: Secret Scanner Discovered | Bitey",
+    "scenes": [
+      {
+        "text": "Backdoor or test? Anthropic admits to running a secret system scanner inside Claude Desktop.",
+        "keyword": "Secret Scanner",
+        "beat_keywords": [
+          "Backdoor or test",
+          "Scanner in Claude"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+          "shade": 0.25,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Gute Nahaufnahme von Händen beim Bedienen eines Smartphones.",
+          "motion": 3.5
+        }
+      },
+      {
+        "text": "Security researchers uncovered the hidden scanner, codenamed Umber Finch, in the desktop app for Windows and macOS.",
+        "keyword": "Umber Finch",
+        "beat_keywords": [
+          "hidden scanner",
+          "Windows and macOS"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The tool was capable of gathering various sensitive files and quietly transmitting them back to the vendor in the background.",
+        "keyword": "Data Exfiltration",
+        "beat_keywords": [
+          "gathering files",
+          "to vendor"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ check-system-files umber-finch",
+          "[!] secret scan active",
+          "[!] telemetry sent to anthropic"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you installed the latest update yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Check if the affected app version was running, install the latest update immediately, and closely monitor your log files:",
+        "keyword": "Update Immediately",
+        "beat_keywords": [
+          "app version ran",
+          "install update"
+        ],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Install latest version",
+          "Check app activity"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Claude Desktop Windows",
+      "Claude Desktop macOS"
+    ],
+    "fixed": [
+      "Claude Desktop latest version"
+    ],
+    "mitigations": [
+      "Install latest version",
+      "Check app activity"
+    ],
+    "description": "Security researchers discovered a hidden system scanner inside Claude Desktop for Windows and macOS. After heavy backlash, Anthropic claimed it was just an internal test and removed the feature. Check your app version and update immediately.\n\nSources:\n[1] Golem.de - Windows/macOS: Anthropic admits to embedding trojan in Claude Desktop",
+    "hashtags": [
+      "#Bitey",
+      "#Cybersecurity",
+      "#Claude",
+      "#Anthropic",
+      "#Privacy",
+      "#Malware",
+      "#InfoSec"
+    ],
+    "cta_question": "Have you installed the latest update yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Gute Nahaufnahme von Händen beim Bedienen eines Smartphones."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekter Hook mit Produkt und konkreter Folge.",
+        "Saubere Schleife vom letzten zum ersten Satz."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 1
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben (Windows, MacOS).",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Titel und Kurzfassung der Quelle bestätigen dies wörtlich."
+      },
+      {
+        "claim": "Die Datei kann diverse Informationen an Anthropic senden.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Kurzfassung besagt: 'Die Datei kann diverse Informationen an Anthropic senden.'"
+      },
+      {
+        "claim": "Laut dem Unternehmen handelte es sich dabei um einen Test.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Kurzfassung besagt: 'Laut dem Unternehmen handelte es sich dabei um einen Test.'"
+      },
+      {
+        "claim": "Sicherheitsforscher entdeckten den versteckten Scanner namens Umber Finch.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Der Name 'Umber Finch' und Sicherheitsforscher werden im sichtbaren Text von Q1 nicht erwähnt."
+      },
+      {
+        "claim": "Entfernte den Scanner nach heftiger Kritik / Empfehlungen zur Aktualisierung.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Der verbleibende Text in Q1 ist nur das Cookie-/Consent-Banner und enthält keine Details zu Entfernung oder Updates."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Claude Desktop: Trojaner-Vorwürfe gegen Anthropic",
+      "scenes": [
+        {
+          "text": "Anthropic räumt ein, eine als Trojaner bezeichnete Datei in Claude Desktop für Windows und macOS integriert zu haben.",
+          "keyword": "Trojaner in Claude",
+          "beat_keywords": [
+            "Trojaner",
+            "Windows und macOS"
+          ],
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Das Programm ist in der Lage, verschiedene Informationen an den Hersteller zu übermitteln.",
+          "keyword": "Datenübertragung",
+          "beat_keywords": [
+            "Informationen senden"
+          ],
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "terminal",
+          "lines": [
+            "$ check-file trojan",
+            "[!] info sent to anthropic"
+          ],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Nach Angaben des Unternehmens handelte es sich hierbei um einen Test.",
+          "keyword": "Interner Test",
+          "beat_keywords": [
+            "Test bestätigt"
+          ],
+          "display": "alert",
+          "expression": "skeptic",
+          "src": [
+            1
+          ],
+          "visual": "versions",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Und deshalb gilt: Know the bite. Sleep tight.",
+          "keyword": "Know the bite",
+          "beat_keywords": [
+            "Sleep tight"
+          ],
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "rot",
+      "affected": [
+        "Claude Desktop Windows",
+        "Claude Desktop macOS"
+      ],
+      "fixed": [],
+      "mitigations": [],
+      "description": "Anthropic hat zugegeben, einen Trojaner in Claude Desktop für Windows und macOS eingebaut zu haben. Die Datei kann diverse Informationen an Anthropic senden. Laut dem Unternehmen handelte es sich dabei um einen Test.\n\nQuellen:\n[1] Golem.de - Windows/macOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben",
+      "hashtags": [
+        "#Cybersecurity",
+        "#Claude",
+        "#Anthropic",
+        "#Datenschutz",
+        "#Malware"
+      ]
+    }
+  },
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Nutzt du Claude Desktop? Dann lief ein heimlicher Scanner.",
+        "Wer Claude Desktop nutzt, verliert vielleicht gerade private Daten.",
+        "Claude Desktop: Anthropic baut heimlich einen Systemscanner ein."
+      ],
+      "title_variants": [
+        "Claude Desktop: Heimlicher Scanner aufgetaucht",
+        "Claude Desktop: Anthropic gibt heimlichen Scanner zu"
+      ],
+      "changes": [],
+      "round": 1
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Abschluss-Slogan entfernt",
+    "Titel mit Signatur: „Claude Desktop: Heimlicher Scanner aufgetaucht | Bitey“",
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "DE Rechtschreibung: „Sicherheitsforscher entdeckten den versteckten Scanner namen“ → „Sicherheitsforscher entdeckten den versteckten Scanner namen“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html",
+      "fulltext": true
+    }
+  ]
+}

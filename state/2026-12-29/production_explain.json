@@ -1,0 +1,20 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": true,
+      "created": "2026-12-29T06:31:44.048997+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "trojaner-desktop-apps",
+      "improve": [
+        "Längster Satz: 22 Wörter · Ziel ≤ 16",
+        "Bild = Text: Szene 4: Schritt „Daten sammeln“ wird eingeblendet, aber nicht gesprochen – im Sprechtext dieser Szene nennen"
+      ],
+      "title_de": "Wenn Desktop-Apps heimlich schnüffeln | Bitey erklärt",
+      "title_en": "When Desktop Apps Spy on You | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

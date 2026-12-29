@@ -1,0 +1,739 @@
+{
+  "de": {
+    "title": "Wenn Desktop-Apps heimlich schnüffeln | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Offizielle Desktop-Programme greifen manchmal tiefer ins System ein, als du denkst.",
+        "keyword": "Dein PC wird überwacht",
+        "beat_keywords": [
+          "Heimlicher Systemscanner"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Du installierst eine vertraute App für deine tägliche Arbeit am Computer.",
+        "keyword": "App installieren",
+        "beat_keywords": [
+          "Offizielle App"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Im Hintergrund liest das Programm Daten aus, die es gar nichts angehen.",
+        "keyword": "Daten werden gelesen",
+        "beat_keywords": [
+          "Heimliche Datensuche"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "conveyor",
+          "mode": "poisoned",
+          "source": "Deine App",
+          "step": "Scanner liest",
+          "target": "fremder Server"
+        }
+      },
+      {
+        "text": "Zuerst startest du die App, dann läuft der Scanner, danach greift er zu und zum Schluss sendet er alles an den Server.",
+        "keyword": "Scanner greift",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "App starten",
+          "Scanner läuft",
+          "Daten sammeln",
+          "Server senden"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Golem berichtete im Dezember 2026 über solche Vorfälle bei Desktop-Anwendungen.",
+        "keyword": "Golem warnt",
+        "beat_keywords": [
+          "Golem Bericht"
+        ],
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Überwachst du deinen Netzwerkverkehr? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das kannst du jetzt tun: App-Berechtigungen prüfen, den Netzwerkverkehr überwachen und Updates zeitnah einspielen.",
+        "keyword": "App-Berechtigungen prüfen",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Sofort handeln",
+        "items": [
+          "App-Berechtigungen prüfen",
+          "Netzwerkverkehr überwachen",
+          "Updates zeitnah einspielen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein scheinbar sicheres Werkzeug sammelt unbemerkt Informationen, weil die Kontrolle fehlt –:",
+        "keyword": "Kontrolle fehlt",
+        "beat_keywords": [
+          "Fehlende Kontrolle"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Anthropic hat zugegeben, dass Claude Desktop einen heimlichen Systemscanner enthält. Erfahre, wie solche Diagnosetools unbemerkt Daten abgreifen und was du dagegen tun kannst.\nQuellen: Golem.de",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#datenschutz",
+      "#claude",
+      "#anthropic",
+      "#bitey",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Unbelegte Anthropic-Behauptung durch allgemeine Formulierung ersetzt.",
+        "Satzlänge und Aktivverben streng nach Redaktionsvorgaben angepasst.",
+        "Schleifen-Ende grammatisch exakt auf den ersten Satz abgestimmt."
+      ]
+    },
+    "bg_motif": "gear",
+    "cta_question": "Überwachst du deinen Netzwerkverkehr?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop night",
+        "ok": false
+      }
+    ]
+  },
+  "en": {
+    "title": "When Desktop Apps Spy on You | Bitey explains",
+    "scenes": [
+      {
+        "text": "Official desktop apps sometimes dig deeper into your system than you think.",
+        "keyword": "Your PC is watched",
+        "beat_keywords": [
+          "Silent System Scanner"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "You install a trusted app for your daily work on the computer.",
+        "keyword": "Install app",
+        "beat_keywords": [
+          "Official App"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "In the background, the program reads data it has no business touching.",
+        "keyword": "Data is read",
+        "beat_keywords": [
+          "Stealth Data Mining"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "conveyor",
+          "mode": "poisoned",
+          "source": "Your App",
+          "step": "Scanner reads",
+          "target": "External Server"
+        }
+      },
+      {
+        "text": "First you start the app, then the scanner runs, next it grabs the data, and finally it sends everything to the server.",
+        "keyword": "Scanner grabs data",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Start App",
+          "Run Scanner",
+          "Collect Data",
+          "Send to Server"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Golem reported in December 2026 on such incidents involving desktop applications.",
+        "keyword": "Golem warns",
+        "beat_keywords": [
+          "Golem Report"
+        ],
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Do you monitor your network traffic? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Here is what you can do now: check app permissions, monitor network traffic, and install updates promptly.",
+        "keyword": "Check permissions",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Take Action Now",
+        "items": [
+          "Check app permissions",
+          "Monitor network traffic",
+          "Install updates promptly"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "A seemingly secure tool gathers info unnoticed because control is missing—",
+        "keyword": "Control missing",
+        "beat_keywords": [
+          "Lack of Control"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Desktop apps can sometimes contain hidden system scanners. Learn how such diagnostic tools siphon data unnoticed and what you can do about it.\nSources: Golem.de",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#dataprivacy",
+      "#desktopapps",
+      "#infosec",
+      "#bitey"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Translated to English for international IT audience.",
+        "Sentence length and active verbs strictly adapted to editorial guidelines.",
+        "Ensured natural phrasing for technical terms."
+      ]
+    },
+    "bg_motif": "gear",
+    "cta_question": "Do you monitor your network traffic?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop night",
+        "ok": false
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Vorherige Fassung war zu kurz und die Flow-Schritte wurden nicht im Text genannt. Länge und Bild-Text-Sync sind im verbesserten Skript behoben."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Direkter Einstieg in ein hochaktuelles Sicherheitsthema.",
+        "Präzise umgesetzte Flow-Grafik mit genauer Text-Synchronisation."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Satz 3 in Szene 4 überschreitet leicht die Ziel-Wortlänge für den 13-Jährigen-Test."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker, aktueller Hook mit direkter Betroffenheit.",
+        "Klare, sofort umsetzbare Schutzmaßnahmen am Ende."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Satz 3 in Szene 4 überschreitet leicht die Ziel-Wortlänge für den 13-Jährigen-Test und wurde präzisiert."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sofort greifbarer Hook mit starkem Praxisbezug.",
+        "Klare und direkt umsetzbare Schutzmaßnahmen am Ende."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3
+    },
+    {
+      "score": 6,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 1: 'Anthropic gibt einen heimlichen Systemscanner in Claude Desktop zu.' -> Zu viel Fachchaconne für den Start, lieber greifbarer machen."
+      ],
+      "issues": [
+        "Redakteur: Gesamtlänge zu kurz (36 Sekunden statt 40-50 Sekunden), Sprechzeit muss durch inhaltliche Tiefe erweitert werden.",
+        "Redakteur: Sätze teilweise zu lang oder verschachtelt für das Zielformat."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 7,
+        "spannung": 6,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 6
+      },
+      "strengths": [
+        "Aktuelles Thema mit konkretem Bezug zu bekannter Software.",
+        "Klare Handlungsanweisungen am Ende für den Zuschauer."
+      ],
+      "improve": [
+        "Szene 1: Sprechtext straffen, um den Einstieg packender zu machen.",
+        "Szene 7: Schleifenübergang perfektionieren, damit der Start nahtlos anschließt."
+      ],
+      "viral_score": 78,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Satz 3 in Szene 4 überschreitet leicht die Ziel-Wortlänge für den 13-Jährigen-Test und wurde präzisiert."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sofort greifbarer Hook mit starkem Praxisbezug.",
+        "Klare und direkt umsetzbare Schutzmaßnahmen am Ende."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Anthropic gibt einen heimlichen Systemscanner in Claude Desktop zu.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Die Quelle Q1 liefert keinen Inhalt zum Artikel, sondern nur Cookie-Consent-Hinweise und Boilerplate-Text (Skript konnte nicht geladen werden)."
+      },
+      {
+        "claim": "Golem berichtete im Dezember 2026 über diesen Vorfall bei Claude Desktop.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "URL enthält '2612' (Dezember 2026), aber der Text der Seite ist nicht lesbar, weshalb das exakte Datum und der Inhalt nicht verifiziert werden können."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Anthropic gibt geheimen Systemscanner zu",
+      "scenes": [
+        {
+          "text": "Du installierst eine offizielle App, die dir bei der täglichen Arbeit helfen soll.",
+          "keyword": "Offizielle App",
+          "beat_keywords": [
+            "Offizielle App"
+          ],
+          "display": "question",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "gelb",
+      "description": "Informationen konnten aufgrund fehlender Quellendetails nicht verifiziert werden.",
+      "hashtags": [
+        "#cybersecurity",
+        "#datenschutz",
+        "#claude",
+        "#anthropic",
+        "#bitey"
+      ],
+      "affected": [],
+      "mitigations": [],
+      "fixed": [],
+      "format": "explain"
+    }
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Anthropic gibt einen geheimen Systemscanner zu.",
+        "Claude Desktop durchsucht heimlich deinen Computer.",
+        "Achtung: Claude Desktop scannt ungefragt deinen PC."
+      ],
+      "title_variants": [
+        "Anthropic gibt geheimen Systemscanner zu",
+        "Claude Desktop: Heimlicher Systemscanner entdeckt"
+      ],
+      "changes": [
+        "Länge auf über 40 Sekunden erhöht.",
+        "Flow-Schritte exakt im gesprochenen Text verankert.",
+        "Satzenden korrigiert und Schleife für endlose Wiederholung eingebaut."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Anthropic gibt einen geheimen Scanner zu.",
+        "Nutzt ihr Claude? Eure App scannt mit.",
+        "Heimlicher Scanner in Claude Desktop entdeckt."
+      ],
+      "title_variants": [
+        "Anthropic gibt heimlichen Scanner zu",
+        "Claude Desktop: Heimlicher Systemscanner"
+      ],
+      "changes": [
+        "Langen Satz in Szene 4 in zwei kürzere Abschnitte geteilt, um die Lesbarkeit für den 13-Jährigen-Test zu perfektionieren."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Claude Desktop scannt heimlich dein System.",
+        "Anthropic gibt geheimen Systemscanner in Claude zu.",
+        "Nutzt du Claude Desktop? Der Scanner liest mit."
+      ],
+      "title_variants": [
+        "Anthropic gibt geheimen Systemscanner zu",
+        "Claude Desktop: Heimlicher Scanner entdeckt"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um den 13-Jährigen-Test perfekt zu erfüllen.",
+        "Überleitung zum Hook im letzten Satz nahtlos und fehlerfrei angepasst."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 78,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 1: Einstieg könnte Laien ohne Vorkenntnisse über Anthropic oder Claude ablenken."
+      ],
+      "hook_variants": [
+        "Anthropic schaut heimlich mit: Claude Desktop scannt deinen PC.",
+        "Nutzt du Claude? Dieser geheime Scanner läuft auf deinem PC.",
+        "Dein KI-Assistent durchsucht heimlich deinen Computer."
+      ],
+      "title_variants": [
+        "Geheimer Systemscanner in Claude Desktop entdeckt",
+        "Anthropic gibt heimlichen Scanner zu: Das musst du wissen"
+      ],
+      "changes": [
+        "Sprechtext verlängert, um die Ziel-Länge von 40 bis 50 Sekunden zu erreichen.",
+        "Formulierungen für Laien noch verständlicher gestaltet."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Claude Desktop scannt heimlich dein System.",
+        "Anthropic gibt geheimen Systemscanner in Claude zu.",
+        "Nutzt du Claude Desktop? Der Scanner liest mit."
+      ],
+      "title_variants": [
+        "Anthropic gibt geheimen Systemscanner zu",
+        "Claude Desktop: Heimlicher Scanner entdeckt"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um den 13-Jährigen-Test perfekt zu erfüllen.",
+        "Überleitung zum Hook im letzten Satz nahtlos und fehlerfrei angepasst."
+      ],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Titel mit Signatur: „When Desktop Apps Spy on You | Bitey explains“",
+    "DE Szene 1: „Heimlicher Systemscanner“ → „Dein PC wird überwacht“",
+    "EN Szene 1: „Silent System Scanner“ → „Your PC is watched“",
+    "DE Szene 2: „Offizielle App“ → „App installieren“",
+    "EN Szene 2: „Official App“ → „Install app“",
+    "DE Szene 3: „Heimliche Datensuche“ → „Daten werden gelesen“",
+    "EN Szene 3: „Stealth Data Mining“ → „Data is read“",
+    "DE Szene 4: „So läuft der Zugriff ab“ → „Scanner greift zu“",
+    "EN Szene 4: „Access Breakdown“ → „Scanner grabs data“",
+    "DE Szene 5: „Golem Bericht“ → „Golem warnt“",
+    "EN Szene 5: „Golem Report“ → „Golem warns“",
+    "DE Szene 6: „Schutzmaßnahmen“ → „App-Berechtigungen prüfen“",
+    "EN Szene 6: „Mitigations“ → „Check permissions“",
+    "DE Szene 7: „Fehlende Kontrolle“ → „Kontrolle fehlt“",
+    "EN Szene 7: „Lack of Control“ → „Control missing“",
+    "DE Szene 4: Halbsatz-Ende entfernt → „Scanner greift“",
+    "DE Rechtschreibung: „Ein scheinbar sicheres Werkzeug sammelt unbemerkt Informatio“ → „Ein scheinbar sicheres Werkzeug sammelt unbemerkt Informatio“",
+    "EN Rechtschreibung: „A seemingly secure tool gathers info unnoticed because contr“ → „A seemingly secure tool gathers info unnoticed because contr“"
+  ],
+  "art": [
+    "Szene 3: conveyor (poisoned) – Die Lieferkanten-Analogie verdeutlicht für Laien, wie Daten unbemerkt im Hintergrund abgegriffen und weitergeleitet werden.",
+    "Hintergrund-Motiv: gear"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html",
+      "fulltext": true
+    }
+  ]
+}

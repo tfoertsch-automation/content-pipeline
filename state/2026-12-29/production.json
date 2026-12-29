@@ -1,0 +1,17 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": false,
+      "created": "2026-12-29T06:28:50.535406+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "Claude Desktop: Heimlicher Scanner aufgetaucht | Bitey",
+      "title_en": "Claude Desktop: Secret Scanner Discovered | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}

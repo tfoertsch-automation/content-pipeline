@@ -327,5 +327,25 @@
       "from_storyboard": false
     },
     "nachtraege": []
+  },
+  {
+    "day": "2026-12-29",
+    "kind": "explain",
+    "version": 1,
+    "text": "Automatische Abnahme (Storyboard) nicht bestanden – selbst beheben: Längster Satz: 22 Wörter · Ziel ≤ 16; Bild = Text: Szene 4: Schritt „Daten sammeln“ wird eingeblendet, aber nicht gesprochen – im Sprechtext dieser Szene nennen",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-29T06:31:43.737124+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Längster Satz: 22 Wörter · Ziel ≤ 16; Bild = Text: Szene 4: Schritt „Daten sammeln“ wird eingeblendet, aber nicht gesprochen – im Sprechtext dieser Szene nennen",
+      "received": "2026-12-29T06:31:43.736950+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]
