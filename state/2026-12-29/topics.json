@@ -1,0 +1,748 @@
+{
+  "token": "[BITEY-2026-12-29]",
+  "model": "gemini-flash-lite-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Six Apart Movable Type: Code-Injektion landet im CISA-KEV-Katalog",
+      "title_en": "Six Apart Movable Type: Code injection lands in CISA KEV catalog",
+      "yt_query": "Movable Type Lücke CVE-2026-139968",
+      "vendor": "Six Apart",
+      "fix_version": "",
+      "hook_de": "Kritischer Befehl: Movable Type weist aktive Code-Injektions-Schwachstelle auf.",
+      "hook_en": "Critical command: Movable Type exhibits active code injection vulnerability.",
+      "summary_de": "Die CMS-Software Movable Type enthält eine Code-Injektions-Lücke (CVE-2026-139968), die unauthentifizierten Angreifern die Ausführung beliebigen Perl-Codes erlaubt. CISA stuft die Schwachstelle als aktiv ausgenutzt ein.",
+      "action_de": "Installiere umgehend die vom Hersteller bereitgestellten Sicherheitsupdates.",
+      "why": "Aktig ausgenutzte Schwachstelle in einem bekannten Web-Publikationssystem.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-139968"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Webmaster und Unternehmen, die Movable Type für Websites einsetzen.",
+      "known_public": 2,
+      "known_it": 7,
+      "viral_score": 74,
+      "viral_why": "Klassischer KEV-Fall, der Web-Administratoren direkt zum Handeln zwingt.",
+      "news_score": 8,
+      "viewer_impact": 3,
+      "story_score": 6,
+      "visual_score": 6,
+      "action_score": 9,
+      "strength_de": "Klares Patch-Signal für Web-Administratoren.",
+      "weakness_de": "Produkt ist heute weniger im Mainstream; Bedeutung für Webserver betonen.",
+      "demand": {
+        "query": "Movable Type Lücke CVE-2026-139968",
+        "views_top": 620358,
+        "outlier": 614.2,
+        "demand_score": 98,
+        "examples": [
+          {
+            "title": "The Gutenberg Press",
+            "channel": "HS Edits",
+            "views": 620358,
+            "subs": 1010,
+            "ratio": 614.2,
+            "url": "https://youtu.be/B8uTgLyPklM"
+          },
+          {
+            "title": "Type 10 🇯🇵🇯🇵 | War Thunder Mobile ",
+            "channel": "Rai WTM",
+            "views": 7918,
+            "subs": 1940,
+            "ratio": 4.1,
+            "url": "https://youtu.be/IEgrFjXYJ-I"
+          },
+          {
+            "title": "Why Did He Bake Thousands of Tiny Clay Blocks? 🤔 #shorts #animation",
+            "channel": "GiriLore",
+            "views": 17680,
+            "subs": 4830,
+            "ratio": 3.7,
+            "url": "https://youtu.be/fKldwaDm3GQ"
+          }
+        ]
+      },
+      "demand_score": 98,
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 66
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": true,
+      "title_de": "Linux Kernel: BSI warnt vor mehreren hochriskanten Schwachstellen",
+      "title_en": "Linux Kernel: BSI warns of multiple high-risk vulnerabilities",
+      "yt_query": "Linux Kernel Sicherheitslücke BSI Update",
+      "vendor": "Linux",
+      "fix_version": "",
+      "hook_de": "Basis in Gefahr: Das BSI schlägt Alarm wegen zahlreicher Linux-Kernel-Lücken.",
+      "hook_en": "Foundation at risk: BSI raises alarm over numerous Linux kernel flaws.",
+      "summary_de": "Das BSI meldet zahlreiche Updates für den Linux Kernel mit dem Risikograd 'hoch'. Angreifer können diese Schwachstellen ausnutzen, um Root-Rechte zu erlangen, Denial-of-Service-Zustände auszulösen oder Sicherheitsmechanismen zu umgehen.",
+      "action_de": "Spiele die aktuellen Kernel-Updates deines Linux-Distributors umgehend ein.",
+      "why": "Betrifft die Fundament-Infrastruktur unzähliger Server, Cloud-Dienste und IoT-Geräte.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4695"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Fast alle Linux-Server, Cloud-Instanzen und industrielle Steuerungen.",
+      "known_public": 4,
+      "known_it": 9,
+      "viral_score": 70,
+      "viral_why": "Linux betrifft die halbe Welt, auch wenn Kernel-Meldungen alltäglich wirken.",
+      "news_score": 7,
+      "viewer_impact": 5,
+      "story_score": 5,
+      "visual_score": 6,
+      "action_score": 9,
+      "strength_de": "Enorme Relevanz für nahezu jede IT-Landschaft.",
+      "weakness_de": "Sehr generische BSI-Meldung; durch Fokus auf Root-Rechte und Server greifbar machen.",
+      "demand": {
+        "query": "Linux Kernel Sicherheitslücke BSI Update",
+        "views_top": 540808,
+        "outlier": 267.1,
+        "demand_score": 97,
+        "examples": [
+          {
+            "title": "Linus Torvalds Deleted One Man's 10-Year Project From Linux",
+            "channel": "Digital Threshold",
+            "views": 175214,
+            "subs": 656,
+            "ratio": 267.1,
+            "url": "https://youtu.be/7IEPooCTer0"
+          },
+          {
+            "title": "Apple's Open Source OS Is Finally Alive",
+            "channel": "Renegade Bit",
+            "views": 167287,
+            "subs": 38100,
+            "ratio": 4.4,
+            "url": "https://youtu.be/55CRgeVpWcA"
+          },
+          {
+            "title": "macOS Runs Inside Linux. No Virtual Machine. #macos #linux #opensource",
+            "channel": "Better Stack",
+            "views": 460237,
+            "subs": 303000,
+            "ratio": 1.5,
+            "url": "https://youtu.be/2diXv7-6Lx4"
+          }
+        ]
+      },
+      "demand_score": 97,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 65
+    },
+    {
+      "rank": 3,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Mistral AI: Sicherheitsvorfall in Vibe-Sandboxes offenbart Datenrisiken",
+      "title_en": "Mistral AI: Security incident in Vibe sandboxes exposes data risks",
+      "yt_query": "Mistral AI Vibe Hack Datenleck",
+      "vendor": "Mistral",
+      "fix_version": "",
+      "hook_de": "Code offenbart: Unbefugter Zugriff auf Cloud-Sandboxes von Mistral AI.",
+      "hook_en": "Code exposed: Unauthorized access to Mistral AI cloud sandboxes.",
+      "summary_de": "Ein Eindringling verschaffte sich im November Zugriff auf eine begrenzte Anzahl von Vibe-Sandboxes bei Mistral AI. Dabei könnten Kundencodes, Dateien und Sitzungshistorien in den temporären Cloud-Arbeitsbereichen exponiert worden sein.",
+      "action_de": "Betroffene Nutzer sollten umgehend ihre Credentials rotieren und Logs prüfen.",
+      "why": "Zeigt die wachsenden Sicherheitsrisiken bei KI-gestützten Entwickler-Umgebungen.",
+      "ampel": "gelb",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Entwickler und Unternehmenskunden, die Mistrals Vibe-Assistenten nutzen.",
+      "known_public": 4,
+      "known_it": 8,
+      "viral_score": 67,
+      "viral_why": "Kombination aus KI-Hype und echtem Datenleck bei einem prominenten Anbieter.",
+      "news_score": 8,
+      "viewer_impact": 4,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 8,
+      "strength_de": "Hochaktuelles KI-Sicherheitsthema.",
+      "weakness_de": "Vorfall passierte bereits im November; durch die jetzige Offenlegung einordnen.",
+      "demand": {
+        "query": "Mistral AI Vibe Hack Datenleck",
+        "views_top": 195913,
+        "outlier": 252.2,
+        "demand_score": 92,
+        "examples": [
+          {
+            "title": "Who is actually winning the AI race? #AI #TechNews #Innovation",
+            "channel": "RiseLedger",
+            "views": 165935,
+            "subs": 658,
+            "ratio": 252.2,
+            "url": "https://youtu.be/-42ZRH2ZXT0"
+          },
+          {
+            "title": "Introducing Voxtral 3.1",
+            "channel": "Mistral",
+            "views": 195913,
+            "subs": 22700,
+            "ratio": 8.6,
+            "url": "https://youtu.be/V89gU1PoD8k"
+          },
+          {
+            "title": "Mistral 5 Nano is HERE and It Runs on Your 12GB+ GPUs",
+            "channel": "RepoChad",
+            "views": 112032,
+            "subs": 25700,
+            "ratio": 4.4,
+            "url": "https://youtu.be/Aa5nueWzUR4"
+          }
+        ]
+      },
+      "demand_score": 92,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 64
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Niederländisches Gericht verbietet Meta-Smart-Glasses wegen Datenschutz",
+      "title_en": "Dutch court bans Meta smart glasses due to privacy concerns",
+      "yt_query": "Meta Smart Glasses Verbot Niederlande Datenschutz",
+      "vendor": "Meta",
+      "fix_version": "",
+      "hook_de": "Kamera-Brille verboten: Gericht stoppt Verkauf von Meta-Glasses in Holland.",
+      "hook_en": "Camera glasses banned: Court stops Meta glasses sales in Netherlands.",
+      "summary_de": "Ein Gericht in den Niederlanden hat den Verkauf von Meta-Datenbrillen mit eingebauten Kameras untersagt. Grund sind 'großflächige und strukturelle' Datenschutzverletzungen durch heimliche Aufnahmen im öffentlichen Raum.",
+      "action_de": "Beobachte regulatorische Entwicklungen zu Wearables mit Aufnahmefunktion auch in anderen Ländern.",
+      "why": "Ein wegweisendes Urteil an der Schnittstelle von Consumer-Tech, KI und Datenschutz.",
+      "ampel": "gelb",
+      "display": "question",
+      "cves": [],
+      "sources": [
+        "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Konsumenten, Technik-Nutzer und Datenschützer in Europa.",
+      "known_public": 7,
+      "known_it": 6,
+      "viral_score": 65,
+      "viral_why": "Spektakuläres Verbot von bekannten Konsumgütern mit hohem Diskussionspotenzial.",
+      "news_score": 7,
+      "viewer_impact": 7,
+      "story_score": 7,
+      "visual_score": 8,
+      "action_score": 5,
+      "strength_de": "Sehr greifbares Endverbraucher-Thema mit starkem Diskussionswert.",
+      "weakness_de": "Rechtliches Verbot statt technischer Schwachstelle; Fokus auf den Alltagsschutz legen.",
+      "demand": {
+        "query": "Meta Smart Glasses Verbot Niederlande Datenschutz",
+        "views_top": 164853,
+        "outlier": 2.4,
+        "demand_score": 65,
+        "examples": [
+          {
+            "title": "Meta-Brille verboten: Gericht stoppt Verkauf in den Niederlanden",
+            "channel": "Paradis News DE",
+            "views": 1192,
+            "subs": 244,
+            "ratio": 2.4,
+            "url": "https://youtu.be/MxvJgbViNu0"
+          },
+          {
+            "title": "Meta KI Brille Verbot: Darf mich jemand damit filmen?",
+            "channel": "KI ohne Blabla",
+            "views": 964,
+            "subs": 17,
+            "ratio": 1.9,
+            "url": "https://youtu.be/wxCVfdf0ztk"
+          },
+          {
+            "title": "Warum gibt es die Meta-Brille bei dir und in den Niederlanden ist der Verkauf verboten? 🚫 ",
+            "channel": "TooShortToLearn",
+            "views": 1336,
+            "subs": 840,
+            "ratio": 1.6,
+            "url": "https://youtu.be/vbFlzjzVXV8"
+          }
+        ]
+      },
+      "demand_score": 65,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 64
+    },
+    {
+      "rank": 5,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "SonicWall SMA1000: Kritische Auth-Bypass-Lücke aktiv ausgenutzt",
+      "title_en": "SonicWall SMA1000: Critical Auth-Bypass flaw actively exploited",
+      "yt_query": "SonicWall SMA1000 Lücke CVE-2026-152654",
+      "vendor": "SonicWall",
+      "fix_version": "",
+      "hook_de": "Sofort patchen: SonicWall-Gateways stehen im Visier aktiver Angreifer.",
+      "hook_en": "Patch immediately: SonicWall gateways targeted by active attackers.",
+      "summary_de": "CISA hat CVE-2026-152654 in den KEV-Katalog aufgenommen. Die Authentifizierungsumgehung in der REST-API von SonicWall SMA1000 Appliances erlaubt Angreifern das Auslesen von Konfigurationen und im schlimmsten Fall die Systemübernahme.",
+      "action_de": "Wende die offiziellen Herstellermitigations und CISA-Vorgaben unverzüglich an.",
+      "why": "Aktiv ausgenutzte Schwachstelle in verbreiteter Netzwerk-Hardware mit höchstem Risiko.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Steckt in Unternehmensnetzwerken weltweit als VPN- und Remote-Zugang.",
+      "known_public": 3,
+      "known_it": 9,
+      "viral_score": 84,
+      "viral_why": "Klassischer KEV-Eintrag mit hohem Zwang zum sofortigen Handeln für Admins.",
+      "news_score": 9,
+      "viewer_impact": 4,
+      "story_score": 7,
+      "visual_score": 8,
+      "action_score": 10,
+      "strength_de": "Absolute Priorität für IT-Sicherheit und Administratoren.",
+      "weakness_de": "Betrifft primär Admins; über die Bedrohung für Firmennetze greifbar machen.",
+      "demand": {
+        "query": "SonicWall SMA1000 Lücke CVE-2026-152654",
+        "views_top": 167,
+        "outlier": 0.3,
+        "demand_score": 25,
+        "examples": [
+          {
+            "title": "Dirty Wrap: Linux kernel bug hands local users root",
+            "channel": "Cyberbits Cyber News",
+            "views": 167,
+            "subs": 220,
+            "ratio": 0.3,
+            "url": "https://youtu.be/kOr0m4PdYKs"
+          },
+          {
+            "title": "SonicWall SMA 1000 CVSS 9.8 Auth Bypass: Patch Now",
+            "channel": "Hacked in 30",
+            "views": 69,
+            "subs": 5,
+            "ratio": 0.1,
+            "url": "https://youtu.be/pD0ThSHO8zA"
+          },
+          {
+            "title": "SonicWall Admins: SMA 1000 No-Login Bug, CVSS 9.8",
+            "channel": "Rana Usman | Microsoft Mentor",
+            "views": 44,
+            "subs": 326,
+            "ratio": 0.1,
+            "url": "https://youtu.be/D9vlz48YfbU"
+          }
+        ]
+      },
+      "demand_score": 25,
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 63,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Rocket Terminal Emulator: Web-Edition als ungesicherter Proxy missbraucht",
+      "title_en": "Rocket Terminal Emulator: Web edition abused as unsecured proxy",
+      "yt_query": "Rocket Terminal Emulator Lücke CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "fix_version": "",
+      "hook_de": "Tarnung perfekt: Terminal-Emulator als offenes Einfallstor im Firmennetz.",
+      "hook_en": "Perfect disguise: Terminal emulator as open gateway in enterprise network.",
+      "summary_de": "Eine fehlende Authentifizierung in Rocket Terminal Emulator Web Edition (CVE-2026-155261) erlaubt Angreifern, die App als WebSocket-Proxy zu nutzen und so in ansonsten unerreichbare interne Netzwerke vorzudringen.",
+      "action_de": "Sofortige Absicherung und Patch-Einspielung gemäß Herstellervorgaben.",
+      "why": "Gefährliche Schwachstelle, die interne Netzwerke für Angreifer von außen öffnet.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-155261"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Unternehmen mit Terminal-Server-Umgebungen und Legacy-Anbindungen.",
+      "known_public": 1,
+      "known_it": 7,
+      "viral_score": 71,
+      "viral_why": "Spannender Angriffsvektor, der Software als Proxy missbraucht.",
+      "news_score": 8,
+      "viewer_impact": 3,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 9,
+      "strength_de": "Interessanter technischer Aspekt (Proxy-Missbrauch).",
+      "weakness_de": "Nischenprodukt in Firmen; Relevanz durch Netzwerksicherheit erklären.",
+      "demand": {
+        "query": "Rocket Terminal Emulator Lücke CVE-2026-155261",
+        "views_top": 6091,
+        "outlier": 2.1,
+        "demand_score": 48,
+        "examples": [
+          {
+            "title": "Why Does Your Plane Climb Like a Rocket Right After Takeoff? ✈️",
+            "channel": "Inside the Airport TV",
+            "views": 1042,
+            "subs": 225,
+            "ratio": 2.1,
+            "url": "https://youtu.be/CCOfUfP75hU"
+          },
+          {
+            "title": "A319 (ROCKET TAKEOFF) in Los Angeles #shorts #aviation #wings #delta #losangeles",
+            "channel": "Plane Spotters United",
+            "views": 1627,
+            "subs": 1260,
+            "ratio": 1.3,
+            "url": "https://youtu.be/yIgtBG2xqOg"
+          },
+          {
+            "title": "Delta B757 Rocket take off from The Delta Hub, Atlanta. #deltaairlines #hartsfieldjackson",
+            "channel": "Avishek Travels",
+            "views": 1147,
+            "subs": 1070,
+            "ratio": 1.1,
+            "url": "https://youtu.be/BtlQai8qoUY"
+          }
+        ]
+      },
+      "demand_score": 48,
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 58,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "event",
+      "ot": false,
+      "title_de": "HaloPSA im Notmodus: Komplette Plattform nach No-Login-Exploit offline",
+      "title_en": "HaloPSA in emergency mode: Entire platform offline after no-login exploit",
+      "yt_query": "HaloPSA Exploit Plattform offline",
+      "vendor": "Halo",
+      "fix_version": "",
+      "hook_de": "Totaler Ausfall: Kritischer Exploit zwingt MSP-Plattform HaloPSA in die Knie.",
+      "hook_en": "Total outage: Critical exploit forces MSP platform HaloPSA offline.",
+      "summary_de": "Nach Veröffentlichung einer ungeprüften Exploit-Kette, die Code-Execution ohne Anmeldung auf HaloPSA-Servern ermöglicht, hat der Anbieter seine gesamte gehostete PSA-Plattform präventiv weltweit offline genommen.",
+      "action_de": "Beobachte Herstellerwarnungen und halte verwaltete Instanzen vorerst isoliert.",
+      "why": "Dramatischer Vorfall für Managed Service Provider mit globalen Auswirkungen.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Dienstleister, MSPs und IT-Abteilungen weltweit.",
+      "known_public": 2,
+      "known_it": 8,
+      "viral_score": 79,
+      "viral_why": "Spektakuläre Notbremsung eines Herstellers zieht in der IT-Szene extreme Aufmerksamkeit an.",
+      "news_score": 9,
+      "viewer_impact": 5,
+      "story_score": 8,
+      "visual_score": 7,
+      "action_score": 8,
+      "strength_de": "Spannende Story über drastische Krisenreaktion.",
+      "weakness_de": "Für Endverbraucher abstrakt; Fokus auf die Bedeutung für IT-Dienstleister legen.",
+      "demand": {
+        "query": "HaloPSA Exploit Plattform offline",
+        "views_top": 17,
+        "outlier": 0.0,
+        "demand_score": 13,
+        "examples": [
+          {
+            "title": "Global Cyber Briefing 2026-12-28 | Top 4 Security Stories",
+            "channel": "SecureTechIn",
+            "views": 17,
+            "subs": 2890,
+            "ratio": 0.0,
+            "url": "https://youtu.be/yKQ-2P9Nxpc"
+          }
+        ]
+      },
+      "demand_score": 13,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 55,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Anthropic-Skandal: Versteckter Systemscanner in Claude Desktop entdeckt",
+      "title_en": "Anthropic Scandal: Hidden system scanner discovered in Claude Desktop",
+      "yt_query": "Claude Desktop Trojaner Anthropic Scanner",
+      "vendor": "Anthropic",
+      "fix_version": "",
+      "hook_de": "Hintertür oder Test? Anthropic gibt heimlichen Scanner in Claude Desktop zu.",
+      "hook_en": "Backdoor or test? Anthropic admits secret scanner in Claude Desktop.",
+      "summary_de": "Sicherheitsforscher enthüllten einen versteckten Systemscanner namens Umber Finch in der Claude Desktop App für Windows und macOS. Anthropic bestätigte die Existenz und sprach von einem Test, entfernte den Scanner nach heftiger Kritik jedoch umgehend.",
+      "action_de": "Prüfe, ob die betroffene App-Version lief, und aktualisiere die Software sofort.",
+      "why": "Ein massiver Vertrauensbruch bei einer bekannten KI-Anwendung, der Millionen Privatanwender direkt betrifft.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Millionen Desktop-Nutzer von Windows und macOS weltweit.",
+      "known_public": 8,
+      "known_it": 9,
+      "viral_score": 92,
+      "viral_why": "Hohe Brisanz durch bekannten KI-Hersteller und private Betroffenheit von Millionen Usern.",
+      "news_score": 10,
+      "viewer_impact": 9,
+      "story_score": 9,
+      "visual_score": 8,
+      "action_score": 7,
+      "strength_de": "Extremer Aufreger-Faktor mit direktem Bezug zu KI und Datenschutz.",
+      "weakness_de": "Technische Details zum Scan-Umfang unklar; über Emotionen ausgleichen.",
+      "demand": {
+        "query": "Claude Desktop Trojaner Anthropic Scanner",
+        "views_top": 0,
+        "outlier": 0.0,
+        "demand_score": 0,
+        "examples": []
+      },
+      "demand_score": 0,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 45,
+      "repeat": "schon 3× Apple in den letzten 7 Tagen",
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die Bedrohungslage ist heute hoch: Kritische Zero-Day- und KEV-Schwachstellen bei SonicWall und Movable Type werden aktiv ausgenutzt. Gleichzeitig sorgt Anthropic mit einem versteckten Systemscanner in Claude Desktop für Datenschutz-Empörung, und CISA warnt vor neuen Angriffswellen auf Netzwerktools wie HaloPSA und Cacti.",
+    "incidents": [
+      {
+        "company": "Anthropic",
+        "what_de": "Versteckter Systemscanner in Claude Desktop sammelte unbemerkt Daten.",
+        "impact_de": "Windows- und macOS-Nutzer der App.",
+        "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "SonicWall",
+        "what_de": "Kritische Authentifizierungsumgehung in SMA1000 Appliances aktiv im Einsatz.",
+        "impact_de": "Unternehmen mit exponierten VPN-Management-Schnittstellen.",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+        "ampel": "rot"
+      },
+      {
+        "company": "Mistral AI",
+        "what_de": "Unberechtigter Zugriff auf Vibe-Sandboxes im November aufgedeckt.",
+        "impact_de": "Kundenquellcode und Sitzungshistorien potenziell exponiert.",
+        "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Rogers",
+        "what_de": "Zweiter großer Datenbruch des Jahres betrifft Kundendatensystem.",
+        "impact_de": "Internet- und TV-Kunden in drei kanadischen Provinzen.",
+        "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Halo",
+        "what_de": "Gesamte gehostete PSA-Plattform nach No-Login-Exploit offline genommen.",
+        "impact_de": "MSPs und IT-Support-Teams weltweit.",
+        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+        "ampel": "rot"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Google verbietet Gemini zum Knacken von Krypto",
+        "note_de": "Zieht nach Schritten von OpenAI und Anthropic nach.",
+        "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+        "ampel": "gruen"
+      },
+      {
+        "title_de": "Niederländisches Gericht verbietet Meta-Brillen",
+        "note_de": "Kameras in Smart Glasses verletzen massiv den Datenschutz.",
+        "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "Ransomware vernichtet Forschungsdaten in China",
+        "note_de": "Universitäten melden unwiederbringlichen Verlust an Unigebäuden.",
+        "url": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Kritische Cacti-Schwachstelle für Admin-Accounts",
+        "note_de": "Fehlerhafte Nginx-Konfigurationen erlauben kontofernen Zugriff.",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "ampel": "rot"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+    }
+  ],
+  "explainers": [
+    {
+      "id": "trojaner-desktop-apps",
+      "title_de": "Getarnte Datensammler: Wenn offizielle Desktop-Apps heimlich schnüffeln",
+      "title_en": "Disguised Data Collectors: When official desktop apps snoop secretly",
+      "angle": "Erklärt, wie integrierte Systemscanner und Diagnosetools in vermeintlich sicheren Desktop-Anwendungen unbemerkt sensible Daten abgreifen können.",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html"
+      ],
+      "viral_score": 82,
+      "known_public": 9,
+      "viral_why": "Hohe Empörung bei Anwendern, wenn bekannte Software plötzlich heimliche Scans durchführt.",
+      "origin": "neu",
+      "total_score": 85,
+      "letter": "A"
+    },
+    {
+      "id": "e2ee-manipulation",
+      "title_de": "Trügerische Sicherheit: Warum Gruppenchats trotz Verschlüsselung manipulierbar sind",
+      "title_en": "Deceptive Security: Why group chats are manipulatable despite encryption",
+      "angle": "Erklärt die Erkenntnisse vom 40C3, warum Ende-zu-Ende-Verschlüsselung allein nicht vor Manipulationen in Gruppen schützt.",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html"
+      ],
+      "viral_score": 85,
+      "known_public": 8,
+      "viral_why": "Betrifft Millionen Alltagsnutzer von Messenger-Gruppen direkt und erschüttert das Vertrauen in Standard-Verschlüsselung.",
+      "origin": "vortag",
+      "total_score": 78,
+      "letter": "B"
+    },
+    {
+      "id": "supply-chain-service",
+      "title_de": "Dienstleister-Hacks: Warum ein Leck tausende Firmen trifft",
+      "title_en": "Service provider hacks: Why one leak hits thousands of firms",
+      "angle": "Erklärt am Beispiel von Yotpo oder CleverReach, wie Angriffe auf zentrale Cloud-Dienstleister zu massiven Datenabflüssen bei deren Kunden führen.",
+      "sources": [
+        "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
+        "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html"
+      ],
+      "viral_score": 78,
+      "known_public": 6,
+      "viral_why": "Veranschaulicht perfekt das Risiko von Abhängigkeiten in modernen IT-Lieferketten.",
+      "origin": "vortag",
+      "total_score": 66,
+      "letter": "C"
+    },
+    {
+      "id": "gpu-fingerprinting",
+      "title_de": "WebGPU: Wie deine Grafikkarte dich im Netz verrät",
+      "title_en": "WebGPU: How your graphics card betrays you online",
+      "angle": "Erklärt, wie Webseiten über die Grafikkarte einen eindeutigen Fingerabdruck erstellen, der Tracking ohne Cookies ermöglicht.",
+      "cves": [],
+      "sources": [
+        "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html"
+      ],
+      "viral_score": 72,
+      "known_public": 5,
+      "viral_why": "Faszinierende und gruselige Technik-Einblicke, die das Bewusstsein für Browser-Tracking schärfen.",
+      "origin": "vortag",
+      "total_score": 58,
+      "letter": "D"
+    },
+    {
+      "id": "iec62443-zones",
+      "scholar_query": "IEC 62443",
+      "title_de": "OT-Security: Zonen und Conduits nach IEC 62443",
+      "title_en": "OT security: zones and conduits (IEC 62443)",
+      "angle": "Warum Industrienetze in Zonen mit Sicherheitsstufen aufgeteilt werden und Verbindungen (Conduits) kontrolliert sein müssen; einfaches Beispiel Büro → Leitstand → Steuerung.",
+      "sources": [
+        "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
+        "https://www.cisa.gov/topics/industrial-control-systems",
+        "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/ICS/ics_node.html"
+      ],
+      "viral_score": 60,
+      "known_public": 3,
+      "viral_why": "Unverzichtbares Grundlagenwissen für die Absicherung kritischer Infrastrukturen und Industrieanlagen.",
+      "origin": "vortag",
+      "total_score": 43,
+      "letter": "E"
+    }
+  ],
+  "teil2": []
+}

@@ -1,0 +1,864 @@
+[
+  {
+    "id": "CVE-2026-152654",
+    "kind": "cve",
+    "score": 103.8,
+    "kev": {
+      "cve": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    "epss": {
+      "CVE-2026-152654": 0.01991
+    },
+    "cvss": {
+      "CVE-2026-152654": {
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "version": "3.1"
+      }
+    },
+    "community": [
+      "Hacker News: Claymation with Three.js",
+      "Hacker News: AI in 2050: Three obsessions and a utopia"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added three new vulnerabilities to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-28T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-139968",
+    "kind": "cve",
+    "score": 101.9,
+    "kev": {
+      "cve": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    },
+    "epss": {
+      "CVE-2026-139968": 0.02231
+    },
+    "cvss": {
+      "CVE-2026-139968": {
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: Claymation with Three.js",
+      "Hacker News: AI in 2050: Three obsessions and a utopia"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added three new vulnerabilities to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-28T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 93.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "published": "2026-12-28T11:45:47+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um root Rechte zu erlangen, um einen Denial of Service herbeizuführen oder einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852",
+        "published": "2026-12-28T11:15:47+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+        "published": "2026-12-28T10:59:39+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Code als root auszuführen und um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4695",
+        "published": "2026-12-28T10:58:56+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Befehle als root auszuführen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3743",
+        "published": "2026-12-28T10:58:01+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-155261",
+    "kind": "cve",
+    "score": 91.8,
+    "kev": {
+      "cve": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+    },
+    "epss": {
+      "CVE-2026-155261": 0.00584
+    },
+    "cvss": {
+      "CVE-2026-155261": {
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: Claymation with Three.js",
+      "Hacker News: A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "Hacker News: AI in 2050: Three obsessions and a utopia",
+      "Hacker News: My Little Software Factory"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added three new vulnerabilities to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-28T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen erm gliche",
+    "kind": "event",
+    "score": 78.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel und Xen ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5193",
+        "published": "2026-12-28T11:00:01+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4573",
+        "published": "2026-12-28T10:58:55+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Auslösung eines Denial-of-Service-Angriffs, die Manipulation oder Offenlegung von Daten, die Ausführung von beliebigem Code, die Erlangung erweiterter Berechtigungen oder die Umgehung von Sicher",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4302",
+        "published": "2026-12-28T10:58:53+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4224",
+        "published": "2026-12-28T10:58:31+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3822",
+        "published": "2026-12-28T10:58:26+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 78.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4414",
+        "published": "2026-12-28T10:58:54+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4152",
+        "published": "2026-12-28T10:58:30+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3951",
+        "published": "2026-12-28T10:58:27+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
+        "published": "2026-12-28T10:58:26+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Informationen offenzulegen, Ressourcen- oder Speicherverwaltungsfehler zu verursachen, Denial-of-Service-Zustände auszulösen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3588",
+        "published": "2026-12-28T10:58:01+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen erm glichen ",
+    "kind": "event",
+    "score": 61.8,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
+        "published": "2026-12-28T11:00:03+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
+        "published": "2026-12-28T10:59:38+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux perl net dns libmodul",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (perl-Net-DNS, libmodulemd, json-glib, libreswan, idna): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Dateien zu manipulieren, einen Denial-of-Service-Zustand auszulösen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Spoofing-Angriffe durchzuführen, möglicherweise Berechtigungen zu erweitern oder Umleitungsangriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4896",
+        "published": "2026-12-28T10:59:39+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux python jwcrypto sos hic",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib) ausnutzen, um einen Denial of Service Angriff durchzuführen, beliebigen Code auszuführen, Berechtigungen zu erhöhen, Sicherheitsmaßnahmen zu umgehen oder Dateien zu manipulieren.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4472",
+        "published": "2026-12-28T10:58:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel schwachstelle erm glicht nicht spez",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4342",
+        "published": "2026-12-28T10:58:53+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update niedrig red hat enterprise linux c ares schwachstelle",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [niedrig] Red Hat Enterprise Linux (c-ares): Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle im \"c-ares\" Paket von Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1337",
+        "published": "2026-12-28T10:55:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu mittel debian und ubuntu linux anacron paket schwachstel",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [mittel] Debian und Ubuntu Linux Anacron-Paket: Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit Administratorrechten",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle in Debian Linux und Ubuntu Linux ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5543",
+        "published": "2026-12-28T12:25:46+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux shadow utils openteleme",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (shadow-utils, OpenTelemetry, speech-tools): Mehrere Schwachstellen ermöglichen Erlangen von Administratorrechten",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in den Komponenten shadow-utils, OpenTelemetry und speech-tools, wie sie z. B. in Red Hat Enterprise Linux genutzt werden, ausnutzen, um Administratorrechte zu erlangen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5434",
+        "published": "2026-12-28T11:00:24+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux lerc librabbitmq libgsf",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (lerc, librabbitmq, libgsf, xdg-desktop-portal, rapidjson): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen und einen Denial-of-Service-Zustand auszulösen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4731",
+        "published": "2026-12-28T10:59:17+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel gnu emacs und red hat enterprise linux schwach",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: M4 Max on Linux: up to 2.8× the battery life",
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] GNU Emacs und Red Hat Enterprise Linux: Schwachstelle ermöglicht Codeausführung",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in GNU Emacs und Red Hat Enterprise Linux ausnutzen, um beliebigen Programmcode auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3558",
+        "published": "2026-12-28T10:55:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "windows macos anthropic gibt zu trojaner in claude desktop e",
+    "kind": "event",
+    "score": 51.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "Hacker News: Anthropic is stealing researchers' work and banning their accounts?",
+      "Hacker News: Time to DeClaude",
+      "Hacker News: Check if Claude Desktop's hidden device check ran on your computer"
+    ],
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben",
+        "summary": "Die Datei kann diverse Informationen an Anthropic senden. Laut dem Unternehmen handelte es sich dabei um einen Test. ( Anthropic , Virus )",
+        "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html",
+        "published": "2026-12-28T10:15:04+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic removes claude app system scanner after privacy ba",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "Hacker News: Anthropic is stealing researchers' work and banning their accounts?",
+      "Hacker News: Time to DeClaude",
+      "Hacker News: Check if Claude Desktop's hidden device check ran on your computer"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Anthropic removes Claude app system scanner after privacy backlash",
+        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "published": "2026-12-28T15:23:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "google bans use of gemini to crack encryption following open",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "Hacker News: Anthropic is stealing researchers' work and banning their accounts?",
+      "Hacker News: Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "Hacker News: Fraude – Anthropic Wall of Shame"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+        "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the us",
+        "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+        "published": "2026-12-28T15:47:05+00:00"
+      }
+    ]
+  },
+  {
+    "id": "recap iphone 0 day halo2shell uncensored ai models w3c breac",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Major breach of Ansible's official registry",
+      "Hacker News: A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "Hacker News: NetHack 5.0.1",
+      "Hacker News: Mistral AI discloses breach, asks users to rotate credentials"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on softwa",
+        "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+        "published": "2026-12-28T17:00:39+00:00"
+      }
+    ]
+  },
+  {
+    "id": "intruder breached mistral ai s vibe sandboxes exposure of cu",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Windows 3.1 source code leaked",
+      "Hacker News: Mistral AI discloses breach, asks users to rotate credentials",
+      "Hacker News: The recovery of the Morris Worm's original source code, after 38 years",
+      "Hacker News: Running neural nets in Super Mario Bros. via arbitrary code execution"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code fro",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "published": "2026-12-28T04:34:56+00:00"
+      }
+    ]
+  },
+  {
+    "id": "dutch court bans sales of meta glasses in the netherlands ov",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "Hacker News: The recovery of the Morris Worm's original source code, after 38 years",
+      "Hacker News: The CIA’s covert playbook in Cuba: An “AMTRUNK” precedent",
+      "Hacker News: The future of electronics is European: A sovereign factory in Hamburg [video]"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+        "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+        "published": "2026-12-28T07:50:08+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mistral ai discloses security breach affecting vibe users",
+    "kind": "event",
+    "score": 42.7,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Major breach of Ansible's official registry",
+      "Hacker News: Mistral AI discloses breach, asks users to rotate credentials"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+        "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+        "published": "2026-12-28T12:15:22+00:00"
+      }
+    ]
+  },
+  {
+    "id": "blackboard breach triggers global learning platform outage",
+    "kind": "event",
+    "score": 42.7,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Major breach of Ansible's official registry",
+      "Hacker News: Mistral AI discloses breach, asks users to rotate credentials"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+        "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+        "published": "2026-12-28T09:04:53+00:00"
+      }
+    ]
+  },
+  {
+    "id": "canadian telecom giant rogers discloses second data breach o",
+    "kind": "event",
+    "score": 42.7,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Major breach of Ansible's official registry",
+      "Hacker News: Mistral AI discloses breach, asks users to rotate credentials"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+        "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+        "published": "2026-12-28T05:41:08+00:00"
+      }
+    ]
+  },
+  {
+    "id": "computer crime penalties maximum prison terms for hacking by",
+    "kind": "event",
+    "score": 42.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Check if Claude Desktop's hidden device check ran on your computer",
+      "Hacker News: A SpaceX Odyssey: Hacking the Starlink User Terminal"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Computer Crime Penalties: Maximum Prison Terms for Hacking by Country",
+        "summary": "The Computer Crime Research Center provides another resource of note: Looking at one private account without permission and shutting down a hospital are both computer crimes, but the law treats them very differently. In most countries the maximum sentence depends on three things: what was done, why it was done, and how much harm it...",
+        "url": "https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/",
+        "published": "2026-12-27T13:04:53+00:00"
+      }
+    ]
+  },
+  {
+    "id": "research data at several chinese universities lost forever t",
+    "kind": "event",
+    "score": 42.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic is stealing researchers' work and banning their accounts?",
+      "Hacker News: Researchers use RH lean formalization to leap frog Qwens's math abilities"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Research data at several Chinese universities lost forever to ransomware, emergency campus notice says",
+        "summary": "CASRAI reports: Ransomware has recently encrypted papers, course materials and experimental data at several universities in China, and the files could not be recovered, Nanjing University of Information Science and Technology (NUIST) told its staff and students in an emergency notice on 25 December 2026. It did not name the universities. At least t",
+        "url": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
+        "published": "2026-12-27T13:04:41+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch vmware tanzu spring framework mehrere schwachste",
+    "kind": "event",
+    "score": 39.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Springer Nature websites offline for days after cyberattack"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] VMware Tanzu Spring Framework: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in VMware Tanzu Spring Framework ausnutzen, um seine Privilegien zu erhöhen, beliebigen Code auszuführen, sensible Informationen offenzulegen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren, Cross-Site-Scripting- und Open-Redirect-Angriffe durchzuführen oder einen Denial-of-Service-Zustand zu verurs",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1828",
+        "published": "2026-12-28T10:56:52+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel ffmpeg mehrere schwachstellen",
+    "kind": "event",
+    "score": 36.8,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen, um einen Denial of Service Angriff durchzuführen und um Informationen offenzulegen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4865",
+        "published": "2026-12-28T10:59:38+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial-of-Service-Zustand auszulösen, Daten zu manipulieren oder offenzulegen, Sicherheitsmaßnahmen zu umgehen, Speicherbeschädigungen zu verursachen und möglicherweise beliebigen Code auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4419",
+        "published": "2026-12-28T10:58:54+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Daten zu manipulieren und um Sicherheitsvorkehrungen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3820",
+        "published": "2026-12-28T10:58:05+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um Informationen offenzulegen oder um einen Denial of Service herbeizuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3360",
+        "published": "2026-12-28T10:57:57+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen, Daten zu manipulieren oder vertrauliche Informationen offenzulegen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2700",
+        "published": "2026-12-28T10:57:23+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu hoch hallo welt bluespice mehrere schwachstellen erm gli",
+    "kind": "event",
+    "score": 35.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The anime girl blocking bots from websites",
+      "Hacker News: Springer Nature websites offline for days after cyberattack"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [hoch] Hallo Welt! BlueSpice: Mehrere Schwachstellen ermöglichen Cross-Site Scripting",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Hallo Welt! BlueSpice ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5542",
+        "published": "2026-12-28T11:35:46+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel webkitgtk schwachstelle erm glicht cross site ",
+    "kind": "event",
+    "score": 35.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The anime girl blocking bots from websites",
+      "Hacker News: Springer Nature websites offline for days after cyberattack"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] WebKitGTK: Schwachstelle ermöglicht Cross-Site Scripting",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in WebKitGTK ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5056",
+        "published": "2026-12-28T10:59:40+00:00"
+      }
+    ]
+  },
+  {
+    "id": "critical cacti flaw lets attackers create admin accounts wit",
+    "kind": "event",
+    "score": 35.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic is stealing researchers' work and banning their accounts?",
+      "Hacker News: Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "Hacker News: SomebodyGPT – Humans Replace AI",
+      "Hacker News: New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+        "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "published": "2026-12-28T05:46:55+00:00"
+      }
+    ]
+  },
+  {
+    "id": "halo takes its entire hosted psa platform offline after a no",
+    "kind": "event",
+    "score": 35.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: What will enter the public domain in 2027?",
+      "Hacker News: University of Arizona Systems Down After Cybersecurity Incident",
+      "Hacker News: The recovery of the Morris Worm's original source code, after 38 years",
+      "Hacker News: Springer Nature websites offline for days after cyberattack"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets",
+        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+        "published": "2026-12-28T03:49:24+00:00"
+      }
+    ]
+  }
+]

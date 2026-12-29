@@ -1,26 +1,26 @@
 {
   "stage": "research",
-  "day": "2026-12-28",
-  "started": "2026-12-28T03:40:51.756019+00:00",
+  "day": "2026-12-29",
+  "started": "2026-12-29T03:40:58.814423+00:00",
   "ok": true,
-  "kev": 0,
-  "items": 29,
-  "candidates": 28,
+  "kev": 3,
+  "items": 256,
+  "candidates": 195,
   "topics": [
-    "PS5-Jailbreak: Neue Firmware in Rekordzeit geknackt",
-    "Millionen-Datenleck bei IKEA und Flaconi",
-    "EUDI-Wallet: Identitätsdiebstahl per App möglich",
-    "40C3: WhatsApp-Gruppenchats manipulierbar",
-    "KI-Agenten legen US-Krankenhäuser lahm",
-    "Adesso und CleverReach gehackt: Kundendaten im Visier",
-    "Blackboard und Nature.com weltweit offline",
-    "Vim-Lücke: Code-Ausführung beim Öffnen von Textdateien"
+    "Six Apart Movable Type: Code-Injektion landet im CISA-KEV-Katalog",
+    "Linux Kernel: BSI warnt vor mehreren hochriskanten Schwachstellen",
+    "Mistral AI: Sicherheitsvorfall in Vibe-Sandboxes offenbart Datenrisiken",
+    "Niederländisches Gericht verbietet Meta-Smart-Glasses wegen Datenschutz",
+    "SonicWall SMA1000: Kritische Auth-Bypass-Lücke aktiv ausgenutzt",
+    "Rocket Terminal Emulator: Web-Edition als ungesicherter Proxy missbraucht",
+    "HaloPSA im Notmodus: Komplette Plattform nach No-Login-Exploit offline",
+    "Anthropic-Skandal: Versteckter Systemscanner in Claude Desktop entdeckt"
   ],
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-28T03:41:36.962551+00:00"
+  "finished": "2026-12-29T03:42:04.349621+00:00"
 }
