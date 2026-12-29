@@ -11,6 +11,17 @@
       "improve": [],
       "title_de": "Claude Desktop: Heimlicher Scanner aufgetaucht | Bitey",
       "title_en": "Claude Desktop: Secret Scanner Discovered | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2026-12-29T07:41:15.879199+00:00",
+      "held": false,
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-29-v2",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "Claude Desktop: Heimlicher Scanner aufgetaucht | Bitey",
+      "title_en": "Claude Desktop: Secret Scanner Discovered | Bitey"
     }
   ],
   "status": "awaiting_approval"

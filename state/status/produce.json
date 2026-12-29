@@ -1,31 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-29",
-  "started": "2026-12-29T06:22:33.763598+00:00",
+  "started": "2026-12-29T07:35:53.692982+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 1,
-      "storyboard": true,
+      "version": 2,
       "title": "Claude Desktop: Heimlicher Scanner aufgetaucht | Bitey",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-29-v2",
       "factcheck_ok": false,
-      "viral": 92
-    },
-    {
-      "kind": "explain",
-      "ok": true,
-      "version": 1,
-      "storyboard": true,
-      "title": "Wenn Desktop-Apps heimlich schnüffeln | Bitey erklärt",
-      "factcheck_ok": false,
-      "viral": 92
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 91%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
+      },
+      "score": 9,
+      "viral": 92,
+      "qa": {
+        "de": true,
+        "en": false
+      }
     }
   ],
-  "finished": "2026-12-29T06:31:45.735795+00:00",
-  "version": 1,
-  "title": "Wenn Desktop-Apps heimlich schnüffeln | Bitey erklärt",
+  "finished": "2026-12-29T07:41:17.949160+00:00",
+  "version": 2,
+  "title": "Claude Desktop: Heimlicher Scanner aufgetaucht | Bitey",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-29-v2",
   "factcheck_ok": false,
-  "viral": 92
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 91%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
+  },
+  "score": 9,
+  "viral": 92,
+  "qa": {
+    "de": true,
+    "en": false
+  }
 }
