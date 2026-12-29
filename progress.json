@@ -3,11 +3,11 @@
   "version": 3,
   "stage": "storyboard",
   "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Szenenbild: Hintergrund-Motiv: gear",
+  "detail": "Clip-Agent prüft Szene 1: person reading laptop",
   "n": 5,
   "of": 6,
   "started": "2026-12-29T11:02:04.177919+00:00",
-  "updated": "2026-12-29T11:08:56.238496+00:00",
+  "updated": "2026-12-29T11:09:18.867591+00:00",
   "run": "52506348207"
  }
 }
