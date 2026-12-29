@@ -347,5 +347,25 @@
       "from_storyboard": false
     },
     "nachtraege": []
+  },
+  {
+    "day": "2026-12-29",
+    "kind": "explain",
+    "version": 2,
+    "text": "Automatische Abnahme (Storyboard) nicht bestanden – selbst beheben: Länge: 34 s (geschätzt) · Ziel 40–50 s; Bild = Text: Szene 7: „zwei Dinge“ angekündigt, aber keine passende Liste/Schritte eingeblendet – als Liste oder Schritte zeigen und alle nennen",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-29T08:30:59.676838+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Länge: 34 s (geschätzt) · Ziel 40–50 s; Bild = Text: Szene 7: „zwei Dinge“ angekündigt, aber keine passende Liste/Schritte eingeblendet – als Liste oder Schritte zeigen und alle nennen",
+      "received": "2026-12-29T08:30:59.676685+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]

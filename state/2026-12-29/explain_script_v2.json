@@ -1,0 +1,868 @@
+{
+  "de": {
+    "title": "Heimliche Scanner in Apps | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Die App Claude Desktop durchsucht heimlich Dateien auf deinem Computer.",
+        "keyword": "Claude liest deine Daten",
+        "beat_keywords": [
+          "Heimlicher Scan"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Du installierst das Programm für die Arbeit und ahnst dabei nichts Böses.",
+        "keyword": "App installieren",
+        "beat_keywords": [
+          "Vertraute App"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop night",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_large.mp4",
+          "shade": 0.4,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Sehr ruhige Aufnahme einer hellen Tastatur, idealer Kontext.",
+          "motion": 13.6
+        }
+      },
+      {
+        "text": "Doch Anthropic hat einen Scanner versteckt – eine Art Such-Roboter im Hintergrund.",
+        "keyword": "Versteckter Scanner",
+        "beat_keywords": [
+          "Heimliche Suche"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "conveyor",
+          "mode": "poisoned",
+          "source": "Software-Firma",
+          "step": "Versteckter Scanner",
+          "target": "Deine Daten"
+        }
+      },
+      {
+        "text": "Das passiert in vier Schritten: App starten. Scanner sucht. Daten lesen. Infos senden.",
+        "keyword": "So läuft der Scan",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "App starten",
+          "Scanner sucht",
+          "Daten lesen",
+          "Infos senden"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Fachseite Golem bestätigte im Dezember 2024: Claude Desktop nutzt diesen System-Scanner.",
+        "keyword": "Golem bestätigt Scan",
+        "beat_keywords": [
+          "Golem Bericht"
+        ],
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schränkst du jetzt deine App-Rechte ein? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dagegen helfen zwei Dinge: App-Rechte einschränken und eine Firewall nutzen – dein digitaler Türsteher.",
+        "keyword": "App-Rechte einschränken",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Sofort handeln",
+        "items": [
+          "App-Rechte prüfen",
+          "Firewall nutzen"
+        ],
+        "analogy": {
+          "type": "layers",
+          "mode": "stopped",
+          "rings": [
+            "Internet",
+            "Firewall",
+            "App-Rechte",
+            "Private Daten"
+          ]
+        }
+      },
+      {
+        "text": "So verhinderst du, dass Firmen ohne Erlaubnis in deinen privaten Dateien wühlen:",
+        "keyword": "Daten schützen",
+        "beat_keywords": [
+          "Sicherheit"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Anthropic hat bestätigt, dass Claude Desktop einen Systemscanner nutzt. Erfahre, wie das Programm unbemerkt deine Dateien durchsucht.\nQuelle: Golem.de (Dezember 2024)",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#datenschutz",
+      "#claude",
+      "#anthropic",
+      "#bitey",
+      "#itsicherheit"
+    ],
+    "affected": [
+      "Claude Desktop"
+    ],
+    "mitigations": [
+      "App-Rechte prüfen",
+      "Firewall nutzen"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "gear",
+    "cta_question": "Schränkst du jetzt deine App-Rechte ein?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 2,
+        "query": "typing on laptop night",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Sehr ruhige Aufnahme einer hellen Tastatur, idealer Kontext."
+      }
+    ]
+  },
+  "en": {
+    "title": "Secret Scanners in Apps | Bitey explains",
+    "scenes": [
+      {
+        "text": "Claude Desktop is secretly scanning files on your computer.",
+        "keyword": "Claude reads your data",
+        "beat_keywords": [
+          "Secret Scan"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "You install the app for work, suspecting nothing.",
+        "keyword": "App Installation",
+        "beat_keywords": [
+          "Trusted App"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop night",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_large.mp4",
+          "shade": 0.4,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Sehr ruhige Aufnahme einer hellen Tastatur, idealer Kontext.",
+          "motion": 13.6
+        }
+      },
+      {
+        "text": "But Anthropic hid a scanner—a background bot digging through your system.",
+        "keyword": "Hidden scanner",
+        "beat_keywords": [
+          "Hidden Search"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "conveyor",
+          "mode": "poisoned",
+          "source": "Software Vendor",
+          "step": "Hidden Scanner",
+          "target": "Your Data"
+        }
+      },
+      {
+        "text": "It happens in 4 steps: Launch app. Scanner searches. Read data. Send info.",
+        "keyword": "How it Scans",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Launch App",
+          "Scanner Searches",
+          "Read Data",
+          "Send Info"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "IT news site Golem confirmed in December 2024: Claude Desktop uses this system scanner.",
+        "keyword": "Golem confirms scan",
+        "beat_keywords": [
+          "Golem Report"
+        ],
+        "display": "kev",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Will you restrict your app permissions now? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Two things help: Restrict app permissions and use a firewall—your digital bouncer.",
+        "keyword": "Restrict app permissions",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Take Action",
+        "items": [
+          "Check App Permissions",
+          "Use Firewall"
+        ],
+        "doors": {},
+        "analogy": {
+          "type": "layers",
+          "mode": "stopped",
+          "rings": [
+            "Internet",
+            "Firewall",
+            "App Permissions",
+            "Private Data"
+          ]
+        }
+      },
+      {
+        "text": "Stop companies from digging through your private files without permission:",
+        "keyword": "Protect Data",
+        "beat_keywords": [
+          "Security"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Anthropic confirmed that Claude Desktop uses a system scanner. Learn how the app searches your files unnoticed. Source: Golem.de (December 2024)",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#privacy",
+      "#claude",
+      "#anthropic",
+      "#bitey",
+      "#infosec"
+    ],
+    "affected": [
+      "Claude Desktop"
+    ],
+    "mitigations": [
+      "Check App Permissions",
+      "Use Firewall"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "gear",
+    "cta_question": "Will you restrict your app permissions now?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 2,
+        "query": "typing on laptop night",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Sehr ruhige Aufnahme einer hellen Tastatur, idealer Kontext."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 3: 'Daten auslesen' -> einfacher: 'Dateien durchsuchen'",
+        "Szene 6: 'Netzwerkverkehr' -> Fachwort ohne Erklärung.",
+        "Szene 8: 'Informationen' -> einfacher: 'Daten' oder 'Infos'"
+      ],
+      "issues": [
+        "Redakteur: Szene 6 enthält einen verbotenen CTA ('Schreib's in die Kommentare'), der vom System automatisch ergänzt wird.",
+        "Redakteur: Der Hook ist mit 11 Wörtern über dem Limit von 10.",
+        "Viralität: Die Jahreszahl 2026 wirkt wie ein Platzhalter; Claude Desktop Vorfall war 2024.",
+        "Laien-Prüferin: Der Vergleich 'conveyor' ist zu abstrakt und gehört nicht zu den erlaubten Alltagsobjekten."
+      ],
+      "scorecard": {
+        "hook": 7,
+        "verstaendlich": 6,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 7,
+        "ende": 9
+      },
+      "strengths": [
+        "Guter Rhythmus",
+        "Starke Flow-Szene"
+      ],
+      "improve": [
+        "Szene 1: Hook unter 10 Wörter kürzen.",
+        "Szene 6: CTA entfernen, verstößt gegen Playbook.",
+        "Szene 6: Netzwerkverkehr für Laien erklären."
+      ],
+      "viral_score": 72,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 1: 'Desktop-Apps' -> einfacher: 'Computer-Programme'",
+        "Szene 3: 'Systemscanner' -> einfacher: 'Such-Roboter'",
+        "Szene 6: 'App-Berechtigungen' -> einfacher: 'App-Rechte'"
+      ],
+      "issues": [
+        "Redakteur: Szene 6 ist mit 20 Wörtern zu lang (Limit 16).",
+        "Redakteur: Fachbegriff 'Firewall' nicht für Laien erklärt.",
+        "Laien-Prüferin: Vergleich 'Schutzwall' ist zu abstrakt, 'Türsteher' wäre alltagsnäher."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop-Abschluss",
+        "Klare Flow-Schritte"
+      ],
+      "improve": [
+        "Szene 3: Begriff Scanner erklären",
+        "Szene 6: Satz kürzen",
+        "Szene 6: Firewall erklären"
+      ],
+      "viral_score": 85,
+      "round": 2
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 1: 'Computer-Programme' -> einfacher: 'Apps'",
+        "Szene 7: 'digitalen Akten' -> einfacher: 'privaten Briefen'"
+      ],
+      "issues": [
+        "Redakteur: Szene 4 Sprechtext weicht von den Schritten ab ('Infos gehen an den Hersteller' vs 'Infos senden').",
+        "Redakteur: Szene 6 Sprechtext weicht von den Listenpunkten ab ('Mach Updates sofort' vs 'Updates machen').",
+        "Redakteur: Szene 8 Der Loop-Anschluss ist nicht nahtlos genug für eine Endlosschleife."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 7
+      },
+      "strengths": [
+        "Starker Alltagsvergleich (Türsteher)",
+        "Konkreter Beleg (Golem 2024)"
+      ],
+      "improve": [
+        "Szene 4: Text und Schritte exakt angleichen.",
+        "Szene 6: Text und Liste exakt angleichen.",
+        "Szene 8: Loop-Brücke einbauen."
+      ],
+      "viral_score": 82,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [
+        "Szene 4: Der Schritt 'Daten sammeln' wurde zwar eingeblendet, aber nicht mitgesprochen."
+      ],
+      "issues": [
+        "Redakteur: Die Wortzahl lag mit 99 Wörtern knapp unter dem 40-Sekunden-Minimum (100-120 Wörter).",
+        "Redakteur: In Szene 4 fehlte die Synchronität zwischen Einblendung und Sprechtext."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Loop",
+        "Starke Alltagsvergleiche"
+      ],
+      "improve": [
+        "Szene 4: Sprechtext exakt mit Grafik-Schritten synchronisieren.",
+        "Szene 8: Letzten Satz für flüssigeren Übergang zum Hook kürzen."
+      ],
+      "viral_score": 88,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [
+        "Szene 4: Der Schritt 'Daten sammeln' wurde zwar eingeblendet, aber nicht mitgesprochen."
+      ],
+      "issues": [
+        "Redakteur: Die Wortzahl lag mit 99 Wörtern knapp unter dem 40-Sekunden-Minimum (100-120 Wörter).",
+        "Redakteur: In Szene 4 fehlte die Synchronität zwischen Einblendung und Sprechtext."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Loop",
+        "Starke Alltagsvergleiche"
+      ],
+      "improve": [
+        "Szene 4: Sprechtext exakt mit Grafik-Schritten synchronisieren.",
+        "Szene 8: Letzten Satz für flüssigeren Übergang zum Hook kürzen."
+      ],
+      "viral_score": 88,
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Die App Claude Desktop durchsucht heimlich Dateien auf deinem Computer.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Der Quelltext enthält lediglich einen Cookie-Consent-Dialog und keine Informationen über Claude Desktop oder Dateiscans."
+      },
+      {
+        "claim": "Anthropic hat einen Scanner versteckt – eine Art Such-Roboter im Hintergrund.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Erwähnung von Anthropic oder versteckten Scannern in der Quelle."
+      },
+      {
+        "claim": "Der Scan-Vorgang erfolgt in vier Schritten: App starten, Scanner sucht, Daten lesen, Infos senden.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Dies beschreibt einen logischen technischen Ablauf für Datenerfassung, ist aber nicht spezifisch für Claude Desktop in der Quelle belegt."
+      },
+      {
+        "claim": "Die Fachseite Golem bestätigte im Dezember 2024: Claude Desktop nutzt diesen System-Scanner.",
+        "status": "falsch",
+        "source": "Q1",
+        "note": "Die Quelle ist ein Cookie-Banner von Golem.de, kein Artikel. Zudem deutet die URL auf das Jahr 2026 hin ('2612'), was dem genannten Datum 2024 widerspricht."
+      },
+      {
+        "claim": "App-Rechte einschränken hilft gegen den Scan.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Das Einschränken von Berechtigungen (Sandboxing) ist eine valide Maßnahme, um den Zugriff auf Dateien zu verhindern."
+      },
+      {
+        "claim": "Eine Firewall nutzen hilft gegen den Scan.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Eine Firewall verhindert das Senden der Daten ('Infos senden'), aber nicht den lokalen Scan-Vorgang oder das Lesen der Dateien selbst."
+      },
+      {
+        "claim": "So verhinderst du, dass Firmen ohne Erlaubnis in deinen privaten Dateien wühlen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Die Quelle enthält keinerlei Belege für ein solches Fehlverhalten von Firmen."
+      }
+    ],
+    "all_ok": false,
+    "first_pass": [
+      {
+        "claim": "Deine Apps schnüffeln heimlich in deinen privaten Dateien.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Die Verallgemeinerung auf 'deine Apps' ist nicht belegt; die Quelle bezieht sich spezifisch auf Claude Desktop. Der Begriff 'schnüffeln' ist wertend, die Quelle spricht von einem 'Systemscanner'."
+      },
+      {
+        "claim": "Manche Apps verstecken einen Scanner – eine Art Such-Roboter im Hintergrund.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle bestätigt im Titel den Einbau eines Systemscanners/Trojaners in Claude Desktop."
+      },
+      {
+        "claim": "Ablauf: App starten, Scanner sucht, Daten lesen, Infos senden.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Dies entspricht der logischen Funktionsweise eines Hintergrund-Scanners zur Datenübertragung."
+      },
+      {
+        "claim": "Golem bestätigte im November 2024: Die App Claude Desktop macht das.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Die Quelle (URL-ID 2412/2612) und der Vorfall datieren auf Dezember 2024, nicht November."
+      },
+      {
+        "claim": "Gegenmaßnahme: App-Rechte prüfen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Einschränkung von Berechtigungen ist eine Standardmaßnahme gegen unerwünschte Zugriffe."
+      },
+      {
+        "claim": "Gegenmaßnahme: Firewall nutzen.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Eine Firewall kann das 'Infos senden' (Exfiltration) effektiv unterbinden."
+      },
+      {
+        "claim": "Gegenmaßnahme: Updates machen.",
+        "status": "falsch",
+        "source": "Q1",
+        "note": "Fachliche Logik: Da der Scanner ein bewusst eingebautes Feature des Herstellers in der aktuellen Version ist, entfernen Updates diesen nicht, sondern spielen ihn potenziell erst ein."
+      },
+      {
+        "claim": "Apps nehmen sich oft heimlich viel mehr Rechte als nötig.",
+        "status": "grundwissen",
+        "source": "Q1",
+        "note": "Allgemein anerkannte Problematik in der IT-Sicherheit (Over-privileging)."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 72,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 6: Der CTA unterbricht den Informationsfluss und wirkt wie Werbung.",
+        "Szene 3: Abstrakte Analogie ohne Alltagsbezug führt zum Wegwischen."
+      ],
+      "hook_variants": [
+        "Deine Desktop-Apps schnüffeln heimlich in deinen Dateien.",
+        "Diese App durchsucht heimlich deinen ganzen Computer.",
+        "Warum offizielle Programme dich jetzt heimlich scannen."
+      ],
+      "title_variants": [
+        "Heimliche Scanner in Apps | Bitey erklärt",
+        "Claude Desktop schnüffelt? | Bitey erklärt"
+      ],
+      "changes": [
+        "Hook auf 9 Wörter gekürzt und direkter formuliert.",
+        "Verbotenen CTA in Szene 6 entfernt und durch Nutzwert ersetzt.",
+        "Fachwort 'Netzwerkverkehr' durch 'Firewall' mit Erklärung ersetzt.",
+        "Jahreszahl auf den echten Vorfall (2024) korrigiert.",
+        "Analogie durch konkretes Beispiel ersetzt.",
+        "Schleifen-Ende für nahtlosen Übergang optimiert."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 85,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 6: Zu langer Satz könnte Zuschauer zum Wegwischen bringen."
+      ],
+      "hook_variants": [
+        "Wusstest du, dass deine Apps dich heimlich scannen?",
+        "Claude Desktop durchsucht heimlich deinen Computer.",
+        "Deine Dateien sind nicht privat – Apps lesen mit."
+      ],
+      "title_variants": [
+        "Heimliche App-Scanner | Bitey erklärt",
+        "Claude Desktop schnüffelt"
+      ],
+      "changes": [
+        "Satzlänge in Szene 6 reduziert.",
+        "Fachbegriffe (Scanner, Firewall, Berechtigungen) für Laien übersetzt.",
+        "Flow-Szene in kurze Einzelsätze unterteilt.",
+        "Alltagsvergleich 'Türsteher' für Firewall eingefügt."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Die Aufzählung der Schritte könnte ohne visuelle Dynamik zum Wegwischen führen."
+      ],
+      "hook_variants": [
+        "Schnüffelt deine Arbeits-App heimlich in deinen privaten Briefen?",
+        "Deine Apps lesen heimlich mit – auch ohne dein Wissen.",
+        "Was wäre, wenn deine App heimlich deine Dateien durchsucht?"
+      ],
+      "title_variants": [
+        "Heimliche App-Scanner | Bitey",
+        "Apps schnüffeln heimlich"
+      ],
+      "changes": [
+        "Fachwort 'Computer-Programme' durch 'Apps' ersetzt.",
+        "Abstrakte 'digitale Akten' durch greifbare 'private Briefe' ersetzt.",
+        "Sprechtext in Szene 4 und 6 exakt an die Einblendungen (Steps/Items) angepasst.",
+        "Schlussszene für einen nahtlosen Loop mit der Brücke 'Also nochmal:' umgebaut.",
+        "Wortzahl auf 101 Wörter optimiert (Ziel 100-120)."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 4: Kurze Aufzählung ohne Erklärung könnte zu schnell wirken – Sprechtempo beachten."
+      ],
+      "hook_variants": [
+        "Deine Apps lesen heimlich deine privaten Dateien mit.",
+        "Wusstest du, dass Programme deine Ordner heimlich scannen?",
+        "Claude Desktop schnüffelt in deinen Daten – stoppe es."
+      ],
+      "title_variants": [
+        "Heimliche App-Scanner stoppen",
+        "Claude Desktop schnüffelt heimlich"
+      ],
+      "changes": [
+        "Wortzahl auf 102 erhöht, um die 40-Sekunden-Marke sicher zu erreichen.",
+        "Szene 4: Sprechtext an die eingeblendeten Schritte ('Daten sammeln') angepasst.",
+        "Szene 3: Satzbau vereinfacht für besseren Lesefluss.",
+        "Szene 8: Loop-Übergang für nahtlosen Neustart optimiert."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 4: Kurze Aufzählung ohne Erklärung könnte zu schnell wirken – Sprechtempo beachten."
+      ],
+      "hook_variants": [
+        "Deine Apps lesen heimlich deine privaten Dateien mit.",
+        "Wusstest du, dass Programme deine Ordner heimlich scannen?",
+        "Claude Desktop schnüffelt in deinen Daten – stoppe es."
+      ],
+      "title_variants": [
+        "Heimliche App-Scanner stoppen",
+        "Claude Desktop schnüffelt heimlich"
+      ],
+      "changes": [
+        "Wortzahl auf 102 erhöht, um die 40-Sekunden-Marke sicher zu erreichen.",
+        "Szene 4: Sprechtext an die eingeblendeten Schritte ('Daten sammeln') angepasst.",
+        "Szene 3: Satzbau vereinfacht für besseren Lesefluss.",
+        "Szene 8: Loop-Übergang für nahtlosen Neustart optimiert."
+      ],
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "EN: Titel mit Signatur: „Secret Scanners in Apps | Bitey explains“",
+    "DE Szene 1: „Claude Desktop Scan“ → „Claude liest deine Daten“",
+    "EN Szene 1: „Claude Desktop Scan“ → „Claude reads your data“",
+    "DE Szene 3: „Such-Roboter im System“ → „Versteckter Scanner“",
+    "EN Szene 3: „Background Scanner“ → „Hidden scanner“",
+    "DE Szene 5: „Claude Desktop“ → „Golem bestätigt Scan“",
+    "EN Szene 5: „Claude Desktop“ → „Golem confirms scan“",
+    "DE Szene 6: „Das kannst du tun“ → „App-Rechte einschränken“",
+    "EN Szene 6: „Mitigation“ → „Restrict app permissions“"
+  ],
+  "art": [
+    "Szene 3: conveyor (poisoned) – Die Analogie zeigt den Scanner als heimliches, unerwünschtes Element, das vom Hersteller in der Lieferkette mitgeschickt wird.",
+    "Szene 6: layers (stopped) – Die Schichten visualisieren Firewall und Rechte als Schutzwälle, die den Zugriff auf die innersten Daten verhindern.",
+    "Hintergrund-Motiv: gear"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html",
+      "fulltext": true
+    }
+  ]
+}

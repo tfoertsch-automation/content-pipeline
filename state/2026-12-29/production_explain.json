@@ -14,6 +14,23 @@
       ],
       "title_de": "Wenn Desktop-Apps heimlich schnüffeln | Bitey erklärt",
       "title_en": "When Desktop Apps Spy on You | Bitey explains"
+    },
+    {
+      "version": 2,
+      "storyboard": true,
+      "held": true,
+      "created": "2026-12-29T08:31:00.100146+00:00",
+      "feedback": "Nachbessern: Längster Satz: 22 Wörter · Ziel ≤ 16; Bild = Text: Szene 4: Schritt „Daten sammeln“ wird eingeblendet, aber nicht gesprochen – im Sprechtext dieser Szene nennen",
+      "release": "",
+      "topic_id": "trojaner-desktop-apps",
+      "improve": [
+        "Szene 4: Sprechtext exakt mit Grafik-Schritten synchronisieren.",
+        "Szene 8: Letzten Satz für flüssigeren Übergang zum Hook kürzen.",
+        "Länge: 34 s (geschätzt) · Ziel 40–50 s",
+        "Bild = Text: Szene 7: „zwei Dinge“ angekündigt, aber keine passende Liste/Schritte eingeblendet – als Liste oder Schritte zeigen und alle nennen"
+      ],
+      "title_de": "Heimliche Scanner in Apps | Bitey erklärt",
+      "title_en": "Secret Scanners in Apps | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
