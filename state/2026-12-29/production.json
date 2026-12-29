@@ -21,8 +21,14 @@
       "topic_id": null,
       "improve": [],
       "title_de": "Claude Desktop: Heimlicher Scanner aufgetaucht | Bitey",
-      "title_en": "Claude Desktop: Secret Scanner Discovered | Bitey"
+      "title_en": "Claude Desktop: Secret Scanner Discovered | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 2,
+    "received": "2026-12-29T07:59:58+00:00",
+    "note": "Ok"
+  }
 }
