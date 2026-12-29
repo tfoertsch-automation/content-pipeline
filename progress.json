@@ -2,5 +2,16 @@
  "_queue": {
   "items": [],
   "updated": "2026-12-29T06:28:52.202742+00:00"
+ },
+ "2026-12-29:explain": {
+  "version": 1,
+  "stage": "storyboard",
+  "step": "Recherche & Quellen",
+  "detail": "",
+  "n": 1,
+  "of": 6,
+  "started": "2026-12-29T06:28:53.851227+00:00",
+  "updated": "2026-12-29T06:28:53.851248+00:00",
+  "run": "52463658230"
  }
 }
