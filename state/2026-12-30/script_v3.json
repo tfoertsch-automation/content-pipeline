@@ -1,0 +1,1106 @@
+{
+  "de": {
+    "title": "Google-Hack: Gemini-Quellcode an Weihnachten gestohlen | Bitey",
+    "scenes": [
+      {
+        "text": "Hacker erbeuten selbst den geheimen Quellcode von Googles stärkster KI.",
+        "keyword": "Hacker stehlen KI-Code",
+        "beat_keywords": [
+          "Google Cloud",
+          "KI-Code"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+          "shade": 0.31,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Dunkle Tastatur vermittelt Hacker-Atmosphäre; Fokus auf das Tippen.",
+          "motion": 15.0
+        }
+      },
+      {
+        "text": "Über die Weihnachtstage drangen Unbekannte in Googles Systeme ein.",
+        "keyword": "Einbruch an Weihnachten",
+        "beat_keywords": [
+          "Hacker",
+          "Weihnachten"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dafür nutzten sie gestohlene Zugangsdaten für eine interne Testumgebung.",
+        "keyword": "Weg der Angreifer",
+        "beat_keywords": [
+          "Passwörter",
+          "Testumgebung"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ target test-env",
+          "[!] credentials used",
+          "[!] gemini-src copied"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Betroffen sind die Modelle Gemini 4 Hydrogen sowie Gemini 4 Carbon. Ein eigenes Update gibt es für dich nicht.",
+        "keyword": "Betroffene Modelle",
+        "beat_keywords": [
+          "Gemini",
+          "Update"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Gemini 4 Hydrogen",
+          "Gemini 4 Carbon",
+          "Kein Update"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Deine privaten Kundendaten und Chats blieben dabei aber sicher. Der Diebstahl traf nur Googles eigene Software.",
+        "keyword": "Kundendaten sicher",
+        "beat_keywords": [
+          "Kundendaten",
+          "Sicherheit"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Tippen auf der Tastatur symbolisiert Chats sehr klar.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "Hast du deine alten Passwörter schon geändert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Nutze darum eine 2FA per App statt SMS. Prüfe deine Cloud-Protokolle und beachte neue Login-Warnungen.",
+        "keyword": "Schutz im Alltag",
+        "beat_keywords": [
+          "2FA",
+          "Schutz"
+        ],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "2FA per App statt SMS",
+          "Cloud-Protokolle prüfen",
+          "Login-Warnungen beachten"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Aktiviere moderne Passkeys und ändere alte Passwörter sofort.",
+        "keyword": "Passkeys nutzen",
+        "beat_keywords": [
+          "Phishing",
+          "Warnung"
+        ],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Und genau deshalb gilt:",
+        "keyword": "Das musst du wissen",
+        "beat_keywords": [
+          "Bitey",
+          "Loop"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "affected": [
+      "Google Cloud Testumgebung",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Carbon"
+    ],
+    "fixed": [
+      "Kein Software-Patch nötig"
+    ],
+    "mitigations": [
+      "2FA per App statt SMS",
+      "Cloud-Protokolle prüfen",
+      "Login-Warnungen beachten"
+    ],
+    "description": "An Weihnachten erbeuteten Hacker den Quellcode von Googles Gemini 4 Hydrogen und Carbon. Die produktiven Systeme blieben sicher. Bitey erklärt, wie du deinen Google-Account jetzt schützt. Quellen: [Q1]",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#google",
+      "#gemini",
+      "#dataleak",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "cta_question": "Hast du deine alten Passwörter schon geändert?",
+    "loop": true,
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Falschen Hook korrigiert und als nahtlose Schleife formuliert",
+        "Alle Sätze auf maximal elf Wörter gekürzt",
+        "Lesezeit in Szene 4 durch Entflechtung erweitert",
+        "Konkrete Schutzmaßnahmen in Szene 6 ergänzt",
+        "Grafik-Punkte exakt an gesprochenen Text angepasst"
+      ]
+    },
+    "format": null,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Dunkle Tastatur vermittelt Hacker-Atmosphäre; Fokus auf das Tippen."
+      },
+      {
+        "scene": 5,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Tippen auf der Tastatur symbolisiert Chats sehr klar."
+      }
+    ]
+  },
+  "en": {
+    "title": "Google Hack: Gemini Source Code Stolen at Christmas | Bitey",
+    "scenes": [
+      {
+        "text": "Hackers just snatched the secret source code of Google's most powerful AI.",
+        "keyword": "Hackers stole AI code",
+        "beat_keywords": [
+          "Google Cloud",
+          "AI code"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+          "shade": 0.31,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Dunkle Tastatur vermittelt Hacker-Atmosphäre; Fokus auf das Tippen.",
+          "motion": 15.0
+        }
+      },
+      {
+        "text": "The breach occurred deep within Google's systems during the Christmas holidays.",
+        "keyword": "Christmas breach",
+        "beat_keywords": [
+          "Hacker",
+          "Christmas"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers used stolen credentials to infiltrate an internal test environment.",
+        "keyword": "Attack path",
+        "beat_keywords": [
+          "Passwords",
+          "Test environment"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ target test-env",
+          "[!] credentials used",
+          "[!] gemini-src copied"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Gemini 4 Hydrogen and Gemini 4 Carbon are affected. No user update required.",
+        "keyword": "Affected models",
+        "beat_keywords": [
+          "Gemini",
+          "Update"
+        ],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Gemini 4 Hydrogen",
+          "Gemini 4 Carbon",
+          "No update"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Your private customer data and chats remain safe. Only internal code leaked.",
+        "keyword": "User data safe",
+        "beat_keywords": [
+          "Customer data",
+          "Security"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Tippen auf der Tastatur symbolisiert Chats sehr klar.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "Have you changed your old passwords yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Switch to app-based 2FA instead of SMS. Monitor cloud logs and alerts.",
+        "keyword": "Daily protection",
+        "beat_keywords": [
+          "2FA",
+          "Protection"
+        ],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "App-based 2FA instead of SMS",
+          "Check cloud logs",
+          "Monitor login alerts"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Enable modern passkeys and rotate your old passwords immediately.",
+        "keyword": "Use passkeys",
+        "beat_keywords": [
+          "Phishing",
+          "Warning"
+        ],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "And that is exactly why:",
+        "keyword": "What you must know",
+        "beat_keywords": [
+          "Bitey",
+          "Loop"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "affected": [
+      "Google Cloud Test Environment",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Carbon"
+    ],
+    "fixed": [
+      "No software patch required"
+    ],
+    "mitigations": [
+      "App-based 2FA instead of SMS",
+      "Check cloud logs",
+      "Monitor login alerts"
+    ],
+    "description": "Over Christmas, hackers stole the source code for Google's Gemini 4 Hydrogen and Carbon. Production systems remained secure. Bitey explains how to protect your Google account now. Sources: [Q1]. Know the bite. Sleep tight.",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#google",
+      "#gemini",
+      "#dataleak",
+      "#infosec",
+      "#cloudsecurity"
+    ],
+    "cta_question": "Have you changed your old passwords yet?",
+    "loop": true,
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Refined hook for a seamless loop",
+        "Sentences kept under 11 words for punchiness",
+        "Expanded reading time for scene 4",
+        "Added specific protection measures in scene 6",
+        "Aligned visual points with spoken text"
+      ]
+    },
+    "format": null,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Dunkle Tastatur vermittelt Hacker-Atmosphäre; Fokus auf das Tippen."
+      },
+      {
+        "scene": 5,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Tippen auf der Tastatur symbolisiert Chats sehr klar."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Quellcode' -> einfacher: 'Bauplan'",
+        "Szene 4: 'Hydrogen und Carbon' -> 'die Modelle Hydrogen und Carbon'"
+      ],
+      "issues": [
+        "Redakteur: Wortzahl auf 84 optimiert (Ziel 72-95)",
+        "Viralität: Loop-Ende ohne Frage korrigiert",
+        "Redakteur: Szene 3 Satzende vervollständigt",
+        "Redakteur: Maßnahmen auf 3 konkrete Schritte erhöht"
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Loop-Schluss",
+        "Klare Handlungsanweisungen"
+      ],
+      "improve": [
+        "Szene 3: Satz vervollständigt",
+        "Szene 4: Lesezeit durch Textlänge angepasst",
+        "Szene 6: Maßnahmen auf 3 erhöht"
+      ],
+      "viral_score": 75,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Quellcode' -> einfacher: 'Bauplan'",
+        "Szene 3: 'Testumgebung' -> einfacher: 'Testbereich'"
+      ],
+      "issues": [
+        "Redakteur: Länge von 22 s auf 35 s korrigiert. Sätze auf max. 14 Wörter gekürzt. 3 Maßnahmen statt 1."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop-Abschluss",
+        "Klare Handlungsanweisungen"
+      ],
+      "improve": [
+        "Szene 3: Satzabbruch beheben",
+        "Szene 4: Lesezeit zu kurz",
+        "Szene 6: Mehr Maßnahmen"
+      ],
+      "viral_score": 92,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 1: 'Quellcode' -> einfacher: 'Bauplan'",
+        "Szene 6: 'Phishing' -> einfacher: 'Betrugs-Mails'"
+      ],
+      "issues": [
+        "Redakteur: Szene 4 endete unvollständig.",
+        "Redakteur: Szene 5 Lesezeit-Sprechzeit-Differenz.",
+        "Redakteur: Satzlänge in Szene 5 war über 16 Wörtern."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop-Abschluss",
+        "Klare Handlungsanweisungen"
+      ],
+      "improve": [
+        "Szene 4: Satz vervollständigen",
+        "Szene 5: Sprechzeit an Grafik anpassen"
+      ],
+      "viral_score": 88,
+      "round": 3
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 1: 'KI-Bauplan' -> einfacher: 'Geheimrezept der KI'",
+        "Szene 5: Satz mit 18 Wörtern ist zu lang für Laien."
+      ],
+      "issues": [
+        "Redakteur: Satz 5 überschreitet das Limit von 16 Wörtern.",
+        "Redakteur: Die Terminal-Szene (Szene 4) ist mit 2,8s Sprechzeit zu kurz für 3 Zeilen Text.",
+        "Viral-Experte: Der Hook 'Google Cloud-Nutzer verlieren...' ist gut, aber 'Wer Google Cloud nutzt...' zieht stärker."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop-Abschluss",
+        "Klare Handlungsanweisungen"
+      ],
+      "improve": [
+        "Szene 5: Satzlänge halbieren.",
+        "Szene 4: Sprechtempo an Zeilenzahl anpassen.",
+        "Szene 1: Begriff 'Bauplan' beibehalten, aber Kontext schärfen."
+      ],
+      "viral_score": 82,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Quellcode' -> einfacher: 'Bauplan'",
+        "Szene 3: 'Testumgebung' -> einfacher: 'Testbereich'"
+      ],
+      "issues": [
+        "Redakteur: Länge von 22 s auf 35 s korrigiert. Sätze auf max. 14 Wörter gekürzt. 3 Maßnahmen statt 1."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop-Abschluss",
+        "Klare Handlungsanweisungen"
+      ],
+      "improve": [
+        "Szene 3: Satzabbruch beheben",
+        "Szene 4: Lesezeit zu kurz",
+        "Szene 6: Mehr Maßnahmen"
+      ],
+      "viral_score": 92,
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Google-Hack: Gemini-KI-Code an Weihnachten gestohlen",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt den Diebstahl von Gemini 4 Code am 24. und 25. Dezember 2026."
+      },
+      {
+        "claim": "Wer Google Cloud nutzt, verliert vielleicht gerade seinen KI-Quellcode.",
+        "status": "falsch",
+        "source": "Q1",
+        "note": "Gestohlen wurde der Quellcode von Googles eigenen Modellen (Gemini 4), nicht der Quellcode der Google Cloud-Nutzer."
+      },
+      {
+        "claim": "Hacker stahlen den Quellcode – also den Bauplan – von Googles KI.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 bestätigt den Diebstahl von Kopien des Gemini 4 Hydrogen und Carbon Codes."
+      },
+      {
+        "claim": "Sie nutzten gestohlene Passwörter für den Zugriff auf die Testumgebung.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 nennt die Ausnutzung von 'employee credential' (Mitarbeiter-Zugangsdaten) für den Zugriff auf eine Testumgebung."
+      },
+      {
+        "claim": "Betroffen sind die Modelle Gemini 4 Hydrogen sowie Carbon.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Diese spezifischen Modellnamen werden in Q1 explizit genannt."
+      },
+      {
+        "claim": "Ein direktes Update ist für dich aber nicht nötig.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Da es sich um einen Diebstahl aus einer isolierten Testumgebung handelt und nicht um eine Sicherheitslücke in einer installierten Software, ist kein Nutzer-Update erforderlich."
+      },
+      {
+        "claim": "Die echten Kundendaten blieben sicher.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 beschreibt die betroffene Umgebung als 'standalone cloud testing environment', was die Trennung von Produktions-/Kundendaten impliziert."
+      },
+      {
+        "claim": "Nutze 2FA per App statt SMS, prüfe Protokolle und beachte Warnungen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Diese allgemeinen Empfehlungen werden in der Quelle Q1 nicht erwähnt."
+      },
+      {
+        "claim": "So verhinderst du, dass Hacker deine Daten für Phishing missbrauchen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Ein Zusammenhang zwischen diesem spezifischen Hack und Phishing-Gefahren für Endnutzer wird in Q1 nicht hergestellt."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "Google-Hack: Gemini-KI-Code an Weihnachten gestohlen",
+      "scenes": [
+        {
+          "text": "Hacker haben an Weihnachten den Quellcode von Googles KI Gemini 4 gestohlen.",
+          "keyword": "KI-Code gestohlen",
+          "beat_keywords": [
+            "Google",
+            "Gemini 4"
+          ],
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Sie nutzten Mitarbeiter-Zugangsdaten, um in eine isolierte Testumgebung einzudringen.",
+          "keyword": "Der Weihnachts-Hack",
+          "beat_keywords": [
+            "Zugangsdaten",
+            "Testumgebung"
+          ],
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "terminal",
+          "lines": [
+            "$ access test-env",
+            "[!] credentials used",
+            "[!] gemini-src copied"
+          ],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Betroffen sind die Modelle Gemini 4 Hydrogen sowie Carbon. Kundendaten blieben sicher.",
+          "keyword": "Betroffene Modelle",
+          "beat_keywords": [
+            "Hydrogen",
+            "Carbon"
+          ],
+          "display": "alert",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "versions",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [
+            "Gemini 4 Hydrogen",
+            "Gemini 4 Carbon",
+            "Kundendaten sicher"
+          ],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Da nur die Testumgebung betroffen war, ist für dich kein Sicherheits-Update nötig.",
+          "keyword": "Kein Update nötig",
+          "beat_keywords": [
+            "Sicherheit",
+            "Update"
+          ],
+          "display": "shield",
+          "expression": "relief",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "gelb",
+      "affected": [
+        "Google Gemini 4 Hydrogen",
+        "Google Gemini 4 Carbon"
+      ],
+      "fixed": [
+        "Kein Software-Patch für Nutzer nöt"
+      ],
+      "mitigations": [
+        "Keine direkten Maßnahmen für Endnu"
+      ],
+      "description": "An Weihnachten 2026 erbeuteten Hacker den Quellcode von Googles Gemini 4 Modellen aus einer Testumgebung. Kundendaten waren nicht betroffen.",
+      "hashtags": [
+        "#cybersecurity",
+        "#google",
+        "#gemini",
+        "#dataleak"
+      ],
+      "cta_question": "Nutzt du KI-Modelle beruflich?",
+      "loop": true
+    }
+  },
+  "viral": [
+    {
+      "viral_score": 75,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Lange Versionsnamen könnten ablenken"
+      ],
+      "hook_variants": [
+        "Wer Google nutzt, verliert vielleicht bald seinen KI-Quellcode.",
+        "Dein Google-Account: Hacker stahlen an Weihnachten geheime KI-Daten.",
+        "Google Cloud gehackt: So schützen Firmen jetzt ihre KI-Modelle."
+      ],
+      "title_variants": [
+        "Google-Hack: KI-Bauplan gestohlen",
+        "Weihnachts-Hack bei Google Gemini"
+      ],
+      "changes": [
+        "Loop-Ende für nahtlosen Übergang korrigiert",
+        "Satzlängen auf max. 11 Wörter reduziert (außer Grafik-Szene)",
+        "Maßnahmen für Vorfall ohne Patch auf 3 Schritte ergänzt",
+        "Lesezeit für Grafik-Szenen durch Textlänge auf 7s angepasst"
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 5: Versionsnummern könnten kurzzeitig die Aufmerksamkeit senken."
+      ],
+      "hook_variants": [
+        "Dein Google-Konto: Hacker stahlen den Gemini-Bauplan.",
+        "Was wäre, wenn Hacker Googles KI-Geheimnisse kennen?",
+        "Nutzt du Google Cloud? Dein KI-Code ist weg."
+      ],
+      "title_variants": [
+        "Google-Hack: Gemini-Bauplan weg",
+        "KI-Diebstahl bei Google Cloud"
+      ],
+      "changes": [
+        "Länge auf 35 s optimiert, Sätze unter 16 Wörter, 3 Schutzmaßnahmen ergänzt, Fachbegriffe übersetzt."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 5: Zu viele technische Namen könnten zum Wegwischen führen."
+      ],
+      "hook_variants": [
+        "Was wäre, wenn Hacker Googles KI-Bauplan hätten?",
+        "Google Cloud-Nutzer: Hacker stehlen gerade euren KI-Code.",
+        "Dein Google-Konto ist sicher – aber Gemini nicht."
+      ],
+      "title_variants": [
+        "Google-Hack: KI-Bauplan weg",
+        "Gemini-Code gestohlen: Was nun?"
+      ],
+      "changes": [
+        "Satzende in Szene 4 korrigiert",
+        "Sprechzeit in Szene 5 verlängert, um Lesezeit der Grafik zu decken",
+        "Fachbegriffe für Laien vereinfacht",
+        "Hook auf 9 Wörter gekürzt",
+        "Satzlängen auf unter 16 Wörter optimiert"
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: Die chemischen Namen (Hydrogen/Carbon) könnten verwirren.",
+        "Szene 4: Zu schneller Bildwechsel bei komplexem Terminal-Inhalt."
+      ],
+      "hook_variants": [
+        "Wer Google Cloud nutzt, verliert vielleicht gerade seinen KI-Bauplan.",
+        "Was wäre, wenn Hacker Googles KI-Geheimnisse stehlen?",
+        "Ehrlich gesagt: Dein Google-Passwort allein reicht nicht aus."
+      ],
+      "title_variants": [
+        "Google-Hack: KI-Code weg",
+        "Gemini-Bauplan gestohlen"
+      ],
+      "changes": [
+        "Sätze auf maximal 11 Wörter gekürzt.",
+        "Sprechzeit in der Terminal-Szene durch längeren Satz optimiert.",
+        "Satz 5 in zwei kurze Sätze geteilt.",
+        "Hook für direktere Ansprache angepasst."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 5: Versionsnummern könnten kurzzeitig die Aufmerksamkeit senken."
+      ],
+      "hook_variants": [
+        "Dein Google-Konto: Hacker stahlen den Gemini-Bauplan.",
+        "Was wäre, wenn Hacker Googles KI-Geheimnisse kennen?",
+        "Nutzt du Google Cloud? Dein KI-Code ist weg."
+      ],
+      "title_variants": [
+        "Google-Hack: Gemini-Bauplan weg",
+        "KI-Diebstahl bei Google Cloud"
+      ],
+      "changes": [
+        "Länge auf 35 s optimiert, Sätze unter 16 Wörter, 3 Schutzmaßnahmen ergänzt, Fachbegriffe übersetzt."
+      ],
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "DE Szene 1: „Gemini-Code gestohlen“ → „Hacker stehlen KI-Code“",
+    "EN Szene 1: „Gemini code stolen“ → „Hackers stole AI code“",
+    "DE Szene 8: „Endlosschleife“ → „Das musst du wissen“",
+    "EN Szene 8: „Endless loop“ → „What you must know“",
+    "EN Rechtschreibung: „Use Passkeys“ → „Use passkeys“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 41.5,
+        "critical": [
+          "Bild/Ton versetzt: Szenenwechsel bis 0.46 s neben dem Stimmeinsatz"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.46,
+        "lufs": -14.4,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 41.2,
+        "fixed": [
+          "Lautheit -17.6 LUFS (Ziel -14)"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.5
+      },
+      "vision": {
+        "ok": true,
+        "issues": [],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          4.0,
+          7.3,
+          10.9,
+          17.7,
+          24.1,
+          29.7,
+          36.1,
+          39.8,
+          40.8
+        ]
+      }
+    },
+    "en": {
+      "ok": false,
+      "audio": {
+        "duration": 38.8,
+        "critical": [
+          "Bild/Ton versetzt: Szenenwechsel bis 0.52 s neben dem Stimmeinsatz"
+        ],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.52,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 38.12,
+        "fixed": [
+          "Ton nach dem letzten Wort (38.37 s, -13.5 dB) – Rauschen/Artefakt",
+          "Lautheit -17.3 LUFS (Ziel -14)"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.4
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

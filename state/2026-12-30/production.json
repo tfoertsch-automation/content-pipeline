@@ -33,6 +33,22 @@
       ],
       "title_de": "Google-Hack: Gemini-Quellcode an Weihnachten gestohlen | Bitey",
       "title_en": "Google Hack: Gemini Source Code Stolen at Christmas | Bitey"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-30T09:38:16.695530+00:00",
+      "held": true,
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-30-v3",
+      "topic_id": null,
+      "improve": [
+        "Szene 3: Satzabbruch beheben",
+        "Szene 4: Lesezeit zu kurz",
+        "Szene 6: Mehr Maßnahmen",
+        "Untertitel-Sync: max. 0.46 s Versatz"
+      ],
+      "title_de": "Google-Hack: Gemini-Quellcode an Weihnachten gestohlen | Bitey",
+      "title_en": "Google Hack: Gemini Source Code Stolen at Christmas | Bitey"
     }
   ],
   "status": "awaiting_approval"
