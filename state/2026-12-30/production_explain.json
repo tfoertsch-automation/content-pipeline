@@ -1,0 +1,17 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": false,
+      "created": "2026-12-30T08:14:18.126915+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "api-credential-leak",
+      "improve": [],
+      "title_de": "API-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
+      "title_en": "API Leaks: The Master Key for Hackers | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

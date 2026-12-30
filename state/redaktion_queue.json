@@ -367,5 +367,25 @@
       "from_storyboard": false
     },
     "nachtraege": []
+  },
+  {
+    "day": "2026-12-30",
+    "kind": "threat",
+    "version": 1,
+    "text": "Automatische Abnahme (Storyboard) nicht bestanden – selbst beheben: Länge: 22 s (geschätzt) · Ziel 30–42 s; Längster Satz: 19 Wörter · Ziel ≤ 16; Ganze Sätze: Szene 3 endet mitten im Satz – nur die letzte Szene darf offen enden; Grafik lesbar: Szene 4 braucht 7 s Lesezeit, gesprochen nur 4 s – Text in der Grafik kürzen oder ausführlicher sprechen; Schutzmaßnahmen: nur 1 Maßnahme(n) – mind. 2 konkrete Schritte (kein Patch für Nutzer: 2–3 Schritte, die Zuschauer jetzt selbst tun können, z. B. Phishing im Namen des Dienstes erkennen, 2FA per App/Passkey; „kein Update nötig“ zählt nicht)",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-30T07:52:13.543347+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Länge: 22 s (geschätzt) · Ziel 30–42 s; Längster Satz: 19 Wörter · Ziel ≤ 16; Ganze Sätze: Szene 3 endet mitten im Satz – nur die letzte Szene darf offen enden; Grafik lesbar: Szene 4 braucht 7 s Lesezeit, gesprochen nur 4 s – Text in der Grafik kürzen oder ausführlicher sprechen; Schutzmaßnahmen: nur 1 Maßnahme(n) – mind. 2 konkrete Schritte (kein Patch für Nutzer: 2–3 Schritte, die Zuschauer jetzt selbst tun können, z. B. Phishing im Namen des Dienstes erkennen, 2FA per App/Passkey; „kein Update nötig“ zählt nicht)",
+      "received": "2026-12-30T07:52:13.543186+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]
