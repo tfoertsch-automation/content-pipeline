@@ -22,7 +22,7 @@
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 97
+        "views": 99
       }
     },
     {
@@ -93,7 +93,7 @@
       "youtube_en": {
         "id": "3iuVyC2jR00",
         "published": "2026-12-18T12:41:27Z",
-        "views": 22
+        "views": 23
       }
     },
     {
@@ -424,7 +424,7 @@
       "youtube_en": {
         "id": "BeWc36iKXW0",
         "published": "2026-12-25T13:32:29Z",
-        "views": 69
+        "views": 70
       }
     },
     {
@@ -474,7 +474,7 @@
       "youtube_en": {
         "id": "aiUz7LmPUUU",
         "published": "2026-12-26T21:29:17Z",
-        "views": 55
+        "views": 56
       }
     },
     {
@@ -538,7 +538,7 @@
       "youtube_de": {
         "id": "Xba6q8XlkuE",
         "published": "2026-12-28T22:46:53Z",
-        "views": 259
+        "views": 263
       },
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
@@ -561,12 +561,12 @@
       "youtube_de": {
         "id": "GkNQtWyRRfo",
         "published": "2026-12-29T06:12:44Z",
-        "views": 41
+        "views": 58
       },
       "youtube_en": {
         "id": "llidwN1F2z8",
         "published": "2026-12-29T06:15:10Z",
-        "views": 19
+        "views": 22
       }
     },
     {
@@ -584,7 +584,7 @@
       "youtube_de": {
         "id": "1jfelZs31t4",
         "published": "2026-12-29T12:41:06Z",
-        "views": 83
+        "views": 82
       },
       "youtube_en": {
         "id": "KCD2-Ljk_N4",
@@ -607,7 +607,7 @@
       "youtube_de": {
         "id": "u7OhcHc8I0A",
         "published": "2026-12-29T20:57:06Z",
-        "views": 115
+        "views": 112
       },
       "youtube_en": {
         "id": "ff2INef3NDo",
@@ -626,7 +626,17 @@
       "topic_id": "",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-30-v4",
-      "handed_over": "2026-12-30T12:30:24.047932+00:00"
+      "handed_over": "2026-12-30T12:30:24.047932+00:00",
+      "youtube_de": {
+        "id": "M2Zxci0KwB4",
+        "published": "2026-12-30T15:25:05Z",
+        "views": 1
+      },
+      "youtube_en": {
+        "id": "NixUxvuVMdE",
+        "published": "2026-12-30T15:28:30Z",
+        "views": 3
+      }
     },
     {
       "key": "2026-12-30:explain",
@@ -642,5 +652,5 @@
       "handed_over": "2026-12-30T16:33:24.519424+00:00"
     }
   ],
-  "youtube_sync": "2026-12-30T14:55:38.862107+00:00"
+  "youtube_sync": "2026-12-30T16:55:39.823523+00:00"
 }
