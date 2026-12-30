@@ -438,7 +438,7 @@
       "layout"
     ],
     "queued": "2026-12-30T11:25:39.682894+00:00",
-    "status": "open",
+    "status": "fallback",
     "fallback_fb": {
       "text": "Nachbessern: Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“); KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest); Bildprüfung: 2 Fehler: Tippfehler im Text: „Zimmerschlüsse“ statt „Zimmerschlüssel“; Zusätzlicher Untertitel „Also nochmal.“ am unteren Bildrand  (1 Kleinigkeit(en))",
       "received": "2026-12-30T11:25:39.682722+00:00",
