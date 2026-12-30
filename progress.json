@@ -6,12 +6,12 @@
  "2026-12-30:explain": {
   "version": 3,
   "stage": "video",
-  "step": "Stimme DE & EN",
-  "detail": "Stimme: gemini-3.8-flash-tts / Charon (Abgleich 95%)",
-  "n": 2,
+  "step": "Rendern DE & EN",
+  "detail": "beide Sprachen parallel, dauert ca. 5–10 Min.",
+  "n": 3,
   "of": 6,
   "started": "2026-12-30T11:21:08.676368+00:00",
-  "updated": "2026-12-30T11:23:07.829442+00:00",
+  "updated": "2026-12-30T11:23:09.921362+00:00",
   "run": "52736091131"
  }
 }
