@@ -49,6 +49,22 @@
       ],
       "title_de": "Google-Hack: Gemini-Quellcode an Weihnachten gestohlen | Bitey",
       "title_en": "Google Hack: Gemini Source Code Stolen at Christmas | Bitey"
+    },
+    {
+      "version": 4,
+      "created": "2026-12-30T11:21:04.349935+00:00",
+      "held": false,
+      "feedback": "Nachbessern: Untertitel-Sync: max. 0.46 s Versatz",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-30-v4",
+      "topic_id": null,
+      "improve": [
+        "Szene 4: Sprechtempo drosseln oder Text ergänzen.",
+        "Szene 2: Direkter einsteigen ohne Einleitungssatz.",
+        "Grafik lesbar: Szene 4 braucht 8 s Lesezeit, gesprochen nur 7 s – Text in der Grafik kürzen oder ausführlicher sprechen",
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
+      ],
+      "title_de": "Google-Hack: Gemini-Bauplan an Weihnachten gestohlen | Bitey",
+      "title_en": "Google Hack: Gemini Blueprint Stolen Over Christmas | Bitey"
     }
   ],
   "status": "awaiting_approval"

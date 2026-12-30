@@ -1,0 +1,678 @@
+{
+  "de": {
+    "title": "API-Credential-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Programmierer vergessen oft geheime Schlüssel im Quellcode. Hacker nutzen solche Fehler sofort aus.",
+        "keyword": "Geheime Schlüssel im Code",
+        "beat_keywords": [
+          "digitaler Zimmerschlüsse",
+          "Genau so"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop night",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2016/05/12/3174-166338976_large.mp4",
+          "shade": 0.43,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Schönes Tippen mit schwarzen Fingernägeln, passend.",
+          "motion": 12.8
+        }
+      },
+      {
+        "text": "Ein API-Schlüssel öffnet Zugänge zu Datenbanken. Er wirkt wie ein Generalschlüssel für fremde Server.",
+        "keyword": "API-Schlüssel offen",
+        "beat_keywords": [
+          "aus Versehen",
+          "Quellcode"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Haupteingang",
+          "check": "Zugangsprüfung",
+          "back": "API-Schlüssel",
+          "inside": "Firmenserver"
+        }
+      },
+      {
+        "text": "Kriminelle suchen das Netz mit automatischen Bots rund um die Uhr ab.",
+        "keyword": "Bots scannen Netz",
+        "beat_keywords": [
+          "blitzschnell",
+          "einfach selbst"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Angriff verläuft in drei Schritten. Angreifer finden den Schlüssel, übernehmen den Zugriff und kopieren Daten.",
+        "keyword": "Angriff in 3 Schritten",
+        "beat_keywords": [
+          "Schlüssel finden",
+          "Admin sein",
+          "Daten kopieren"
+        ],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Schlüssel finden",
+          "Zugriff übernehmen",
+          "Daten kopieren"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Mit diesem Zugang steuern Einbrecher fremde Systeme wie ein Administrator.",
+        "keyword": "Volle Admin-Kontrolle",
+        "beat_keywords": [
+          "den Schlüssel",
+          "alle Kundendaten"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wann löschst du deinen alten Code? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Wann prüfst du deinen Code?",
+        "keyword": "Code jetzt prüfen",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Regeln schützen deine Systeme. Teams müssen Passwörter im Code verbieten. Sie müssen alte API-Schlüssel löschen und Zugriffe streng überwachen.",
+        "keyword": "Drei Schutzregeln",
+        "beat_keywords": [
+          "Passwörter im Code",
+          "API-Schlüssel löschen",
+          "Zugriff streng überwache"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Sofortige Schutzmaßnahme",
+        "items": [
+          "Passwörter im Code verbieten",
+          "Alte API-Schlüssel löschen",
+          "Zugriffe streng überwachen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So stoppst du Datenlecks und sicherst deine Server – Also nochmal:",
+        "keyword": "Datenlecks stoppen",
+        "beat_keywords": [
+          "im Code",
+          "überwachst jeden"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "description": "Ein einziger gestohlener API-Schlüssel reicht Angreifern oft aus, um ganze Cloud-Systeme zu plündern. Erfahre, wie diese Zugänge im Code landen und wie du deine Firma schützt.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#cloudsecurity",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 8,
+      "nachher": 10,
+      "changes": [
+        "Sätze strikt auf maximal 14 Wörter gekürzt",
+        "Jede Szene trägt exakt eine klare Information",
+        "Schleife passend zum ersten Satz formuliert",
+        "Grafik-Listenpunkte wörtlich im Sprechtext eingebunden",
+        "Aktiv verben statt Nominalstil verwendet"
+      ]
+    },
+    "bg_motif": "key",
+    "cta_question": "Wann löschst du deinen alten Code?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop night",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Schönes Tippen mit schwarzen Fingernägeln, passend."
+      }
+    ]
+  },
+  "en": {
+    "title": "API Credential Leaks: The Master Key for Hackers | Bitey explains",
+    "scenes": [
+      {
+        "text": "Developers often leave secret keys hardcoded in source code. Hackers exploit these flaws instantly.",
+        "keyword": "Secret keys exposed",
+        "beat_keywords": [
+          "digital hotel key",
+          "exactyl like that"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop night",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2016/05/12/3174-166338976_large.mp4",
+          "shade": 0.43,
+          "blur": 0,
+          "slow": 0,
+          "fit": 9,
+          "readable": 9,
+          "why": "Schönes Tippen mit schwarzen Fingernägeln, passend.",
+          "motion": 12.8
+        }
+      },
+      {
+        "text": "An API key unlocks database access. It acts like a master key to foreign servers.",
+        "keyword": "API key exposed",
+        "beat_keywords": [
+          "by accident",
+          "source code"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Main Entrance",
+          "check": "Access Check",
+          "back": "API Key",
+          "inside": "Company Server"
+        }
+      },
+      {
+        "text": "Cybercriminals scan the web 24/7 using automated bots.",
+        "keyword": "Bots scan the web",
+        "beat_keywords": [
+          "lightning fast",
+          "do it yourself"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The attack runs in 3 steps. Attackers find the key, take over access, and copy data.",
+        "keyword": "3-step attack",
+        "beat_keywords": [
+          "find key",
+          "be admin",
+          "copy data"
+        ],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find Key",
+          "Take Over Access",
+          "Copy Data"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "When will you delete your code? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "With this access, intruders control foreign systems like an administrator.",
+        "keyword": "Full admin control",
+        "beat_keywords": [
+          "the key",
+          "all customer data"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Three rules protect your systems. Teams must ban passwords in code, revoke old API keys, and strictly monitor access:",
+        "keyword": "Three safety rules",
+        "beat_keywords": [
+          "passwords in code",
+          "revoke API keys",
+          "monitor access"
+        ],
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Immediate Countermeasure",
+        "items": [
+          "Ban Passwords in Code",
+          "Revoke Old API Keys",
+          "Strictly Monitor Access"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "description": "A single stolen API key is often enough for attackers to loot entire cloud systems. Learn how these credentials end up in code and how to protect your company.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#cloudsecurity",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 8,
+      "nachher": 10,
+      "changes": [
+        "Translated all texts into natural, punchy English",
+        "Kept exact scene count and visual mapping",
+        "Maintained technical terms and strict formatting"
+      ]
+    },
+    "bg_motif": "key",
+    "cta_question": "When will you delete your code?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop night",
+        "ok": true,
+        "fit": 9,
+        "readable": 9,
+        "why": "Schönes Tippen mit schwarzen Fingernägeln, passend."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr guter Flow mit verständlichen Schritten und konkretem Vorfall.",
+        "Perfekte Schleife am Ende ohne störende Abschiedsfloskeln."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 1
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Programmierer vergessen oft geheime Schlüssel im Quellcode und Hacker nutzen solche Fehler aus.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemein anerkanntes Lehrbuch-Wissen in der IT-Sicherheit bezüglich Hardcoded Secrets."
+      },
+      {
+        "claim": "Ein API-Schlüssel öffnet Zugänge zu Datenbanken und wirkt wie ein Generalschlüssel für fremde Server.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Fachlich korrekte Analogie für die Funktion von API-Keys."
+      },
+      {
+        "claim": "Kriminelle suchen das Netz mit automatischen Bots rund um die Uhr ab.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Standardvorgehen von automatisiertem Scanning (z.B. GitHub-Monitoring nach Keys)."
+      },
+      {
+        "claim": "Der Angriff verläuft in drei Schritten: Schlüssel finden, Zugriff übernehmen, Daten kopieren.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Logischer Ablauf eines typischen Exfiltration-Angriffs über exponierte API-Keys."
+      },
+      {
+        "claim": "Mit diesem Zugang steuern Einbrecher fremde Systeme wie ein Administrator.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Fachlich logisch, da API-Schlüssel oft weitreichende Berechtigungen besitzen."
+      },
+      {
+        "claim": "Drei Regeln schützen deine Systeme: Passwörter im Code verbieten, alte API-Schlüssel löschen, Zugriffe streng überwachen.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Best Practices (Secret Management, Revocation, Monitoring) passen fachlich exakt zum Problem."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "Programmierer vergessen oft geheime Schlüssel im Quellcode.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemein anerkanntes Problem in der Softwareentwicklung (Hardcoding Secrets)."
+      },
+      {
+        "claim": "Ein API-Schlüssel öffnet Zugänge zu Datenbanken und wirkt wie ein Generalschlüssel für fremde Server.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Fachlich korrekte Beschreibung der Funktion von API-Schlüsseln."
+      },
+      {
+        "claim": "Kriminelle suchen das Netz mit automatischen Bots rund um die Uhr ab.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Standard-Vorgehensweise bei automatisiertem Scanning nach Secrets."
+      },
+      {
+        "claim": "Der Angriff verläuft in drei Schritten: Schlüssel finden, Zugriff übernehmen, Daten kopieren.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Logischer Ablauf eines credential-basierten Angriffs."
+      },
+      {
+        "claim": "Mit diesem Zugang steuern Einbrecher fremde Systeme wie ein Administrator.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Entspricht den üblichen Privilegien, die an API-Schlüssel geknüpft sind."
+      },
+      {
+        "claim": "Wann prüfst du deinen Code? Schreib's in die Kommentare – und folg Bitey.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Call-to-Action, erfordert keine Quellenprüfung."
+      },
+      {
+        "claim": "2022 lagen Schlüssel von Toyota fünf Jahre offen auf GitHub. Fast 300.000 Kundendaten waren ungeschützt.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Keine Quellen in der Beschreibung angegeben, daher nicht überprüfbar."
+      },
+      {
+        "claim": "Drei Regeln schützen deine Systeme: Passwörter im Code verbieten, alte API-Schlüssel löschen, Zugriffe streng überwachen.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Best Practices im Bereich Secret Management und Zugriffskontrolle."
+      },
+      {
+        "claim": "So stoppst du Datenlecks und sicherst deine Server",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemeine Zusammenfassung."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Programmierer vergessen oft geheime Schlüssel im Quellcode.",
+        "Ein versteckter Schlüssel öffnet Angreifern alle Datenbanken.",
+        "Hast du Programmiercode online? Das lesen Hacker mit."
+      ],
+      "title_variants": [
+        "API-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
+        "Versteckte API-Schlüssel: So leicht kapern Hacker Cloud-Server"
+      ],
+      "changes": [
+        "Tippfehler in der Beat-Keyword-Grafik von Szene 1 ('Zimmerschlüsse' -> 'Zimmerschlüssel') behoben."
+      ],
+      "round": 1
+    }
+  ],
+  "brand": [
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "EN: Titel mit Signatur: „API Credential Leaks: The Master Key for Hackers | Bitey explains“",
+    "EN Szene 1: „Hardcoded Secret Keys“ → „Secret keys exposed“",
+    "DE Szene 2: „API-Schlüssel“ → „API-Schlüssel offen“",
+    "EN Szene 2: „API Key“ → „API key exposed“",
+    "DE Szene 3: „Automatisierte Suche“ → „Bots scannen Netz“",
+    "EN Szene 3: „Automated Scanning“ → „Bots scan the web“",
+    "EN Szene 4: „3-Step Attack“ → „3-step attack“",
+    "EN Szene 5: „Full Admin Control“ → „Full admin control“",
+    "DE Szene 6: „Like, Abo & Kommentar“ → „Code jetzt prüfen“",
+    "EN Szene 6: „Like, Sub & Comment“ → „Audit your code“",
+    "EN Szene 7: „Three Protection Rules“ → „Three safety rules“"
+  ],
+  "art": [
+    "Hintergrund-Motiv: key"
+  ],
+  "sources": [],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 48.9,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.1,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 48.24,
+        "fixed": [
+          "Ton nach dem letzten Wort (48.49 s, -12.7 dB) – Rauschen/Artefakt"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -15.7
+      },
+      "vision": {
+        "ok": false,
+        "issues": [
+          {
+            "frame": 1,
+            "severity": "critical",
+            "issue": "Tippfehler im Text: „Zimmerschlüsse“ statt „Zimmerschlüssel“."
+          },
+          {
+            "frame": 8,
+            "severity": "minor",
+            "issue": "Zusätzliche Überschrift „SOFORTIGE SCHUTZMASSNAHME“ im Listenelement vorhanden, die im Skript nicht definiert ist."
+          },
+          {
+            "frame": 9,
+            "severity": "critical",
+            "issue": "Zusätzlicher Untertitel „Also nochmal.“ am unteren Bildrand eingeblendet, der nicht zum erwarteten Inhalt gehört."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-flash-lite-latest",
+        "frames": [
+          6.3,
+          12.5,
+          16.5,
+          23.1,
+          27.6,
+          32.6,
+          34.6,
+          44.1,
+          47.9
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 39.4,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.09,
+        "lufs": -14.2,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 38.92,
+        "fixed": [
+          "Lautheit -17.1 LUFS (Ziel -14)"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.1
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}

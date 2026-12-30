@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:09:39.038378+00:00",
+ "updated": "2026-12-30T11:21:38.365016+00:00",
  "lessons": [
   {
    "text": "Jeder Satz trägt genau eine Information; max. 14 Wörter; Verben statt Substantive.",
@@ -110,6 +110,16 @@
    "text": "Keine leeren Appelle („handle jetzt“) – immer die konkrete Handlung in wenigen Wörtern nennen.",
    "since": "2026-12-23",
    "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Untertitel zeitlich exakt am gesprochenen Wort ausrichten, um den maximalen Versatz von 0,46 Sekunden einzuhalten.",
+   "since": "2026-12-30",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Texte auf Grafiken und in Untertiteln vor Veröffentlichung sorgfältig auf Rechtschreibung prüfen.",
+   "since": "2026-12-30",
+   "source": "Feedback Erklärvideo"
   }
  ]
 }

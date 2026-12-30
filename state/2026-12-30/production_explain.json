@@ -24,6 +24,21 @@
       ],
       "title_de": "API-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
       "title_en": "API Leaks: The Master Key for Hackers | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-30T11:25:40.097937+00:00",
+      "held": true,
+      "feedback": "Nachbessern: Bildprüfung: 1 Fehler: Tippfehler in der Überschrift: 'Zimmerschlüsse' statt 'Zimme (1 Kleinigkeit(en))",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-30-v3",
+      "topic_id": "api-credential-leak",
+      "improve": [
+        "Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+        "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)",
+        "Bildprüfung: 2 Fehler: Tippfehler im Text: „Zimmerschlüsse“ statt „Zimmerschlüssel“; Zusätzlicher Untertitel „Also nochmal.“ am unteren Bildrand  (1 Kleinigkeit(en))"
+      ],
+      "title_de": "API-Credential-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
+      "title_en": "API Credential Leaks: The Master Key for Hackers | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
