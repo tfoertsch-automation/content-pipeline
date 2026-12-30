@@ -8,12 +8,12 @@
  "2026-12-30:threat": {
   "version": 2,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Korrektur des Faktenprüfers verworfen (hätte Pflicht-Szenen/Länge entfernt) – Hi",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 1: „Gemini-Code gestohlen“ → „Hacker stehlen KI-Code“; E",
+  "n": 5,
   "of": 6,
   "started": "2026-12-30T08:50:31.668628+00:00",
-  "updated": "2026-12-30T09:08:50.772480+00:00",
+  "updated": "2026-12-30T09:12:44.776556+00:00",
   "run": "52715162936"
  }
 }
