@@ -387,5 +387,25 @@
       "from_storyboard": false
     },
     "nachtraege": []
+  },
+  {
+    "day": "2026-12-30",
+    "kind": "explain",
+    "version": 2,
+    "text": "Automatische Abnahme (Video) nicht bestanden – selbst beheben: Bildprüfung: 1 Fehler: Tippfehler in der Überschrift: 'Zimmerschlüsse' statt 'Zimme (1 Kleinigkeit(en))",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-30T09:21:37.862235+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Bildprüfung: 1 Fehler: Tippfehler in der Überschrift: 'Zimmerschlüsse' statt 'Zimme (1 Kleinigkeit(en))",
+      "received": "2026-12-30T09:21:37.862083+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]

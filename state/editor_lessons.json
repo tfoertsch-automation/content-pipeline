@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:06:00.211542+00:00",
+ "updated": "2026-12-30T09:09:39.038378+00:00",
  "lessons": [
   {
    "text": "Jeder Satz trägt genau eine Information; max. 14 Wörter; Verben statt Substantive.",
@@ -17,8 +17,8 @@
    "source": "Feedback Bug des Tages"
   },
   {
-   "text": "Keine leeren Appelle („handle jetzt“) – immer die konkrete Handlung in wenigen Wörtern nennen.",
-   "since": "2026-12-23",
+   "text": "Immer mindestens zwei konkrete Schutzmaßnahmen nennen (z. B. 2FA, Phishing-Erkennung) – „kein Update nötig“ zählt nicht als Maßnahme.",
+   "since": "2026-12-30",
    "source": "Feedback Bug des Tages"
   },
   {
@@ -27,29 +27,29 @@
    "source": "Feedback Bug des Tages"
   },
   {
+   "text": "Jede Szene außer der letzten endet als vollständiger Satz mit Punkt/Fragezeichen – nie mitten im Satz abbrechen.",
+   "since": "2026-12-30",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Grafik-Lesezeit beachten: Text in der Grafik kürzen oder ausführlicher sprechen, damit die Sprechzeit der Lesezeit entspricht.",
+   "since": "2026-12-30",
+   "source": "Feedback Bug des Tages"
+  },
+  {
    "text": "Doppelpunkt trennt keinen Satz: auch „Was du tun kannst: …“ zählt als ein Satz, max. 14 Wörter.",
    "since": "2026-12-25",
    "source": "Claude-Redaktion Feedback Erklärvideo"
   },
   {
-   "text": "Jede Szene außer der letzten endet mit Punkt oder Fragezeichen – Szenen nie mit „und“, „weshalb“ oder Komma verketten.",
-   "since": "2026-12-27",
-   "source": "Claude-Redaktion Feedback Erklärvideo"
-  },
-  {
-   "text": "Maßnahmen-Grafik und Sprechtext gemeinsam ändern: jeder eingeblendete Punkt wird in derselben Szene gesprochen.",
-   "since": "2026-12-25",
-   "source": "Claude-Redaktion Feedback Bug des Tages"
-  },
-  {
-   "text": "Text und Grafiken synchronisieren: Fachbegriffe so platzieren, dass sie exakt zur visuellen Einblendung passen.",
-   "since": "2026-12-23",
+   "text": "Jeder eingeblendete Grafik-Punkt muss im selben Sprechtext wörtlich oder sinngleich vorkommen (Satzlänge beachten).",
+   "since": "2026-12-30",
    "source": "Feedback Bug des Tages"
   },
   {
-   "text": "Kein Patch für Nutzer? Dann 2–3 Schritte, die Kunden jetzt selbst tun können – „kein Update nötig“ ist keine Maßnahme.",
-   "since": "2026-12-27",
-   "source": "Claude-Redaktion Feedback Bug des Tages"
+   "text": "Kündigst du im Text eine Aufzählung an, binde exakt diese Punkte sofort als vollständige Liste oder Schritte ein.",
+   "since": "2026-12-29",
+   "source": "Feedback Erklärvideo"
   },
   {
    "text": "Keine Pauschalurteile („lokal ist sicher“) – vorsichtig und präzise formulieren („schwerer angreifbar“).",
@@ -102,24 +102,14 @@
    "source": "Feedback Erklärvideo"
   },
   {
-   "text": "Grafiken bekommen Zeit durch ausführlicheres Sprechen oder weniger Text in der Grafik – nie durch lange Stille (max. ca. 1 s Pause).",
-   "since": "2026-12-26",
-   "source": "Feedback Bug des Tages"
-  },
-  {
    "text": "Untertitel exakt auf den geprüften Sprechtext abstimmen, damit keine falschen oder erfundenen Aussagen entstehen.",
    "since": "2026-12-28",
    "source": "Feedback Bug des Tages"
   },
   {
-   "text": "Jeder eingeblendete Grafik-Punkt muss im selben Sprechtext wörtlich oder sinngleich vorkommen (maximale Satzlänge 16 Wörter einhalten).",
-   "since": "2026-12-29",
-   "source": "Feedback Erklärvideo"
-  },
-  {
-   "text": "Kündigst du im Text eine Aufzählung an, binde exakt diese Punkte sofort als vollständige Liste oder Schritte ein.",
-   "since": "2026-12-29",
-   "source": "Feedback Erklärvideo"
+   "text": "Keine leeren Appelle („handle jetzt“) – immer die konkrete Handlung in wenigen Wörtern nennen.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
   }
  ]
 }

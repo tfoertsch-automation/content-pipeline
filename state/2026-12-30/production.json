@@ -17,6 +17,22 @@
       ],
       "title_de": "Google-Hack: Gemini-KI-Code an Weihnachten gestohlen | Bitey",
       "title_en": "Google Hack: Gemini AI Code Stolen on Christmas | Bitey"
+    },
+    {
+      "version": 2,
+      "storyboard": true,
+      "held": false,
+      "created": "2026-12-30T09:17:05.437749+00:00",
+      "feedback": "Nachbessern: Länge: 22 s (geschätzt) · Ziel 30–42 s; Längster Satz: 19 Wörter · Ziel ≤ 16; Ganze Sätze: Szene 3 endet mitten im Satz – nur die letzte Szene darf offen enden; Grafik lesbar: Szene 4 braucht 7 s Lesezeit, gesprochen nur 4 s – Text in der Grafik kürzen oder ausführlicher sprechen; Schutzmaßnahmen: nur 1 Maßnahme(n) – mind. 2 konkrete Schritte (kein Patch für Nutzer: 2–3 Schritte, die Zuschauer jetzt selbst tun können, z. B. Phishing im Namen des Dienstes erkennen, 2FA per App/Passkey; „kein Update nötig“ zählt nicht)",
+      "release": "",
+      "topic_id": null,
+      "improve": [
+        "Szene 3: Satzabbruch beheben",
+        "Szene 4: Lesezeit zu kurz",
+        "Szene 6: Mehr Maßnahmen"
+      ],
+      "title_de": "Google-Hack: Gemini-Quellcode an Weihnachten gestohlen | Bitey",
+      "title_en": "Google Hack: Gemini Source Code Stolen at Christmas | Bitey"
     }
   ],
   "status": "awaiting_approval"

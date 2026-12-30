@@ -1,0 +1,880 @@
+{
+  "de": {
+    "title": "API-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Programmierer vergessen oft geheime Schlüssel im Quellcode. Hacker nutzen solche Fehler sofort aus.",
+        "keyword": "Geheime Schlüssel im Code",
+        "beat_keywords": [
+          "digitaler Zimmerschlüsse",
+          "Genau so"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop night",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+          "shade": 0.31,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Tastatur passt gut zu Programmierer-Aktivität, ruhige Nahaufnahme.",
+          "motion": 15.0
+        }
+      },
+      {
+        "text": "Ein API-Schlüssel öffnet Zugänge zu Datenbanken. Er wirkt wie ein Generalschlüssel für fremde Server.",
+        "keyword": "API-Schlüssel",
+        "beat_keywords": [
+          "aus Versehen",
+          "Quellcode"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Haupteingang",
+          "check": "Zugangsprüfung",
+          "back": "API-Schlüssel",
+          "inside": "Firmenserver"
+        }
+      },
+      {
+        "text": "Kriminelle suchen das Netz mit automatischen Bots rund um die Uhr ab.",
+        "keyword": "Automatisierte Suche",
+        "beat_keywords": [
+          "blitzschnell",
+          "einfach selbst"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Angriff verläuft in drei Schritten. Angreifer finden den Schlüssel, übernehmen den Zugriff und kopieren Daten.",
+        "keyword": "Angriff in 3 Schritten",
+        "beat_keywords": [
+          "Schlüssel finden",
+          "Admin sein",
+          "Daten kopieren"
+        ],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Schlüssel finden",
+          "Zugriff übernehmen",
+          "Daten kopieren"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Mit diesem Zugang steuern Einbrecher fremde Systeme wie ein Administrator.",
+        "keyword": "Volle Admin-Kontrolle",
+        "beat_keywords": [
+          "den Schlüssel",
+          "alle Kundendaten"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 7,
+          "readable": 9,
+          "why": "Schnelles Tippen am Smartphone visualisiert Kontrolle über Systeme gut.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "Wann prüfst du deinen Code? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "2022 lagen Schlüssel von Toyota fünf Jahre offen auf GitHub. Fast 300.000 Kundendaten waren ungeschützt.",
+        "keyword": "Toyota-Vorfall 2022",
+        "beat_keywords": [
+          "Palo Alto",
+          "im Code versteckt"
+        ],
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Regeln schützen deine Systeme. Teams müssen Passwörter im Code verbieten. Sie müssen alte API-Schlüssel löschen und Zugriffe streng überwachen.",
+        "keyword": "Drei Schutzregeln",
+        "beat_keywords": [
+          "Passwörter im Code",
+          "API-Schlüssel löschen",
+          "Zugriff streng überwache"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Sofortige Schutzmaßnahme",
+        "items": [
+          "Passwörter im Code verbieten",
+          "Alte API-Schlüssel löschen",
+          "Zugriffe streng überwachen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So stoppst du Datenlecks und sicherst deine Server – Also nochmal:",
+        "keyword": "Datenlecks stoppen",
+        "beat_keywords": [
+          "im Code",
+          "überwachst jeden"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "description": "Ein einziger gestohlener API-Schlüssel reicht Angreifern oft aus, um ganze Cloud-Systeme zu plündern. Erfahre, wie diese Zugänge im Code landen und wie du deine Firma schützt. Quellen: Palo Alto Networks Unit 42 (2024).",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#cloudsecurity",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Echten Vorfall von Toyota aus 2022 mit Zahlen ergänzt",
+        "Alle Sätze auf maximal 12 Wörter gekürzt",
+        "Aufzählungspunkte wörtlich im Sprechtext verankert",
+        "Schleifen-Ende nahtlos an den Einstieg angebunden",
+        "Fachbegriffe verständlich für Laien erklärt"
+      ]
+    },
+    "bg_motif": "key",
+    "cta_question": "Wann prüfst du deinen Code?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop night",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Tastatur passt gut zu Programmierer-Aktivität, ruhige Nahaufnahme."
+      },
+      {
+        "scene": 5,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 7,
+        "readable": 9,
+        "why": "Schnelles Tippen am Smartphone visualisiert Kontrolle über Systeme gut."
+      }
+    ]
+  },
+  "en": {
+    "title": "API Leaks: The Master Key for Hackers | Bitey explains",
+    "scenes": [
+      {
+        "text": "Developers often leave secret keys in source code. Hackers exploit these mistakes instantly.",
+        "keyword": "Secret keys in code",
+        "beat_keywords": [
+          "digital room key",
+          "just like that"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop night",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+          "shade": 0.31,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Tastatur passt gut zu Programmierer-Aktivität, ruhige Nahaufnahme.",
+          "motion": 15.0
+        }
+      },
+      {
+        "text": "An API key unlocks database access. It works like a master key to remote servers.",
+        "keyword": "API Keys",
+        "beat_keywords": [
+          "by accident",
+          "source code"
+        ],
+        "display": "question",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Main Entrance",
+          "check": "Access Control",
+          "back": "API Key",
+          "inside": "Corporate Server"
+        }
+      },
+      {
+        "text": "Cybercriminals scan public repositories around the clock using automated bots.",
+        "keyword": "Automated Scanning",
+        "beat_keywords": [
+          "lightning fast",
+          "do it yourself"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The attack follows 3 steps: find the key, hijack access, and exfiltrate data.",
+        "keyword": "3-Step Attack",
+        "beat_keywords": [
+          "find key",
+          "gain admin",
+          "copy data"
+        ],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find key",
+          "Hijack access",
+          "Exfiltrate data"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "With this access, intruders control your infrastructure just like an administrator.",
+        "keyword": "Full admin control",
+        "beat_keywords": [
+          "the key",
+          "all customer data"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
+          "shade": 0.31,
+          "blur": 2,
+          "slow": 0,
+          "fit": 7,
+          "readable": 9,
+          "why": "Schnelles Tippen am Smartphone visualisiert Kontrolle über Systeme gut.",
+          "motion": 13.2
+        }
+      },
+      {
+        "text": "When do you check your code? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "In 2022, Toyota left keys exposed on GitHub for 5 years. Nearly 300,000 customer records were exposed.",
+        "keyword": "Toyota incident 2022",
+        "beat_keywords": [
+          "Palo Alto",
+          "hidden in code"
+        ],
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "3 rules protect your systems. Ban hardcoded secrets, rotate old API keys, and monitor access tightly.",
+        "keyword": "Three safety rules",
+        "beat_keywords": [
+          "passwords in code",
+          "revoke API keys",
+          "monitor access tightly"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Immediate Safeguards",
+        "items": [
+          "Ban hardcoded secrets",
+          "Rotate old API keys",
+          "Strictly monitor access"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "That is how you stop data leaks and secure your servers:",
+        "keyword": "Stop data leaks",
+        "beat_keywords": [
+          "in code",
+          "monitor everything"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "description": "A single stolen API key is often enough for attackers to plunder entire cloud systems. Learn how secrets end up in code and how to safeguard your company. Sources: Palo Alto Networks Unit 42 (2024).",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#cloudsecurity",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Added real-world 2022 Toyota incident with figures",
+        "Trimmed all sentences down to a maximum of 12 words",
+        "Anchored bullet points verbatim in spoken text",
+        "Connected loop ending smoothly back to opening",
+        "Explained technical concepts clearly for general audiences"
+      ]
+    },
+    "bg_motif": "key",
+    "cta_question": "When do you check your code?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "typing on laptop night",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Tastatur passt gut zu Programmierer-Aktivität, ruhige Nahaufnahme."
+      },
+      {
+        "scene": 5,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 7,
+        "readable": 9,
+        "why": "Schnelles Tippen am Smartphone visualisiert Kontrolle über Systeme gut."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Gemessene Mängel aus der Vorprüfung erfolgreich behoben: Flow-Schritte und Listenelemente wurden exakt in den Sprechtext integriert und synchronisiert."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Konkreter Vorfall mit belegter Studie von Palo Alto Networks.",
+        "Perfekte Synchronisation von Bildtext und gesprochener Liste."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr schneller Einstieg direkt im Konflikt",
+        "Konkrete und sofort umsetzbare Schutzmaßnahmen"
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Längster Satz hatte 19 Wörter und wurde auf maximal 15 Wörter gekürzt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr anschaulicher Einstieg mit hoher Alltagsrelevanz.",
+        "Präzise Nennung der Palo-Alto-Studie aus 2024."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Der längste Satz in Szene 4 hatte 19 Wörter und wurde auf maximal 14 Wörter gekürzt, um den Anforderungen zu entsprechen."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr hoher Praxisbezug durch echte Palo-Alto-Zahlen.",
+        "Klare Schritt-für-Schritt-Erklärung ohne Fachjargon."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Längster Satz hatte 19 Wörter und wurde auf maximal 15 Wörter gekürzt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr anschaulicher Einstieg mit hoher Alltagsrelevanz.",
+        "Präzise Nennung der Palo-Alto-Studie aus 2024."
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Dein Chef vergisst seinen digitalen Zimmerschlüssel im Müll. Genau so greifen Hacker an.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Keine Quellen angegeben, die das belegen."
+      },
+      {
+        "claim": "Das passiert, wenn ein Programmierer ein geheimes Passwort aus Versehen in den Quellcode schreibt.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Keine Quellen angegeben."
+      },
+      {
+        "claim": "Hacker finden diesen Schlüssel blitzschnell im Netz. Danach nutzen sie ihn einfach selbst.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Keine Quellen angegeben."
+      },
+      {
+        "claim": "In drei Schritten räumen Angreifer deine Cloud leer: Erst den Schlüssel finden, dann Admin sein und alle Daten kopieren.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Keine Quellen angegeben."
+      },
+      {
+        "claim": "Sie suchen den Schlüssel, übernehmen den Admin und kopieren alle Kundendaten.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Keine Quellen angegeben."
+      },
+      {
+        "claim": "Forschende von Palo Alto Networks zeigten im Jahr 2024, dass fast jede Firma solche offenen Zugänge im Code versteckt.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Die Quellenliste ist leer."
+      },
+      {
+        "claim": "Drei Dinge helfen dir sofort dagegen: Passwörter im Code verbieten, alte API-Schlüssel löschen und jeden Zugriff streng überwachen.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemein anerkannte Best Practices zur Vermeidung von hartcodierten Geheimnissen."
+      }
+    ],
+    "all_ok": false,
+    "corrected": null
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Ein verlorener Schlüssel öffnet deine gesamte Cloud.",
+        "Hacker finden vergessene Passwörter im Quellcode.",
+        "Warum ein simpler Programmierfehler deine Firma gefährdet."
+      ],
+      "title_variants": [
+        "Dein Passwort hilft nicht",
+        "Gefährlicher Code im Netz"
+      ],
+      "changes": [
+        "Sprechtext in Szene 4 angepasst, um die Flow-Schritte (Schlüssel finden, Admin sein, Daten kopieren) exakt auszusprechen und zu synchronisieren.",
+        "Sprechtext in Szene 7 angepasst, um alle drei Listenpunkte direkt zu nennen.",
+        "Schleifen-Brücke am Ende sauber mit Gedankenstrich an den letzten Satz angehängt."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Chef vergisst das wichtigste Passwort im Müll.",
+        "Hacker finden offene Cloud-Schlüssel in Sekunden.",
+        "Ein einziger Code-Fehler plündert deine ganze Cloud."
+      ],
+      "title_variants": [
+        "Vergessener Schlüssel in der Cloud",
+        "Wie Hacker an offene API-Schlüssel kommen"
+      ],
+      "changes": [
+        "Satzlängen auf maximal 15 Wörter verkürzt",
+        "Übergang zur Schleife noch direkter gestaltet"
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Chef vergisst Passwörter im Müll.",
+        "Hacker finden offene Schlüssel sofort im Netz.",
+        "Ein verstecktes Passwort plündert deine Cloud."
+      ],
+      "title_variants": [
+        "Vergessene API-Schlüssel in der Cloud",
+        "Wie Hacker Quellcode nach Schlüsseln scannen"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um die Zielvorgabe von maximal 16 Wörtern pro Satz einzuhalten."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Chef vergisst Passwörter im Müll.",
+        "Hacker finden deinen geheimen Code sofort.",
+        "Vergessene API-Schlüssel legen Cloud-Server lahm."
+      ],
+      "title_variants": [
+        "Vergessene Schlüssel in der Cloud",
+        "Wenn Code zum offenen Scheunentor wird"
+      ],
+      "changes": [
+        "Satzlänge in Szene 4 auf unter 14 Wörter verkürzt",
+        "Nahtlosen Schleifenübergang geprüft und optimiert"
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Dein Chef vergisst Passwörter im Müll.",
+        "Hacker finden offene Schlüssel sofort im Netz.",
+        "Ein verstecktes Passwort plündert deine Cloud."
+      ],
+      "title_variants": [
+        "Vergessene API-Schlüssel in der Cloud",
+        "Wie Hacker Quellcode nach Schlüsseln scannen"
+      ],
+      "changes": [
+        "Satzlängen verkürzt, um die Zielvorgabe von maximal 16 Wörtern pro Satz einzuhalten."
+      ],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "EN: Titel mit Signatur: „API Leaks: The Master Key for Hackers | Bitey explains“",
+    "DE Szene 1: „Schlüssel im Code“ → „Geheime Schlüssel im Code“",
+    "EN Szene 1: „Keys in Code“ → „Secret keys in code“",
+    "DE Szene 5: „Volle Kontrolle“ → „Volle Admin-Kontrolle“",
+    "EN Szene 5: „Full Control“ → „Full admin control“",
+    "DE Szene 6: „Vorfall bei Toyota“ → „Toyota-Vorfall 2022“",
+    "EN Szene 6: „Toyota Incident“ → „Toyota incident 2022“",
+    "DE Szene 7: „Sofortige Schutzmaßnahme“ → „Drei Schutzregeln“",
+    "EN Szene 7: „Immediate Safeguards“ → „Three safety rules“",
+    "DE Szene 8: „Schutz vor Lecks“ → „Datenlecks stoppen“",
+    "EN Szene 8: „Leak Prevention“ → „Stop data leaks“"
+  ],
+  "art": [
+    "Szene 2: doors (bypass) – Die Tür-Analogie zeigt visuell, dass der API-Schlüssel wie ein Generalschlüssel den Haupteingang oder die Hintertür zu sensiblen Systemen sofort öffnet.",
+    "Hintergrund-Motiv: key"
+  ],
+  "sources": [],
+  "qa": {
+    "de": {
+      "ok": false,
+      "audio": {
+        "duration": 49.0,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.22,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 48.54,
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.6
+      },
+      "vision": {
+        "ok": false,
+        "issues": [
+          {
+            "frame": 1,
+            "severity": "critical",
+            "issue": "Tippfehler in der Überschrift: 'Zimmerschlüsse' statt 'Zimmerschlüssel' (das 'l' am Ende fehlt)."
+          },
+          {
+            "frame": 1,
+            "severity": "minor",
+            "issue": "Der Untertitel 'Fehler sofort aus.' wirkt abgeschnitten oder grammatikalisch unvollständig."
+          }
+        ],
+        "brand_visible": true,
+        "model": "gemini-3-flash-preview",
+        "frames": [
+          5.6,
+          11.4,
+          15.1,
+          21.1,
+          25.4,
+          29.6,
+          36.7,
+          45.0,
+          48.2
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 49.1,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.07,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 48.46,
+        "fixed": [
+          "Ton nach dem letzten Wort (48.71 s, -13.0 dB) – Rauschen/Artefakt"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -15.9
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
