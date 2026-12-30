@@ -17,7 +17,7 @@
       "youtube_de": {
         "id": "keLyjr1cxSE",
         "published": "2026-12-19T22:35:44Z",
-        "views": 90
+        "views": 92
       },
       "youtube_en": {
         "id": "DkVOi-XF3ko",
@@ -208,7 +208,7 @@
       "youtube_de": {
         "id": "bEBRYAaKy8I",
         "published": "2026-12-21T06:02:06Z",
-        "views": 69
+        "views": 70
       },
       "youtube_en": {
         "id": "w5JAaU4dktI",
@@ -353,7 +353,7 @@
       "youtube_en": {
         "id": "7HVadn4zLLw",
         "published": "2026-12-24T07:01:02Z",
-        "views": 49
+        "views": 50
       }
     },
     {
@@ -376,7 +376,7 @@
       "youtube_en": {
         "id": "TtYpEp1Hmvo",
         "published": "2026-12-24T16:18:19Z",
-        "views": 20
+        "views": 21
       }
     },
     {
@@ -474,7 +474,7 @@
       "youtube_en": {
         "id": "aiUz7LmPUUU",
         "published": "2026-12-26T21:29:17Z",
-        "views": 54
+        "views": 55
       }
     },
     {
@@ -538,12 +538,12 @@
       "youtube_de": {
         "id": "Xba6q8XlkuE",
         "published": "2026-12-28T22:46:53Z",
-        "views": 253
+        "views": 259
       },
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
         "published": "2026-12-28T22:44:58Z",
-        "views": 383
+        "views": 396
       }
     },
     {
@@ -584,12 +584,12 @@
       "youtube_de": {
         "id": "1jfelZs31t4",
         "published": "2026-12-29T12:41:06Z",
-        "views": 82
+        "views": 83
       },
       "youtube_en": {
         "id": "KCD2-Ljk_N4",
         "published": "2026-12-29T12:35:14Z",
-        "views": 24
+        "views": 25
       }
     },
     {
@@ -607,12 +607,12 @@
       "youtube_de": {
         "id": "u7OhcHc8I0A",
         "published": "2026-12-29T20:57:06Z",
-        "views": 101
+        "views": 115
       },
       "youtube_en": {
         "id": "ff2INef3NDo",
         "published": "2026-12-29T20:59:00Z",
-        "views": 13
+        "views": 16
       }
     },
     {
@@ -629,5 +629,5 @@
       "handed_over": "2026-12-30T12:30:24.047932+00:00"
     }
   ],
-  "youtube_sync": "2026-12-30T10:55:37.281402+00:00"
+  "youtube_sync": "2026-12-30T14:55:38.862107+00:00"
 }
