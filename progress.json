@@ -6,12 +6,12 @@
  "2026-12-30:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Recherche & Quellen",
-  "detail": "",
-  "n": 1,
+  "step": "Qualitätsrunden",
+  "detail": "Runde 1: Redaktion 9/10 (Hook 9, Laien 9) · Viralität 92/100 · offene Punkte 3",
+  "n": 3,
   "of": 6,
   "started": "2026-12-30T07:52:17.864056+00:00",
-  "updated": "2026-12-30T07:52:17.864077+00:00",
+  "updated": "2026-12-30T07:52:55.608584+00:00",
   "run": "52706056779"
  }
 }
