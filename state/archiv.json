@@ -614,6 +614,19 @@
         "published": "2026-12-29T20:59:00Z",
         "views": 13
       }
+    },
+    {
+      "key": "2026-12-30:threat",
+      "day": "2026-12-30",
+      "kind": "threat",
+      "version": 4,
+      "title_de": "Google-Hack: Gemini-Bauplan an Weihnachten gestohlen | Bitey",
+      "title_en": "Google Hack: Gemini Blueprint Stolen Over Christmas | Bitey",
+      "topic_title": "Google-Hack: Gemini-KI-Code an Weihnachten gestohlen",
+      "topic_id": "",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-30-v4",
+      "handed_over": "2026-12-30T12:30:24.047932+00:00"
     }
   ],
   "youtube_sync": "2026-12-30T10:55:37.281402+00:00"

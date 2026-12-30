@@ -64,8 +64,14 @@
         "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
       ],
       "title_de": "Google-Hack: Gemini-Bauplan an Weihnachten gestohlen | Bitey",
-      "title_en": "Google Hack: Gemini Blueprint Stolen Over Christmas | Bitey"
+      "title_en": "Google Hack: Gemini Blueprint Stolen Over Christmas | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 4,
+    "received": "2026-12-30T12:26:01+00:00",
+    "note": "Ok"
+  }
 }
