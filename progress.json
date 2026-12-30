@@ -8,12 +8,12 @@
  "2026-12-30:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (6 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 1: „Gemini-Code gestohlen“ → „Gemini-Quellcode gestohlen",
+  "n": 5,
   "of": 6,
   "started": "2026-12-30T07:49:43.112180+00:00",
-  "updated": "2026-12-30T07:50:50.214313+00:00",
+  "updated": "2026-12-30T07:51:23.203981+00:00",
   "run": "52706056779"
  }
 }
