@@ -6,12 +6,12 @@
  "2026-12-30:explain": {
   "version": 3,
   "stage": "video",
-  "step": "Skript übernehmen/überarbeiten",
-  "detail": "",
-  "n": 1,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Clip-Agent prüft Szene 1: typing on laptop night",
+  "n": null,
   "of": 6,
   "started": "2026-12-30T11:21:08.676368+00:00",
-  "updated": "2026-12-30T11:21:10.689185+00:00",
+  "updated": "2026-12-30T11:22:12.085747+00:00",
   "run": "52736091131"
  }
 }
