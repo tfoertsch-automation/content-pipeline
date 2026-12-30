@@ -8,12 +8,12 @@
  "2026-12-30:threat": {
   "version": 2,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 5: person using smartphone",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-30T08:50:31.668628+00:00",
-  "updated": "2026-12-30T09:16:27.189581+00:00",
+  "updated": "2026-12-30T09:16:50.027436+00:00",
   "run": "52715162936"
  }
 }
