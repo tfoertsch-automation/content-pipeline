@@ -6,12 +6,12 @@
  "2026-12-30:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 5: person using smartphone",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-30T07:52:17.864056+00:00",
-  "updated": "2026-12-30T08:13:40.511557+00:00",
+  "updated": "2026-12-30T08:14:08.577764+00:00",
   "run": "52706056779"
  }
 }
