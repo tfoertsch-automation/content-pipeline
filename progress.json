@@ -6,12 +6,12 @@
  "2026-12-30:explain": {
   "version": 3,
   "stage": "video",
-  "step": "Hochladen",
+  "step": "An Telegram senden",
   "detail": "",
-  "n": 5,
+  "n": 6,
   "of": 6,
   "started": "2026-12-30T11:21:08.676368+00:00",
-  "updated": "2026-12-30T11:25:27.195751+00:00",
+  "updated": "2026-12-30T11:25:38.011189+00:00",
   "run": "52736091131"
  }
 }
