@@ -54,8 +54,14 @@
         "KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)"
       ],
       "title_de": "API-Credential-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
-      "title_en": "API Credential Leaks | Bitey explains"
+      "title_en": "API Credential Leaks | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 4,
+    "received": "2026-12-30T16:32:21+00:00",
+    "note": "Ok"
+  }
 }

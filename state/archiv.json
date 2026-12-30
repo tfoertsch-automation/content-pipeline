@@ -627,6 +627,19 @@
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-30-v4",
       "handed_over": "2026-12-30T12:30:24.047932+00:00"
+    },
+    {
+      "key": "2026-12-30:explain",
+      "day": "2026-12-30",
+      "kind": "explain",
+      "version": 4,
+      "title_de": "API-Credential-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
+      "title_en": "API Credential Leaks | Bitey explains",
+      "topic_title": "API-Credential-Leaks: Der Generalschlüssel für Hacker",
+      "topic_id": "api-credential-leak",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-30-v4",
+      "handed_over": "2026-12-30T16:33:24.519424+00:00"
     }
   ],
   "youtube_sync": "2026-12-30T14:55:38.862107+00:00"
