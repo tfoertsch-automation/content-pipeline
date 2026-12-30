@@ -398,7 +398,7 @@
       "layout"
     ],
     "queued": "2026-12-30T09:21:37.862235+00:00",
-    "status": "open",
+    "status": "fallback",
     "fallback_fb": {
       "text": "Nachbessern: Bildprüfung: 1 Fehler: Tippfehler in der Überschrift: 'Zimmerschlüsse' statt 'Zimme (1 Kleinigkeit(en))",
       "received": "2026-12-30T09:21:37.862083+00:00",
@@ -418,7 +418,7 @@
       "layout"
     ],
     "queued": "2026-12-30T09:38:16.149211+00:00",
-    "status": "open",
+    "status": "fallback",
     "fallback_fb": {
       "text": "Nachbessern: Untertitel-Sync: max. 0.46 s Versatz",
       "received": "2026-12-30T09:38:16.149072+00:00",
