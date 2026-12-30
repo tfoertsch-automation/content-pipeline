@@ -1,0 +1,907 @@
+[
+  {
+    "id": "CVE-2026-139968",
+    "kind": "cve",
+    "score": 103.8,
+    "kev": {
+      "cve": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    },
+    "epss": {
+      "CVE-2026-139968": 0.08812
+    },
+    "cvss": {
+      "CVE-2026-139968": {
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: Claymation with Three.js",
+      "Hacker News: TexFont: A font that typesets LaTeX"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added three new vulnerabilities to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-28T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-152654",
+    "kind": "cve",
+    "score": 99.0,
+    "kev": {
+      "cve": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    "epss": {
+      "CVE-2026-152654": 0.02665
+    },
+    "cvss": {
+      "CVE-2026-152654": {
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "version": "3.1"
+      }
+    },
+    "community": [
+      "Hacker News: Claymation with Three.js"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added three new vulnerabilities to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-28T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2020-15175",
+    "kind": "cve",
+    "score": 94.3,
+    "kev": {
+      "cve": "CVE-2020-15175",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    },
+    "epss": {
+      "CVE-2020-15175": 0.69859
+    },
+    "cvss": {
+      "CVE-2020-15175": {
+        "score": 7.4,
+        "severity": "HIGH",
+        "version": "3.1"
+      }
+    },
+    "community": [
+      "Hacker News: Be careful, you cannot trust vibe coded projects even if they are open source",
+      "Hacker News: DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-29T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 93.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "published": "2026-12-29T13:00:47+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+        "published": "2026-12-29T10:55:53+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Daten oder den Systemzustand zu manipulieren, Denial-of-Service-Zustände herbeizuführen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3321",
+        "published": "2026-12-29T10:55:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Zustand herbeizuführen oder nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3579",
+        "published": "2026-12-29T10:55:49+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um root Rechte zu erlangen, um einen Denial of Service herbeizuführen oder einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852",
+        "published": "2026-12-29T10:55:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-155261",
+    "kind": "cve",
+    "score": 92.0,
+    "kev": {
+      "cve": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+    },
+    "epss": {
+      "CVE-2026-155261": 0.01396
+    },
+    "cvss": {
+      "CVE-2026-155261": {
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: Claymation with Three.js",
+      "Hacker News: The next wave of software innovation will come from removing layers",
+      "Hacker News: Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "Hacker News: Ask HN: Why Build a Software Factory?"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added three new vulnerabilities to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-28T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 78.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4414",
+        "published": "2026-12-29T10:55:52+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4152",
+        "published": "2026-12-29T10:55:51+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
+        "published": "2026-12-29T10:55:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3951",
+        "published": "2026-12-28T10:58:27+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Informationen offenzulegen, Ressourcen- oder Speicherverwaltungsfehler zu verursachen, Denial-of-Service-Zustände auszulösen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3588",
+        "published": "2026-12-28T10:58:01+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen erm gliche",
+    "kind": "event",
+    "score": 78.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Auslösung eines Denial-of-Service-Angriffs, die Manipulation oder Offenlegung von Daten, die Ausführung von beliebigem Code, die Erlangung erweiterter Berechtigungen oder die Umgehung von Sicher",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4302",
+        "published": "2026-12-29T10:55:51+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder vertrauliche Informationen offenzulegen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2403",
+        "published": "2026-12-29T10:55:48+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel und Xen ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5193",
+        "published": "2026-12-28T11:00:01+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4573",
+        "published": "2026-12-28T10:58:55+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4224",
+        "published": "2026-12-28T10:58:31+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-161211",
+    "kind": "cve",
+    "score": 73.2,
+    "kev": {
+      "cve": "CVE-2026-161211",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+    },
+    "epss": {
+      "CVE-2026-161211": 0.02955
+    },
+    "cvss": {
+      "CVE-2026-161211": {
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "version": "3.1"
+      }
+    },
+    "community": [
+      "Hacker News: DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-29T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-52728",
+    "kind": "cve",
+    "score": 68.9,
+    "kev": {
+      "cve": "CVE-2026-52728",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    },
+    "epss": {
+      "CVE-2026-52728": 0.00685
+    },
+    "cvss": {
+      "CVE-2026-52728": {
+        "score": 8.9,
+        "severity": "HIGH",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-29T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen erm glichen ",
+    "kind": "event",
+    "score": 61.8,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
+        "published": "2026-12-29T10:55:54+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
+        "published": "2026-12-28T11:00:03+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux pillow and aspell meh",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (pillow and aspell): Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux (pillow and aspell) ausnutzen, um einen Denial of Service Angriff durchzuführen oder beliebigen Programmcode auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4243",
+        "published": "2026-12-29T08:16:11+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux perl yaml pillow mehrer",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (perl-yaml, pillow): Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Dateien zu manipulieren, beliebigen Code auszuführen, Informationen offenzulegen und Denial-of-Service-Angriffe zu starten.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4285",
+        "published": "2026-12-29T08:15:50+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux perl net dns libmodul",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (perl-Net-DNS, libmodulemd, json-glib, libreswan, idna): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Dateien zu manipulieren, einen Denial-of-Service-Zustand auszulösen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Spoofing-Angriffe durchzuführen, möglicherweise Berechtigungen zu erweitern oder Umleitungsangriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4896",
+        "published": "2026-12-28T10:59:39+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux python jwcrypto sos hic",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib) ausnutzen, um einen Denial of Service Angriff durchzuführen, beliebigen Code auszuführen, Berechtigungen zu erhöhen, Sicherheitsmaßnahmen zu umgehen oder Dateien zu manipulieren.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4472",
+        "published": "2026-12-28T10:58:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel schwachstelle erm glicht nicht spez",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4342",
+        "published": "2026-12-28T10:58:53+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update niedrig red hat enterprise linux c ares schwachstelle",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "Hacker News: Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [niedrig] Red Hat Enterprise Linux (c-ares): Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle im \"c-ares\" Paket von Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1337",
+        "published": "2026-12-28T10:55:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-149358",
+    "kind": "cve",
+    "score": 57.1,
+    "kev": {
+      "cve": "CVE-2026-149358",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+    },
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-29T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "google confirms hackers stole gemini 4 ai model code in chri",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: OpenRouter for Uncensored Models",
+      "Hacker News: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "Hacker News: The recovery of the Morris Worm's original source code, after 38 years",
+      "Hacker News: Be careful, you cannot trust vibe coded projects even if they are open source"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploite",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "published": "2026-12-29T16:11:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "lantern vpn breach exposed android and linux signing keys di",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: Major breach of Ansible's official registry",
+      "Hacker News: Tell HN: I am still not convinced",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+        "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update",
+        "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+        "published": "2026-12-29T04:07:44+00:00"
+      }
+    ]
+  },
+  {
+    "id": "citrix says hacker stole customer data in endpoint managemen",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Major breach of Ansible's official registry",
+      "Hacker News: Mistral AI discloses breach, asks users to rotate credentials"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+        "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not",
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "published": "2026-12-29T03:48:40+00:00"
+      }
+    ]
+  },
+  {
+    "id": "google working to identify hacker who stole gemini ai code",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The recovery of the Morris Worm's original source code, after 38 years",
+      "Hacker News: Be careful, you cannot trust vibe coded projects even if they are open source",
+      "Hacker News: Japan engineer behind QR code drew inspiration from Go board games with father",
+      "Hacker News: I have been working on P vs. NP for 35 years"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+        "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+        "published": "2026-12-29T17:58:28+00:00"
+      }
+    ]
+  },
+  {
+    "id": "an alleged shinyhunters leader what the fbi claimed what the",
+    "kind": "event",
+    "score": 54.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: What will enter the public domain in 2027?",
+      "Hacker News: What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "Hacker News: Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "Hacker News: Using Merkle trees as a final line of defense and a challenge"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "An Alleged ShinyHunters Leader: What the FBI Claimed, What the Dutch Allege, and What the Defense Says",
+        "summary": "Dutch prosecutors have charged Pepijn van der Stap with participation in ShinyHunters and incitement to murder. In an exclusive interview with DataBreaches, his defense lawyer discusses the charges in the preliminary indictment and issues raised in the December 21 pro forma hearing in Rotterdam District Court. Note on sources: This article draws in",
+        "url": "https://databreaches.net/2026/12/29/an-alleged-shinyhunters-leader-what-the-fbi-claimed-what-the-dutch-allege-and-what-the-defense-says/",
+        "published": "2026-12-29T13:06:49+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu mittel debian und ubuntu linux anacron paket schwachstel",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [mittel] Debian und Ubuntu Linux Anacron-Paket: Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit Administratorrechten",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle in Debian Linux und Ubuntu Linux ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5543",
+        "published": "2026-12-28T12:25:46+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux shadow utils openteleme",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (shadow-utils, OpenTelemetry, speech-tools): Mehrere Schwachstellen ermöglichen Erlangen von Administratorrechten",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in den Komponenten shadow-utils, OpenTelemetry und speech-tools, wie sie z. B. in Red Hat Enterprise Linux genutzt werden, ausnutzen, um Administratorrechte zu erlangen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5434",
+        "published": "2026-12-28T11:00:24+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux lerc librabbitmq libgsf",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (lerc, librabbitmq, libgsf, xdg-desktop-portal, rapidjson): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen und einen Denial-of-Service-Zustand auszulösen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4731",
+        "published": "2026-12-28T10:59:17+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel gnu emacs und red hat enterprise linux schwach",
+    "kind": "event",
+    "score": 51.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "Hacker News: EWM – Emacs Wayland Manager"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] GNU Emacs und Red Hat Enterprise Linux: Schwachstelle ermöglicht Codeausführung",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in GNU Emacs und Red Hat Enterprise Linux ausnutzen, um beliebigen Programmcode auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3558",
+        "published": "2026-12-28T10:55:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "windows macos anthropic gibt zu trojaner in claude desktop e",
+    "kind": "event",
+    "score": 51.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Time to DeClaude",
+      "Hacker News: Check if Claude Desktop's hidden device check ran on your computer",
+      "Hacker News: Removing a fraud prevention test from Claude",
+      "Hacker News: I'm starting to feel like I need a lawyer present when talking to Claude"
+    ],
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben",
+        "summary": "Die Datei kann diverse Informationen an Anthropic senden. Laut dem Unternehmen handelte es sich dabei um einen Test. ( Anthropic , Virus )",
+        "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html",
+        "published": "2026-12-28T10:15:04+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu mittel apache commons lang mehrere schwachstellen erm gl",
+    "kind": "event",
+    "score": 47.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "Hacker News: Small, quirky, needy: building language models from scratch [video]",
+      "Hacker News: Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc."
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [mittel] Apache Commons Lang: Mehrere Schwachstellen ermöglichen DoS und Manipulation von Daten",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Apache Commons Lang ausnutzen, um einen Denial of Service Angriff durchzuführen oder Daten zu manipulieren.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5551",
+        "published": "2026-12-28T11:35:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ki mistral erleidet hackerangriff auf sandboxes von kunden",
+    "kind": "event",
+    "score": 47.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "Hacker News: Mistral AI discloses breach, asks users to rotate credentials"
+    ],
+    "news": [
+      {
+        "source": "Golem Security",
+        "title": "KI: Mistral erleidet Hackerangriff auf Sandboxes von Kunden",
+        "summary": "Bei Mistral AI hat es einen Sicherheitsvorfall gegeben. Welche Daten kopiert wurden, kann das Unternehmen nicht genau feststellen. ( Mistral , KI )",
+        "url": "https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html",
+        "published": "2026-12-28T12:44:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic removes claude app system scanner after privacy ba",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Time to DeClaude",
+      "Hacker News: Check if Claude Desktop's hidden device check ran on your computer",
+      "Hacker News: Removing a fraud prevention test from Claude",
+      "Hacker News: I'm starting to feel like I need a lawyer present when talking to Claude"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Anthropic removes Claude app system scanner after privacy backlash",
+        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "published": "2026-12-28T15:23:54+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic removes hidden claude desktop fingerprinting modul",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Time to DeClaude",
+      "Hacker News: Check if Claude Desktop's hidden device check ran on your computer",
+      "Hacker News: Removing a fraud prevention test from Claude",
+      "Hacker News: I'm starting to feel like I need a lawyer present when talking to Claude"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+        "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less th",
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "published": "2026-12-29T16:11:45+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-157642",
+    "kind": "cve",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Linux man-pages are no longer maintained due to lack of funding",
+      "Hacker News: Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "Hacker News: Major breach of Ansible's official registry",
+      "Hacker News: ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+        "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+        "published": "2026-12-29T12:46:39+00:00"
+      }
+    ]
+  }
+]

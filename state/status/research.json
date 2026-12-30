@@ -1,26 +1,26 @@
 {
   "stage": "research",
-  "day": "2026-12-29",
-  "started": "2026-12-29T03:40:58.814423+00:00",
+  "day": "2026-12-30",
+  "started": "2026-12-30T03:41:15.174371+00:00",
   "ok": true,
-  "kev": 3,
-  "items": 256,
-  "candidates": 195,
+  "kev": 7,
+  "items": 319,
+  "candidates": 259,
   "topics": [
-    "Six Apart Movable Type: Code-Injektion landet im CISA-KEV-Katalog",
-    "Linux Kernel: BSI warnt vor mehreren hochriskanten Schwachstellen",
-    "Mistral AI: Sicherheitsvorfall in Vibe-Sandboxes offenbart Datenrisiken",
-    "Niederländisches Gericht verbietet Meta-Smart-Glasses wegen Datenschutz",
-    "SonicWall SMA1000: Kritische Auth-Bypass-Lücke aktiv ausgenutzt",
-    "Rocket Terminal Emulator: Web-Edition als ungesicherter Proxy missbraucht",
-    "HaloPSA im Notmodus: Komplette Plattform nach No-Login-Exploit offline",
-    "Anthropic-Skandal: Versteckter Systemscanner in Claude Desktop entdeckt"
+    "Google-Hack: Gemini-KI-Code an Weihnachten gestohlen",
+    "OT-Alarm: Kühlsysteme weltweit über CAREL-Lücke angreifbar",
+    "Lantern VPN: App-Sicherheit durch Leak gefährdet",
+    "Citrix Cloud-Breach: Kundendaten massenhaft kopiert",
+    "SonicWall SMA1000: Authentifizierung einfach umgangen",
+    "Mistral AI: Hacker dringen in Kunden-Sandboxes ein",
+    "BunkerBuster: Linux-Kernel hebelt IPv6-Firewalls aus",
+    "GLPI: Hacker löschen Schutzdateien für Session-Diebstahl"
   ],
-  "model": "gemini-flash-lite-latest",
+  "model": "gemini-3-flash-preview",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-29T03:42:04.349621+00:00"
+  "finished": "2026-12-30T03:43:19.507389+00:00"
 }
