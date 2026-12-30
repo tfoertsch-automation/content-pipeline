@@ -8,12 +8,12 @@
  "2026-12-30:threat": {
   "version": 2,
   "stage": "storyboard",
-  "step": "Recherche & Quellen",
-  "detail": "",
-  "n": 1,
+  "step": "Qualitätsrunden",
+  "detail": "Runde 1: Redaktion 7/10 (Hook 8, Laien 8) · Viralität 75/100 · offene Punkte 4",
+  "n": 3,
   "of": 6,
   "started": "2026-12-30T08:50:31.668628+00:00",
-  "updated": "2026-12-30T08:50:31.668656+00:00",
+  "updated": "2026-12-30T08:58:22.184007+00:00",
   "run": "52715162936"
  }
 }
