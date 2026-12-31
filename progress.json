@@ -1,1 +1,13 @@
-{}
+{
+ "2026-12-31:explain": {
+  "version": 3,
+  "stage": "storyboard",
+  "step": "Recherche & Quellen",
+  "detail": "",
+  "n": 1,
+  "of": 6,
+  "started": "2026-12-31T09:41:45.243579+00:00",
+  "updated": "2026-12-31T09:41:45.243593+00:00",
+  "run": "52941438341"
+ }
+}
