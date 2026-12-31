@@ -42,6 +42,21 @@
       ],
       "title_de": "Smarte Gebäude gehackt | Bitey erklärt",
       "title_en": "Smart Buildings Hacked | Bitey Explains"
+    },
+    {
+      "version": 4,
+      "created": "2026-12-31T10:54:13.194077+00:00",
+      "held": false,
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-31-v4",
+      "topic_id": "ot-hvac-risks",
+      "improve": [
+        "Szene 4: Begriff 'Technik' im Sprechtext wörtlich nennen, um Bild-Text-Gleichheit herzustellen.",
+        "Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+        "Bildprüfung: 2 Fehler: Die rote Hacker-Grafik überdeckt die Beschriftung 'Firmennet; Unter dem rechten Kasten fehlt die Beschriftung für die Ziel (1 Kleinigkeit(en))"
+      ],
+      "title_de": "Smarte Gebäude gehackt | Bitey erklärt",
+      "title_en": "Smart Buildings Hacked | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

@@ -1,22 +1,41 @@
 {
   "stage": "produce",
   "day": "2026-12-31",
-  "started": "2026-12-31T09:41:45.241124+00:00",
+  "started": "2026-12-31T10:48:51.948100+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 3,
-      "storyboard": true,
+      "version": 4,
       "title": "Smarte Gebäude gehackt | Bitey erklärt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-31-v4",
       "factcheck_ok": true,
-      "viral": 86
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
+      },
+      "score": 8,
+      "viral": 86,
+      "qa": {
+        "de": false,
+        "en": true
+      }
     }
   ],
-  "finished": "2026-12-31T10:18:37.281663+00:00",
-  "version": 3,
+  "finished": "2026-12-31T10:54:15.178454+00:00",
+  "version": 4,
   "title": "Smarte Gebäude gehackt | Bitey erklärt",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-31-v4",
   "factcheck_ok": true,
-  "viral": 86
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
+  },
+  "score": 8,
+  "viral": 86,
+  "qa": {
+    "de": false,
+    "en": true
+  }
 }
