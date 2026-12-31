@@ -254,7 +254,7 @@
       "youtube_de": {
         "id": "epYeCUlDDsU",
         "published": "2026-12-22T16:25:07Z",
-        "views": 118
+        "views": 119
       },
       "youtube_en": {
         "id": "QYnFjzUNVVY",
@@ -543,7 +543,7 @@
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
         "published": "2026-12-28T22:44:58Z",
-        "views": 408
+        "views": 416
       }
     },
     {
@@ -589,7 +589,7 @@
       "youtube_en": {
         "id": "KCD2-Ljk_N4",
         "published": "2026-12-29T12:35:14Z",
-        "views": 27
+        "views": 29
       }
     },
     {
@@ -630,7 +630,7 @@
       "youtube_de": {
         "id": "M2Zxci0KwB4",
         "published": "2026-12-30T15:25:05Z",
-        "views": 80
+        "views": 83
       },
       "youtube_en": {
         "id": "NixUxvuVMdE",
@@ -658,7 +658,7 @@
       "youtube_en": {
         "id": "s1j0i3FTBzI",
         "published": "2026-12-30T19:17:32Z",
-        "views": 7
+        "views": 9
       }
     },
     {
@@ -674,8 +674,18 @@
         "CVE-2026-149358"
       ],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-31-v3",
-      "handed_over": "2026-12-31T08:29:49.302249+00:00"
+      "handed_over": "2026-12-31T08:29:49.302249+00:00",
+      "youtube_de": {
+        "id": "NHhmLQLGneI",
+        "published": "2026-12-31T08:38:00Z",
+        "views": 4
+      },
+      "youtube_en": {
+        "id": "CCjbp6ANNC8",
+        "published": "2026-12-31T08:41:12Z",
+        "views": 3
+      }
     }
   ],
-  "youtube_sync": "2026-12-31T06:55:37.057780+00:00"
+  "youtube_sync": "2026-12-31T10:55:37.785667+00:00"
 }
