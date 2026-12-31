@@ -1,26 +1,26 @@
 {
   "stage": "research",
-  "day": "2026-12-30",
-  "started": "2026-12-30T03:41:15.174371+00:00",
+  "day": "2026-12-31",
+  "started": "2026-12-31T03:40:51.935414+00:00",
   "ok": true,
-  "kev": 7,
-  "items": 319,
-  "candidates": 259,
+  "kev": 12,
+  "items": 247,
+  "candidates": 204,
   "topics": [
-    "Google-Hack: Gemini-KI-Code an Weihnachten gestohlen",
-    "OT-Alarm: Kühlsysteme weltweit über CAREL-Lücke angreifbar",
-    "Lantern VPN: App-Sicherheit durch Leak gefährdet",
-    "Citrix Cloud-Breach: Kundendaten massenhaft kopiert",
-    "SonicWall SMA1000: Authentifizierung einfach umgangen",
-    "Mistral AI: Hacker dringen in Kunden-Sandboxes ein",
-    "BunkerBuster: Linux-Kernel hebelt IPv6-Firewalls aus",
-    "GLPI: Hacker löschen Schutzdateien für Session-Diebstahl"
+    "Anthropic entfernt heimliches Fingerprinting aus Claude Desktop",
+    "Kritischer Citrix-NetScaler-Exploit: Tausende Sessions in Sekunden",
+    "CISA-Großalarm: Acht neue KEV-Lücken bei Trellix und PaperCut",
+    "Google-Hack an Weihnachten: Code von Gemini-KI entwendet",
+    "BSI warnt: Mehrere hochriskante Linux-Kernel-Schwachstellen",
+    "OT-Alarm: Schwache Zugangsdaten in CAREL-Gebäudesteuerungen",
+    "Zeitenwende für Krypto: NSA und CISA drängen zum Handeln",
+    "Zero Trust statt VPN: Warum das alte Netzwerk-Modell stirbt"
   ],
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-30T03:43:19.507389+00:00"
+  "finished": "2026-12-31T03:42:35.016818+00:00"
 }

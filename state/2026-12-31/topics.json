@@ -1,0 +1,885 @@
+{
+  "token": "[BITEY-2026-12-31]",
+  "model": "gemini-flash-lite-latest",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Anthropic entfernt heimliches Fingerprinting aus Claude Desktop",
+      "title_en": "Anthropic Removes Hidden Fingerprinting from Claude Desktop",
+      "yt_query": "Anthropic Claude Desktop Fingerprinting Modul",
+      "vendor": "Anthropic",
+      "fix_version": "Aktuelle Version",
+      "hook_de": "KI-Anbieter Anthropic hat ein verstecktes Spionagemodul klammheimlich entfernt.",
+      "hook_en": "AI provider Anthropic quietly removed a hidden spying module.",
+      "summary_de": "Nach heftiger Kritik hat Anthropic eingeräumt, ein 'intrusives' Modul zur Betrugsverhinderung in die Desktop-App von Claude eingebaut zu haben. Ähnlicher Code in mobilen Apps wird ebenfalls entfernt.",
+      "action_de": "Aktualisieren Sie die Claude Desktop App auf die neueste Version.",
+      "why": "Trifft den Nerv der Diskussion um Datenschutz und verdeckte Datensammlung durch KI-Tools.",
+      "ampel": "gelb",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Nutzer von KI-Desktop-Apps weltweit.",
+      "known_public": 7,
+      "known_it": 8,
+      "viral_score": 76,
+      "viral_why": "Berührt direkt das Vertrauen von Millionen KI-Nutzern.",
+      "news_score": 7,
+      "viewer_impact": 7,
+      "story_score": 8,
+      "visual_score": 6,
+      "action_score": 7,
+      "strength_de": "Hohe Relevanz für Endverbraucher und KI-Community.",
+      "weakness_de": "Firma hat bereits reagiert und nachgebessert.",
+      "weakness_mitigation": "Fokus auf die Warnung vor unerwünschter Datensammlung legen.",
+      "demand": {
+        "query": "Anthropic Claude Desktop Fingerprinting Modul",
+        "views_top": 303956,
+        "outlier": 2.4,
+        "demand_score": 68,
+        "examples": [
+          {
+            "title": "Anthropic hid a device check inside Claude, then switched it off after backlash",
+            "channel": "Tech Debrief",
+            "views": 1202,
+            "subs": 18,
+            "ratio": 2.4,
+            "url": "https://youtu.be/kF-0tKRbv0g"
+          },
+          {
+            "title": "Claude Desktop Hidden Scanner Removed",
+            "channel": "Nick Cote",
+            "views": 1072,
+            "subs": 40,
+            "ratio": 2.1,
+            "url": "https://youtu.be/rUt3D0u7XpM"
+          },
+          {
+            "title": "Anthropic Caught Hiding PC Scanner in Claude AI Desktop | Umber Finch (Hindi)",
+            "channel": "NamsteAI | AI, Tech & Testing in Hindi",
+            "views": 1232,
+            "subs": 603,
+            "ratio": 2.0,
+            "url": "https://youtu.be/gTuZ21Yi3U0"
+          }
+        ]
+      },
+      "demand_score": 68,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 70
+    },
+    {
+      "rank": 2,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "Kritischer Citrix-NetScaler-Exploit: Tausende Sessions in Sekunden",
+      "title_en": "Critical Citrix NetScaler Exploit: Thousands of Sessions Stolen",
+      "yt_query": "Citrix NetScaler Schwachstelle CVE-2026-19490",
+      "vendor": "Citrix",
+      "fix_version": "gepatcht",
+      "hook_de": "Angreifer kaperten tausende Citrix-NetScaler-Sitzungen in nur wenigen Sekunden.",
+      "hook_en": "Attackers hijacked thousands of Citrix NetScaler sessions in seconds.",
+      "summary_de": "Eine Massen-Kampagne hat am 24. Dezember Tausende Citrix NetScaler-Endpunkte wegen einer kritischen Authentifizierungs-Bypass-Schwachstelle attackiert. Innerhalb von Sekunden wurden dutzende unautorisierte Sessions abgegriffen.",
+      "action_de": "Administratoren müssen betroffene NetScaler-Instanzen sofort aktualisieren und Logs prüfen.",
+      "why": "Massive, automatisierte Angriffe auf weit verbreitete VPN- und Gateway-Infrastruktur.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-19490"
+      ],
+      "sources": [
+        "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Steckt in unzähligen Firmennetzwerken weltweit als Gateway.",
+      "known_public": 3,
+      "known_it": 9,
+      "viral_score": 85,
+      "viral_why": "Hohe technische Relevanz und besorgniserregendes Angriffs-Tempo.",
+      "news_score": 8,
+      "viewer_impact": 6,
+      "story_score": 8,
+      "visual_score": 7,
+      "action_score": 9,
+      "strength_de": "Extrem hohe Relevanz für IT-Admins und Admins.",
+      "weakness_de": "Betrifft keine Endverbraucher direkt.",
+      "weakness_mitigation": "Dringlichkeitsappell für Admins klar formulieren.",
+      "demand": {
+        "query": "Citrix NetScaler Schwachstelle CVE-2026-19490",
+        "views_top": 1178,
+        "outlier": 2.4,
+        "demand_score": 42,
+        "examples": [
+          {
+            "title": "An AI agent broke into a server and nobody was typing",
+            "channel": "Kyle Tran",
+            "views": 1178,
+            "subs": 71,
+            "ratio": 2.4,
+            "url": "https://youtu.be/MqxtnLha28g"
+          },
+          {
+            "title": "Caldera's Thursday Threat Feed",
+            "channel": "Caldera Cybersecurity Services",
+            "views": 1097,
+            "subs": 43,
+            "ratio": 2.2,
+            "url": "https://youtu.be/3DZcGUBkrkw"
+          },
+          {
+            "title": "AI agent hacks Citrix NetScaler in six hours",
+            "channel": "Cyberbits Cyber News",
+            "views": 384,
+            "subs": 226,
+            "ratio": 0.8,
+            "url": "https://youtu.be/kK0H8M8ga1c"
+          }
+        ]
+      },
+      "demand_score": 42,
+      "likelihood": {
+        "label": "74.2 % Ausnutzung in den nächsten 30 Tagen (EPSS)",
+        "pct": 74.2
+      },
+      "total_score": 66
+    },
+    {
+      "rank": 3,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "CISA-Großalarm: Acht neue KEV-Lücken bei Trellix und PaperCut",
+      "title_en": "CISA Alert: Eight New KEV Flaws in Trellix and PaperCut",
+      "yt_query": "CISA KEV Trellix PaperCut Schwachstellen",
+      "vendor": "Trellix",
+      "fix_version": "gepatcht",
+      "hook_de": "Die US-Behörde CISA warnt vor acht aktiv ausgenutzten Sicherheitslücken.",
+      "hook_en": "US agency CISA warns of eight actively exploited vulnerabilities.",
+      "summary_de": "CISA hat acht neue Schwachstellen in den Known Exploited Vulnerabilities Katalog aufgenommen, darunter kritische Lücken in Trellix HX Console und PaperCut NG/MF. Angreifer nutzen diese bereits aktiv aus.",
+      "action_de": "Prüfen Sie sofort, ob Trellix- oder PaperCut-Systeme im Netzwerk laufen, und patchen Sie diese.",
+      "why": "Bestätigte aktive Angriffe auf Enterprise-Software erfordern sofortiges Handeln.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-13403",
+        "CVE-2026-94182",
+        "CVE-2026-107101",
+        "CVE-2026-107105"
+      ],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Weit verbreitete Sicherheits- und Druckmanagement-Software in Firmen.",
+      "known_public": 2,
+      "known_it": 8,
+      "viral_score": 78,
+      "viral_why": "Klassischer Patch-Aufruf für Admins mit hoher Dringlichkeit.",
+      "news_score": 8,
+      "viewer_impact": 5,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 9,
+      "strength_de": "Klare Handlungsanweisung für Admins.",
+      "weakness_de": "Viele Produkte sind für Außenstehende abstrakt.",
+      "weakness_mitigation": "Betonung, dass es sich um aktive Angriffe handelt.",
+      "demand": {
+        "query": "CISA KEV Trellix PaperCut Schwachstellen",
+        "views_top": 9235,
+        "outlier": 1.3,
+        "demand_score": 48,
+        "examples": [
+          {
+            "title": "No Login Needed: Hackers Exploiting Movable Type Flaw #Shorts",
+            "channel": "SYSTEM BREACH",
+            "views": 632,
+            "subs": 5,
+            "ratio": 1.3,
+            "url": "https://youtu.be/e1yI63Hdhb4"
+          },
+          {
+            "title": "Apache Tomcat Flaw Added To CISA KEV Catalog #ApacheTomcat #CyberAttack #Shorts",
+            "channel": "Threat Era",
+            "views": 632,
+            "subs": 24,
+            "ratio": 1.3,
+            "url": "https://youtu.be/SEv0PBcOr70"
+          },
+          {
+            "title": "Argo CD im CISA KEV (CVE-2024-37152): Fix 2.9.17 / 2.10.12 / 2.11.3 #shorts",
+            "channel": "Stackwatch",
+            "views": 412,
+            "subs": 129,
+            "ratio": 0.8,
+            "url": "https://youtu.be/z5aV1cfwKaU"
+          }
+        ]
+      },
+      "demand_score": 48,
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 65
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Google-Hack an Weihnachten: Code von Gemini-KI entwendet",
+      "title_en": "Google Christmas Hack: Gemini AI Code Stolen",
+      "yt_query": "Google Gemini Hack Quellcode gestohlen",
+      "vendor": "Google",
+      "fix_version": "",
+      "hook_de": "Hacker brachen an den Weihnachtstagen bei Google ein und stahlen Quellcode.",
+      "hook_en": "Hackers broke into Google over Christmas and stole AI source code.",
+      "summary_de": "Über Weihnachten drangen Angreifer über kompromittierte Mitarbeiter-Zugangsdaten in eine Google-Testumgebung ein. Dabei erbeuteten sie den Quellcode der Gemini-KI-Modelle Hydrogen und Carbon.",
+      "action_de": "Unternehmen sollten IAM-Prozesse und Mitarbeiter-Authentifizierungen umgehend verschärfen.",
+      "why": "Ein spektakulärer KI-Sicherheitsvorfall bei einem Tech-Giganten mit hoher öffentlicher Aufmerksamkeit.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html",
+        "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Betrifft primär Google und die Tech-Branche, fasziniert aber Millionen.",
+      "known_public": 9,
+      "known_it": 9,
+      "viral_score": 95,
+      "viral_why": "Google, Gemini und ein Weihnachts-Einbruch – ein garantierter Klick-Magnet.",
+      "news_score": 9,
+      "viewer_impact": 5,
+      "story_score": 9,
+      "visual_score": 8,
+      "action_score": 4,
+      "strength_de": "Enorme Bekanntheit des Ziels und spannende Story.",
+      "weakness_de": "Geringer technischer Direkt-Tipp für Endverbraucher.",
+      "weakness_mitigation": "Fokus auf die Lektionen für unternehmensweite Zugriffskontrollen legen.",
+      "demand": {
+        "query": "Google Gemini Hack Quellcode gestohlen",
+        "views_top": 39017,
+        "outlier": 9.6,
+        "demand_score": 83,
+        "examples": [
+          {
+            "title": "A Hacker Stole Gemini's Code... and Google Won't Say Everything",
+            "channel": "Singularity Unlocked",
+            "views": 14305,
+            "subs": 1490,
+            "ratio": 9.6,
+            "url": "https://youtu.be/z94FArYoIms"
+          },
+          {
+            "title": "Google's Most Powerful AI Model Was Hacked",
+            "channel": "The Information",
+            "views": 26648,
+            "subs": 345000,
+            "ratio": 0.1,
+            "url": "https://youtu.be/mLtBdS8856I"
+          },
+          {
+            "title": "ANGRIFF AUF GOOGLE: Hacker knacken KI-Geheimnisse! Programmcode von zwei Gemini-Modellen g",
+            "channel": "WELT Nachrichtensender",
+            "views": 39017,
+            "subs": 2510000,
+            "ratio": 0.0,
+            "url": "https://youtu.be/yHbFArlbYsU"
+          }
+        ]
+      },
+      "demand_score": 83,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 62,
+      "repeat": "schon 1× Google in den letzten 7 Tagen"
+    },
+    {
+      "rank": 5,
+      "kind": "event",
+      "ot": false,
+      "title_de": "BSI warnt: Mehrere hochriskante Linux-Kernel-Schwachstellen",
+      "title_en": "BSI Warns: Multiple High-Risk Linux Kernel Vulnerabilities",
+      "yt_query": "Linux Kernel Schwachstellen BSI Warnung",
+      "vendor": "Linux",
+      "fix_version": "Aktueller Kernel",
+      "hook_de": "Das BSI warnt vor zahlreichen neuen Sicherheitslücken im Linux-Kernel.",
+      "hook_en": "The BSI warns of numerous new security flaws in the Linux kernel.",
+      "summary_de": "Das BSI und CERT-Bund haben zahlreiche Warnungen zu Linux-Kernel-Schwachstellen veröffentlicht. Angreifer können potenziell Denial-of-Service-Zustände auslösen oder Befehle mit Administratorrechten ausführen.",
+      "action_de": "Spielen Sie die aktuellen Kernel-Updates Ihrer Distribution zeitnah ein.",
+      "why": "Betrifft einen riesigen Anteil an Servern, Cloud-Diensten und Embedded Devices.",
+      "ampel": "rot",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5600"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Grundlage für fast alle Server, Cloud-Infrastrukturen und viele Geräte.",
+      "known_public": 4,
+      "known_it": 9,
+      "viral_score": 70,
+      "viral_why": "Linux betrifft fast jede IT-Infrastruktur im Hintergrund.",
+      "news_score": 7,
+      "viewer_impact": 4,
+      "story_score": 5,
+      "visual_score": 6,
+      "action_score": 9,
+      "strength_de": "Sehr breite Relevanz für Admins.",
+      "weakness_de": "Sehr trockenes und alltägliches Thema.",
+      "weakness_mitigation": "Auf die kritischen Admin-Rechte als Konsequenz hinweisen.",
+      "demand": {
+        "query": "Linux Kernel Schwachstellen BSI Warnung",
+        "views_top": 554013,
+        "outlier": 7.0,
+        "demand_score": 87,
+        "examples": [
+          {
+            "title": "KDE Plasma Is Getting a New Look? Meet Tokamak 🎨 #kde #linux",
+            "channel": "XPSTECH",
+            "views": 211820,
+            "subs": 30200,
+            "ratio": 7.0,
+            "url": "https://youtu.be/QljQ2WwyIus"
+          },
+          {
+            "title": "macOS Runs Inside Linux. No Virtual Machine. #macos #linux #opensource",
+            "channel": "Better Stack",
+            "views": 462147,
+            "subs": 305000,
+            "ratio": 1.5,
+            "url": "https://youtu.be/2diXv7-6Lx4"
+          },
+          {
+            "title": "AI Just Unlocked My Nvidia GPU (in Rust)",
+            "channel": "Better Stack",
+            "views": 447726,
+            "subs": 305000,
+            "ratio": 1.5,
+            "url": "https://youtu.be/dP6spjRw9j0"
+          }
+        ]
+      },
+      "demand_score": 87,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 62,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "event",
+      "ot": true,
+      "title_de": "OT-Alarm: Schwache Zugangsdaten in CAREL-Gebäudesteuerungen",
+      "title_en": "OT Alert: Weak Credentials in CAREL HVAC Supervisors",
+      "yt_query": "CAREL boss Supervisor Schwachstelle CVE-2026-149358",
+      "vendor": "CAREL",
+      "fix_version": "gepatcht",
+      "hook_de": "Schwachstelle in Gebäude-Steuerungen gefährdet Heizung und Klimaanlagen.",
+      "hook_en": "Vulnerability in building controllers threatens heating and HVAC systems.",
+      "summary_de": "CAREL boss Supervisor-Systeme enthalten voraussagbare Standard-Zugangsdaten für privilegierte Konten. Angreifer können Einstellungen wie Temperaturen und Zeitpläne manipulieren und so kritische Infrastruktur stören.",
+      "action_de": "Standard-Passwörter sofort ändern und Web-Schnittstellen vom Internet trennen.",
+      "why": "Wichtiges OT-Thema mit direkten Auswirkungen auf physische Gebäudeautomation.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-149358"
+      ],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Industrie- und Gebäudeleittechnik (OT/HVAC).",
+      "known_public": 2,
+      "known_it": 8,
+      "viral_score": 72,
+      "viral_why": "Verbindung von IT und physischer Gebäude-Steuerung weckt Neugier.",
+      "news_score": 7,
+      "viewer_impact": 5,
+      "story_score": 7,
+      "visual_score": 8,
+      "action_score": 8,
+      "strength_de": "Erfüllt die OT-Anforderung perfekt mit greifbarem Risiko.",
+      "weakness_de": "Nischenprodukt für normale Endverbraucher.",
+      "weakness_mitigation": "Anhand von Heizung und Kühlung anschaulich erklären.",
+      "demand": {
+        "query": "CAREL boss Supervisor Schwachstelle CVE-2026-149358",
+        "views_top": 20,
+        "outlier": 0.0,
+        "demand_score": 14,
+        "examples": [
+          {
+            "title": "CVE-2026-149358: CAREL boss Admin Login Explained",
+            "channel": "SecureTechIn",
+            "views": 20,
+            "subs": 2890,
+            "ratio": 0.0,
+            "url": "https://youtu.be/KDefMsrPIDQ"
+          }
+        ]
+      },
+      "demand_score": 14,
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 58,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Zeitenwende für Krypto: NSA und CISA drängen zum Handeln",
+      "title_en": "Crypto Turning Point: NSA and CISA Urge Immediate Action",
+      "yt_query": "NSA CISA Krypto Algorithmen deprecation",
+      "vendor": "NIST",
+      "fix_version": "",
+      "hook_de": "Sicherheitsbehörden mustern weit verbreitete Verschlüsselungs-Standards drastisch aus.",
+      "hook_en": "Security agencies are drastically phasing out widespread encryption standards.",
+      "summary_de": "Aufgrund von Fortschritten in der KI-Forschung stufen NIST, NSA und CISA Algorithmen wie P-256 und Ed25519 früher als geplant als veraltet ein. Neue digitale Signaturen sollen ab Ende 2027 untersagt werden.",
+      "action_de": "Planen Sie die Migration auf post-quantensichere Algorithmen in Ihren Architekturen ein.",
+      "why": "Weitreichender strategischer Schritt mit langfristigen Folgen für die IT-Sicherheit.",
+      "ampel": "gelb",
+      "display": "shield",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Grundlage fast aller modernen digitalen Verschlüsselungssysteme.",
+      "known_public": 3,
+      "known_it": 8,
+      "viral_score": 67,
+      "viral_why": "Klingt nach Science-Fiction, betrifft aber die digitale Zukunft.",
+      "news_score": 7,
+      "viewer_impact": 5,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 5,
+      "strength_de": "Spannender Ausblick auf kommende Kryptografie-Änderungen.",
+      "weakness_de": "Kein akuter Patch-Druck für heute.",
+      "weakness_mitigation": "Die Dringlichkeit langfristiger Planung betonen.",
+      "demand": {
+        "query": "NSA CISA Krypto Algorithmen deprecation",
+        "views_top": 203342,
+        "outlier": 1.0,
+        "demand_score": 61,
+        "examples": [
+          {
+            "title": "The NSA Just Issued an Urgent Warning About Encryption…",
+            "channel": "SavvyNik",
+            "views": 122475,
+            "subs": 120000,
+            "ratio": 1.0,
+            "url": "https://youtu.be/lpC1oMiHrYw"
+          },
+          {
+            "title": "BREAKING: This is Not a Drill (RSA & Elliptic Curve)",
+            "channel": "Better Stack",
+            "views": 203342,
+            "subs": 305000,
+            "ratio": 0.7,
+            "url": "https://youtu.be/NQruQGdaxL8"
+          },
+          {
+            "title": "The NSA just issued a TERRIFYING red alert warning!",
+            "channel": "Farron Balanced",
+            "views": 116986,
+            "subs": 1220000,
+            "ratio": 0.1,
+            "url": "https://youtu.be/8jykPSs2TFE"
+          }
+        ]
+      },
+      "demand_score": 61,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 57,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "basics",
+      "ot": false,
+      "title_de": "Zero Trust statt VPN: Warum das alte Netzwerk-Modell stirbt",
+      "title_en": "Zero Trust vs VPN: Why the old network model is dying",
+      "yt_query": "Zero Trust Architektur einfach erklärt",
+      "vendor": "Allgemein",
+      "fix_version": "",
+      "hook_de": "Das klassische Firmen-VPN hat ausgedient und wird durch Zero Trust ersetzt.",
+      "hook_en": "Classic corporate VPNs are obsolete and being replaced by Zero Trust.",
+      "summary_de": "Wer im Netz ist, darf nicht automatisch alles sehen: Zero Trust bricht mit dem alten Perimeter-Schutz und prüft bei jedem Zugriff Identität, Gerät und Kontext neu, um Angreifern Seitwärtsbewegungen zu versperren.",
+      "action_de": "Evaluieren Sie die schrittweise Einführung von Zero-Trust-Prinzipien in Ihrer Organisation.",
+      "why": "Ein zeitloses Grundlagen-Thema, das IT-Sicherheit konzeptionell radikal verbessert.",
+      "ampel": "gruen",
+      "display": "question",
+      "cves": [],
+      "sources": [],
+      "confidence": "hoch",
+      "reach_de": "Jedes Unternehmen mit Remote-Mitarbeitern.",
+      "known_public": 4,
+      "known_it": 8,
+      "viral_score": 65,
+      "viral_why": "Trifft die tägliche Frustration vieler Admins mit langsamen VPNs.",
+      "news_score": 5,
+      "viewer_impact": 6,
+      "story_score": 6,
+      "visual_score": 7,
+      "action_score": 7,
+      "strength_de": "Sehr praxisnahes Architektur-Konzept.",
+      "weakness_de": "Keine tagesaktuelle News.",
+      "weakness_mitigation": "Als strategischen Ausblick und Best Practice präsentieren.",
+      "demand": {
+        "query": "Zero Trust Architektur einfach erklärt",
+        "views_top": 124,
+        "outlier": 0.0,
+        "demand_score": 23,
+        "examples": [
+          {
+            "title": "What Is Zero Trust Network Access (ZTNA)? (Explained Clearly) - ZTNA vs. VPN",
+            "channel": "Jay Mayor",
+            "views": 124,
+            "subs": 12600,
+            "ratio": 0.0,
+            "url": "https://youtu.be/WkqhtODNqPE"
+          },
+          {
+            "title": "What Is Zero Trust Architecture, and How Does It Work? (Explained Clearly) - Security+",
+            "channel": "Jay Mayor",
+            "views": 64,
+            "subs": 12600,
+            "ratio": 0.0,
+            "url": "https://youtu.be/wCBRl57XoLA"
+          },
+          {
+            "title": "Zero-Trust-Architektur für den Datenzugriff im Unternehmen: Was CDOs wirklich verstehen mü",
+            "channel": "MBA Training - DE",
+            "views": 0,
+            "subs": 0,
+            "ratio": 0.0,
+            "url": "https://youtu.be/WxUkBfJwyxc"
+          }
+        ]
+      },
+      "demand_score": 23,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 54,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die heutige Sicherheitslage ist hochgradig kritisch: CISA warnt vor zahlreichen aktiv ausgenutzten Zero-Day- und KEV-Schwachstellen in Enterprise-Tools wie Citrix NetScaler, Trellix und GLPI. Zudem schockiert ein Weihnachts-Cyberangriff auf Google, bei dem Quellcode von Gemini-Modellen entwendet wurde.",
+    "incidents": [
+      {
+        "company": "Google",
+        "what_de": "Angreifer erbeuteten über Weihnachten Quellcode von Gemini-KI-Modellen.",
+        "impact_de": "Gemini 4 Hydrogen und Carbon Code betroffen.",
+        "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Citrix",
+        "what_de": "Massenhafte Ausnutzung einer kritischen NetScaler-Schwachstelle.",
+        "impact_de": "Tausende Endpoints in 69 Ländern gescannt.",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Anthropic",
+        "what_de": "Entfernung eines versteckten Fingerprinting-Moduls in Claude Desktop.",
+        "impact_de": "Nutzer-Desktop-Anwendungen betroffen.",
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "ampel": "gelb"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "CISA warnt vor acht neuen KEV-Schwachstellen",
+        "note_de": "Aktive Ausnutzung bei Trellix, PaperCut und weiteren Systemen gemeldet.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "NSA und CISA drängen auf Krypto-Umstellung",
+        "note_de": "Veraltete Signatur- und Tausch-Algorithmen werden frühzeitig ausgemustert.",
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "BSI meldet zahlreiche Linux-Kernel-Updates",
+        "note_de": "Mehrere als hoch eingestufte Schwachstellen erfordern zeitnahe Patches.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5600",
+        "ampel": "rot"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+    },
+    {
+      "cve": "CVE-2026-94182",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
+    },
+    {
+      "cve": "CVE-2026-160619",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
+    },
+    {
+      "cve": "CVE-2026-161211",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+    },
+    {
+      "cve": "CVE-2026-52728",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    },
+    {
+      "cve": "CVE-2020-15175",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    },
+    {
+      "cve": "CVE-2026-149358",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+    }
+  ],
+  "explainers": [
+    {
+      "id": "ot-hvac-risks",
+      "title_de": "OT-Security: Wenn die Kühlung zum IT-Risiko wird",
+      "title_en": "OT Security: When cooling becomes an IT risk",
+      "angle": "Erklärt, warum vernetzte Steuerungen für Heizung und Kühlung (HVAC) oft schwache Passwörter haben und wie Angreifer darüber physischen Schaden anrichten.",
+      "cves": [
+        "CVE-2026-149358"
+      ],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      ],
+      "viral_score": 75,
+      "known_public": 6,
+      "viral_why": "Verbindet physische Gebäudetechnik mit digitaler Bedrohung.",
+      "origin": "vortag",
+      "total_score": 64,
+      "letter": "A"
+    },
+    {
+      "id": "zero-trust",
+      "scholar_query": "zero trust architecture",
+      "title_de": "Zero Trust statt VPN – was es wirklich bedeutet",
+      "title_en": "Zero trust instead of VPN – what it really means",
+      "angle": "Kein implizites Vertrauen ins Netz, Zugriff pro Anwendung, Identität + Gerät + Kontext; Unterschied zu klassischem VPN; typische Missverständnisse.",
+      "sources": [
+        "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "https://www.cisa.gov/zero-trust-maturity-model"
+      ],
+      "viral_score": 68,
+      "known_public": 5,
+      "viral_why": "Betrifft jeden, der im Homeoffice auf Firmennetze zugreift.",
+      "origin": "backlog",
+      "total_score": 61,
+      "letter": "B"
+    },
+    {
+      "id": "supply-chain",
+      "scholar_query": "software supply chain attack",
+      "kev_cwes": [
+        "CWE-506",
+        "CWE-829"
+      ],
+      "title_de": "Supply-Chain-Angriffe: Wenn das Update der Angriff ist",
+      "title_en": "Supply-chain attacks: when the update is the attack",
+      "angle": "Verseuchte Pakete (npm/PyPI), kompromittierte Build-Systeme und Updates; warum ein Paket tausende Firmen trifft; Gegenmaßnahmen: Pinning, SBOM, Signaturen.",
+      "sources": [
+        "https://attack.mitre.org/techniques/T1195/",
+        "https://slsa.dev/spec/v1.0/about",
+        "https://www.cisa.gov/sbom"
+      ],
+      "viral_score": 65,
+      "known_public": 4,
+      "viral_why": "Macht das abstrakte Risiko von Software-Lieferketten greifbar.",
+      "origin": "backlog",
+      "total_score": 55,
+      "letter": "C"
+    },
+    {
+      "id": "cisa-kev-explained",
+      "title_de": "CISA KEV: Die 'Most Wanted' Liste der Hacker",
+      "title_en": "CISA KEV: The hackers' most wanted list",
+      "angle": "Erklärt, warum eine Lücke im KEV-Katalog viel gefährlicher ist als eine normale CVE, da sie nachweislich bereits für Angriffe genutzt wird.",
+      "cves": [],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "viral_score": 70,
+      "known_public": 4,
+      "viral_why": "Gibt Admins und Laien ein klares Priorisierungs-Werkzeug an die Hand.",
+      "origin": "vortag",
+      "total_score": 53,
+      "letter": "D"
+    },
+    {
+      "id": "lotl",
+      "scholar_query": "living off the land",
+      "title_de": "Living off the Land: Angriffe nur mit Windows-Bordmitteln",
+      "title_en": "Living off the land: attacks using only built-in tools",
+      "angle": "Warum Angreifer PowerShell, WMI & Co. nutzen, wieso Virenscanner das schwer erkennen, was hilft.",
+      "sources": [
+        "https://www.cisa.gov/resources-tools/resources/identifying-and-mitigating-living-land-techniques",
+        "https://attack.mitre.org/techniques/T1059/001/",
+        "https://lolbas-project.github.io/"
+      ],
+      "viral_score": 62,
+      "known_public": 3,
+      "viral_why": "Faszinierender Einblick, wie Hacker sich hinter legitimen Programmen verstecken.",
+      "origin": "backlog",
+      "total_score": 49,
+      "letter": "E"
+    }
+  ],
+  "teil2": [
+    {
+      "key": "2026-12-28:threat",
+      "lang": "en",
+      "id": "9VFUZSk9Uxs",
+      "title": "PS5 Jailbreak: AI Cracks Sony Security | Bitey",
+      "day": "2026-12-28",
+      "views": 407,
+      "median": 33,
+      "factor": 12.3
+    }
+  ]
+}
