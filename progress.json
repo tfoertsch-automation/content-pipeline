@@ -2,12 +2,12 @@
  "2026-12-31:threat": {
   "version": 3,
   "stage": "video",
-  "step": "Hochladen",
+  "step": "An Telegram senden",
   "detail": "",
-  "n": 5,
+  "n": 6,
   "of": 6,
   "started": "2026-12-31T08:14:36.465773+00:00",
-  "updated": "2026-12-31T08:22:23.646226+00:00",
+  "updated": "2026-12-31T08:22:43.026605+00:00",
   "run": "52929447438"
  }
 }
