@@ -56,8 +56,14 @@
         "Bildprüfung: 2 Fehler: Die rote Hacker-Grafik überdeckt die Beschriftung 'Firmennet; Unter dem rechten Kasten fehlt die Beschriftung für die Ziel (1 Kleinigkeit(en))"
       ],
       "title_de": "Smarte Gebäude gehackt | Bitey erklärt",
-      "title_en": "Smart Buildings Hacked | Bitey explains"
+      "title_en": "Smart Buildings Hacked | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 4,
+    "received": "2026-12-31T17:38:29+00:00",
+    "note": "Ok"
+  }
 }

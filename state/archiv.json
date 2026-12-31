@@ -685,6 +685,21 @@
         "published": "2026-12-31T08:41:12Z",
         "views": 6
       }
+    },
+    {
+      "key": "2026-12-31:explain",
+      "day": "2026-12-31",
+      "kind": "explain",
+      "version": 4,
+      "title_de": "Smarte Gebäude gehackt | Bitey erklärt",
+      "title_en": "Smart Buildings Hacked | Bitey explains",
+      "topic_title": "OT-Security: Wenn die Kühlung zum IT-Risiko wird",
+      "topic_id": "ot-hvac-risks",
+      "cves": [
+        "CVE-2026-149358"
+      ],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-31-v4",
+      "handed_over": "2026-12-31T17:39:51.243172+00:00"
     }
   ],
   "youtube_sync": "2026-12-31T16:55:33.255392+00:00"

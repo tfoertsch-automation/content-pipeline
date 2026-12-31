@@ -517,7 +517,7 @@
       "text"
     ],
     "queued": "2026-12-31T10:39:58.551831+00:00",
-    "status": "open",
+    "status": "fallback",
     "fallback_fb": {
       "text": "Hook spannungslosen und Neugier verbessern",
       "received": "2026-12-31T10:38:30+00:00",
