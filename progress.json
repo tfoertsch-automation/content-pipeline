@@ -8,12 +8,12 @@
  "2026-12-31:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Korrektur des Faktenprüfers verworfen (hätte Pflicht-Szenen/Länge entfernt) – Hi",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 1: „Kontrolle verloren“ → „CAREL-Steuerung offen“; EN Sz",
+  "n": 5,
   "of": 6,
   "started": "2026-12-31T04:40:23.564446+00:00",
-  "updated": "2026-12-31T04:43:38.200685+00:00",
+  "updated": "2026-12-31T04:43:53.949528+00:00",
   "run": "52902840210"
  }
 }
