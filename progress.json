@@ -8,12 +8,12 @@
  "2026-12-31:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Qualitätsrunden",
-  "detail": "Runde 1: Redaktion 9/10 (Hook 9, Laien 9) · Viralität 90/100 · offene Punkte 1",
-  "n": 3,
+  "step": "Faktencheck",
+  "detail": "Korrektur des Faktenprüfers verworfen (hätte Pflicht-Szenen/Länge entfernt) – Hi",
+  "n": 4,
   "of": 6,
   "started": "2026-12-31T04:40:23.564446+00:00",
-  "updated": "2026-12-31T04:43:32.309918+00:00",
+  "updated": "2026-12-31T04:43:38.200685+00:00",
   "run": "52902840210"
  }
 }
