@@ -497,7 +497,7 @@
       "youtube_en": {
         "id": "ZgAadRXN090",
         "published": "2026-12-27T11:21:40Z",
-        "views": 10
+        "views": 11
       }
     },
     {
@@ -543,7 +543,7 @@
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
         "published": "2026-12-28T22:44:58Z",
-        "views": 416
+        "views": 408
       }
     },
     {
@@ -635,7 +635,7 @@
       "youtube_en": {
         "id": "NixUxvuVMdE",
         "published": "2026-12-30T15:28:30Z",
-        "views": 10
+        "views": 11
       }
     },
     {
@@ -653,7 +653,7 @@
       "youtube_de": {
         "id": "j7lZ-2qoOR0",
         "published": "2026-12-30T19:14:29Z",
-        "views": 37
+        "views": 38
       },
       "youtube_en": {
         "id": "s1j0i3FTBzI",
@@ -662,5 +662,5 @@
       }
     }
   ],
-  "youtube_sync": "2026-12-31T06:25:38.115945+00:00"
+  "youtube_sync": "2026-12-31T06:55:37.057780+00:00"
 }
