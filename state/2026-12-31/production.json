@@ -35,8 +35,14 @@
       "topic_id": null,
       "improve": [],
       "title_de": "CAREL: Hacker steuern deine Firmen-Heizung | Bitey",
-      "title_en": "CAREL: Hackers control your office heating | Bitey"
+      "title_en": "CAREL: Hackers control your office heating | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 3,
+    "received": "2026-12-31T08:28:37+00:00",
+    "note": "Ok"
+  }
 }
