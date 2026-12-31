@@ -25,6 +25,17 @@
       "improve": [],
       "title_de": "CAREL: Hacker steuern deine Firmen-Heizung | Bitey",
       "title_en": "CAREL: Hackers control your office heating | Bitey"
+    },
+    {
+      "version": 3,
+      "created": "2026-12-31T08:22:49.723744+00:00",
+      "held": false,
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2026-12-31-v3",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "CAREL: Hacker steuern deine Firmen-Heizung | Bitey",
+      "title_en": "CAREL: Hackers control your office heating | Bitey"
     }
   ],
   "status": "awaiting_approval"
