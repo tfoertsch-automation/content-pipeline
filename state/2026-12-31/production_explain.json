@@ -27,6 +27,21 @@
       ],
       "title_de": "Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
       "title_en": "When HVAC becomes an IT risk | Bitey explains"
+    },
+    {
+      "version": 3,
+      "storyboard": true,
+      "held": false,
+      "created": "2026-12-31T10:18:35.332795+00:00",
+      "feedback": "Nachbessern: Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+      "release": "",
+      "topic_id": "ot-hvac-risks",
+      "improve": [
+        "Szene 4: Begriff 'Technik' im Sprechtext wörtlich nennen, um Bild-Text-Gleichheit herzustellen.",
+        "Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)"
+      ],
+      "title_de": "Smarte Gebäude gehackt | Bitey erklärt",
+      "title_en": "Smart Buildings Hacked | Bitey Explains"
     }
   ],
   "status": "awaiting_approval"

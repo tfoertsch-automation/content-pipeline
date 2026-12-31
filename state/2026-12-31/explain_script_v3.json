@@ -1,0 +1,835 @@
+{
+  "de": {
+    "title": "Smarte Gebäude gehackt | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Was wäre, wenn Fremde nachts deine Firmen-Heizung abdrehen?",
+        "keyword": "Fremde steuern Heizung",
+        "beat_keywords": [
+          "Heizung abdrehen"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "office heating radiator",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_large.mp4",
+          "shade": 0.32,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Zeigt Firmengebäude passend zum Kontext, aber störende Logos im Hintergrund.",
+          "motion": 5.6
+        }
+      },
+      {
+        "text": "In vielen Firmen steuern vernetzte Computer die Lüftung und Heizung. Fachleute nennen das moderne Gebäudetechnik.",
+        "keyword": "Smarte Gebäude",
+        "beat_keywords": [
+          "Gebäudetechnik"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Angriff läuft in drei Schritten ab. Erst Lüftungen aufspüren. Dann Passwörter nutzen. Am Ende die Temperatur verändern.",
+        "keyword": "Angriff in 3 Schritten",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Lüftungen aufspüren",
+          "Passwörter nutzen",
+          "Temperatur verändern"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Unterschied ist gefährlich. Ein normaler IT-Angriff stiehlt Daten. Aber manipulierte Technik schädigt echte Geräte.",
+        "keyword": "Hardware in Gefahr",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "IT-Angriff",
+            "subtitle": "Büro-Computer",
+            "points": [
+              "stiehlt Daten"
+            ]
+          },
+          {
+            "title": "Technik",
+            "subtitle": "Gebäudetechnik",
+            "points": [
+              "schädigt Geräte"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Forscher finden solche ungeschützten Technikprodukte oft direkt im Internet. Kriminelle nutzen diese Lücken dann als Einstiegstor ins Firmennetz.",
+        "keyword": "Lücke im Internet",
+        "beat_keywords": [
+          "Schwachstellen"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "layers",
+          "mode": "inside",
+          "rings": [
+            "Internet",
+            "Lüftung",
+            "Firmennetz"
+          ]
+        }
+      },
+      {
+        "text": "Wer außer dir kann deine Heizung steuern? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Maßnahmen schützen deine Systeme. Zuerst Passwörter ändern. Dann den Fernzugriff sperren. Und zuletzt wichtige Updates einspielen.",
+        "keyword": "3 Schutz-Maßnahmen",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "So schützt du Systeme",
+        "items": [
+          "Passwörter ändern",
+          "Fernzugriff sperren",
+          "Updates einspielen"
+        ],
+        "analogy": {
+          "type": "conveyor",
+          "mode": "checked",
+          "source": "Updates",
+          "step": "Passwort-Check",
+          "target": "Sichere Heizung"
+        }
+      },
+      {
+        "text": "Sichere vernetzte Technik deshalb genauso wie dein Bankkonto. Prüfe alle Zugänge und frag dich:",
+        "keyword": "Technik absichern",
+        "beat_keywords": [
+          "Schutz wie Konto"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Vernetzte Heizungen und Klimatechnik hängen oft ungeschützt im Internet. Angreifer können über Standardpasswörter physische Schäden anrichten oder ins Netzwerk eindringen.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#otsecurity",
+      "#hvac",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Passwörter ändern",
+      "Fernzugriff sperren",
+      "Updates einspielen"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Begriff 'Technik' in Szene 3 und 4 wörtlich verankert",
+        "Satzlängen auf maximal 10 Wörter gestrafft",
+        "Doppelpunkt-Konstruktion in Liste aufgelöst für saubere Sätze",
+        "Listenpunkte exakt mit dem gesprochenen Text synchronisiert",
+        "Schleifen-Ende für nahtlosen Übergang in Hook präzisiert"
+      ]
+    },
+    "bg_motif": "shield",
+    "cta_question": "Wer außer dir kann deine Heizung steuern?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "office heating radiator",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Zeigt Firmengebäude passend zum Kontext, aber störende Logos im Hintergrund."
+      }
+    ]
+  },
+  "en": {
+    "title": "Smart Buildings Hacked | Bitey Explains",
+    "scenes": [
+      {
+        "text": "What if someone killed your office heating in the middle of winter?",
+        "keyword": "Strangers control HVAC",
+        "beat_keywords": [
+          "Kill The Heat"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "office heating radiator",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_large.mp4",
+          "shade": 0.32,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Zeigt Firmengebäude passend zum Kontext, aber störende Logos im Hintergrund.",
+          "motion": 5.6
+        }
+      },
+      {
+        "text": "In modern offices, networked systems control climate and ventilation. That's building automation.",
+        "keyword": "Smart Buildings",
+        "beat_keywords": [
+          "Building Automation"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The breach takes 3 steps: locate exposed controllers, abuse default credentials, and hijack physical controls.",
+        "keyword": "Attack in 3 steps",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Locate HVAC units",
+          "Abuse default credentials",
+          "Override climate controls"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The danger is physical. Traditional IT attacks steal data, but compromised OT damages real-world equipment.",
+        "keyword": "Hardware at risk",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "IT Attack",
+            "subtitle": "Office Network",
+            "points": [
+              "Steals data"
+            ]
+          },
+          {
+            "title": "OT Attack",
+            "subtitle": "Building Tech",
+            "points": [
+              "Damages equipment"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Researchers find exposed HVAC units online every day. Attackers use them as an easy pivot into corporate networks.",
+        "keyword": "Exposed online",
+        "beat_keywords": [
+          "Vulnerabilities"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "layers",
+          "mode": "inside",
+          "rings": [
+            "Public Internet",
+            "HVAC Controller",
+            "Corporate Network"
+          ]
+        }
+      },
+      {
+        "text": "Who else can control your heating system? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "3 steps protect your systems: rotate passwords, cut direct remote access, and apply firmware patches.",
+        "keyword": "3 security steps",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Secure Your Systems",
+        "items": [
+          "Change default passwords",
+          "Block remote access",
+          "Apply firmware patches"
+        ],
+        "doors": {},
+        "analogy": {
+          "type": "conveyor",
+          "mode": "checked",
+          "source": "Firmware Updates",
+          "step": "Credential Audit",
+          "target": "Hardened HVAC"
+        }
+      },
+      {
+        "text": "Lock down building automation just like your core servers. Audit every single interface:",
+        "keyword": "Secure your tech",
+        "beat_keywords": [
+          "Audit Access"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Connected HVAC and building automation systems are frequently exposed online with default passwords. Attackers can trigger physical damage or pivot into corporate LANs.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#otsecurity",
+      "#hvac",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [
+      "Change default passwords",
+      "Block public remote access",
+      "Apply firmware patches"
+    ],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Adapted IT vs OT distinction for English tech audience",
+        "Kept sentence structure short and punchy",
+        "Matched list elements directly to spoken voiceover",
+        "Concluded cleanly with 'Now you know.'"
+      ]
+    },
+    "bg_motif": "shield",
+    "cta_question": "Who else can control your heating system?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "office heating radiator",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Zeigt Firmengebäude passend zum Kontext, aber störende Logos im Hintergrund."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'OT' -> einfacher: 'Gebäudetechnik'",
+        "Szene 4: 'IT-Angriff' vs 'OT-Angriff' -> einfacher: 'Büro-Computer' vs 'Haustechnik'"
+      ],
+      "issues": [
+        "Redakteur: Szene 6 und 7 verstoßen gegen das Verbot von Abschiedsfloskeln und Zuschauerfragen.",
+        "Redakteur: Die Gesamtlänge mit den verbotenen Szenen würde den Zeitrahmen sprengen.",
+        "Viral-Experte: Der Loop-Anschluss 'Frag dich deshalb:' ist gut, aber die Szenen davor bremsen die Dynamik."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Alltagsbezug durch Heizungsthema",
+        "Exzellenter Loop-Übergang am Ende"
+      ],
+      "improve": [
+        "Szene 6: Verbotene Zuschauerfrage komplett entfernen.",
+        "Szene 2: Begriff OT durch Alltagsbegriff ersetzen.",
+        "Szene 4: Vergleichstabelle sprachlich noch weiter abspecken."
+      ],
+      "viral_score": 82,
+      "round": 1
+    },
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 4: 'Technik-Angrif' enthält einen Tippfehler und wirkt unsauber."
+      ],
+      "issues": [
+        "Redakteur: Gesamtwortzahl (94 Wörter) liegt unter dem Sollwert für 40–50 s (100–120 Wörter).",
+        "Redakteur: Szene 6 gesprochen nur 4 s, während die Grafik 6 s Lesezeit beansprucht – Sprechtext muss erweitert werden."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Nahtloser Schleifen-Übergang vom Schlusssatz zurück zum Hook.",
+        "Starker Realfall Target 2013 mit belegten Zahlen."
+      ],
+      "improve": [
+        "Szene 4: Tippfehler 'Technik-Angrif' in der Vergleichsgrafik korrigieren.",
+        "Szene 6: Sprechtext verlängern, damit die Grafik lesbar bleibt."
+      ],
+      "viral_score": 82,
+      "round": 2
+    },
+    {
+      "score": 7,
+      "hook_score": 6,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 4: Satz mit 18 Wörtern ist beim Hören zu verschachtelt -> in zwei kurze Sätze teilen."
+      ],
+      "issues": [
+        "Redakteur: Hook wiederholt exakt einen der letzten Hooks aus dem Playbook.",
+        "Redakteur: Längster Satz hat 18 Wörter (Ziel: maximal 16 Wörter)."
+      ],
+      "scorecard": {
+        "hook": 6,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 8
+      },
+      "strengths": [
+        "Starke reale Vorfälle mit Bitsight 2024 und Target 2013 belegt.",
+        "Anschaulicher Vergleich zwischen Datenklau und Hardwareschaden."
+      ],
+      "improve": [
+        "Szene 1: Hook austauschen, da er doppelt zu früheren Videos ist.",
+        "Szene 4: Satz mit 18 Wörtern in kurze Einzelsätze zerlegen."
+      ],
+      "viral_score": 74,
+      "round": 3
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Szene 4 nennt die eingeblendete Spalte 'Technik' nicht wörtlich im Sprechtext."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starke Zahlen mit Bitsight 2024 und Target 2013 belegt.",
+        "Klarer, nachvollziehbarer Ablauf vom Scannen bis zum Temperaturschaden."
+      ],
+      "improve": [
+        "Szene 4: Begriff 'Technik' im Sprechtext wörtlich nennen, um Bild-Text-Gleichheit herzustellen."
+      ],
+      "viral_score": 86,
+      "round": 4
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Szene 4 nennt die eingeblendete Spalte 'Technik' nicht wörtlich im Sprechtext."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starke Zahlen mit Bitsight 2024 und Target 2013 belegt.",
+        "Klarer, nachvollziehbarer Ablauf vom Scannen bis zum Temperaturschaden."
+      ],
+      "improve": [
+        "Szene 4: Begriff 'Technik' im Sprechtext wörtlich nennen, um Bild-Text-Gleichheit herzustellen."
+      ],
+      "viral_score": 86,
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "In vielen Firmen steuern vernetzte Systeme Lüftung und Heizung (moderne Gebäudetechnik / Building Automation).",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Allgemein anerkannte Tatsache über Gebäudeautomatisierung und OT-Systeme."
+      },
+      {
+        "claim": "Angreifer können internetexponierte Gebäudesteuerungen aufspüren, Passwörter ausnutzen und Steuerungsparameter wie die Temperatur manipulieren.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Typischer Angriffsablauf auf ungesicherte Gebäudeleitsysteme (z. B. Auffinden via Suchmaschinen wie Shodan, Ausnutzung von Standard-Zugangsdaten)."
+      },
+      {
+        "claim": "Während klassische IT-Angriffe primär auf Daten abzielen, können Manipulationen an Gebäudetechnik physische Schäden anrichten.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Lehrbuch-Unterscheidung zwischen IT (Fokus Confidentiality/Data) und OT/Cyber-Physischen Systemen (physische Auswirkungen/Schäden)."
+      },
+      {
+        "claim": "Direkt im Internet exponierte Steuerungssysteme können als Einstiegstor ins Firmennetz genutzt werden.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Gängiges Bedrohungsszenario (Pivoting/Lateral Movement aus mangelhaft segmentierten Gebäudeleitsystemen)."
+      },
+      {
+        "claim": "Passwörter ändern, Fernzugriff sperren/absichern und Updates einspielen schützen vernetzte Steuerungssysteme.",
+        "status": "grundwissen",
+        "source": "",
+        "note": "Fachlich korrekte und wirksame Basismaßnahmen gegen unberechtigten Zugriff und Schwachstellenausnutzung bei internetfähigen Steuerungen."
+      }
+    ],
+    "all_ok": true,
+    "first_pass": [
+      {
+        "claim": "In vielen Firmen steuern vernetzte Computer die Lüftung und Heizung (moderne Gebäudetechnik).",
+        "status": "grundwissen",
+        "source": "-",
+        "note": "Allgemein anerkannte Definition von moderner vernetzter Gebäudeautomation/Gebäudetechnik."
+      },
+      {
+        "claim": "Angriffsschritte auf Gebäudetechnik: Systeme aufspüren, Standardpasswörter/Zugangsdaten nutzen, Parameter wie Temperatur verändern.",
+        "status": "grundwissen",
+        "source": "-",
+        "note": "Logischer und typischer Ablauf eines Cyberangriffs auf ungeschützte OT/IoT-Systeme."
+      },
+      {
+        "claim": "Gebäudetechnik-Angriffe können reale physische Schäden an Geräten anrichten, während klassische IT-Angriffe primär Daten betreffen.",
+        "status": "grundwissen",
+        "source": "-",
+        "note": "Standard-Differenzierung zwischen IT- und OT-Sicherheit bezüglich physischer Auswirkungen (Cyber-Physical Systems)."
+      },
+      {
+        "claim": "2024 fand Bitsight 40.000 offene Steuerungssysteme.",
+        "status": "unbelegt",
+        "source": "-",
+        "note": "Konkrete Zahlen und Studienangaben müssen durch eine Quelle belegt sein; es wurden keine Quellen bereitgestellt."
+      },
+      {
+        "claim": "2013 stahlen Hacker beim US-Konzern Target über Klimatechnik 40 Millionen Kundendaten.",
+        "status": "unbelegt",
+        "source": "-",
+        "note": "Konkrete historische Vorfälle und Zahlen müssen durch eine Quelle belegt sein; es wurden keine Quellen bereitgestellt."
+      },
+      {
+        "claim": "Sofortmaßnahmen gegen ungesicherte Gebäudetechnik: Passwörter ändern, Fernzugriff sperren, Updates einspielen.",
+        "status": "grundwissen",
+        "source": "-",
+        "note": "Fachlich korrekte und wirksame Basismaßnahmen zur Härtung von Netzwerk- und Steuerungskomponenten."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 82,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 6: Zuschauer schalten bei 'Schreib's in die Kommentare' sofort ab.",
+        "Szene 2: Fachbegriff OT ohne direkten Alltagsnutzen."
+      ],
+      "hook_variants": [
+        "Hängt deine Heizung schutzlos im Internet?",
+        "Hacker steuern deine Lüftung ohne Passwort.",
+        "Deine Klimaanlage ist ein offenes Tor für Hacker."
+      ],
+      "title_variants": [
+        "Hacker steuern deine Heizung",
+        "Gefahr durch smarte Lüftung"
+      ],
+      "changes": [
+        "Verbotene CTA-Szenen (6 & 7) entfernt.",
+        "Fachbegriff OT durch 'Gebäudetechnik' ersetzt.",
+        "Vergleich IT vs. Technik vereinfacht.",
+        "Loop-Ende für nahtlosen Übergang geschärft.",
+        "Wortwahl an 13-Jährigen-Test angepasst."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 6: Die Maßnahmen werden zu hastig heruntergerattert, Zuschauer können die Liste nicht erfassen."
+      ],
+      "hook_variants": [
+        "Hängt deine Heizung eigentlich ungeschützt im Internet?",
+        "Hacker können deine Firmen-Klimaanlage fernsteuern.",
+        "Was passiert, wenn Fremde deine Heizung steuern?"
+      ],
+      "title_variants": [
+        "Wenn Hacker deine Heizung steuern | Bitey erklärt",
+        "Gefahr im Heizungskeller | Bitey erklärt"
+      ],
+      "changes": [
+        "Sprechtext in Szene 6 ausgebaut, um die gemessene Lesezeit der Grafik (6 s) voll abzudecken.",
+        "Tippfehler in Szene 4 ('Technik-Angrif') behoben und Spaltenbegriffe lesefreundlich gestrafft.",
+        "Gesamtwortzahl auf 115 Wörter angehoben (Idealbereich 100–120 Wörter für 40–50 Sekunden).",
+        "Schlüsselwörter zwischen Flow-Grafik und Sprechtext in Szene 3 exakt synchronisiert."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 74,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 1: Die Frage ist identisch zu einem früheren Video und wirkt wie ein Aufguss.",
+        "Szene 4: Zu langer Satz bremst das Tempo in der Video-Mitte."
+      ],
+      "hook_variants": [
+        "Was wäre, wenn Fremde nachts deine Heizung abdrehen?",
+        "Hacker steuern heimlich Firmen-Heizungen im Netz.",
+        "40.000 Firmen-Heizungen stehen völlig offen im Netz."
+      ],
+      "title_variants": [
+        "Hacker an der Heizung? | Bitey erklärt",
+        "Gefahr durch smarte Heizung | Bitey erklärt"
+      ],
+      "changes": [
+        "Hook auf Hook-Typ 1 ('Was wäre, wenn...?') umgestellt, um Wiederholung zu vermeiden.",
+        "Lange Sätze in Szene 3 und 4 in kurze Hauptsätze (maximal 14 Wörter) aufgeteilt.",
+        "Bild-Text-Synchronität in Flow- und Compare-Szene perfekt an die Grafik angepasst.",
+        "Schleifen-Übergang am Ende harmonisch auf den neuen Hook ausgerichtet."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 86,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Kleine Dissonanz zwischen Bildbeschriftung 'Technik' und gesprochenem Begriff 'Gebäudetechnik'."
+      ],
+      "hook_variants": [
+        "Was wäre, wenn Fremde deine Firmen-Heizung abdrehen?",
+        "Hacker steuern nachts heimlich deine Heizung fern.",
+        "40.000 Heizungen stehen ungeschützt im Netz."
+      ],
+      "title_variants": [
+        "Wenn Hacker deine Heizung steuern | Bitey erklärt",
+        "Gefahr durch smarte Gebäudetechnik | Bitey erklärt"
+      ],
+      "changes": [
+        "Szene 4 Sprechtext exakt auf die Spaltentitel 'IT-Angriff' und 'Technik' sowie Punkte abgestimmt.",
+        "Szene 1 Überschrift als Mini-Satz formuliert ('Fremde regeln Heizung').",
+        "Szene 7 Alltagsvergleich auf die erlaubte 'Haustür' angepasst und Endlosschleife klangrein vollendet."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 86,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Kleine Dissonanz zwischen Bildbeschriftung 'Technik' und gesprochenem Begriff 'Gebäudetechnik'."
+      ],
+      "hook_variants": [
+        "Was wäre, wenn Fremde deine Firmen-Heizung abdrehen?",
+        "Hacker steuern nachts heimlich deine Heizung fern.",
+        "40.000 Heizungen stehen ungeschützt im Netz."
+      ],
+      "title_variants": [
+        "Wenn Hacker deine Heizung steuern | Bitey erklärt",
+        "Gefahr durch smarte Gebäudetechnik | Bitey erklärt"
+      ],
+      "changes": [
+        "Szene 4 Sprechtext exakt auf die Spaltentitel 'IT-Angriff' und 'Technik' sowie Punkte abgestimmt.",
+        "Szene 1 Überschrift als Mini-Satz formuliert ('Fremde regeln Heizung').",
+        "Szene 7 Alltagsvergleich auf die erlaubte 'Haustür' angepasst und Endlosschleife klangrein vollendet."
+      ],
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Titel zu lang – an der Satzgrenze gekürzt",
+    "Titel mit Signatur: „Smarte Gebäude gehackt | Bitey erklärt“",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "EN: Titel mit Signatur: „Smart Buildings Hacked | Bitey explains“",
+    "DE Szene 1: „Heizung gekapert“ → „Fremde steuern Heizung“",
+    "EN Szene 1: „HVAC Hijacked“ → „Strangers control HVAC“",
+    "DE Szene 3: „Der Einbruch“ → „Angriff in 3 Schritten“",
+    "EN Szene 3: „The Breach“ → „Attack in 3 steps“",
+    "DE Szene 4: „Die Gefahr“ → „Hardware in Gefahr“",
+    "EN Szene 4: „The Threat“ → „Hardware at risk“",
+    "DE Szene 5: „Reale Gefahr“ → „Lücke im Internet“",
+    "EN Szene 5: „Real Risk“ → „Exposed online“",
+    "DE Szene 6: „Dein Schutz“ → „3 Schutz-Maßnahmen“",
+    "EN Szene 6: „Hardening“ → „3 security steps“",
+    "DE Szene 7: „Wichtigste Regel“ → „Technik absichern“",
+    "EN Szene 7: „Core Rule“ → „Secure your tech“",
+    "DE Rechtschreibung: „Forscher finden solche ungeschützte Technik oft direkt im In“ → „Forscher finden solche ungeschützten Technikprodukte oft dir“",
+    "EN Rechtschreibung: „Smart Buildings Hacked | Bitey explains“ → „Smart Buildings Hacked | Bitey Explains“"
+  ],
+  "art": [
+    "Szene 5: layers (inside) – Die Schichten visualisieren für Laien verständlich, wie die ungeschützte Lüftung als Brücke vom Internet direkt in das geschützte Firmennetz dient.",
+    "Szene 6: conveyor (checked) – Das Förderband stellt die Sicherheitsmaßnahmen als einen kontrollierten Prozess dar, der die Technik vor unbefugten Zugriffen schützt.",
+    "Hintergrund-Motiv: shield"
+  ],
+  "sources": []
+}

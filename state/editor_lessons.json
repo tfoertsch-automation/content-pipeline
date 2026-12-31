@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:49:58.842528+00:00",
+ "updated": "2026-12-31T09:57:33.831862+00:00",
  "lessons": [
   {
    "text": "Jeder Satz trägt genau eine Information; max. 14 Wörter; Verben statt Substantive.",
@@ -22,17 +22,27 @@
    "source": "Feedback Bug des Tages"
   },
   {
+   "text": "Reale Beispiele immer als datierten Vorfall mit Jahr und Betroffenem aus Quellen belegen; ohne Vorfall keine Jahreszahl nennen.",
+   "since": "2026-12-31",
+   "source": "Feedback Erklärvideo"
+  },
+  {
+   "text": "Keine leeren Appelle („handle jetzt“) – immer die konkrete Handlung in wenigen Wörtern nennen.",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
+   "text": "Keine Pauschalurteile („lokal ist sicher“) – vorsichtig und präzise formulieren („schwerer angreifbar“).",
+   "since": "2026-12-23",
+   "source": "Feedback Bug des Tages"
+  },
+  {
    "text": "Zielzeit (30–50 s) strikt einhalten: Bei zu kurzem Skript relevante Quellendetails ergänzen, nie Pausen künstlich dehnen.",
    "since": "2026-12-28",
    "source": "Feedback Bug des Tages"
   },
   {
    "text": "Jede Szene außer der letzten endet als vollständiger Satz mit Punkt/Fragezeichen – nie mitten im Satz abbrechen.",
-   "since": "2026-12-30",
-   "source": "Feedback Bug des Tages"
-  },
-  {
-   "text": "Grafik-Lesezeit beachten: Text in der Grafik kürzen oder ausführlicher sprechen, damit die Sprechzeit der Lesezeit entspricht.",
    "since": "2026-12-30",
    "source": "Feedback Bug des Tages"
   },
@@ -52,24 +62,9 @@
    "source": "Feedback Erklärvideo"
   },
   {
-   "text": "Keine Pauschalurteile („lokal ist sicher“) – vorsichtig und präzise formulieren („schwerer angreifbar“).",
-   "since": "2026-12-23",
-   "source": "Feedback Bug des Tages"
-  },
-  {
    "text": "Zahlen, Firmen und Fakten nur nennen, wenn sie explizit in den Quellen belegt sind.",
    "since": "2026-12-23",
    "source": "Feedback Bug des Tages"
-  },
-  {
-   "text": "Jahreszahl nur als datierter echter Vorfall aus den Quellen (wer, was, wie viele) – nie ein Jahr bloß „hörbar einbauen“.",
-   "since": "2026-12-24",
-   "source": "Claude-Redaktion Feedback Erklärvideo"
-  },
-  {
-   "text": "Fehlt ein datierter echter Vorfall in den Quellen, nenne im Skript keine Jahreszahl.",
-   "since": "2026-12-31",
-   "source": "Feedback Erklärvideo"
   },
   {
    "text": "Jahreszahlen als Ziffern („2018“), nie ausgeschrieben.",
@@ -97,6 +92,11 @@
    "source": "Feedback Bug des Tages"
   },
   {
+   "text": "Grafik-Lesezeit beachten: Text in der Grafik kürzen oder ausführlicher sprechen, damit die Sprechzeit der Lesezeit entspricht.",
+   "since": "2026-12-30",
+   "source": "Feedback Bug des Tages"
+  },
+  {
    "text": "Letzte Sätze kurz halten und Puffer einplanen, damit wichtige Begriffe am Ende nicht abgeschnitten werden.",
    "since": "2026-12-23",
    "source": "Feedback Bug des Tages"
@@ -109,11 +109,6 @@
   {
    "text": "Untertitel exakt auf den geprüften Sprechtext abstimmen, damit keine falschen oder erfundenen Aussagen entstehen.",
    "since": "2026-12-28",
-   "source": "Feedback Bug des Tages"
-  },
-  {
-   "text": "Keine leeren Appelle („handle jetzt“) – immer die konkrete Handlung in wenigen Wörtern nennen.",
-   "since": "2026-12-23",
    "source": "Feedback Bug des Tages"
   },
   {
