@@ -6,12 +6,12 @@
  "2026-12-31:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (5 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Szenenbild: Szene 6: layers (stopped) – Die Schutzschichten zeigen anschaulich, ",
+  "n": 5,
   "of": 6,
   "started": "2026-12-31T04:45:18.766911+00:00",
-  "updated": "2026-12-31T04:49:36.073991+00:00",
+  "updated": "2026-12-31T04:56:10.820294+00:00",
   "run": "52902840210"
  }
 }
