@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:33:08.915053+00:00",
+ "updated": "2026-12-31T07:49:58.842528+00:00",
  "lessons": [
   {
    "text": "Jeder Satz trägt genau eine Information; max. 14 Wörter; Verben statt Substantive.",
@@ -65,6 +65,11 @@
    "text": "Jahreszahl nur als datierter echter Vorfall aus den Quellen (wer, was, wie viele) – nie ein Jahr bloß „hörbar einbauen“.",
    "since": "2026-12-24",
    "source": "Claude-Redaktion Feedback Erklärvideo"
+  },
+  {
+   "text": "Fehlt ein datierter echter Vorfall in den Quellen, nenne im Skript keine Jahreszahl.",
+   "since": "2026-12-31",
+   "source": "Feedback Erklärvideo"
   },
   {
    "text": "Jahreszahlen als Ziffern („2018“), nie ausgeschrieben.",

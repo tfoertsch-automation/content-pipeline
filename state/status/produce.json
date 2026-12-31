@@ -1,31 +1,31 @@
 {
   "stage": "produce",
   "day": "2026-12-31",
-  "started": "2026-12-31T04:40:21.145613+00:00",
+  "started": "2026-12-31T07:41:51.379028+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "threat",
       "ok": true,
-      "version": 1,
+      "version": 2,
       "storyboard": true,
-      "title": "OT-Alarm: Schwache Zugangsdaten in CAREL-Gebäudesteuerungen | Bitey",
+      "title": "CAREL: Hacker steuern deine Firmen-Heizung | Bitey",
       "factcheck_ok": false,
-      "viral": 92
+      "viral": 90
     },
     {
       "kind": "explain",
       "ok": true,
-      "version": 1,
+      "version": 2,
       "storyboard": true,
-      "title": "OT-Security: Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
-      "factcheck_ok": false,
-      "viral": 88
+      "title": "Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
+      "factcheck_ok": true,
+      "viral": 90
     }
   ],
-  "finished": "2026-12-31T04:56:59.027563+00:00",
-  "version": 1,
-  "title": "OT-Security: Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
-  "factcheck_ok": false,
-  "viral": 88
+  "finished": "2026-12-31T07:51:45.313905+00:00",
+  "version": 2,
+  "title": "Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
+  "factcheck_ok": true,
+  "viral": 90
 }

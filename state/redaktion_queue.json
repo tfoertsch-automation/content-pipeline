@@ -487,5 +487,25 @@
       "from_storyboard": false
     },
     "nachtraege": []
+  },
+  {
+    "day": "2026-12-31",
+    "kind": "explain",
+    "version": 2,
+    "text": "Automatische Abnahme (Storyboard) nicht bestanden – selbst beheben: Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2026-12-31T07:51:43.012296+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+      "received": "2026-12-31T07:51:43.012055+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]

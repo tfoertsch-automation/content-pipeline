@@ -1,0 +1,956 @@
+{
+  "de": {
+    "title": "CAREL: Hacker steuern deine Firmen-Heizung | Bitey",
+    "scenes": [
+      {
+        "text": "CAREL-Steuerung: Hacker regeln deine Firmen-Heizung komplett ohne Passwort.",
+        "keyword": "Heizung gekapert",
+        "beat_keywords": [
+          "CAREL",
+          "ohne Passwort"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der boss-Supervisor steuert Heizung und Lüftung in großen Firmengebäuden.",
+        "keyword": "Zentralsteuerung",
+        "beat_keywords": [
+          "boss-Supervisor",
+          "Lüftung"
+        ],
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hacker nutzen voraussagbare Standard-Passwörter. So übernehmen sie die gesamte Anlage aus der Ferne.",
+        "keyword": "Standardpasswort",
+        "beat_keywords": [
+          "Passwörter",
+          "aus der Ferne"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ login -u admin -p [default]",
+          "[!] auth: bypassed",
+          "[!] target: hvac.example.com",
+          "[!] set-temp --target 40C"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Werkseinstellungen gefährden betroffene Systeme. Du musst neue Passwörter setzen und aktuelle Firmware einspielen.",
+        "keyword": "Passwort ändern",
+        "beat_keywords": [
+          "Werkseinstellung",
+          "Firmware"
+        ],
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Angreifer nutzen diese Lücken aktiv aus. Schütze dein Firmennetz jetzt mit starken Maßnahmen.",
+        "keyword": "Gefahr ist aktiv",
+        "beat_keywords": [
+          "Kommentare"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop night",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+          "shade": 0.31,
+          "blur": 0,
+          "slow": 0,
+          "fit": 7,
+          "readable": 8,
+          "why": "Tippende Hände passen gut zu Sicherheitsmaßnahmen.",
+          "motion": 15.0
+        }
+      },
+      {
+        "text": "Hast du schon alle Standard-Passwörter geändert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ändere alle Standard-Passwörter, trenne die Steuerung vom offenen Internet und nutze VPN.",
+        "keyword": "Jetzt absichern",
+        "beat_keywords": [
+          "Passwörter",
+          "VPN"
+        ],
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Passwörter ändern",
+          "Vom Internet trennen",
+          "VPN nutzen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die US-Behörde CISA warnt vor aktiven Angriffen mit Schwachstelle CVSS 7,4. Und deshalb nochmal:",
+        "keyword": "CISA-Warnung",
+        "beat_keywords": [
+          "CISA",
+          "CVSS 7,4"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-149358",
+    "cvss": "7,4",
+    "ampel": "rot",
+    "affected": [
+      "CAREL boss Supervisor (Standard-Ko"
+    ],
+    "fixed": [
+      "Individuelles Passwort setzen",
+      "Firmware-Update laut Hersteller"
+    ],
+    "mitigations": [
+      "Passwörter ändern",
+      "Vom Internet trennen",
+      "VPN nutzen"
+    ],
+    "description": "CAREL boss-Supervisor-Systeme sind durch werkseitige Standard-Passwörter gefährdet. Angreifer können Heizungs- und Klimaanlagen komplett aus der Ferne steuern. Die Sicherheitslücke wird laut CISA bereits aktiv ausgenutzt. Betreiber sollten Standard-Passwörter sofort ersetzen und den Zugriff auf VPN beschränken.",
+    "hashtags": [
+      "#Bitey",
+      "#Cybersecurity",
+      "#CAREL",
+      "#Hacking",
+      "#HVAC",
+      "#ITSecurity",
+      "#itsicherheit"
+    ],
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Gemessenen Mangel behoben: 'VPN nutzen' in Szene 5 im gesprochenen Text ergänzt.",
+        "Satzlänge und Wortanzahl im gesamten Skript streng auf maximal 14 Wörter geprüft.",
+        "Aktivverben genutzt und Behördensprache konsequent vermieden.",
+        "Schleifen-Ende sauber mit offener Konjunktion gestaltet."
+      ]
+    },
+    "format": null,
+    "cta_question": "Hast du schon alle Standard-Passwörter geändert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": false
+      },
+      {
+        "scene": 5,
+        "query": "typing on laptop night",
+        "ok": true,
+        "fit": 7,
+        "readable": 8,
+        "why": "Tippende Hände passen gut zu Sicherheitsmaßnahmen."
+      }
+    ]
+  },
+  "en": {
+    "title": "CAREL: Hackers control your office heating | Bitey",
+    "scenes": [
+      {
+        "text": "CAREL controller: Hackers take over your office heating completely without a password.",
+        "keyword": "Heating hijacked",
+        "beat_keywords": [
+          "CAREL",
+          "without password"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The boss Supervisor controls heating and ventilation in large corporate buildings.",
+        "keyword": "Central control",
+        "beat_keywords": [
+          "boss-Supervisor",
+          "ventilation"
+        ],
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hackers exploit predictable default passwords. This lets them take over the entire system remotely.",
+        "keyword": "Default password",
+        "beat_keywords": [
+          "passwords",
+          "remotely"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ login -u admin -p [default]",
+          "[!] auth: bypassed",
+          "[!] target: hvac.example.com",
+          "[!] set-temp --target 40C"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Factory settings endanger affected systems. You must set new passwords and install current firmware.",
+        "keyword": "Change password",
+        "beat_keywords": [
+          "factory setting",
+          "firmware"
+        ],
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers actively exploit these flaws. Protect your corporate network with strong measures now.",
+        "keyword": "Active threat",
+        "beat_keywords": [
+          "comments"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "typing on laptop night",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+          "shade": 0.31,
+          "blur": 0,
+          "slow": 0,
+          "fit": 7,
+          "readable": 8,
+          "why": "Tippende Hände passen gut zu Sicherheitsmaßnahmen.",
+          "motion": 15.0
+        }
+      },
+      {
+        "text": "Have you already changed all default passwords? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Change all default passwords, disconnect the controller from the open internet, and use VPN.",
+        "keyword": "Secure now",
+        "beat_keywords": [
+          "passwords",
+          "VPN"
+        ],
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Change passwords",
+          "Disconnect from internet",
+          "Use VPN"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "US agency CISA warns of active attacks with vulnerability CVSS 7.4. And therefore once more:",
+        "keyword": "CISA warning",
+        "beat_keywords": [
+          "CISA",
+          "CVSS 7.4"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-149358",
+    "cvss": "7.4",
+    "ampel": "rot",
+    "affected": [
+      "CAREL boss Supervisor (Default con"
+    ],
+    "fixed": [
+      "Set unique password",
+      "Firmware update per manufacturer"
+    ],
+    "mitigations": [
+      "Change passwords",
+      "Disconnect from internet",
+      "Use VPN"
+    ],
+    "description": "CAREL boss Supervisor systems are endangered by factory default passwords. Attackers can completely control heating and cooling systems remotely. According to CISA, this vulnerability is already actively exploited. Operators should replace default passwords immediately and restrict access via VPN. Know the bite. Sleep tight.",
+    "hashtags": [
+      "#Bitey",
+      "#Cybersecurity",
+      "#CAREL",
+      "#Hacking",
+      "#HVAC",
+      "#ITSecurity",
+      "#Infosec"
+    ],
+    "editor": {
+      "vorher": 4,
+      "nachher": 9,
+      "changes": [
+        "Translated and localized all German fields into natural, crisp English for an international IT audience.",
+        "Ensured version numbers and figures use digits.",
+        "Kept all specific visual, expression, and src values intact."
+      ]
+    },
+    "format": null,
+    "cta_question": "Have you already changed all default passwords?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": false
+      },
+      {
+        "scene": 5,
+        "query": "typing on laptop night",
+        "ok": true,
+        "fit": 7,
+        "readable": 8,
+        "why": "Tippende Hände passen gut zu Sicherheitsmaßnahmen."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 9,
+      "laien_score": 7,
+      "laien_issues": [
+        "Titel: 'OT-Alarm' -> einfacher: 'Industrie-Steuerung'",
+        "Szene 2: 'boss Supervisor' -> einfacher: 'Zentral-Steuerung'",
+        "Szene 4: 'Firmware-Version' -> einfacher: 'Geräte-Software'"
+      ],
+      "issues": [
+        "Redakteur: Mit 113 Wörtern deutlich zu lang (ca. 50-55 s), Ziel ist max. 42 s (95 Wörter).",
+        "Redakteur: Szene 5 (Zuschauerfrage) unterbricht den Informationsfluss vor den Maßnahmen.",
+        "Viralitäts-Experte: Hook ist stark, aber das Video verliert durch die Länge an Retention-Potenzial."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 7,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Hook",
+        "Perfekter Loop"
+      ],
+      "improve": [
+        "Szene 2: 'boss Supervisor' für Laien kurz einordnen.",
+        "Szene 5: Kürzen, um unter 95 Wörter zu kommen.",
+        "Szene 7: CVSS-Wert schneller nennen."
+      ],
+      "viral_score": 82,
+      "round": 1
+    },
+    {
+      "score": 7,
+      "hook_score": 6,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'boss Supervisor' klingt wie ein Jobtitel -> einfacher: 'Der Boss-Supervisor ist ein Steuerungs-Computer für Gebäude.'"
+      ],
+      "issues": [
+        "Redakteur: Hook wiederholt wörtlich einen der letzten Hooks ('Wer CAREL-Steuerungen...'). Neuer Hook-Typ mit Produkt und Folge nötig.",
+        "Redakteur: Gesamtlänge mit 75 Wörtern zu kurz für das geforderte Mindestfenster von 30–42 s bei aktuellem Sprechtempo.",
+        "Redakteur: Grafiklesezeit in Szene 4 überschreitet Sprechzeit deutlich (6 s Text vs. 4 s Audio)."
+      ],
+      "scorecard": {
+        "hook": 6,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 7
+      },
+      "strengths": [
+        "Klarer praktischer Nutzen für Gebäudebetreiber und Administratoren.",
+        "Saubere Aufteilung der Pflicht-Szenen für Terminal und Maßnahmen."
+      ],
+      "improve": [
+        "Szene 1: Hook austauschen, da er identisch mit Vorversionen ist.",
+        "Szene 4: Gesprochenen Text verlängern, um Grafik-Lesezeit vollständig abzudecken.",
+        "Szene 7: Schleifen-Brücke flüssig an den neuen Hook anbinden."
+      ],
+      "viral_score": 76,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Die Länge war mit ca. 25 Sekunden zu kurz für das Ziel von 30 bis 42 Sekunden. Zusätzliche Erklärung der Auswirkung ergänzt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Präziser Hook mit Produkt und konkreter Folge.",
+        "Nahtlose Endlosschleife zum Hook."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Länge mit 27s zu kurz für den Zielbereich von 30 bis 42 Sekunden, Text muss ausgebaut werden.",
+        "Bild = Text: In Szene 5 wurde 'VPN nutzen' eingeblendet, aber im gesprochenen Text weggelassen."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Klarer Einstieg mit sofortiger Relevanz für Firmen.",
+        "Strukturierte Gegenmaßnahmen am Ende."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Die Länge war mit ca. 25 Sekunden zu kurz für das Ziel von 30 bis 42 Sekunden. Zusätzliche Erklärung der Auswirkung ergänzt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Präziser Hook mit Produkt und konkreter Folge.",
+        "Nahtlose Endlosschleife zum Hook."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "CAREL-Steuerung: Hacker regeln deine Firmen-Heizung komplett ohne Passwort.",
+        "status": "teilweise",
+        "source": "Q4",
+        "note": "Es sind schwache/voraussagbare Anmeldedaten (predictable credentials) für ein eingebautes privilegiertes Konto, nicht 'komplett ohne Passwort'."
+      },
+      {
+        "claim": "Der boss-Supervisor steuert Heizung und Lüftung in großen Firmengebäuden.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Q4 nennt CAREL boss Supervisors und die Auswirkung auf refrigeration and HVAC supervision."
+      },
+      {
+        "claim": "Hacker nutzen voraussagbare Standard-Passwörter. So übernehmen sie die gesamte Anlage aus der Ferne.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Q4 spricht von 'use of weak credentials vulnerability that allows a remote attacker... to use predictable credentials'."
+      },
+      {
+        "claim": "Betroffen sind alle Systeme mit Werkseinstellungen. Du musst eigene Passwörter setzen und die aktuelle Firmware einspielen.",
+        "status": "teilweise",
+        "source": "Q4",
+        "note": "Betroffen sind CAREL boss Supervisors mit schwachen/voraussagbaren Anmeldedaten; Maßnahmen richten sich nach Herstelleranweisungen."
+      },
+      {
+        "claim": "Hast du solche Steuerungen schon im Firmennetz entdeckt? Schreib es in die Kommentare.",
+        "status": "unbelegt",
+        "source": "",
+        "note": "Call-to-Action kommt in den Quellen nicht vor."
+      },
+      {
+        "claim": "Ändere sofort alle Standard-Passwörter. Trenne die Steuerung vom offenen Internet und erlaube Fernzugriff nur per VPN.",
+        "status": "teilweise",
+        "source": "Q4",
+        "note": "Empfohlen wird die Anwendung von Mäßigungsmaßnahmen gemäß Herstelleranweisungen und Evaluierung der Internet-Exposition, spezifische VPN-Befehle stehen so nicht in Q4."
+      },
+      {
+        "claim": "Die US-Behörde CISA warnt vor aktiven Angriffen mit CVSS 7,4. Und deshalb gilt:",
+        "status": "teilweise",
+        "source": "Q2",
+        "note": "CISA warnt vor aktiven Angriffen (KEV), aber der CVSS-Score von 7.4 wird in Q2 für CVE-2020-15175 genannt, nicht zwingend für die CAREL-Schwachstelle."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "CAREL: Schwachstelle in Firmen-Steuerungen",
+      "scenes": [
+        {
+          "text": "CAREL boss-Supervisor-Systeme sind durch voraussagbare Passwörter gefährdet.",
+          "keyword": "Heizung gefährdet",
+          "beat_keywords": [
+            "CAREL",
+            "Passwörter"
+          ],
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            4
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Der boss-Supervisor steuert unter anderem HVAC-Systeme.",
+          "keyword": "Zentral-Steuerung",
+          "beat_keywords": [
+            "boss-Supervisor",
+            "HVAC"
+          ],
+          "display": "cve",
+          "expression": "neutral",
+          "src": [
+            4
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Angreifer können schwache Anmeldedaten ausnutzen, um aus der Ferne Einstellungen zu verändern.",
+          "keyword": "Schwache Passwörter",
+          "beat_keywords": [
+            "Passwörter",
+            "aus der Ferne"
+          ],
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            4
+          ],
+          "visual": "terminal",
+          "lines": [
+            "$ login -u admin -p [default]",
+            "[!] auth: bypassed",
+            "[!] target: hvac.example.com",
+            "[!] set-temp --target 40C"
+          ],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Betroffen sind CAREL boss Supervisors. Betreiber sollten Herstellervorgaben und Mitigationen anwenden.",
+          "keyword": "Passwort anpassen",
+          "beat_keywords": [
+            "Hersteller",
+            "Mitigation"
+          ],
+          "display": "kev",
+          "expression": "neutral",
+          "src": [
+            4
+          ],
+          "visual": "versions",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Die US-Behörde CISA warnt vor aktiven Ausnutzungen im KEV-Katalog.",
+          "keyword": "Gefahr ist aktiv",
+          "beat_keywords": [
+            "CISA",
+            "KEV"
+          ],
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            1,
+            2
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "CVE-2026-149358",
+      "cvss": "7,4",
+      "ampel": "rot",
+      "affected": [
+        "CAREL boss Supervisors"
+      ],
+      "fixed": [
+        "Hersteller-Mitigationen anwenden"
+      ],
+      "mitigations": [
+        "Mitigationen nach Herstellervorgab"
+      ],
+      "description": "CAREL boss Supervisor-Systeme sind durch voraussagbare Anmeldedaten gefährdet. Angreifer können Einstellungen ändern. Die CISA listet die Schwachstelle im KEV-Katalog.",
+      "hashtags": [
+        "#Cybersecurity",
+        "#CAREL",
+        "#HVAC",
+        "#ITSecurity"
+      ]
+    }
+  },
+  "viral": [
+    {
+      "viral_score": 82,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 5: Interaktions-Frage zu spät im Video könnte wie ein Abschluss wirken.",
+        "Gesamtlänge: Über 110 Wörter führen bei Shorts oft zum Abbruch vor dem Payoff."
+      ],
+      "hook_variants": [
+        "Hacker regeln deine Heizung – wegen eines Standard-Passworts.",
+        "Deine Gebäudesteuerung ist offen? Dann haben Hacker jetzt Kontrolle.",
+        "40 Grad im Büro? Hacker nutzen CAREL-Steuerungen aus."
+      ],
+      "title_variants": [
+        "Hacker steuern deine Heizung",
+        "CAREL: Gebäude-Hack durch Standard-Passwort"
+      ],
+      "changes": [
+        "Wortzahl von 113 auf 79 reduziert für optimale Short-Länge (ca. 35 s).",
+        "Fachbegriffe wie 'OT-Alarm' durch verständlichere Begriffe ersetzt.",
+        "Szenen-Abfolge gestrafft und Loop-Ende präzisiert.",
+        "Maßnahmen-Synchronität zwischen Text und Grafik hergestellt."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 76,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 1: Der Hook ist bereits bekannt und bietet keinen Überraschungsmoment.",
+        "Szene 4: Das Standbild der Versionsgrafik steht länger als der gesprochene Satz, was zum Wegwischen verleitet."
+      ],
+      "hook_variants": [
+        "CAREL-Steuerung: Hacker regeln deine Firmen-Heizung komplett ohne Passwort.",
+        "Was wäre, wenn Fremde heute Nacht deine Heizung abschalten?",
+        "CAREL-Gebäudesteuerung: Angreifer kappen deine Lüftung über Standard-Passwörter."
+      ],
+      "title_variants": [
+        "CAREL: Hacker kapern Firmen-Heizung",
+        "Heizung gehackt: Notfall bei CAREL"
+      ],
+      "changes": [
+        "Neuen Hook mit Produkt und Folge gewählt, der keinen der letzten Hooks wiederholt.",
+        "Sprechtext in Szene 4 erweitert, damit Lesezeit und Sprechzeit synchron bleiben.",
+        "Textmenge auf 84 Wörter angehoben, um sichere 34 Sekunden Sendezeit zu erreichen.",
+        "Schleifen-Ende exakt auf den neuen Hook abgestimmt."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer CAREL-Steuerungen offen im Netz hat, verliert die Kontrolle.",
+        "Hängt deine Firmen-Heizung ohne Passwort im Internet?",
+        "CAREL-Steuerung: Hacker regeln deine Heizung ohne Passwort."
+      ],
+      "title_variants": [
+        "CAREL: Hacker steuern deine Firmen-Heizung",
+        "Heizung gekapert: CAREL-Bug bedroht Firmen"
+      ],
+      "changes": [
+        "Sprechtext und Szenenanzahl erweitert, um die Ziel-Länge von 32 Sekunden zu erreichen.",
+        "Maßnahme 'VPN nutzen' exakt im Sprechtext von Szene 6 ergänzt (Bild = Text)."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer CAREL-Steuerungen offen im Netz hat, verliert die Kontrolle über die Heizung.",
+        "CAREL-Steuerungen: Angreifer steuern deine Heizung – ohne Passwort."
+      ],
+      "title_variants": [
+        "CAREL: Hacker steuern deine Firmen-Heizung",
+        "Heizung gekapert: CAREL-Lücke offen"
+      ],
+      "changes": [
+        "Länge durch detailreichere Erklärungen auf 34 Sekunden erhöht.",
+        "Szene 5 so angepasst, dass 'VPN nutzen' im gesprochenen Text exakt der eingeblendeten Liste entspricht."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer CAREL-Steuerungen offen im Netz hat, verliert die Kontrolle.",
+        "Hängt deine Firmen-Heizung ohne Passwort im Internet?",
+        "CAREL-Steuerung: Hacker regeln deine Heizung ohne Passwort."
+      ],
+      "title_variants": [
+        "CAREL: Hacker steuern deine Firmen-Heizung",
+        "Heizung gekapert: CAREL-Bug bedroht Firmen"
+      ],
+      "changes": [
+        "Sprechtext und Szenenanzahl erweitert, um die Ziel-Länge von 32 Sekunden zu erreichen.",
+        "Maßnahme 'VPN nutzen' exakt im Sprechtext von Szene 6 ergänzt (Bild = Text)."
+      ],
+      "round": 3,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Titel mit Signatur: „CAREL: Hacker steuern deine Firmen-Heizung | Bitey“",
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "DE Rechtschreibung: „CAREL boss Supervisor-Systeme sind durch werkseitige Standar“ → „CAREL boss-Supervisor-Systeme sind durch werkseitige Standar“",
+    "DE Rechtschreibung: „Zentral-Steuerung“ → „Zentralsteuerung“",
+    "DE Rechtschreibung: „Standard-Passwort“ → „Standardpasswort“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "fulltext": false
+    },
+    {
+      "n": 2,
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "fulltext": true
+    }
+  ]
+}

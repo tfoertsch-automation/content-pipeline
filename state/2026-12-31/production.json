@@ -13,6 +13,18 @@
       ],
       "title_de": "OT-Alarm: Schwache Zugangsdaten in CAREL-Gebäudesteuerungen | Bitey",
       "title_en": "OT Alert: Weak Credentials in CAREL Building Controls | Bitey"
+    },
+    {
+      "version": 2,
+      "storyboard": true,
+      "held": false,
+      "created": "2026-12-31T07:49:23.897289+00:00",
+      "feedback": "Nachbessern: Länge: 25 s (geschätzt) · Ziel 30–42 s",
+      "release": "",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "CAREL: Hacker steuern deine Firmen-Heizung | Bitey",
+      "title_en": "CAREL: Hackers control your office heating | Bitey"
     }
   ],
   "status": "awaiting_approval"

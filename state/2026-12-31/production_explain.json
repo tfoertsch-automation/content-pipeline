@@ -13,6 +13,20 @@
       ],
       "title_de": "OT-Security: Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
       "title_en": "OT Security: When HVAC Becomes an IT Risk | Bitey explains"
+    },
+    {
+      "version": 2,
+      "storyboard": true,
+      "held": true,
+      "created": "2026-12-31T07:51:43.507825+00:00",
+      "feedback": "Nachbessern: Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
+      "release": "",
+      "topic_id": "ot-hvac-risks",
+      "improve": [
+        "Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)"
+      ],
+      "title_de": "Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
+      "title_en": "When HVAC becomes an IT risk | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
