@@ -1,41 +1,31 @@
 {
   "stage": "produce",
-  "day": "2026-12-30",
-  "started": "2026-12-30T15:31:53.261874+00:00",
+  "day": "2026-12-31",
+  "started": "2026-12-31T04:40:21.145613+00:00",
   "ok": true,
   "jobs": [
     {
+      "kind": "threat",
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "OT-Alarm: Schwache Zugangsdaten in CAREL-Gebäudesteuerungen | Bitey",
+      "factcheck_ok": false,
+      "viral": 92
+    },
+    {
       "kind": "explain",
       "ok": true,
-      "version": 4,
-      "title": "API-Credential-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-30-v4",
-      "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 89%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 88%)"
-      },
-      "score": 9,
-      "viral": 92,
-      "qa": {
-        "de": false,
-        "en": false
-      }
+      "version": 1,
+      "storyboard": true,
+      "title": "OT-Security: Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
+      "factcheck_ok": false,
+      "viral": 88
     }
   ],
-  "finished": "2026-12-30T15:38:59.102236+00:00",
-  "version": 4,
-  "title": "API-Credential-Leaks: Der Generalschlüssel für Hacker | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-30-v4",
-  "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 89%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 88%)"
-  },
-  "score": 9,
-  "viral": 92,
-  "qa": {
-    "de": false,
-    "en": false
-  }
+  "finished": "2026-12-31T04:56:59.027563+00:00",
+  "version": 1,
+  "title": "OT-Security: Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
+  "factcheck_ok": false,
+  "viral": 88
 }

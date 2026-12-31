@@ -1,0 +1,617 @@
+{
+  "de": {
+    "title": "OT-Security: Wenn die Kühlung zum IT-Risiko wird | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Hängt deine Heizung oder Lüftung ohne Schutz im Internet?",
+        "keyword": "Heizung offen im Netz",
+        "beat_keywords": [
+          "Schutz im Internet"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "modern radiator thermostat home",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2021/08/30/86866-594991232_large.mp4",
+          "shade": 0.29,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Mann telefoniert besorgt am Laptop, passt gut zum Internet-Sicherheitsrisiko.",
+          "motion": 7.7
+        }
+      },
+      {
+        "text": "In Firmen regeln kleine Spezial-Computer die Kühlung im Gebäude. Fachleute nennen diese Technik OT.",
+        "keyword": "Versteckte Technik",
+        "beat_keywords": [
+          "Kühlung im Gebäude"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ein Angriff hat meist drei Schritte. Angreifer müssen erstens offene Lüftung finden, zweitens Standard-Passwort nutzen und drittens Temperatur verändern.",
+        "keyword": "Der Einbruch",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Offene Lüftung finden",
+          "Standard-Passwort nutzen",
+          "Temperatur verändern"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Unterschied ist enorm. Ein IT-Angriff stiehlt Daten, ein OT-Angriff beschädigt echte Geräte.",
+        "keyword": "Der Unterschied",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "IT-Angriff",
+            "subtitle": "Büro-Computer",
+            "points": [
+              "stiehlt Daten"
+            ]
+          },
+          {
+            "title": "OT-Angriff",
+            "subtitle": "Gebäudetechnik",
+            "points": [
+              "beschädigt Geräte"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Spezielle Suchmaschinen zeigen ungeschützte Gebäudesysteme im Internet an. Dadurch kann sie fast jeder leicht finden.",
+        "keyword": "Echtes Risiko",
+        "beat_keywords": [
+          "Kühlsysteme im Netz"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du das Standard-Passwort längst geändert? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Drei Schutzmaßnahmen helfen dir. Du solltest erstens Passwörter ändern, zweitens Fernzugriff sperren und drittens Updates einspielen.",
+        "keyword": "Das hilft wirklich",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "So schützt du OT-Systeme",
+        "items": [
+          "Passwörter ändern",
+          "Fernzugriff sperren",
+          "Updates einspielen"
+        ],
+        "analogy": {
+          "type": "layers",
+          "mode": "stopped",
+          "rings": [
+            "Internet",
+            "Passwort-Schutz",
+            "Kühlungs-System"
+          ]
+        }
+      },
+      {
+        "text": "Sichere vernetzte Technik deshalb genau wie dein Konto ab. Frag dich deshalb:",
+        "keyword": "Die wichtigste Regel",
+        "beat_keywords": [
+          "Schutz wie Geldbeutel"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Vernetzte Heizungen und Kühlanlagen (OT) sind oft schlecht geschützt. Angreifer können über Standard-Passwörter physischen Schaden anrichten.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#otsecurity",
+      "#hvac",
+      "#biteyerklaert",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 5,
+      "nachher": 9,
+      "changes": [
+        "Satzlängen auf max. 14 Wörter gekürzt",
+        "Schleifen-Übergang von Szene 6 zu 0 nahtlos gestaltet",
+        "Listenelemente wörtlich im Sprechtext verankert",
+        "Unpräzises 'zerstört' vorsichtiger als 'beschädigt' formuliert",
+        "Keyword in Szene 0 an Thema angepasst"
+      ]
+    },
+    "bg_motif": "shield",
+    "cta_question": "Hast du das Standard-Passwort längst geändert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "modern radiator thermostat home",
+        "ok": true,
+        "fit": 8,
+        "readable": 8,
+        "why": "Mann telefoniert besorgt am Laptop, passt gut zum Internet-Sicherheitsrisiko."
+      }
+    ]
+  },
+  "en": {
+    "title": "OT Security: When HVAC Becomes an IT Risk | Bitey explains",
+    "scenes": [
+      {
+        "text": "Is your heating or ventilation exposed to the internet without protection?",
+        "keyword": "Heating exposed online",
+        "beat_keywords": [
+          "Protection on the intern"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "modern radiator thermostat home",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2021/08/30/86866-594991232_large.mp4",
+          "shade": 0.29,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Mann telefoniert besorgt am Laptop, passt gut zum Internet-Sicherheitsrisiko.",
+          "motion": 7.7
+        }
+      },
+      {
+        "text": "In companies, small specialized computers control building cooling. Experts call this tech OT.",
+        "keyword": "Hidden Tech",
+        "beat_keywords": [
+          "Cooling in the building"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "An attack usually takes three steps. First, find open ventilation; second, use default passwords; third, alter temperature.",
+        "keyword": "The Breach",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Find open ventilation",
+          "Use default passwords",
+          "Alter temperature"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The difference is huge. An IT attack steals data, while an OT attack damages physical hardware.",
+        "keyword": "The Difference",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "skeptic",
+        "src": [],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "IT Attack",
+            "subtitle": "Office computers",
+            "points": [
+              "steals data"
+            ]
+          },
+          {
+            "title": "OT Attack",
+            "subtitle": "Building tech",
+            "points": [
+              "damages hardware"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Special search engines show unprotected building systems online. This makes them easy for almost anyone to find.",
+        "keyword": "Real Risk",
+        "beat_keywords": [
+          "Cooling systems online"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Did you already change the default password? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Three defenses can help you. First, change passwords; second, block remote access; third, install updates.",
+        "keyword": "Effective Fixes",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "How to secure OT systems",
+        "items": [
+          "Change passwords",
+          "Block remote access",
+          "Install updates"
+        ],
+        "doors": {},
+        "analogy": {
+          "type": "layers",
+          "mode": "stopped",
+          "rings": [
+            "Internet",
+            "Password protection",
+            "Cooling system"
+          ]
+        }
+      },
+      {
+        "text": "Secure connected tech just like your bank account:",
+        "keyword": "The Golden Rule",
+        "beat_keywords": [
+          "Protect like wallet"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Connected heating and cooling systems (OT) are often poorly protected. Attackers can cause physical damage using default passwords.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#otsecurity",
+      "#hvac",
+      "#itsafety",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "editor": {
+      "vorher": 5,
+      "nachher": 7,
+      "changes": [
+        "Translated to English",
+        "Optimized sentence lengths",
+        "Adapted terminology for international IT audience"
+      ]
+    },
+    "bg_motif": "shield",
+    "cta_question": "Did you already change the default password?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "modern radiator thermostat home",
+        "ok": true,
+        "fit": 8,
+        "readable": 8,
+        "why": "Mann telefoniert besorgt am Laptop, passt gut zum Internet-Sicherheitsrisiko."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Gesamtlänge 91 Wörter liegt knapp unter dem Zielkorridor von 100–120 Wörtern (ca. 37 Sekunden). Ergänzung nötig."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Exakte Übereinstimmung von Visuals und Sprechtext.",
+        "Nahtloser Endlos-Loop auf die Einstiegsfrage."
+      ],
+      "improve": [
+        "Szene 2: Text leicht ausbauen, um Wortzahl auf 100-120 Wörter zu bringen."
+      ],
+      "viral_score": 84,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Exakte Wort-Synchronität",
+        "Perfekter Endlos-Loop"
+      ],
+      "improve": [],
+      "viral_score": 88,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Kleine Spezial-Computer regeln Kühlung und Heizung in Gebäuden und werden als Operational Technology (OT) bezeichnet.",
+        "status": "grundwissen",
+        "source": "N/A",
+        "note": "Standarddefinition von OT in der Gebäudeautomation."
+      },
+      {
+        "claim": "Typischer Ablauf eines Angriffs: Offenes System finden, Standard-Passwort ausnutzen, Konfiguration/Temperatur verändern.",
+        "status": "grundwissen",
+        "source": "N/A",
+        "note": "Korrekt dargestellter, allgemeiner Angriffspfad bei schwach abgesicherten OT-Systemen."
+      },
+      {
+        "claim": "Ein IT-Angriff stiehlt Daten, aber ein OT-Angriff zerstört echte Geräte.",
+        "status": "teilweise",
+        "source": "N/A",
+        "note": "Zu stark vereinfacht und ungenau: IT-Angriffe beschränken sich nicht auf Datendiebstahl (z. B. Ransomware, Systemausfälle) und OT-Angriffe führen nicht zwingend zur physischen Zerstörung von Geräten, sondern beeinflussen/manipulieren physische Prozesse und Steuerungen."
+      },
+      {
+        "claim": "Spezielle Suchmaschinen zeigen ungeschützte Gebäudesysteme im Internet an.",
+        "status": "grundwissen",
+        "source": "N/A",
+        "note": "Allgemein bekannte Tatsache (z. B. Suchmaschinen wie Shodan oder Censys)."
+      },
+      {
+        "claim": "Empfohlene Gegenmaßnahmen: Passwörter ändern, Fernzugriff sperren/beschränken, Updates einspielen.",
+        "status": "grundwissen",
+        "source": "N/A",
+        "note": "Fachlich logisch und wirksam gegen unbefugten Zugriff über Standardzugangsdaten und Sicherheitslücken."
+      }
+    ],
+    "all_ok": false,
+    "first_pass": [
+      {
+        "claim": "In Firmen regeln Spezial-Computer Kühlung und Heizung; man nennt dies Operational Technology (OT).",
+        "status": "grundwissen",
+        "source": "-",
+        "note": "Korrektes Allgemeinwissen zur Definition von OT in der Gebäudeautomation."
+      },
+      {
+        "claim": "Typischer Angriffsvektor: Ungeschütztes System finden, Standard-Passwort nutzen und Einstellungen wie die Temperatur verändern.",
+        "status": "grundwissen",
+        "source": "-",
+        "note": "Fachlich korrekter Ablauf bei OT-Systemen mit Default-Zugangsdaten."
+      },
+      {
+        "claim": "IT-Angriffe stehlen/verändern vor allem Daten, während OT-Angriffe physische Geräte und Abläufe beeinträchtigen können.",
+        "status": "grundwissen",
+        "source": "-",
+        "note": "Standardmäßige Abgrenzung zwischen IT- und OT-Sicherheit (Cyber-Physikalische Auswirkungen)."
+      },
+      {
+        "claim": "Forschende zeigten 2024: Tausende Kühlsysteme weltweit waren ohne Passwort über Suchmaschinen erreichbar und steuerbar.",
+        "status": "unbelegt",
+        "source": "-",
+        "note": "Konkrete Zahlen, Jahreszahlen und Ereignisse/Studien erfordern einen Quellennachweis."
+      },
+      {
+        "claim": "Schutzmaßnahmen: Passwörter ändern, Fernzugriff sperren/absichern und Updates einspielen.",
+        "status": "grundwissen",
+        "source": "-",
+        "note": "Fachlich wirksame Empfehlungen gegen Angriffe auf ungeschützte OT-Schnittstellen."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 84,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 2: Begriff 'Operational Technology' bremst kurz ab, bevor der Kern erklärt wird."
+      ],
+      "hook_variants": [
+        "Hängt deine Heizung ohne Passwort direkt im Netz?",
+        "Was wäre, wenn Fremde deine Lüftung fernsteuern?",
+        "40.000 Gebäudesteuerungen stehen offen im Netz."
+      ],
+      "title_variants": [
+        "Warum gehackte Heizungen Firmen gefährden",
+        "Gefahr im Kühlschrank: OT-Lücken erklärt"
+      ],
+      "changes": [
+        "Text in Szene 2 und 5 leicht erweitert, um auf genau 106 Wörter zu kommen (42 Sekunden).",
+        "Begriff OT noch anschaulicher eingebunden."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Steuert jemand heimlich eure Firmen-Heizung?",
+        "Warum gehackte Heizungen Vorräte ruinieren",
+        "Steht eure Lüftung ohne Passwort im Netz?"
+      ],
+      "title_variants": [
+        "Gehackte Heizungen: Die unterschätzte Gefahr",
+        "Warum OT-Angriffe Firmen lahmlegen"
+      ],
+      "changes": [],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "EN: Titel mit Signatur: „OT Security: When HVAC Becomes an IT Risk | Bitey explains“",
+    "EN: Pflicht-Hashtags ergänzt: #infosec",
+    "DE Szene 1: „Ungeschützte Heizung“ → „Heizung offen im Netz“",
+    "EN Szene 1: „Exposed Heating“ → „Heating exposed online“"
+  ],
+  "art": [
+    "Szene 6: layers (stopped) – Die Schutzschichten zeigen anschaulich, wie Passwörter und Zugriffssperren Angriffe aus dem Internet auf die Kühlung abblocken.",
+    "Hintergrund-Motiv: shield"
+  ],
+  "sources": []
+}

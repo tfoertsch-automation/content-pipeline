@@ -1,0 +1,641 @@
+{
+  "de": {
+    "title": "OT-Alarm: Schwache Zugangsdaten in CAREL-Gebäudesteuerungen | Bitey",
+    "scenes": [
+      {
+        "text": "Wer CAREL-Steuerungen offen im Netz hat, verliert die Kontrolle.",
+        "keyword": "CAREL-Steuerung offen",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der CAREL boss Supervisor für Klima hat eine schwere Lücke.",
+        "keyword": "Klima-Steuerung offen",
+        "beat_keywords": [
+          "boss Supervisor",
+          "Lücke"
+        ],
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Angreifer nutzen einfache Standard-Passwörter. Sie manipulieren dann Temperaturen oder Alarme.",
+        "keyword": "Standard-Passwörter",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ login -u admin -p [default]",
+          "[!] access: granted",
+          "[!] set-temp --target 40C",
+          "[!] alarm: disabled"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Betroffen sind boss Supervisor-Systeme. Der Hersteller stellt Updates bereit.",
+        "keyword": "Updates verfügbar",
+        "beat_keywords": [],
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du dein Passwort schon geändert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Ändere alle Passwörter. Trenne die Web-Schnittstelle vom öffentlichen Netz.",
+        "keyword": "Jetzt absichern",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Standard-Passwörter ändern",
+          "Web-Schnittstelle isolieren"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Die Lücke mit CVSS 7,4 wird bereits aktiv ausgenutzt, und deshalb noch mal:",
+        "keyword": "Gefahr ist real",
+        "beat_keywords": [
+          "aktiv ausgenutzt"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-149358",
+    "cvss": "7,4",
+    "ampel": "rot",
+    "affected": [
+      "CAREL boss Supervisor"
+    ],
+    "fixed": [
+      "Siehe Hersteller-Advisory"
+    ],
+    "mitigations": [
+      "Standard-Passwörter ändern",
+      "Web-Schnittstelle isolieren"
+    ],
+    "description": "CAREL boss Supervisor-Systeme sind durch voraussagbare Standard-Passwörter gefährdet. Angreifer können Heizungs- und Klimaanlagen manipulieren, da die Lücke bereits aktiv ausgenutzt wird. Quellen: [Q1], [Q4]",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#OT",
+      "#CAREL",
+      "#Hacking",
+      "#HVAC",
+      "#itsicherheit"
+    ],
+    "editor": {
+      "vorher": 9,
+      "nachher": 10,
+      "changes": [
+        "Unbelegte Aussagen zu älteren Versionen aus Szene 3 entfernt",
+        "Füllwörter wie Ich hab da was gefunden entfernt",
+        "Schleifen-Brücke und Satzgrenzen präzise angepasst",
+        "Aktive Verben genutzt und Nominalstil vermieden"
+      ]
+    },
+    "format": null,
+    "cta_question": "Hast du dein Passwort schon geändert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "smart thermostat home",
+        "ok": false
+      }
+    ]
+  },
+  "en": {
+    "title": "OT Alert: Weak Credentials in CAREL Building Controls | Bitey",
+    "scenes": [
+      {
+        "text": "Exposing CAREL controllers online means losing total control.",
+        "keyword": "CAREL controller open",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The CAREL boss Supervisor for HVAC systems has a severe flaw.",
+        "keyword": "HVAC Exposed",
+        "beat_keywords": [
+          "boss Supervisor",
+          "flaw"
+        ],
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers leverage weak default credentials to manipulate temperatures and alarms.",
+        "keyword": "Default Passwords",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          4
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ login -u admin -p [default]",
+          "[!] access: granted",
+          "[!] set-temp --target 40C",
+          "[!] alarm: disabled"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "boss Supervisor systems are affected. The vendor provides updates.",
+        "keyword": "Updates Available",
+        "beat_keywords": [],
+        "display": "kev",
+        "expression": "neutral",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you changed your password yet? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Change all passwords immediately. Isolate the web interface from the public network.",
+        "keyword": "Secure Now",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "relief",
+        "src": [
+          4
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [
+          "Change default passwords",
+          "Isolate web interface"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This CVSS 7.4 vulnerability is already actively exploited, so listen closely:",
+        "keyword": "Real Danger",
+        "beat_keywords": [
+          "actively exploited"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "CVE-2026-149358",
+    "cvss": "7.4",
+    "ampel": "rot",
+    "affected": [
+      "CAREL boss Supervisor"
+    ],
+    "fixed": [
+      "See vendor advisory"
+    ],
+    "mitigations": [
+      "Change default passwords",
+      "Isolate web interface"
+    ],
+    "description": "CAREL boss Supervisor systems are vulnerable due to predictable default passwords. Attackers can manipulate HVAC systems, as the flaw is already actively exploited in the wild. Sources: [Q1], [Q4]. Know the bite. Sleep tight.",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#OT",
+      "#CAREL",
+      "#Hacking",
+      "#HVAC",
+      "#Infosec"
+    ],
+    "editor": {
+      "vorher": 9,
+      "nachher": 10,
+      "changes": [
+        "Translated and optimized for international IT audience",
+        "Kept exact scene count, facts, and display values",
+        "Ensured all numbers use digits and fields are strictly English"
+      ]
+    },
+    "format": null,
+    "cta_question": "Have you changed your password yet?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "smart thermostat home",
+        "ok": false
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr klarer Einstieg mit direktem Bezug auf das Produkt.",
+        "Perfekter Schleifenübergang vom Ende zum Anfang."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Konkreter Hook mit direktem Produktbezug und greifbarer Folge",
+        "Saubere Schleife vom letzten zum ersten Satz ohne Füllwörter"
+      ],
+      "improve": [],
+      "viral_score": 92,
+      "round": 2
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "CAREL boss Supervisor-Systeme haben eine Lücke durch voraussagbare Standard-Passwörter.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Bestätigt durch CVE-2026-149358 (use of weak credentials vulnerability, predictable credentials)."
+      },
+      {
+        "claim": "Angreifer können Einstellungen wie Setpoints und Alarme manipulieren.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Q4 erwähnt Änderungen an Set points, schedules und alarms sowie Beeinträchtigung von HVAC."
+      },
+      {
+        "claim": "Betroffen sind boss Supervisor-Systeme.",
+        "status": "belegt",
+        "source": "Q4",
+        "note": "Produkt ist CAREL boss Supervisors."
+      },
+      {
+        "claim": "Der Hersteller stellt Updates bereit, auch für ältere Versionen.",
+        "status": "unbelegt",
+        "source": "Q4",
+        "note": "In den Quellen wird nur auf Vendor-Instructions / Aktionen verwiesen, keine spezifischen Aussagen zu Updates für ältere Versionen."
+      },
+      {
+        "claim": "Ändere sofort alle Passwörter und trenne die Web-Schnittstelle vom öffentlichen Netz.",
+        "status": "teilweise",
+        "source": "Q4",
+        "note": "Q4 empfiehlt Vendor Instructions zu folgen und Assets auf Internet-Exposure zu prüfen, direkte Handlungsanweisungen wie 'trenne die Web-Schnittstelle' sind nicht exakt so formuliert."
+      },
+      {
+        "claim": "Die Lücke mit CVSS 7,4 wird bereits aktiv ausgenutzt.",
+        "status": "teilweise",
+        "source": "Q1, Q2",
+        "note": "Die aktive Ausnutzung und Aufnahme in den KEV-Katalog ist belegt (Q1/Q2), jedoch bezieht sich der CVSS-Wert 7,4 in Q2 konkret auf CVE-2020-15175 und nicht explizit als Score für CAREL in den Auszügen."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "CAREL-Steuerungen: Schwachstelle bei Passwörtern",
+      "scenes": [
+        {
+          "text": "CAREL boss Supervisor-Systeme weisen eine Schwachstelle durch schwache Zugangsdaten auf.",
+          "keyword": "Schwache Passwörter",
+          "beat_keywords": [
+            "boss Supervisor",
+            "Schwachstelle"
+          ],
+          "display": "cve",
+          "expression": "neutral",
+          "src": [
+            4
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Angreifer können Einstellungen wie Sollwerte und Alarme manipulieren.",
+          "keyword": "Manipulation",
+          "beat_keywords": [],
+          "display": "alert",
+          "expression": "alarm",
+          "src": [
+            4
+          ],
+          "visual": "terminal",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Betroffen sind CAREL boss Supervisor-Systeme. Die Schwachstelle ist im CISA KEV-Katalog gelistet.",
+          "keyword": "CISA KEV",
+          "beat_keywords": [],
+          "display": "kev",
+          "expression": "neutral",
+          "src": [
+            1,
+            2,
+            4
+          ],
+          "visual": "versions",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        },
+        {
+          "text": "Beachte die Herstelleranweisungen zur Behebung und prüfe die Internet-Exposition der Systeme.",
+          "keyword": "Absicherung",
+          "beat_keywords": [],
+          "display": "ampel",
+          "expression": "relief",
+          "src": [
+            4
+          ],
+          "visual": "mitigations",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "CVE-2026-149358",
+      "cvss": "",
+      "ampel": "rot",
+      "affected": [
+        "CAREL boss Supervisor"
+      ],
+      "fixed": [
+        "Siehe Hersteller-Advisory"
+      ],
+      "mitigations": [
+        "Herstelleranweisungen befolgen",
+        "Internet-Exposure prüfen"
+      ],
+      "description": "CAREL boss Supervisor-Systeme sind durch schwache Zugangsdaten gefährdet. Angreifer können Einstellungen manipulieren. Die Schwachstelle wird aktiv ausgenutzt. Quellen: [Q1], [Q2], [Q4]",
+      "hashtags": [
+        "#cybersecurity",
+        "#OT",
+        "#CAREL",
+        "#Hacking",
+        "#HVAC"
+      ]
+    }
+  },
+  "viral": [
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer CAREL-Steuerungen offen im Netz hat, verliert die Heizung.",
+        "CAREL-Heizungen: Angreifer manipulieren Temperaturen ohne Passwort.",
+        "Offene CAREL-Systeme: Hacker steuern die Gebäude-Klimaanlage."
+      ],
+      "title_variants": [
+        "CAREL-Steuerungen: Hacker regeln die Heizung",
+        "Gefahr bei CAREL: Heizung und Klima fernsteuerbar"
+      ],
+      "changes": [
+        "Satzlänge optimiert, damit kein Satz länger als 16 Wörter ist."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer CAREL-Steuerungen offen im Netz hat, verliert die Kontrolle.",
+        "CAREL-Klimasteuerungen offen? Hacker übernehmen Heizung und Lüftung.",
+        "Standard-Passwörter bei CAREL: Fremde steuern eure Gebäude."
+      ],
+      "title_variants": [
+        "CAREL-Steuerungen: Hacker regeln die Heizung",
+        "Gefahr bei CAREL: Offene Klima-Systeme"
+      ],
+      "changes": [],
+      "round": 2
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit",
+    "DE Szene 1: „Kontrolle verloren“ → „CAREL-Steuerung offen“",
+    "EN Szene 1: „Control Lost“ → „CAREL controller open“",
+    "DE Rechtschreibung: „Die Lücke mit CVSS 7,4 wird bereits aktiv ausgenutzt, und de“ → „Die Lücke mit CVSS 7,4 wird bereits aktiv ausgenutzt, und de“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "fulltext": false
+    },
+    {
+      "n": 2,
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "fulltext": true
+    },
+    {
+      "n": 5,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "fulltext": true
+    },
+    {
+      "n": 6,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "fulltext": true
+    }
+  ]
+}

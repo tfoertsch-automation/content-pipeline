@@ -1,0 +1,19 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": true,
+      "created": "2026-12-31T04:45:14.838009+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "improve": [
+        "Länge: 25 s (geschätzt) · Ziel 30–42 s"
+      ],
+      "title_de": "OT-Alarm: Schwache Zugangsdaten in CAREL-Gebäudesteuerungen | Bitey",
+      "title_en": "OT Alert: Weak Credentials in CAREL Building Controls | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}
