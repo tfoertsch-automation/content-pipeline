@@ -8,12 +8,12 @@
  "2026-12-31:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Überschriften: DE Szene 1: „Kontrolle verloren“ → „CAREL-Steuerung offen“; EN Sz",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2026-12-31T04:40:23.564446+00:00",
-  "updated": "2026-12-31T04:43:53.949528+00:00",
+  "updated": "2026-12-31T04:45:11.690324+00:00",
   "run": "52902840210"
  }
 }
