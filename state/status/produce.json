@@ -1,41 +1,31 @@
 {
   "stage": "produce",
-  "day": "2026-12-31",
-  "started": "2026-12-31T10:48:51.948100+00:00",
+  "day": "2027-01-01",
+  "started": "2027-01-01T06:41:21.551728+00:00",
   "ok": true,
   "jobs": [
     {
+      "kind": "threat",
+      "ok": true,
+      "version": 1,
+      "storyboard": true,
+      "title": "BSI-Warnung: Chrome und Edge dringend updaten | Bitey",
+      "factcheck_ok": false,
+      "viral": 90
+    },
+    {
       "kind": "explain",
       "ok": true,
-      "version": 4,
-      "title": "Smarte Gebäude gehackt | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-31-v4",
-      "factcheck_ok": true,
-      "voices": {
-        "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
-        "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
-      },
-      "score": 8,
-      "viral": 86,
-      "qa": {
-        "de": false,
-        "en": true
-      }
+      "version": 1,
+      "storyboard": true,
+      "title": "KI knackt PS5-Sicherheitschip | Bitey erklärt",
+      "factcheck_ok": false,
+      "viral": 92
     }
   ],
-  "finished": "2026-12-31T10:54:15.178454+00:00",
-  "version": 4,
-  "title": "Smarte Gebäude gehackt | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2026-12-31-v4",
-  "factcheck_ok": true,
-  "voices": {
-    "de": "gemini-3.8-flash-tts / Charon (Abgleich 93%)",
-    "en": "gemini-3.8-flash-tts / Charon (Abgleich 93%)"
-  },
-  "score": 8,
-  "viral": 86,
-  "qa": {
-    "de": false,
-    "en": true
-  }
+  "finished": "2027-01-01T07:15:20.126844+00:00",
+  "version": 1,
+  "title": "KI knackt PS5-Sicherheitschip | Bitey erklärt",
+  "factcheck_ok": false,
+  "viral": 92
 }

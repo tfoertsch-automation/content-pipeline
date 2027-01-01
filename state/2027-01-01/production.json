@@ -1,0 +1,17 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": false,
+      "created": "2027-01-01T07:03:05.146410+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "BSI-Warnung: Chrome und Edge dringend updaten | Bitey",
+      "title_en": "BSI Alert: Update Chrome and Edge Now | Bitey"
+    }
+  ],
+  "status": "awaiting_approval"
+}

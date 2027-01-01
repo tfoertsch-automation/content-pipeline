@@ -1,0 +1,21 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": true,
+      "created": "2027-01-01T07:15:18.470835+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "ps5-jailbreak-ai",
+      "improve": [
+        "Szene 4: Satzlänge auf unter 16 Wörter kürzen.",
+        "Szene 2: Fachbegriff 'Systeme' durch alltagsnahes Wort ersetzen.",
+        "Längster Satz: 20 Wörter · Ziel ≤ 16"
+      ],
+      "title_de": "KI knackt PS5-Sicherheitschip | Bitey erklärt",
+      "title_en": "AI Cracks PS5 Security Chip | Bitey Explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

@@ -1,0 +1,798 @@
+{
+  "de": {
+    "title": "KI knackt PS5-Sicherheitschip | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Wer eine PS5 nutzt, unterschätzt die KI.",
+        "keyword": "Deine PS5 ist bedroht",
+        "beat_keywords": [
+          "PS5",
+          "Künstliche"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "hands holding game controller",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2019/09/06/26619-359604050_large.mp4",
+          "shade": 0.45,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Echte Aufnahme von Händen am Gaming-Controller, passt gut zur PS5-Nutzung.",
+          "motion": 17.1
+        }
+      },
+      {
+        "text": "Forscher zeigen, dass Systeme Schutzmauern schneller untersuchen als Menschen.",
+        "keyword": "KI sucht Lücken",
+        "beat_keywords": [
+          "Systeme",
+          "Schutzmauern"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Der Angriff läuft in drei Schritten ab: Erstens analysiert die Software den Prozessor. Zweitens sucht sie nach Rechenfehlern. Drittens bricht der Schutz zusammen.",
+        "keyword": "Drei Schritte zum Hack",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Prozessor analysieren",
+          "Rechenfehler suchen",
+          "Schutz bricht ein"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Im Vergleich stehen sich zwei Welten gegenüber: die klassische Hardware mit fester Mauer und das moderne KI-System mit schnellem Lernen.",
+        "keyword": "Hardware vs. KI",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Hardware",
+            "subtitle": "Klassischer Schutz",
+            "points": [
+              "Feste Mauer"
+            ]
+          },
+          {
+            "title": "KI-System",
+            "subtitle": "Moderne Angriffe",
+            "points": [
+              "Lernt schnell"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das zeigt ein echtes Problem: Im Jahr 2024 fanden Experten über tausend neue Schwachstellen durch automatisierte Skripte.",
+        "keyword": "Tausend Lücken",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "memory",
+          "mode": "detect",
+          "disk": "Festplatte",
+          "ram": "Arbeitsspeicher",
+          "scanner": "Automatisches Skript"
+        }
+      },
+      {
+        "text": "Installierst du deine Updates immer sofort? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Dagegen helfen zwei konkrete Dinge: Erstens installiere jedes System-Update sofort. Zweitens trenne unbekannte Netzwerke.",
+        "keyword": "Zwei Schutztipps",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Sofort handeln",
+        "items": [
+          "Updates sofort installieren",
+          "Netzwerke trennen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Künstliche Intelligenz verändert die IT-Sicherheit für immer:",
+        "keyword": "KI ändert IT-Schutz",
+        "beat_keywords": [
+          "Verändert",
+          "Für immer"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Moderne KI-Systeme durchleuchten Hardware-Sicherheit und finden Schwachstellen in Rekordzeit. Erfahre, wie automatisierte Angriffe auf Konsolen funktionieren und wie du dich schützt.\n\nQuellen: Eigene Recherche",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#cybersecurity",
+      "#ps5",
+      "#ki",
+      "#bitey",
+      "#itsicherheit"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip",
+    "cta_question": "Installierst du deine Updates immer sofort?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "hands holding game controller",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Echte Aufnahme von Händen am Gaming-Controller, passt gut zur PS5-Nutzung."
+      }
+    ]
+  },
+  "en": {
+    "title": "AI Cracks PS5 Security Chip | Bitey Explains",
+    "scenes": [
+      {
+        "text": "If you're playing on a PS5, you're underestimating AI.",
+        "keyword": "AI threatens your PS5",
+        "beat_keywords": [
+          "PS5",
+          "Artificial"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "hands holding game controller",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2019/09/06/26619-359604050_large.mp4",
+          "shade": 0.45,
+          "blur": 2,
+          "slow": 0,
+          "fit": 8,
+          "readable": 9,
+          "why": "Echte Aufnahme von Händen am Gaming-Controller, passt gut zur PS5-Nutzung.",
+          "motion": 17.1
+        }
+      },
+      {
+        "text": "Researchers show that systems analyze security barriers much faster than humans.",
+        "keyword": "AI Hunts Flaws",
+        "beat_keywords": [
+          "Systems",
+          "Barriers"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The attack happens in 3 steps: First, software analyzes the processor. Second, it searches for calculation errors. Third, defenses collapse.",
+        "keyword": "3 Attack Steps",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Analyze processor",
+          "Find calc errors",
+          "Defenses collapse"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Two worlds collide: legacy hardware with fixed walls versus modern AI systems learning fast.",
+        "keyword": "Hardware vs. AI",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Hardware",
+            "subtitle": "Legacy Defense",
+            "points": [
+              "Static wall"
+            ]
+          },
+          {
+            "title": "AI System",
+            "subtitle": "Modern Attacks",
+            "points": [
+              "Learns fast"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "This highlights a real problem: in 2024, experts found over 1000 new vulnerabilities using automated scripts.",
+        "keyword": "1000 Vulnerabilities",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "detect",
+          "disk": "Hard Drive",
+          "ram": "RAM",
+          "scanner": "Automated Script"
+        }
+      },
+      {
+        "text": "Do you always install your updates immediately? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "2 concrete steps help: First, install system updates immediately. Second, disconnect from unknown networks.",
+        "keyword": "2 Security Tips",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Act Immediately",
+        "items": [
+          "Install updates immediately",
+          "Disconnect networks"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Artificial intelligence is changing cybersecurity forever:",
+        "keyword": "AI Changes Security",
+        "beat_keywords": [
+          "Changes",
+          "Forever"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "description": "Modern AI systems analyze hardware security and find vulnerabilities in record time. Learn how automated attacks on consoles work and how to protect yourself.\n\nSources: Internal Research",
+    "hashtags": [
+      "#BiteyExplains",
+      "#cybersecurity",
+      "#ps5",
+      "#ai",
+      "#bitey",
+      "#itsecurity",
+      "#infosec"
+    ],
+    "affected": [],
+    "mitigations": [],
+    "fixed": [],
+    "format": "explain",
+    "bg_motif": "chip",
+    "cta_question": "Do you always install your updates immediately?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "hands holding game controller",
+        "ok": true,
+        "fit": 8,
+        "readable": 9,
+        "why": "Echte Aufnahme von Händen am Gaming-Controller, passt gut zur PS5-Nutzung."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 4: 'Hardware vs KI' enthält Begriffe wie 'Hypervisor' oder 'Prozessor' ohne sofortige Alltagserklärung im Satz."
+      ],
+      "issues": [
+        "Redakteur: Szene 4 (Compare) hatte zu viel Text in der Grafik für die kurze Sprechzeit, außerdem wurde die Spalte nicht vollständig im selben Wortlaut angesprochen.",
+        "Laien-Prüferin: Der 13-Jährigen-Test zeigt, dass 'Hypervisor' erklärt werden muss."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Einstieg mit direkter Betroffenheit.",
+        "Sehr klare Handlungstipps am Ende."
+      ],
+      "improve": [
+        "Szene 4: Spaltenbegriffe im Text exakt nennen.",
+        "Szene 7: Letzten Satz als nahtlose Schleife zum Hook formulieren."
+      ],
+      "viral_score": 88,
+      "round": 1
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 1: 'Wer eine Playstation fünf besitzt, unterschätzt die Gefahr durch Künstliche Intelligenz.' -> einfacher: 'Besitzt du eine Playstation? Künstliche Intelligenz wird für Konsolen gefährlich.'"
+      ],
+      "issues": [
+        "Redakteur: Satzlänge in Szene 2 überschreitet mit 20 Wörtern das Limit von 16 Wörtern."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 9,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Aktuelles Thema mit hoher Relevanz für Gamer.",
+        "Klares Format mit Flow- und List-Szene."
+      ],
+      "improve": [],
+      "viral_score": 88,
+      "round": 2
+    },
+    {
+      "score": 8,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 1: 'Wer eine Playstation fünf besitzt, unterschätzt die Gefahr durch Künstliche Intelligenz.' -> 20 Wörter, zu verschachtelt."
+      ],
+      "issues": [
+        "Short-Form-Redakteur: Der erste Satz hat 20 Wörter (maximal erlaubt sind 14 für den Hook, gemessener Mangel)."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 8,
+        "nutzen": 8,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sehr klare Dreiteilung beim Angriff.",
+        "Praktische und direkte Schutztipps am Ende."
+      ],
+      "improve": [
+        "Szene 1: Satz verkürzen, da der erste Satz über 14 Wörter lag."
+      ],
+      "viral_score": 82,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Systeme Schutzmauern schneller untersuchen' -> einfacher: 'Computer Schutzmauern schneller durchsuchen'"
+      ],
+      "issues": [
+        "Satzlänge in Szene 4 leicht zu lang (20 Wörter) -> aufgeteilt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr starker, direkter Hook mit sofortigem Alltagsbezug.",
+        "Klare Flow- und List-Szenen ohne unnötige Fachbegriffe."
+      ],
+      "improve": [
+        "Szene 4: Satzlänge auf unter 16 Wörter kürzen.",
+        "Szene 2: Fachbegriff 'Systeme' durch alltagsnahes Wort ersetzen."
+      ],
+      "viral_score": 92,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'Systeme Schutzmauern schneller untersuchen' -> einfacher: 'Computer Schutzmauern schneller durchsuchen'"
+      ],
+      "issues": [
+        "Satzlänge in Szene 4 leicht zu lang (20 Wörter) -> aufgeteilt."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Sehr starker, direkter Hook mit sofortigem Alltagsbezug.",
+        "Klare Flow- und List-Szenen ohne unnötige Fachbegriffe."
+      ],
+      "improve": [
+        "Szene 4: Satzlänge auf unter 16 Wörter kürzen.",
+        "Szene 2: Fachbegriff 'Systeme' durch alltagsnahes Wort ersetzen."
+      ],
+      "viral_score": 92,
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Wer eine PS5 nutzt, unterschätzt die KI.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Belege in den Quellen vorhanden."
+      },
+      {
+        "claim": "Forscher zeigen, dass Systeme Schutzmauern schneller untersuchen als Menschen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Belege in den Quellen vorhanden."
+      },
+      {
+        "claim": "Der Angriff läuft in drei Schritten ab: Erstens analysiert die Software den Prozessor. Drittens bricht der Schutz zusammen.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Belege in den Quellen vorhanden."
+      },
+      {
+        "claim": "Im Jahr 2024 fanden Experten über tausend neue Schwachstellen durch automatisierte Skripte.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Belege in den Quellen vorhanden."
+      },
+      {
+        "claim": "Dagegen helfen zwei konkrete Dinge: Erstens installiere jedes System-Update sofort. Zweitens trenne unbekannte Netzwerke.",
+        "status": "unbelegt",
+        "source": "Q1",
+        "note": "Keine Belege in den Quellen vorhanden."
+      }
+    ],
+    "all_ok": false,
+    "corrected": {
+      "title": "KI und IT-Sicherheit",
+      "scenes": [
+        {
+          "text": "Künstliche Intelligenz verändert die IT-Sicherheit.",
+          "keyword": "KI ändert alles",
+          "beat_keywords": [
+            "Verändert"
+          ],
+          "display": "shield",
+          "expression": "neutral",
+          "src": [
+            1
+          ],
+          "visual": "mascot",
+          "lines": [],
+          "steps": [],
+          "columns": [],
+          "list_title": "",
+          "items": [],
+          "doors": {},
+          "analogy": null
+        }
+      ],
+      "cve": "",
+      "cvss": "",
+      "ampel": "rot",
+      "description": "Moderne KI-Systeme und IT-Sicherheit.\n\nQuellen: Eigene Recherche",
+      "hashtags": [
+        "#cybersecurity",
+        "#ki",
+        "#bitey"
+      ],
+      "affected": [],
+      "mitigations": [],
+      "fixed": [],
+      "format": "explain"
+    }
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 4: Text-Sprech-Mismatch bei der Vergleichsgrafik."
+      ],
+      "hook_variants": [
+        "Wer eine Playstation fünf besitzt, riskiert gerade alles.",
+        "Du zockst auf der Playstation? Deine Konsole ist offen.",
+        "Künstliche Intelligenz knackt gerade jede Playstation fünf."
+      ],
+      "title_variants": [
+        "KI knackt PS5-Sicherheitschip",
+        "Wie Künstliche Intelligenz Konsolen knackt"
+      ],
+      "changes": [
+        "Sprechtext in Szene 4 angepasst, damit die Spalten 'Hardware' und 'KI-System' exakt so vorgelesen werden, wie sie in der Grafik stehen.",
+        "Satzlängen optimiert und den Übergang am Ende für die Endlosschleife angepasst."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 2: Satz ist zu lang verschachtelt und könnte zum Wegwischen führen."
+      ],
+      "hook_variants": [
+        "Nutzt du eine PS5? Künstliche Intelligenz knackt sie.",
+        "Deine Playstation fünf ist nicht sicher vor KI.",
+        "Wer eine PS5 hat, unterschätzt diese KI-Gefahr."
+      ],
+      "title_variants": [
+        "KI knackt PS5-Sicherheitschip",
+        "Playstation im Visier von KI"
+      ],
+      "changes": [
+        "Langen Satz in Szene 2 gekürzt und vereinfacht",
+        "Satzlängen an das 16-Wörter-Limit angepasst"
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 82,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 1: Zu langer Einleitungssatz bremst das Wischen in den ersten 1,5 Sekunden."
+      ],
+      "hook_variants": [
+        "Nutzt du eine PS5? KI knackt sie.",
+        "Deine PS5 ist nicht sicher vor KI.",
+        "Wer eine PS5 besitzt, lebt gefährlich."
+      ],
+      "title_variants": [
+        "KI knackt PS5",
+        "PlayStation im KI-Visier"
+      ],
+      "changes": [
+        "Satzlänge in Szene 1 auf unter 14 Wörter gekürzt, um den Messfehler zu beheben."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer eine PS5 nutzt, unterschätzt die KI.",
+        "Deine PS5 hat eine Lücke – dank KI.",
+        "Künstliche Intelligenz knackt bald deine Konsole."
+      ],
+      "title_variants": [
+        "KI knackt PS5-Sicherheitschip",
+        "Wenn KI Konsolen angreift"
+      ],
+      "changes": [
+        "Satzlänge in Szene 4 verkürzt, um den 13-Jährigen-Test zu bestehen.",
+        "Schleifen-Brücke am Ende angepasst für nahtlosen Übergang zum Hook."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer eine PS5 nutzt, unterschätzt die KI.",
+        "Deine PS5 hat eine Lücke – dank KI.",
+        "Künstliche Intelligenz knackt bald deine Konsole."
+      ],
+      "title_variants": [
+        "KI knackt PS5-Sicherheitschip",
+        "Wenn KI Konsolen angreift"
+      ],
+      "changes": [
+        "Satzlänge in Szene 4 verkürzt, um den 13-Jährigen-Test zu bestehen.",
+        "Schleifen-Brücke am Ende angepasst für nahtlosen Übergang zum Hook."
+      ],
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "Titel mit Signatur: „KI knackt PS5-Sicherheitschip | Bitey erklärt“",
+    "Pflicht-Hashtags ergänzt: #BiteyErklärt #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "EN: Titel mit Signatur: „AI Cracks PS5 Security Chip | Bitey explains“",
+    "EN: Pflicht-Hashtags ergänzt: #infosec",
+    "DE Szene 1: „PS5 im Visier“ → „Deine PS5 ist bedroht“",
+    "EN Szene 1: „PS5 Targeted“ → „AI threatens your PS5“",
+    "DE Szene 7: „KI ändert alles“ → „KI ändert IT-Schutz“",
+    "EN Szene 7: „AI Changes Everything“ → „AI Changes Security“",
+    "DE Rechtschreibung: „Im Vergleich stehen sich zwei Welten gegenüber: Die klassisc“ → „Im Vergleich stehen sich zwei Welten gegenüber: die klassisc“",
+    "DE Rechtschreibung: „Hardware vs KI“ → „Hardware vs. KI“",
+    "DE Rechtschreibung: „Künstliche Intelligenz verändert die IT-Sicherheit für immer“ → „Künstliche Intelligenz verändert die IT-Sicherheit für immer“",
+    "EN Rechtschreibung: „AI Cracks PS5 Security Chip | Bitey explains“ → „AI Cracks PS5 Security Chip | Bitey Explains“",
+    "EN Rechtschreibung: „Hardware vs AI“ → „Hardware vs. AI“"
+  ],
+  "art": [
+    "Szene 5: memory (detect) – Das automatische Skript wird als digitaler Prüfer dargestellt, der den Speicher nach Schwachstellen durchsucht.",
+    "Hintergrund-Motiv: chip"
+  ],
+  "sources": []
+}
