@@ -4,16 +4,5 @@
    "2027-01-01 Erklärvideo"
   ],
   "updated": "2027-01-01T06:41:21.551784+00:00"
- },
- "2027-01-01:threat": {
-  "version": 1,
-  "stage": "storyboard",
-  "step": "Storyboard zeichnen & senden",
-  "detail": "",
-  "n": 6,
-  "of": 6,
-  "started": "2027-01-01T06:41:23.821040+00:00",
-  "updated": "2027-01-01T07:03:01.270817+00:00",
-  "run": "53101961260"
  }
 }
