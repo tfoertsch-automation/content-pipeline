@@ -11,6 +11,17 @@
       "improve": [],
       "title_de": "BSI-Warnung: Chrome und Edge dringend updaten | Bitey",
       "title_en": "BSI Alert: Update Chrome and Edge Now | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2027-01-01T07:23:37.750459+00:00",
+      "held": false,
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2027-01-01-v2",
+      "topic_id": null,
+      "improve": [],
+      "title_de": "BSI-Warnung: Chrome und Edge dringend updaten | Bitey",
+      "title_en": "BSI Alert: Update Chrome and Edge Now | Bitey"
     }
   ],
   "status": "awaiting_approval"

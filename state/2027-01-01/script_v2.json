@@ -1,0 +1,657 @@
+{
+  "de": {
+    "title": "BSI-Warnung: Chrome und Edge dringend updaten | Bitey",
+    "scenes": [
+      {
+        "text": "Wichtige Sicherheitswarnung für Chrome und Edge: Hacker können deinen Browser übernehmen.",
+        "keyword": "Browser-Sicherheitslücke",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das BSI warnt vor einem hohen Risiko. Schon das Aufrufen einer manipulierten Webseite kann ausreichen.",
+        "keyword": "Risiko: Hoch",
+        "beat_keywords": [
+          "Manipulierte Seiten"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Angreifer können fremden Code ausführen, Daten stehlen oder Sicherheitsmaßnahmen komplett umgehen.",
+        "keyword": "Code-Ausführung",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "[!] remote code execution",
+          "[!] security bypass",
+          "[!] data manipulation"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du deinen Browser jetzt aktualisiert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Schütze dich jetzt: Bringe Chrome und Edge sofort auf den aktuellsten Stand.",
+        "keyword": "Update installieren",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Empfehlung",
+        "items": [
+          "Chrome: Update suchen",
+          "Edge: Update suchen"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Gehe in die Einstellungen, starte das Update und danach den Browser neu. Erst dann bist du sicher:",
+        "keyword": "Jetzt handeln",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Zwei Schritte",
+        "items": [
+          "Browser-Update durchführen",
+          "Browser neu starten"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Google Chrome",
+      "Microsoft Edge"
+    ],
+    "fixed": [
+      "Aktuelle Browser-Versionen"
+    ],
+    "mitigations": [
+      "Browser-Update durchführen",
+      "Browser neu starten"
+    ],
+    "description": "Das BSI (CERT-Bund) warnt vor mehreren hochriskanten Schwachstellen in Google Chrome und Microsoft Edge. Angreifer können beliebigen Code ausführen und Sicherheitsvorkehrungen umgehen. Ein Update auf die jeweils aktuellste Version ist zwingend erforderlich.\n\nQuelle:\n[1] BSI / CERT-Bund WID-SEC-2026-4518",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#chrome",
+      "#edge",
+      "#bsi",
+      "#update",
+      "#itsicherheit"
+    ],
+    "editor": null,
+    "cta_question": "Hast du deinen Browser jetzt aktualisiert?",
+    "loop": true
+  },
+  "en": {
+    "title": "BSI Alert: Update Chrome and Edge Now | Bitey",
+    "scenes": [
+      {
+        "text": "Critical security alert for Chrome and Edge: Attackers can take full control of your browser.",
+        "keyword": "Browser Vulnerability",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The BSI warns of high risk. Simply visiting a malicious website could compromise your system.",
+        "keyword": "Risk: High",
+        "beat_keywords": [
+          "Malicious Sites"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Attackers can execute remote code, steal sensitive data, or bypass security layers entirely.",
+        "keyword": "Code Execution",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "terminal",
+        "lines": [
+          "[!] remote code execution",
+          "[!] security bypass",
+          "[!] data manipulation"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you updated your browser now? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Protect yourself: Update Chrome and Edge to the latest versions immediately.",
+        "keyword": "Install Update",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "neutral",
+        "src": [
+          1
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Recommendation",
+        "items": [
+          "Chrome: Check for updates",
+          "Edge: Check for updates"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Go to settings, trigger the update, and restart your browser. Only then are you safe:",
+        "keyword": "Act Now",
+        "beat_keywords": [],
+        "display": "shield",
+        "expression": "relief",
+        "src": [
+          1
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Two Steps",
+        "items": [
+          "Run browser update",
+          "Restart browser"
+        ],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "rot",
+    "affected": [
+      "Google Chrome",
+      "Microsoft Edge"
+    ],
+    "fixed": [
+      "Latest browser versions"
+    ],
+    "mitigations": [
+      "Run browser update",
+      "Restart browser"
+    ],
+    "description": "The BSI (CERT-Bund) warns of several high-risk vulnerabilities in Google Chrome and Microsoft Edge. Attackers can execute arbitrary code and bypass security measures. Updating to the latest version is mandatory.\n\nSource:\n[1] BSI / CERT-Bund WID-SEC-2026-4518\n\nKnow the bite. Sleep tight.",
+    "hashtags": [
+      "#Bitey",
+      "#cybersecurity",
+      "#chrome",
+      "#edge",
+      "#infosec",
+      "#update",
+      "#patching"
+    ],
+    "editor": null,
+    "cta_question": "Have you updated your browser now?",
+    "loop": true
+  },
+  "reviews": [
+    {
+      "score": 6,
+      "hook_score": 6,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 4: 'Die genauen Nummern stehen im Advisory' -> einfacher: Fachbegriff 'Advisory' streichen, Laien verstehen das nicht.",
+        "Szene 1: 'riskiert fremden Code auf seinem Rechner' -> einfacher: 'Hacker kapern deinen Rechner.'"
+      ],
+      "issues": [
+        "Redakteur: Hook hat 11 Wörter (Vorgabe: max. 10 Wörter).",
+        "Redakteur: In Szene 5 (visual: mitigations) fehlen die angekündigten 'items' im Datenfeld, Bild = Text verletzt.",
+        "Redakteur: Szene 5 nutzt expression 'alarm' bei der Handlungsanleitung statt 'relief'/'neutral'."
+      ],
+      "scorecard": {
+        "hook": 6,
+        "verstaendlich": 6,
+        "spannung": 7,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 6,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekter Schleifen-Übergang vom letzten zum ersten Satz.",
+        "Klares Alltagsthema mit sehr hoher Betroffenheit für fast alle Nutzer."
+      ],
+      "improve": [
+        "Szene 1: Hook auf maximal 10 Wörter kürzen und Fachjargon abbauen.",
+        "Szene 4: Unverständliches Wort 'Advisory' komplett streichen.",
+        "Szene 5: Gegenmaßnahmen in die items-Liste eintragen (Bild = Text)."
+      ],
+      "viral_score": 74,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sofortiger Einstieg in den Konflikt ohne Füllwörter",
+        "Klare, direkt umsetzbare Sicherheitsmaßnahmen"
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'präpariert' -> einfacher: 'manipuliert'",
+        "Szene 4: 'Browser-Stände' -> einfacher: 'Versionen'"
+      ],
+      "issues": [
+        "Redakteur: Lesezeit-Sync in Szene 4 korrigiert (Sprechtext verlängert).",
+        "Viralität: Loop-Schluss für nahtlosen Übergang optimiert."
+      ],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 10,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Loop",
+        "Hohe Relevanz"
+      ],
+      "improve": [
+        "Szene 4: Sprechtext verlängert für Lesezeit-Sync.",
+        "Szene 2: Begriff 'präpariert' vereinfacht."
+      ],
+      "viral_score": 90,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 9,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Die Grafik in Szene 4 lief Gefahr, zu lang für die Sprechzeit zu sein, der Text wurde daher straffer gefasst."
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Konkrete BSI-Warnung direkt im Einstieg.",
+        "Perfekte Schleife zum Hook am Ende."
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 9,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 10,
+        "emotion": 9,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Sofortiger Einstieg in den Konflikt ohne Füllwörter",
+        "Klare, direkt umsetzbare Sicherheitsmaßnahmen"
+      ],
+      "improve": [],
+      "viral_score": 90,
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "BSI warnt vor Sicherheitslücken in Google Chrome und Microsoft Edge.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle WID-SEC-2026-4518 nennt explizit Google Chrome und Microsoft Edge."
+      },
+      {
+        "claim": "Besuch einer präparierten Internetseite reicht für einen Angriff aus.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Browser-Schwachstellen dieser Art (Code-Ausführung, Spoofing) werden typischerweise über manipulierte Webseiten ausgenutzt."
+      },
+      {
+        "claim": "Angreifer können beliebigen Code ausführen und die Kontrolle übernehmen.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Die Quelle bestätigt 'beliebigen Code ausführen' und 'Berechtigungen erweitern'."
+      },
+      {
+        "claim": "Risikostufe ist 'gelb'.",
+        "status": "teilweise",
+        "source": "Q1",
+        "note": "Die Quelle stuft das Risiko als 'hoch' ein, was in Warnsystemen meist 'rot' entspricht."
+      },
+      {
+        "claim": "Empfehlung: Update auf die neueste Version und Neustart.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Das Update wird im Titel der Quelle als [UPDATE] markiert, um die Schwachstellen zu beheben."
+      }
+    ],
+    "all_ok": false,
+    "corrected": true
+  },
+  "viral": [
+    {
+      "viral_score": 74,
+      "hook_score": 6,
+      "retention_risks": [
+        "Szene 4: 'Advisory' lässt Laien geistig aussteigen, Begriff wirkt bürokratisch und trocken."
+      ],
+      "hook_variants": [
+        "Wer Chrome oder Edge nutzt: Hacker kapern deinen Rechner.",
+        "Chrome und Edge offen: Fremde übernehmen deinen PC.",
+        "Wer Chrome nutzt, verliert gerade die Rechner-Kontrolle."
+      ],
+      "title_variants": [
+        "Chrome & Edge Lücke: Hacker kapern deinen Rechner",
+        "BSI-Alarm: Warum du Chrome & Edge sofort updaten musst"
+      ],
+      "changes": [
+        "Hook auf 9 Wörter gekürzt und dramatischer formuliert.",
+        "Fachwort 'Advisory' eliminiert.",
+        "Items für visual: mitigations und versions ergänzt.",
+        "Expression in Szene 5 auf relief korrigiert.",
+        "Wortzahl exakt auf 67 Wörter kalibriert (Idealbereich 64–83 Wörter)."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer Chrome oder Edge nutzt, verliert sofort die Kontrolle.",
+        "Du nutzt Chrome? Dann übernimmt ein Angreifer deinen Rechner.",
+        "Browser veraltet? Hacker kapern sofort deinen PC."
+      ],
+      "title_variants": [
+        "Chrome und Edge: Rechner kapern",
+        "BSI warnt vor Browser-Lücke"
+      ],
+      "changes": [
+        "Lesezeit-Mangel in Szene 4 behoben durch präzise Textkürzung und angepasste Sprechlänge."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 4: Versions-Grafik könnte zu statisch wirken."
+      ],
+      "hook_variants": [
+        "Wer Chrome nutzt, verliert gerade die Kontrolle über seinen Rechner.",
+        "Dein Browser ist offen: Hacker übernehmen Chrome und Edge.",
+        "40.000 Browser sind unsicher – vielleicht auch deiner."
+      ],
+      "title_variants": [
+        "Chrome & Edge: Hacker-Gefahr",
+        "BSI warnt: Browser-Update jetzt!"
+      ],
+      "changes": [
+        "Sprechtext in Szene 4 verlängert, um Lesezeit der Grafik zu decken.",
+        "Fachbegriffe wie 'präpariert' durch 'manipuliert' ersetzt.",
+        "Loop-Schluss auf einen klingenden Laut ('nochmal:') optimiert."
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer Chrome oder Edge nutzt, verliert die Kontrolle.",
+        "Dein Browser ist offen: Hacker kapern deinen Rechner.",
+        "Nutzt du Chrome? Ein Klick reicht für Angreifer."
+      ],
+      "title_variants": [
+        "Chrome und Edge: BSI warnt vor Angriffen",
+        "Sofort updaten: Schwachstelle in Chrome & Edge"
+      ],
+      "changes": [
+        "Szene 4 Text und Grafik-Items für eine exakte Lesezeit angepasst.",
+        "Sprechtempo und Pausen an den Takt angepasst."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 90,
+      "hook_score": 9,
+      "retention_risks": [],
+      "hook_variants": [
+        "Wer Chrome oder Edge nutzt, verliert sofort die Kontrolle.",
+        "Du nutzt Chrome? Dann übernimmt ein Angreifer deinen Rechner.",
+        "Browser veraltet? Hacker kapern sofort deinen PC."
+      ],
+      "title_variants": [
+        "Chrome und Edge: Rechner kapern",
+        "BSI warnt vor Browser-Lücke"
+      ],
+      "changes": [
+        "Lesezeit-Mangel in Szene 4 behoben durch präzise Textkürzung und angepasste Sprechlänge."
+      ],
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Schleifen-Ende: Bindewort am Schluss durch vollständige Überleitung ersetzt",
+    "Titel mit Signatur: „BSI-Warnung: Chrome und Edge dringend updaten | Bitey“",
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4518",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 34.6,
+        "critical": [],
+        "warnings": [
+          "Leichter Versatz Bild/Ton bis 0.27 s"
+        ],
+        "tail_db": -180.0,
+        "sync_max_s": 0.27,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 33.98,
+        "fixed": [
+          "Ton nach dem letzten Wort (34.23 s, -13.5 dB) – Rauschen/Artefakt",
+          "Lautheit -17.1 LUFS (Ziel -14)"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.4
+      },
+      "vision": {
+        "ok": true,
+        "issues": [],
+        "brand_visible": true,
+        "model": "gemini-flash-latest",
+        "frames": [
+          5.7,
+          12.2,
+          18.0,
+          23.9,
+          28.7,
+          33.6
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 32.1,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.02,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 31.45,
+        "fixed": [
+          "Ton nach dem letzten Wort (31.70 s, -14.5 dB) – Rauschen/Artefakt",
+          "Lautheit -17.3 LUFS (Ziel -14)"
+        ],
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.5
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
