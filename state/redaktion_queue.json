@@ -545,7 +545,7 @@
       "layout"
     ],
     "queued": "2027-01-01T07:15:18.112948+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Nachbessern: Längster Satz: 20 Wörter · Ziel ≤ 16",
       "received": "2027-01-01T07:15:18.112777+00:00",
@@ -553,6 +553,7 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "nachtraege": []
+    "nachtraege": [],
+    "claimed_at": "2027-01-01T08:02:29.227535+00:00"
   }
 ]
