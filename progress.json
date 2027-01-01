@@ -7,11 +7,11 @@
   "version": 1,
   "stage": "storyboard",
   "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Rechtschreibung: 5 Korrektur(en)",
+  "detail": "Clip-Agent prüft Szene 1: hands holding game controller",
   "n": 5,
   "of": 6,
   "started": "2027-01-01T07:03:08.590451+00:00",
-  "updated": "2027-01-01T07:14:30.825830+00:00",
+  "updated": "2027-01-01T07:14:50.163949+00:00",
   "run": "53101961260"
  }
 }
