@@ -445,7 +445,7 @@ def status_text(day: str) -> str:
     live = progress.read()
     queue = (live.get("_queue") or {}).get("items") or []
     lines = ["<b>Stand</b>"]
-    for x in [day, *[b for b in backfill_days() if b != day]]:
+    for x in [day, *[b for b in backfill_days() if b != day and not day_done(STATE / b)]]:
         dx = STATE / x
         if not (dx / "topics.json").exists():
             lines.append(f"{x}: noch kein Briefing")
@@ -459,6 +459,8 @@ def status_text(day: str) -> str:
             if not p.exists() or (kind == "threat" and ch.get("skip")) or (kind == "explain" and not ch.get("explainer")):
                 continue
             pr = json.loads(p.read_text())
+            if pr.get("status") == "duplicate":
+                continue  # bewusst gestoppt – kein offener Punkt
             v = pr["versions"][-1] if pr["versions"] else {}
             what = "Storyboard" if v.get("storyboard") else (f"Video v{v.get('version')}" if v else "")
             key = f"{x}:{kind}"
@@ -502,8 +504,8 @@ def day_done(d: Path) -> bool:
         if not want:
             continue
         p = files(d, kind)["prod"]
-        if not p.exists() or json.loads(p.read_text()).get("status") != "approved":
-            return False
+        if not p.exists() or json.loads(p.read_text()).get("status") not in ("approved", "duplicate"):
+            return False  # Duplikate sind erledigt (wurden bewusst gestoppt)
     return True
 
 
