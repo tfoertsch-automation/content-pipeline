@@ -174,7 +174,7 @@
       "layout"
     ],
     "queued": "2026-12-27T09:50:06.415504+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Nachbessern: Schutzmaßnahmen: nur 1 Maßnahme(n) – mind. 2 konkrete Schritte (Update + Sofortmaßnahme)",
       "received": "2026-12-27T09:50:06.415381+00:00",
@@ -183,7 +183,9 @@
       "from_storyboard": false
     },
     "nachtraege": [],
-    "claimed_at": "2026-12-27T10:02:31.266427+00:00"
+    "claimed_at": "2026-12-27T10:02:31.266427+00:00",
+    "done": "2027-01-01T03:26:30.119537+00:00",
+    "note": "Nachgetragen in der Lernsession 01.01.2027: Punkte am 27.12. behoben (siehe lektionen.md), Video freigegeben (Bug des Tages v4, Erklärvideo v3)."
   },
   {
     "day": "2026-12-27",
@@ -195,7 +197,7 @@
       "layout"
     ],
     "queued": "2026-12-27T09:52:25.577502+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Nachbessern: Längster Satz: 27 Wörter · Ziel ≤ 16; Echtes Beispiel: kein realer Vorfall mit Jahr (z. B. „2024 bei Booking.com …“)",
       "received": "2026-12-27T09:52:25.577347+00:00",
@@ -204,7 +206,9 @@
       "from_storyboard": false
     },
     "nachtraege": [],
-    "claimed_at": "2026-12-27T10:02:31.266427+00:00"
+    "claimed_at": "2026-12-27T10:02:31.266427+00:00",
+    "done": "2027-01-01T03:26:30.119537+00:00",
+    "note": "Nachgetragen in der Lernsession 01.01.2027: Punkte am 27.12. behoben (siehe lektionen.md), Video freigegeben (Bug des Tages v4, Erklärvideo v3)."
   },
   {
     "day": "2026-12-27",
@@ -216,7 +220,7 @@
       "layout"
     ],
     "queued": "2026-12-27T10:32:02.446747+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Nachbessern: Bildprüfung: 1 Fehler: Hintergrund ist eine flache Illustration, kein 'echter Stock (3 Kleinigkeit(en))",
       "received": "2026-12-27T10:32:02.446577+00:00",
@@ -225,7 +229,9 @@
       "from_storyboard": false
     },
     "nachtraege": [],
-    "claimed_at": "2026-12-27T10:33:02.995146+00:00"
+    "claimed_at": "2026-12-27T10:33:02.995146+00:00",
+    "done": "2027-01-01T03:26:30.119537+00:00",
+    "note": "Nachgetragen in der Lernsession 01.01.2027: Punkte am 27.12. behoben (siehe lektionen.md), Video freigegeben (Bug des Tages v4, Erklärvideo v3)."
   },
   {
     "day": "2026-12-27",
@@ -237,7 +243,7 @@
       "layout"
     ],
     "queued": "2026-12-27T10:39:43.317137+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Nachbessern: Ende ohne Rauschen: Rauschen nach dem letzten Wort",
       "received": "2026-12-27T10:39:43.317015+00:00",
@@ -246,7 +252,9 @@
       "from_storyboard": false
     },
     "nachtraege": [],
-    "claimed_at": "2026-12-27T10:48:36.387561+00:00"
+    "claimed_at": "2026-12-27T10:48:36.387561+00:00",
+    "done": "2027-01-01T03:26:30.119537+00:00",
+    "note": "Nachgetragen in der Lernsession 01.01.2027: Punkte am 27.12. behoben (siehe lektionen.md), Video freigegeben (Bug des Tages v4, Erklärvideo v3)."
   },
   {
     "day": "2026-12-28",
