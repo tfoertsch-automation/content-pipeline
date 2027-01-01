@@ -22,7 +22,7 @@
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 102
+        "views": 103
       }
     },
     {
@@ -254,7 +254,7 @@
       "youtube_de": {
         "id": "epYeCUlDDsU",
         "published": "2026-12-22T16:25:07Z",
-        "views": 123
+        "views": 127
       },
       "youtube_en": {
         "id": "QYnFjzUNVVY",
@@ -469,7 +469,7 @@
       "youtube_de": {
         "id": "SFmjBxBHfqA",
         "published": "2026-12-26T21:27:28Z",
-        "views": 84
+        "views": 85
       },
       "youtube_en": {
         "id": "aiUz7LmPUUU",
@@ -630,7 +630,7 @@
       "youtube_de": {
         "id": "M2Zxci0KwB4",
         "published": "2026-12-30T15:25:05Z",
-        "views": 99
+        "views": 100
       },
       "youtube_en": {
         "id": "NixUxvuVMdE",
@@ -678,7 +678,7 @@
       "youtube_de": {
         "id": "NHhmLQLGneI",
         "published": "2026-12-31T08:38:00Z",
-        "views": 40
+        "views": 42
       },
       "youtube_en": {
         "id": "CCjbp6ANNC8",
@@ -708,7 +708,7 @@
       "youtube_en": {
         "id": "oZlj5kxQEa4",
         "published": "2026-12-31T23:20:08Z",
-        "views": 12
+        "views": 15
       }
     },
     {
@@ -722,7 +722,17 @@
       "topic_id": "",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2027-01-01-v2",
-      "handed_over": "2027-01-01T07:26:53.765978+00:00"
+      "handed_over": "2027-01-01T07:26:53.765978+00:00",
+      "youtube_de": {
+        "id": "vDZpcnKqZAs",
+        "published": "2027-01-01T08:11:26Z",
+        "views": 77
+      },
+      "youtube_en": {
+        "id": "msqlTRMP5k8",
+        "published": "2027-01-01T08:54:12Z",
+        "views": 16
+      }
     },
     {
       "key": "2027-01-01:explain",
@@ -738,5 +748,5 @@
       "handed_over": "2027-01-01T08:42:45.771833+00:00"
     }
   ],
-  "youtube_sync": "2027-01-01T06:55:32.843198+00:00"
+  "youtube_sync": "2027-01-01T10:55:32.425538+00:00"
 }
