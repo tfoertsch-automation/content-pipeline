@@ -1,0 +1,927 @@
+[
+  {
+    "id": "CVE-2026-107101",
+    "kind": "cve",
+    "score": 119.2,
+    "kev": {
+      "cve": "CVE-2026-107101",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+    },
+    "epss": {
+      "CVE-2026-107101": 0.01346
+    },
+    "cvss": {
+      "CVE-2026-107101": {
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: River-1-Base: 2.66T-parameter open-weight model",
+      "Hacker News: Opus 5.6 fakes logs, adds censorship in prompt files and breaks CI if you revert"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vul",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-30T12:00:00+00:00"
+      },
+      {
+        "source": "The Hacker News",
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - ",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "published": "2026-12-31T08:48:35+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-13403",
+    "kind": "cve",
+    "score": 104.5,
+    "kev": {
+      "cve": "CVE-2026-13403",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+    },
+    "epss": {
+      "CVE-2026-13403": 0.0167
+    },
+    "cvss": {
+      "CVE-2026-13403": {
+        "score": 10.0,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: River-1-Base: 2.66T-parameter open-weight model",
+      "Hacker News: Opus 5.6 fakes logs, adds censorship in prompt files and breaks CI if you revert"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vul",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-30T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-149566",
+    "kind": "cve",
+    "score": 103.5,
+    "kev": {
+      "cve": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+    },
+    "epss": {
+      "CVE-2026-149566": 0.02206
+    },
+    "cvss": {
+      "CVE-2026-149566": {
+        "score": 7.2,
+        "severity": "HIGH",
+        "version": "3.1"
+      }
+    },
+    "community": [
+      "Hacker News: River-1-Base: 2.66T-parameter open-weight model",
+      "Hacker News: OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "Hacker News: Opus 5.6 fakes logs, adds censorship in prompt files and breaks CI if you revert"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vul",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-30T12:00:00+00:00"
+      },
+      {
+        "source": "SecurityWeek",
+        "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+        "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+        "published": "2026-12-31T10:30:44+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-94182",
+    "kind": "cve",
+    "score": 101.7,
+    "kev": {
+      "cve": "CVE-2026-94182",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
+    },
+    "epss": {
+      "CVE-2026-94182": 0.01693
+    },
+    "cvss": {
+      "CVE-2026-94182": {
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: River-1-Base: 2.66T-parameter open-weight model",
+      "Hacker News: Opus 5.6 fakes logs, adds censorship in prompt files and breaks CI if you revert"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vul",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-30T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-107105",
+    "kind": "cve",
+    "score": 101.2,
+    "kev": {
+      "cve": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+    },
+    "epss": {
+      "CVE-2026-107105": 0.01399
+    },
+    "cvss": {
+      "CVE-2026-107105": {
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: River-1-Base: 2.66T-parameter open-weight model",
+      "Hacker News: Opus 5.6 fakes logs, adds censorship in prompt files and breaks CI if you revert"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vul",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-30T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160616",
+    "kind": "cve",
+    "score": 92.7,
+    "kev": {
+      "cve": "CVE-2026-160616",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
+    },
+    "epss": {
+      "CVE-2026-160616": 0.00983
+    },
+    "cvss": {
+      "CVE-2026-160616": {
+        "score": 7.1,
+        "severity": "HIGH",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: River-1-Base: 2.66T-parameter open-weight model",
+      "Hacker News: Opus 5.6 fakes logs, adds censorship in prompt files and breaks CI if you revert"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vul",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "published": "2026-12-30T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 80.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen und einen Denial of Service Zustand herbeizuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5600",
+        "published": "2026-12-31T08:12:51+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+        "published": "2026-12-31T08:12:47+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff oder nicht spezifierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4655",
+        "published": "2026-12-31T08:12:24+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Code als root auszuführen und um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4695",
+        "published": "2026-12-31T08:12:23+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "published": "2026-12-31T08:12:21+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 73.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um möglicherweise einen Denial-of-Service-Zustand zu verursachen, Speicherschutzmechanismen zu umgehen, Daten zu manipulieren oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4816",
+        "published": "2026-12-31T08:12:25+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4414",
+        "published": "2026-12-31T08:11:56+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3951",
+        "published": "2026-12-31T08:11:51+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
+        "published": "2026-12-31T08:11:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel möglicherweise ausnutzen, um Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, den Speicher zu beschädigen, Denial-of-Service-Zustände zu verursachen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3444",
+        "published": "2026-12-31T08:11:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen erm gliche",
+    "kind": "event",
+    "score": 71.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5495",
+        "published": "2026-12-31T08:12:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4873",
+        "published": "2026-12-31T08:12:26+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4573",
+        "published": "2026-12-31T08:12:20+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Auslösung eines Denial-of-Service-Angriffs, die Manipulation oder Offenlegung von Daten, die Ausführung von beliebigem Code, die Erlangung erweiterter Berechtigungen oder die Umgehung von Sicher",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4302",
+        "published": "2026-12-31T08:11:53+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4224",
+        "published": "2026-12-31T08:11:52+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch google chrome microsoft edge mehrere schwachstel",
+    "kind": "event",
+    "score": 59.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "Hacker News: Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "Hacker News: Google Glasses",
+      "Hacker News: Microsoft's AI Chief: 15 predictions for 2027"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Google Chrome / Microsoft Edge: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome / Microsoft Edge ausnutzen, um möglicherweise beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, einen Denial-of-Service-Zustand auszulösen, Spoofing-Angriffe durchzuführen oder andere, nicht näher spezifiziert",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4518",
+        "published": "2026-12-30T08:33:04+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-160777",
+    "kind": "cve",
+    "score": 57.0,
+    "kev": {
+      "cve": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "date_added": "2026-12-31",
+      "due_date": "2027-01-03",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+    },
+    "epss": {
+      "CVE-2026-160777": 0.01446
+    },
+    "cvss": null,
+    "community": [
+      "Hacker News: Opus 5.6 fakes logs, adds censorship in prompt files and breaks CI if you revert"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+        "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses ",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "published": "2026-12-31T12:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic confirms failed cyberattacks amid google ai breach",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "Hacker News: SpaceX used Anthropic AI to train Grok",
+      "Hacker News: Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "Hacker News: Every new Democrat in the House has campaign money from people at Anthropic"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "published": "2026-12-31T16:14:11+00:00"
+      }
+    ]
+  },
+  {
+    "id": "threatsday fbi data breach record openssh fixes ai run ranso",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: RSS is the modern web at a more sensible pace",
+      "Hacker News: OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+        "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Resea",
+        "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+        "published": "2027-01-01T02:03:26+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic also faced cyberattack similar to one that led to ",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: ChatGPT Desktop uploads local code with training and analytics off",
+      "Hacker News: Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "Hacker News: SpaceX used Anthropic AI to train Grok",
+      "Hacker News: Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "published": "2026-12-31T08:51:31+00:00"
+      }
+    ]
+  },
+  {
+    "id": "in other news anthropic foils cyberattacks 100k starlink hac",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "Hacker News: SpaceX used Anthropic AI to train Grok",
+      "Hacker News: Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "Hacker News: Every new Democrat in the House has campaign money from people at Anthropic"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+        "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+        "published": "2026-12-31T10:47:21+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-19490",
+    "kind": "cve",
+    "score": 52.3,
+    "kev": null,
+    "epss": {
+      "CVE-2026-19490": 0.74238
+    },
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authenticat",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+        "published": "2026-12-30T15:18:58+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen erm glichen ",
+    "kind": "event",
+    "score": 51.8,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
+        "published": "2026-12-31T08:12:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
+        "published": "2026-12-31T08:12:27+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial-of-Service-Zustand zu erzeugen oder weitere, nicht spezifizierte Auswirkungen zu erlangen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2756",
+        "published": "2026-12-31T08:10:51+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu niedrig linux kernel schwachstelle erm glicht denial of ",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [niedrig] Linux Kernel: Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5625",
+        "published": "2026-12-31T11:45:46+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel schwachstelle erm glicht nicht spez",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4342",
+        "published": "2026-12-31T08:11:55+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel schwachstelle erm glicht nicht sp",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5235",
+        "published": "2026-12-30T08:33:50+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux perl net dns libmodul",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (perl-Net-DNS, libmodulemd, json-glib, libreswan, idna): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Dateien zu manipulieren, einen Denial-of-Service-Zustand auszulösen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Spoofing-Angriffe durchzuführen, möglicherweise Berechtigungen zu erweitern oder Umleitungsangriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4896",
+        "published": "2026-12-30T08:33:28+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux gdm openscap cockpit ",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (gdm, openscap, cockpit-appstream, pyasn1): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen, beliebige Dateien mit den Berechtigungen des ausführenden Prozesses zu erstellen oder zu ändern, vertrauliche Informationen offenzulegen oder seine Berechtigungen bis auf Root-Ebene zu erweitern.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4774",
+        "published": "2026-12-30T08:33:27+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch red hat enterprise linux python jwcrypto sos hic",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib): Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib) ausnutzen, um einen Denial of Service Angriff durchzuführen, beliebigen Code auszuführen, Berechtigungen zu erhöhen, Sicherheitsmaßnahmen zu umgehen oder Dateien zu manipulieren.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4472",
+        "published": "2026-12-30T08:33:02+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel red hat enterprise linux cockpit mehrere schwa",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (cockpit): Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux (cockpit) ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4301",
+        "published": "2026-12-30T08:32:56+00:00"
+      }
+    ]
+  },
+  {
+    "id": "google rolls out post quantum tls protection for supported a",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "Hacker News: USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "Hacker News: Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "Hacker News: Google Glasses"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+        "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange ",
+        "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+        "published": "2026-12-31T08:34:19+00:00"
+      }
+    ]
+  },
+  {
+    "id": "nsa cisa urge immediate action on 3 cryptographic systems af",
+    "kind": "event",
+    "score": 47.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Cryptographic Algorithm Transitions",
+      "Hacker News: Withings' reverses banning GrapheneOS after pressure",
+      "Hacker News: Anthropic Claude Desktop Privacy Class Action Complaint",
+      "Hacker News: Anthropic Claude Desktop Privacy Class Action"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+        "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means ",
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "published": "2026-12-31T02:17:50+00:00"
+      }
+    ]
+  },
+  {
+    "id": "google reports theft of two ai models to sec",
+    "kind": "event",
+    "score": 45.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "Hacker News: Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "Hacker News: Google Glasses"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Google reports theft of two AI models to SEC",
+        "summary": "As reported to the SEC by Alphabet in its 8-K filing yesterday: Item 1.05. Material Cybersecurity Incidents. On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving ",
+        "url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/",
+        "published": "2026-12-30T13:43:55+00:00"
+      }
+    ]
+  },
+  {
+    "id": "zoho confirms hackers stole customer data after compromising",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Withings' reverses banning GrapheneOS after pressure",
+      "Hacker News: I just stole $960 from the lemmy.1095.me spambots",
+      "Hacker News: Gucci battles PR disaster after boss says top customers 'milked like cows'"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the busin",
+        "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+        "published": "2026-12-31T01:18:44+00:00"
+      }
+    ]
+  },
+  {
+    "id": "oscar health data breaches impact 8 1 million people",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Every new Democrat in the House has campaign money from people at Anthropic",
+      "Hacker News: What Do People Do All Day?",
+      "Hacker News: The Global Impact of El Niño, as Shown in NASA Imagery"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+        "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+        "published": "2026-12-30T09:06:43+00:00"
+      }
+    ]
+  },
+  {
+    "id": "26 year old linux glibc flaw gives hackers root on most dist",
+    "kind": "event",
+    "score": 42.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Ask HN: Which Linux distros are your favs?",
+      "Hacker News: The Mac I Want is Linux"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+        "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+        "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+        "published": "2026-12-30T12:51:52+00:00"
+      }
+    ]
+  },
+  {
+    "id": "intruder breached mistral ai s vibe sandboxes exposure of cu",
+    "kind": "event",
+    "score": 42.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: ChatGPT Desktop uploads local code with training and analytics off",
+      "Hacker News: Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "Hacker News: Gucci battles PR disaster after boss says top customers 'milked like cows'"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "summary": "Mistral.ai recently confirmed what may have been its third security incident in 2026. Swati Khandelwal reports: An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant run",
+        "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
+        "published": "2026-12-31T21:00:07+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu hoch ibm mq agent mehrere schwachstellen",
+    "kind": "event",
+    "score": 42.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Shrooms.md – recreational drugs for your agent"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [hoch] IBM MQ Agent: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in IBM MMQ Agent Q ausnutzen, um beliebigen Programmcode auszuführen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Daten zu manipulieren, um einen Cross-Site Scripting Angriff durchzuführen und um Sicherheitsvorkehrungen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5595",
+        "published": "2026-12-30T10:45:46+00:00"
+      }
+    ]
+  }
+]

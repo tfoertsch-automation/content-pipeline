@@ -1,26 +1,26 @@
 {
   "stage": "research",
-  "day": "2026-12-31",
-  "started": "2026-12-31T03:40:51.935414+00:00",
+  "day": "2027-01-01",
+  "started": "2027-01-01T03:40:51.372902+00:00",
   "ok": true,
-  "kev": 12,
-  "items": 247,
-  "candidates": 204,
+  "kev": 9,
+  "items": 258,
+  "candidates": 196,
   "topics": [
-    "Anthropic entfernt heimliches Fingerprinting aus Claude Desktop",
-    "Kritischer Citrix-NetScaler-Exploit: Tausende Sessions in Sekunden",
-    "CISA-Großalarm: Acht neue KEV-Lücken bei Trellix und PaperCut",
-    "Google-Hack an Weihnachten: Code von Gemini-KI entwendet",
-    "BSI warnt: Mehrere hochriskante Linux-Kernel-Schwachstellen",
-    "OT-Alarm: Schwache Zugangsdaten in CAREL-Gebäudesteuerungen",
-    "Zeitenwende für Krypto: NSA und CISA drängen zum Handeln",
-    "Zero Trust statt VPN: Warum das alte Netzwerk-Modell stirbt"
+    "Chrome und Edge: BSI warnt vor Codeausführung im Browser",
+    "Citrix NetScaler: Massenangriff kapert 94 Sessions in 8 Sekunden",
+    "Linux-Sensation: 26 Jahre alte glibc-Lücke bringt Root-Rechte",
+    "Android Post-Quantum: Google rüstet Smartphones gegen Quantenhacks",
+    "VMware vCenter: CISA schlägt Alarm wegen aktiver Angriffe",
+    "PaperCut NG/MF: Kriminelle attackieren Druckerserver",
+    "Trellix HX Console: CVSS 10.0 Exploit-Kette aktiv attackiert",
+    "HaloPSA: CISA warnt vor Authentifizierungs-Bypass"
   ],
-  "model": "gemini-flash-lite-latest",
+  "model": "gemini-flash-latest",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2026-12-31T03:42:35.016818+00:00"
+  "finished": "2027-01-01T03:44:04.019029+00:00"
 }
