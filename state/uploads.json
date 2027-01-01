@@ -63,9 +63,9 @@
   "2026-12-14:explain": "#Termin6",
   "2026-12-18:explain": "#Termin7"
  },
- "pin_id": 1505,
+ "pin_id": 1579,
  "hash": "a5d15ea8c98a83e156554c311e50cdfda9cd282e28de9d",
- "commands_set": true,
+ "commands_set": 2,
  "reminded": {
   "2026-12-30:threat|yt|07:30": "2026-12-30T15:55:38.862768+01:00",
   "2026-12-30:threat|ig|12:00": "2026-12-30T15:55:38.862768+01:00",
