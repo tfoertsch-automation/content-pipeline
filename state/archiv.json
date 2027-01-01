@@ -17,12 +17,12 @@
       "youtube_de": {
         "id": "keLyjr1cxSE",
         "published": "2026-12-19T22:35:44Z",
-        "views": 95
+        "views": 98
       },
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 103
+        "views": 104
       }
     },
     {
@@ -93,7 +93,7 @@
       "youtube_en": {
         "id": "3iuVyC2jR00",
         "published": "2026-12-18T12:41:27Z",
-        "views": 32
+        "views": 34
       }
     },
     {
@@ -394,7 +394,7 @@
       "youtube_de": {
         "id": "9FNNSUZ8wFU",
         "published": "2026-12-25T09:31:19Z",
-        "views": 204
+        "views": 208
       },
       "youtube_en": {
         "id": "79WSdyh1puc",
@@ -419,7 +419,7 @@
       "youtube_de": {
         "id": "PTfm_a2BHRU",
         "published": "2026-12-25T13:45:31Z",
-        "views": 162
+        "views": 163
       },
       "youtube_en": {
         "id": "BeWc36iKXW0",
@@ -538,7 +538,7 @@
       "youtube_de": {
         "id": "Xba6q8XlkuE",
         "published": "2026-12-28T22:46:53Z",
-        "views": 274
+        "views": 275
       },
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
@@ -630,7 +630,7 @@
       "youtube_de": {
         "id": "M2Zxci0KwB4",
         "published": "2026-12-30T15:25:05Z",
-        "views": 100
+        "views": 103
       },
       "youtube_en": {
         "id": "NixUxvuVMdE",
@@ -653,7 +653,7 @@
       "youtube_de": {
         "id": "j7lZ-2qoOR0",
         "published": "2026-12-30T19:14:29Z",
-        "views": 47
+        "views": 49
       },
       "youtube_en": {
         "id": "s1j0i3FTBzI",
@@ -703,12 +703,12 @@
       "youtube_de": {
         "id": "MAVokxsiDQ8",
         "published": "2026-12-31T23:17:34Z",
-        "views": 43
+        "views": 46
       },
       "youtube_en": {
         "id": "oZlj5kxQEa4",
         "published": "2026-12-31T23:20:08Z",
-        "views": 15
+        "views": 16
       }
     },
     {
@@ -726,12 +726,12 @@
       "youtube_de": {
         "id": "vDZpcnKqZAs",
         "published": "2027-01-01T08:11:26Z",
-        "views": 77
+        "views": 109
       },
       "youtube_en": {
         "id": "msqlTRMP5k8",
         "published": "2027-01-01T08:54:12Z",
-        "views": 16
+        "views": 21
       }
     },
     {
@@ -748,5 +748,5 @@
       "handed_over": "2027-01-01T08:42:45.771833+00:00"
     }
   ],
-  "youtube_sync": "2027-01-01T10:55:32.425538+00:00"
+  "youtube_sync": "2027-01-01T14:55:46.179333+00:00"
 }
