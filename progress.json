@@ -2,12 +2,12 @@
  "2027-01-01:explain": {
   "version": 3,
   "stage": "video",
-  "step": "Hochladen",
+  "step": "An Telegram senden",
   "detail": "",
-  "n": 5,
+  "n": 6,
   "of": 6,
   "started": "2027-01-01T08:23:08.948463+00:00",
-  "updated": "2027-01-01T08:29:53.091099+00:00",
+  "updated": "2027-01-01T08:30:05.132861+00:00",
   "run": "53112542443"
  }
 }
