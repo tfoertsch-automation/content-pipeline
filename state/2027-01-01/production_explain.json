@@ -15,6 +15,21 @@
       ],
       "title_de": "KI knackt PS5-Sicherheitschip | Bitey erklärt",
       "title_en": "AI Cracks PS5 Security Chip | Bitey Explains"
+    },
+    {
+      "version": 2,
+      "created": "2027-01-01T08:19:34.113849+00:00",
+      "held": true,
+      "feedback": "Claude-Redaktion: v1 entstand ohne Quellen (Recherche HTTP 429) – Skript neu aus gelesenen Quellen (WinFuture, it-boltwise, elektronik-informationen), längster Satz 13 Wörter",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-01-v2",
+      "topic_id": "ps5-jailbreak-ai",
+      "improve": [
+        "Szene 4: Satzlänge auf unter 16 Wörter kürzen.",
+        "Szene 2: Fachbegriff 'Systeme' durch alltagsnahes Wort ersetzen.",
+        "Untertitel-Sync: max. 0.46 s Versatz"
+      ],
+      "title_de": "PS5 nach 9 Tagen geknackt: So lief der Jailbreak | Bitey erklärt",
+      "title_en": "PS5 Cracked in 9 Days: How the Jailbreak Worked | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

@@ -555,5 +555,25 @@
     },
     "nachtraege": [],
     "claimed_at": "2027-01-01T08:02:29.227535+00:00"
+  },
+  {
+    "day": "2027-01-01",
+    "kind": "explain",
+    "version": 2,
+    "text": "Automatische Abnahme (Video) nicht bestanden – selbst beheben: Untertitel-Sync: max. 0.46 s Versatz",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2027-01-01T08:19:33.735088+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: Untertitel-Sync: max. 0.46 s Versatz",
+      "received": "2027-01-01T08:19:33.734940+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]
