@@ -43,8 +43,14 @@
         "Szene 2: Fachbegriff 'Systeme' durch alltagsnahes Wort ersetzen."
       ],
       "title_de": "PS5 nach 9 Tagen geknackt: So lief der Jailbreak | Bitey erklärt",
-      "title_en": "PS5 Cracked in 9 Days: How the Jailbreak Worked | Bitey explains"
+      "title_en": "PS5 Cracked in 9 Days: How the Jailbreak Worked | Bitey explains",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 3,
+    "received": "2027-01-01T08:41:51+00:00",
+    "note": "Ok"
+  }
 }

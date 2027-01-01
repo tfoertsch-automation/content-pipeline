@@ -723,6 +723,19 @@
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2027-01-01-v2",
       "handed_over": "2027-01-01T07:26:53.765978+00:00"
+    },
+    {
+      "key": "2027-01-01:explain",
+      "day": "2027-01-01",
+      "kind": "explain",
+      "version": 3,
+      "title_de": "PS5 nach 9 Tagen geknackt: So lief der Jailbreak | Bitey erklärt",
+      "title_en": "PS5 Cracked in 9 Days: How the Jailbreak Worked | Bitey explains",
+      "topic_title": "PS5-Jailbreak: Wie KI Sicherheitschips überlistet",
+      "topic_id": "ps5-jailbreak-ai",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-01-v3",
+      "handed_over": "2027-01-01T08:42:45.771833+00:00"
     }
   ],
   "youtube_sync": "2027-01-01T06:55:32.843198+00:00"
