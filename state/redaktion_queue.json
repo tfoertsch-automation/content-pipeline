@@ -566,7 +566,7 @@
       "layout"
     ],
     "queued": "2027-01-01T08:19:33.735088+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Nachbessern: Untertitel-Sync: max. 0.46 s Versatz",
       "received": "2027-01-01T08:19:33.734940+00:00",
@@ -574,6 +574,7 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "nachtraege": []
+    "nachtraege": [],
+    "claimed_at": "2027-01-01T08:19:59.593473+00:00"
   }
 ]
