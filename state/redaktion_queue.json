@@ -545,7 +545,7 @@
       "layout"
     ],
     "queued": "2027-01-01T07:15:18.112948+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Nachbessern: Längster Satz: 20 Wörter · Ziel ≤ 16",
       "received": "2027-01-01T07:15:18.112777+00:00",
@@ -554,7 +554,9 @@
       "from_storyboard": false
     },
     "nachtraege": [],
-    "claimed_at": "2027-01-01T08:02:29.227535+00:00"
+    "claimed_at": "2027-01-01T08:02:29.227535+00:00",
+    "done_at": "2027-01-01T08:31:34.437103+00:00",
+    "note": "v1 ohne Quellen (Recherche 429) → v2 neu aus 3 gelesenen Quellen; v2 Untertitel-Sync 0,46 s → Szenenwechsel auf Stimmeinsatz; v3 geprüft: Sync 0,03 s, −14,4/−14,3 LUFS, Ende sauber, keine Überlagerungen, an Tobias gesendet."
   },
   {
     "day": "2027-01-01",
@@ -566,7 +568,7 @@
       "layout"
     ],
     "queued": "2027-01-01T08:19:33.735088+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Nachbessern: Untertitel-Sync: max. 0.46 s Versatz",
       "received": "2027-01-01T08:19:33.734940+00:00",
@@ -575,6 +577,8 @@
       "from_storyboard": false
     },
     "nachtraege": [],
-    "claimed_at": "2027-01-01T08:19:59.593473+00:00"
+    "claimed_at": "2027-01-01T08:19:59.593473+00:00",
+    "done_at": "2027-01-01T08:31:34.437103+00:00",
+    "note": "v1 ohne Quellen (Recherche 429) → v2 neu aus 3 gelesenen Quellen; v2 Untertitel-Sync 0,46 s → Szenenwechsel auf Stimmeinsatz; v3 geprüft: Sync 0,03 s, −14,4/−14,3 LUFS, Ende sauber, keine Überlagerungen, an Tobias gesendet."
   }
 ]
