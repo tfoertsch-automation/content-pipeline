@@ -8,12 +8,12 @@
  "2027-01-01:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (5 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: alle in Ordnung",
+  "n": 5,
   "of": 6,
   "started": "2027-01-01T06:41:23.821040+00:00",
-  "updated": "2027-01-01T06:59:06.046402+00:00",
+  "updated": "2027-01-01T07:02:53.069587+00:00",
   "run": "53101961260"
  }
 }
