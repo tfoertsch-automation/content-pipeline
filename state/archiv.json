@@ -22,7 +22,7 @@
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 105
+        "views": 107
       }
     },
     {
@@ -137,7 +137,7 @@
       "youtube_de": {
         "id": "ZlfXIWZ51rA",
         "published": "2026-12-19T19:05:55Z",
-        "views": 47
+        "views": 48
       },
       "youtube_en": {
         "id": "dmc7eRuq91I",
@@ -254,7 +254,7 @@
       "youtube_de": {
         "id": "epYeCUlDDsU",
         "published": "2026-12-22T16:25:07Z",
-        "views": 127
+        "views": 131
       },
       "youtube_en": {
         "id": "QYnFjzUNVVY",
@@ -353,7 +353,7 @@
       "youtube_en": {
         "id": "7HVadn4zLLw",
         "published": "2026-12-24T07:01:02Z",
-        "views": 50
+        "views": 49
       }
     },
     {
@@ -474,7 +474,7 @@
       "youtube_en": {
         "id": "aiUz7LmPUUU",
         "published": "2026-12-26T21:29:17Z",
-        "views": 60
+        "views": 61
       }
     },
     {
@@ -538,12 +538,12 @@
       "youtube_de": {
         "id": "Xba6q8XlkuE",
         "published": "2026-12-28T22:46:53Z",
-        "views": 275
+        "views": 279
       },
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
         "published": "2026-12-28T22:44:58Z",
-        "views": 419
+        "views": 423
       }
     },
     {
@@ -584,12 +584,12 @@
       "youtube_de": {
         "id": "1jfelZs31t4",
         "published": "2026-12-29T12:41:06Z",
-        "views": 96
+        "views": 100
       },
       "youtube_en": {
         "id": "KCD2-Ljk_N4",
         "published": "2026-12-29T12:35:14Z",
-        "views": 29
+        "views": 26
       }
     },
     {
@@ -630,7 +630,7 @@
       "youtube_de": {
         "id": "M2Zxci0KwB4",
         "published": "2026-12-30T15:25:05Z",
-        "views": 103
+        "views": 105
       },
       "youtube_en": {
         "id": "NixUxvuVMdE",
@@ -653,12 +653,12 @@
       "youtube_de": {
         "id": "j7lZ-2qoOR0",
         "published": "2026-12-30T19:14:29Z",
-        "views": 48
+        "views": 50
       },
       "youtube_en": {
         "id": "s1j0i3FTBzI",
         "published": "2026-12-30T19:17:32Z",
-        "views": 10
+        "views": 12
       }
     },
     {
@@ -678,7 +678,7 @@
       "youtube_de": {
         "id": "NHhmLQLGneI",
         "published": "2026-12-31T08:38:00Z",
-        "views": 41
+        "views": 47
       },
       "youtube_en": {
         "id": "CCjbp6ANNC8",
@@ -703,7 +703,7 @@
       "youtube_de": {
         "id": "MAVokxsiDQ8",
         "published": "2026-12-31T23:17:34Z",
-        "views": 46
+        "views": 45
       },
       "youtube_en": {
         "id": "oZlj5kxQEa4",
@@ -726,12 +726,12 @@
       "youtube_de": {
         "id": "vDZpcnKqZAs",
         "published": "2027-01-01T08:11:26Z",
-        "views": 100
+        "views": 137
       },
       "youtube_en": {
         "id": "msqlTRMP5k8",
         "published": "2027-01-01T08:54:12Z",
-        "views": 33
+        "views": 40
       }
     },
     {
@@ -745,8 +745,18 @@
       "topic_id": "ps5-jailbreak-ai",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-01-v3",
-      "handed_over": "2027-01-01T08:42:45.771833+00:00"
+      "handed_over": "2027-01-01T08:42:45.771833+00:00",
+      "youtube_de": {
+        "id": "mwn5LbQ-4h0",
+        "published": "2027-01-01T17:36:09Z",
+        "views": 154
+      },
+      "youtube_en": {
+        "id": "RfMVElDKbpI",
+        "published": "2027-01-01T17:40:32Z",
+        "views": 24
+      }
     }
   ],
-  "youtube_sync": "2027-01-01T16:55:41.059311+00:00"
+  "youtube_sync": "2027-01-01T23:05:34.721434+00:00"
 }
