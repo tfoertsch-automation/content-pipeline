@@ -21,8 +21,14 @@
       "topic_id": null,
       "improve": [],
       "title_de": "BSI-Warnung: Chrome und Edge dringend updaten | Bitey",
-      "title_en": "BSI Alert: Update Chrome and Edge Now | Bitey"
+      "title_en": "BSI Alert: Update Chrome and Edge Now | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 2,
+    "received": "2027-01-01T07:25:44+00:00",
+    "note": "Ok"
+  }
 }

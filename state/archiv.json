@@ -710,6 +710,19 @@
         "published": "2026-12-31T23:20:08Z",
         "views": 12
       }
+    },
+    {
+      "key": "2027-01-01:threat",
+      "day": "2027-01-01",
+      "kind": "threat",
+      "version": 2,
+      "title_de": "BSI-Warnung: Chrome und Edge dringend updaten | Bitey",
+      "title_en": "BSI Alert: Update Chrome and Edge Now | Bitey",
+      "topic_title": "Chrome und Edge: BSI warnt vor Codeausführung im Browser",
+      "topic_id": "",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2027-01-01-v2",
+      "handed_over": "2027-01-01T07:26:53.765978+00:00"
     }
   ],
   "youtube_sync": "2027-01-01T06:55:32.843198+00:00"
