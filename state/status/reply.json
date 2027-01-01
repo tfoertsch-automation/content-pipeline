@@ -1,18 +1,9 @@
 {
-  "time": "2027-01-01T06:40:39.141824+00:00",
+  "time": "2027-01-01T07:19:30.410351+00:00",
   "replies": [
     {
-      "kind": "topic",
-      "first_line": "1 A",
-      "parsed": {
-        "skip": false,
-        "ranks": [
-          1
-        ],
-        "note": "",
-        "explainer": "A",
-        "received": "Fri, 1 Jan 2027 07:21:37 +0100"
-      }
+      "kind": "threat",
+      "first_line": "Ok"
     }
   ],
   "token": "[BITEY-2027-01-01]"
