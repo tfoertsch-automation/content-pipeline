@@ -70,7 +70,7 @@ def summary() -> str:
           "heute nur Bug des Tages" if d in (s.get("nur_bug_tage") or []) else "Bug des Tages + Erklärvideo")
     try:
         soc = json.loads((FILE.parent / "social.json").read_text())
-        kan = ", ".join(f"{k}: @{v}" if isinstance(v, str) else f"{k}" for k, v in soc.items() if v)[:200]
+        kan = ", ".join(f"{k.upper()}: @{v}" for k, v in soc.items() if isinstance(v, str) and v)[:200] or "–"
     except Exception:  # noqa: BLE001
         kan = "–"
     return ("<b>Einstellungen</b>\n"
