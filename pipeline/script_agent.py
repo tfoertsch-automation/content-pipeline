@@ -279,11 +279,19 @@ Liefere eine sachliche Faktensammlung auf Deutsch:
 4. 1–2 aktuelle reale Beispiele (mit Datum).
 5. Wirksame Gegenmaßnahmen laut anerkannten Empfehlungen (Privatleute und Unternehmen).
 Nenne nur, was die Suchergebnisse belegen. Kennzeichne ältere Zahlen mit ihrem Jahr."""
-    try:
-        text, srcs, model = llm.generate_grounded(prompt)
-    except Exception as e:  # noqa: BLE001
-        log(f"Recherche übersprungen: {e}")
-        return "", []
+    text = srcs = model = None
+    for attempt in range(2):  # 01.01.: alle Modelle HTTP 429 -> Erklärvideo ohne Recherche/Quellen geschrieben
+        try:
+            text, srcs, model = llm.generate_grounded(prompt)
+            break
+        except Exception as e:  # noqa: BLE001
+            if attempt == 0 and "429" in str(e):
+                log("Recherche: Kontingent erschöpft (429) – zweiter Versuch in 60 s")
+                import time
+                time.sleep(60)
+                continue
+            log(f"Recherche übersprungen: {e}")
+            return "", []
     urls = []
     for s in srcs:
         u = s["uri"]
@@ -411,9 +419,46 @@ def gather_explain_sources(topic: dict, candidates: list[dict], extra_urls: list
     if stats:
         out.append({"n": len(out) + 1, "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
                     "snippet": "Eigene Auswertung CISA KEV", "text": stats})
+    if not out:  # 01.01.: Recherche 429 + unpassende Themen-Quelle -> 0 Quellen, Skript frei erfunden
+        for u in archive_sources(topic):
+            txt = fetch_article(u, limit=5000)
+            if txt.startswith("[nicht") or len(txt) < 200:
+                continue
+            out.append({"n": len(out) + 1, "url": u, "snippet": "Quelle eines eigenen Videos zum selben Thema", "text": txt})
+            if len(out) >= 4:
+                break
     for sc_ in scholar_sources(topic.get("scholar_query") or topic.get("title_en") or topic.get("title_de", "")):
         out.append({"n": len(out) + 1, **sc_})
     return out
+
+
+_STOP = {"wie", "was", "warum", "der", "die", "das", "und", "oder", "mit", "für", "von", "bitey", "erklärt", "knackt",
+         "neue", "neuer", "neues", "ist", "sind", "wird", "the", "and", "how", "why", "what", "explains"}
+
+
+def _terms(t: str) -> set:
+    return {w for w in re.findall(r"[a-zäöüß0-9]{3,}", (t or "").split(" | ")[0].lower()) if w not in _STOP}
+
+
+def archive_sources(topic: dict, max_days: int = 21) -> list[str]:
+    """Lesbare Quellen früherer eigener Videos mit ≥ 2 gemeinsamen Titel-Stichwörtern (z. B. Teil 2 / Zuschauerwunsch
+    zu einem eigenen Video: die Vorschlags-KI hängt dort oft eine unpassende Tagesmeldung als Quelle an)."""
+    want = _terms(topic.get("title_de", "")) | _terms(topic.get("title_en", "")) | _terms((topic.get("id") or "").replace("-", " "))
+    urls = []
+    days = sorted((p for p in STATE.iterdir() if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.name)), reverse=True)[:max_days]
+    for d in days:
+        for pat in ("script_v*.json", "explain_script_v*.json"):
+            fs = sorted(d.glob(pat), key=lambda f: int(f.stem.split("_v")[-1]))
+            if not fs:
+                continue
+            try:
+                s = json.loads(fs[-1].read_text())
+            except Exception:  # noqa: BLE001
+                continue
+            have = _terms((s.get("de") or {}).get("title", "")) | _terms((s.get("en") or {}).get("title", ""))
+            if len(want & have) >= 2:
+                urls += [x["url"] for x in s.get("sources") or [] if x.get("fulltext") and x.get("url")]
+    return list(dict.fromkeys(urls))[:6]
 
 
 def write_explainer(topic: dict, sources: list[dict], brief: str = "") -> dict:
@@ -478,6 +523,7 @@ def produce_explainer(topic: dict, candidates: list[dict], feedback: str = "", p
     log(f"Faktencheck: {'ok' if fc.get('all_ok') else 'mit Hinweisen'} ({len(fc.get('claims', []))} Aussagen)")
     script = _edit(script, True, topic, sources, reviews, fc, feedback, log)
     script = _final_gate(script, True, topic, sources, fc, log)
+    script["quellen_gelesen"] = len(sources)  # Abnahme „Quellen“: ohne lesbare Quelle nie ein Erklärvideo
     from . import art_director
     art = art_director.direct(script, topic, topic.get("_day", ""), log=log)
     brand_fixes = brand.enforce(script, "explain", "de")
@@ -885,7 +931,7 @@ def _final_gate(script: dict, explain: bool, topic: dict, sources: list, fc: dic
             break
         nb = bad_of(new)
         if len(nb) >= len(bad):
-            log("Schlussabnahme: Nachbesserung nicht besser – nächster Versuch")
+            log("Schlussabnahme: Nachbesserung nicht besser (" + "; ".join(nb)[:160] + ") – nächster Versuch")
             continue
         try:
             if _bad_claims(fact_check(new, sources)) > _bad_claims(fc):

@@ -114,6 +114,9 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
     from . import bildtext
     bt = bildtext.check(script)
     out.append(("Bild = Text", "alles Eingeblendete wird gesprochen" if not bt else "; ".join(bt[:4]), not bt))
+    if "quellen_gelesen" in script:  # 01.01.: Recherche 429 -> 0 Quellen, Skript erfunden, Tor meldete nur die Satzlänge
+        nq = int(script.get("quellen_gelesen") or 0)
+        out.append(("Quellen", f"{nq} im Volltext gelesen" if nq else "keine lesbare Quelle – Inhalt unbelegt", nq >= 1))
     if a:
         if a.get("lufs") is not None:
             out.append(("Lautheit", f"{a['lufs']} LUFS · Ziel −14", -15.2 <= float(a["lufs"]) <= -12.5))

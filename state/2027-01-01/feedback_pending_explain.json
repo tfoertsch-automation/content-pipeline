@@ -1,0 +1,8 @@
+{
+  "text": "Claude-Redaktion: v1 entstand ohne Quellen (Recherche HTTP 429) – Skript neu aus gelesenen Quellen (WinFuture, it-boltwise, elektronik-informationen), längster Satz 13 Wörter",
+  "received": "2027-01-01T07:15:18.112777+00:00",
+  "reuse_script": true,
+  "auto_approve": false,
+  "from_storyboard": false,
+  "redaktion_note": "Ursache: Die Recherche scheiterte heute früh am KI-Kontingent (HTTP 429), das Erklärvideo wurde ohne eine einzige Quelle geschrieben – die Aussagen waren unbelegt, die Satzlänge nur das sichtbare Symptom. Ich habe das Skript aus drei gelesenen Berichten zu PS5-Firmware 14.42/ElNino neu geschrieben (Sätze ≤ 13 Wörter) und die Pipeline repariert: zweiter Recherche-Versuch bei 429, Quellen eigener Videos zum selben Thema als Rückfall, neue Abnahme „Quellen“ hält quellenlose Skripte zurück."
+}
