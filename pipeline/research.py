@@ -72,7 +72,7 @@ Messenger, Browser, Router, Online-Konten, Betrugsmasche), sofern es im Zeitraum
 Ordne die Themen nach einer Mischung aus Relevanz und viral_score; ein sehr relevantes Thema mit niedriger
 Viralität kommt nicht auf Platz 1, wenn ein fast genauso relevantes, deutlich virales Thema existiert.
 
-ERKLÄRVIDEO (40–50 s, Format "Bitey erklärt", zeitlos, für Laien): "explainers" – GENAU 5 Vorschläge, beste zuerst.
+ERKLÄRVIDEO (32–40 s, Format "Bitey erklärt", zeitlos, für Laien): "explainers" – GENAU 5 Vorschläge, beste zuerst.
 Suche jeden Tag NEUE Konzepte, die zu heutigen Meldungen passen (z. B. "Was ist eine Deserialisierungs-Lücke?",
 "Warum Router-Updates so wichtig sind"). Du darfst Vorschläge aus VORTAG_ERKLÄR oder BACKLOG übernehmen, aber nur,
 wenn heute nichts Besseres da ist (dann deren "id" unverändert lassen). Je Vorschlag: "id" (neu: kurzer slug),

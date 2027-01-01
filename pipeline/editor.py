@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import llm
+from .brand import length_text
 
 FILE = Path(__file__).resolve().parent.parent / "state" / "editor_lessons.json"
 MAX_LESSONS = 25
@@ -124,7 +125,7 @@ def _pass(script: dict, explain: bool, topic_title: str, sources_text: str, loop
     prompt = f"""{CRAFT}
 {vorbild.lessons_text(15)}
 {"GELERNTE LEKTIONEN (aus früherem Feedback – unbedingt anwenden):" + chr(10) + chr(10).join("- " + x for x in les) if les else ""}
-FORMAT: {"Erklärvideo (40–50 s ≈ 100–120 Wörter)" if explain else "Bug des Tages (30–42 s ≈ 72–95 Wörter)"}. Zahlen zählen gesprochen mehrfach (Versionsnummer „9.3.2“ ≈ 5 Wörter, Jahreszahl ≈ 2).
+FORMAT: {"Erklärvideo (" + length_text("explain") + ")" if explain else "Bug des Tages (" + length_text("threat") + ")"} – kürzer ist besser als länger, jede Szene ohne neue Information fliegt raus. Zahlen zählen gesprochen mehrfach (Versionsnummer „9.3.2“ ≈ 5 Wörter, Jahreszahl ≈ 2).
 GEWÄHLTES THEMA: {topic_title}
 {"SCHLEIFEN-ENDE: der letzte Satz bricht so ab, dass der ERSTE Satz ihn grammatisch und inhaltlich fortsetzt – lies "
  "beide hintereinander laut; kein Slogan, keine Verabschiedung." if loop else ""}

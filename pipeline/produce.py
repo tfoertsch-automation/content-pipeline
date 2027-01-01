@@ -78,7 +78,9 @@ def _hold(kind: str, day: str, version: int, res: dict, explain: bool, qa: dict 
     Offene gemessene Mängel → nicht senden, sondern an die Claude-Redaktion (Fallback: automatische Überarbeitung)."""
     if os.environ.get("GATE", "1") != "1":
         return False
-    bad = [f"{n}: {v}" for n, v, ok in scorecard.metrics(res.get("de") or {}, explain, qa) if not ok]
+    # Hook-Regel wirkt in den Skript-Runden und beim Storyboard; ein fertiges Video wird dafür nicht neu produziert
+    bad = [f"{n}: {v}" for n, v, ok in scorecard.metrics(res.get("de") or {}, explain, qa)
+           if not ok and not (stage == "Video" and n == "Hook")]
     if not bad:
         return False
     held = sum(1 for v in prod.get("versions", []) if v.get("held"))
@@ -384,7 +386,8 @@ def run_job(job: dict, day: str, local: datetime) -> dict:
         except Exception as e:  # noqa: BLE001
             log("Keine Stimme der Vorversion verfügbar:", getattr(e, "stderr", e))
     from .brand import CTA_SECONDS
-    max_speech = (50.0 if explain else 42.0) + CTA_SECONDS  # + fester Abschluss-Aufruf (Like/Abo/Kommentar)
+    from .brand import LENGTH
+    max_speech = LENGTH["explain" if explain else "threat"][1] + 6.0 + CTA_SECONDS  # Ziel + Puffer + fester Abschluss-Aufruf
     progress.step("Stimme DE & EN", force=True)
     metas, voices = {}, {}
     for lang in ("de", "en"):

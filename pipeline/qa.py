@@ -87,7 +87,8 @@ def audio_checks(mp4: Path, meta: dict, kind: str) -> dict:
     missing = ({"versions", "mitigations"} if kind == "threat" else {"flow"}) - vis
     if missing:
         res["critical"].append("Pflicht-Szene fehlt: " + ", ".join(sorted(missing)))
-    if dur < (35 if kind == "threat" else 38):  # Erklärvideo-Ziel 40–50 s (scorecard); 55 meldete jedes gute Video als Fehler
+    from .brand import LENGTH
+    if dur < LENGTH[kind][0] + 2:  # Ziel-Sprechzeit (brand.LENGTH) + Abschluss-Aufruf; 55 meldete jedes gute Video als Fehler
         res["critical"].append(f"Video nur {dur:.0f} s – Inhalt unvollständig?")
     if dur > MAX_DUR[kind]:
         res["warnings"].append(f"Video {dur:.0f} s lang (Ziel ≤ {MAX_DUR[kind]:.0f} s)")

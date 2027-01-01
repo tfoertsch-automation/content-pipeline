@@ -31,6 +31,18 @@ CTA = {("threat", "de"): "Für mehr solcher Security-Bugs lasst gerne ein Like u
                           "which topic you want to see next."}
 CTA_KEYWORD = {"de": "Like, Abo & Kommentar", "en": "Like & Subscribe"}
 CTA_SECONDS = 14  # Puffer für die Sprechzeit des Aufrufs
+# Ziel-Sprechzeit OHNE festen Abschluss-Aufruf (Lernsession 01.01.2027): Analytics 21.–31.12. (DE+EN, je 16 Videos):
+# Videos ≤ 37 s wurden im Median zu 47 % angesehen, längere nur zu 41 %; Aufrufe fallen mit der Länge (r = −0,35 / −0,55);
+# die absolute Sehdauer bleibt bei ~17 s. Dazu war „Länge zu kurz“ der häufigste Abnahme-Rückläufer der Woche.
+# Vorher 30–42 / 40–50 s. Ein Wert für alle Agenten, damit Skript, Redaktion, Abnahme und Prüfer dasselbe wollen.
+LENGTH = {"threat": (26, 34), "explain": (32, 40)}
+WPS = 2.45  # Sprechtempo (Wörter/s), gemessen 25.12.
+
+
+def length_text(kind: str) -> str:
+    """z. B. „26–34 s ≈ 64–83 Wörter“ (Sprechzeit ohne Abschluss-Aufruf)."""
+    lo, hi = LENGTH[kind]
+    return f"{lo}–{hi} s ≈ {round(lo * WPS)}–{round(hi * WPS)} Wörter"
 
 
 STOP = {"de": {"im", "in", "am", "an", "auf", "aus", "bei", "mit", "nach", "von", "vom", "zu", "zum", "zur", "für", "über",

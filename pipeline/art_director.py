@@ -48,7 +48,8 @@ Regeln: Zielgruppe hat KEIN IT-Wissen. Die Grafik muss ohne Erklärung verständ
 Szene gesagt wird (gleicher Vergleich wie im Text, keine zweite Metapher). Beschriftungen in Alltagswörtern, nie
 Theater/Film/Bühne/Drehbuch. Passt keine Analogie wirklich, wähle weniger oder keine. Die Analogie muss zur gesprochenen Szene passen (die Beschriftungen sollen Wörter aus dem Szenentext aufgreifen,
 max. 24 Zeichen). Nicht Szene 0 (Hook) und nicht die letzte Szene. Mindestens eine "flow"-Szene muss bleiben.
-Ersetze bevorzugt Szenen mit visual "mascot", "doors" oder "list". Steht "doors" in der Liste der letzten Tage,
+Ersetze bevorzugt Szenen mit visual "mascot" oder "doors". Szenen mit einer Liste ("list", "mitigations" oder
+Einträgen in "items") NIE ersetzen: die gesprochenen Tipps müssen groß lesbar bleiben. Steht "doors" in der Liste der letzten Tage,
 MUSS jede Szene mit visual "doors" ersetzt werden. Text NICHT ändern.
 SZENEN: {json.dumps(listing, ensure_ascii=False)}
 Antworte als JSON: {{"bg_motif": "...", "picks": [{{"i": 2, "analogy": {{"type": "...", "mode": "...", "<feld>": "..."}},
@@ -65,6 +66,11 @@ Antworte als JSON: {{"bg_motif": "...", "picks": [{{"i": 2, "analogy": {{"type":
         if not isinstance(i, int) or not 0 < i < len(scenes) - 1 or a.get("type") not in CATALOG:
             continue
         if scenes[i].get("visual") == "flow" and flows <= 1:
+            continue
+        if scenes[i].get("visual") in ("list", "mitigations") or len(scenes[i].get("items") or []) >= 2:
+            # 31.12.: die 3 Schutz-Maßnahmen wurden zur Fließband-Grafik – 3 leere Kästen, Mini-Beschriftung (~24 px
+            # statt ≥ 50 px), die Tipps standen nirgends lesbar. Listen bleiben Listen (Maßstab: Bild = Text).
+            notes.append(f"Szene {i + 1}: Liste bleibt (keine Analogie über gesprochene Tipps)")
             continue
         if a["type"] in {(sc.get("analogy") or {}).get("type") for sc in scenes if sc.get("visual") == "analogy"}:
             continue  # pro Video jede Analogie höchstens einmal

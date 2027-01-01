@@ -58,6 +58,30 @@ def concrete_mitigations(items: list) -> list:
     return [m for m in items or [] if not re.search(r"(?i)\b(kein|keine|nicht|no|not)\b.*\b(nötig|erforderlich|needed|required)\b", str(m))]
 
 
+HOOK_WEAK_START = re.compile(r"(?i)^\s*(was wäre,? wenn|die (fach|news)seite|laut\b|berichten zufolge|heute\b|bei einem\b|"
+                             r"in diesem video|es gibt\b|wusstest du|what if\b|according to\b|today\b)")
+HOOK_YOU = re.compile(r"(?i)\b(du|dich|dir|dein\w*|wer|you|your|anyone who)\b")
+HOOK_NUMBER = re.compile(r"(?i)\d|\b(zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|zwölf|hundert\w*|tausend\w*|"
+                         r"million\w*|milliard\w*|two|three|four|five|ten|hundred|thousand|billion)\b")
+
+
+def hook_problems(text: str) -> list[str]:
+    """Regelbasierte Hook-Prüfung (Lernsession 01.01.2027). Eigene Analytics 21.–31.12.: Hooks ohne Zuschauer-Bezug
+    und ohne Zahl („Geheime Passwörter im Quellcode gefährden Server.“, „Coinbase an Weihnachten: …“) hatten im
+    Median 79 Aufrufe (DE), Hooks mit du/wer/Zahl („Wer ein iPhone/eine PS5 nutzt …“) 204. Tobias 31.12.:
+    „Hook spannungslos“ beim „Was wäre, wenn …“-Hook. Creator-Analysen: die ganze Geschichte in einem Satz mit
+    Wendung, konkret (Ort/Zahl/du) in den ersten Sekunden."""
+    first = re.split(r"(?<=[.!?])\s+", (text or "").strip())[0]
+    out = []
+    if HOOK_WEAK_START.search(first):
+        out.append("beginnt mit Floskel/Quelle/Gedankenexperiment statt mit der Folge")
+    if not (HOOK_YOU.search(first) or HOOK_NUMBER.search(first)):
+        out.append("kein Zuschauer-Bezug (du/dein/wer) und keine konkrete Zahl")
+    if len(first.split()) > 14:
+        out.append(f"{len(first.split())} Wörter · max. 14")
+    return out
+
+
 def _icon(v: float, top: float = 10) -> str:
     r = v / top
     return "🟢" if r >= 0.85 else ("🟡" if r >= 0.7 else "🔴")
@@ -67,7 +91,8 @@ def metrics(script: dict, explain: bool, qa: dict | None = None) -> list[tuple[s
     """Gemessene Werte: (Name, Wert, im Zielbereich?)."""
     texts = [s.get("text", "") for s in script.get("scenes", []) if s.get("visual") != "cta"]  # ohne festen Abschluss
     words = sum(spoken_words(t) for t in texts)
-    lo, hi = (40, 50) if explain else (30, 42)
+    from .brand import LENGTH
+    lo, hi = LENGTH["explain" if explain else "threat"]
     dur = None
     a = ((qa or {}).get("de") or {}).get("audio") or {}
     if a.get("duration"):
@@ -191,7 +216,13 @@ def _abnahme(script: dict, explain: bool) -> list[tuple[str, str, bool]]:
             if need > spoken + lesezeit.MAX_PAD:
                 slow.append(f"Szene {i} braucht {need:.0f} s Lesezeit, gesprochen nur {spoken:.0f} s")
     out.append(("Grafik lesbar", "ok" if not slow else slow[0] + " – Text in der Grafik kürzen oder ausführlicher sprechen", not slow))
-    # 3) Pflichtinhalte
+    # 3) Hook (erster Satz): Folge für dich oder konkrete Zahl, keine Floskel (Lernsession 01.01.2027)
+    if scenes:
+        hp = hook_problems(scenes[0].get("text", ""))
+        out.append(("Hook", "Folge für dich / konkrete Zahl im ersten Satz" if not hp else "; ".join(hp) +
+                    " – die ganze Geschichte in einem Satz mit Wendung, z. B. „Wer ein iPhone nutzt, verliert gerade "
+                    "die Kontrolle über AirDrop.“", not hp))
+    # 4) Pflichtinhalte
     txt = " ".join(sc.get("text", "") for sc in scenes)
     if explain:
         ok = has_year(txt)

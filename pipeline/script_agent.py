@@ -127,7 +127,7 @@ STYLE = """KANAL: "Bitey" – ein Roboter-Käfer erklärt jeden Morgen den wicht
 ZIELGRUPPE: IT-Admins, Security-Leute, technisch interessierte Entscheider.
 TON: knapp, präzise, sachlich mit trockenem Unterton (max. 1 kleiner Gag), nie reißerisch, keine Panikmache,
 keine Umgangssprache wie "brennt die Hütte".
-FORMAT: Hochkant-Short, 30–42 Sekunden (kurz = mehr Leute schauen bis zum Ende). Gesprochen von Bitey in der Ich-Form ("Ich hab da was gefunden …").
+FORMAT: Hochkant-Short, 26–34 Sekunden Sprechzeit (kurz = mehr Leute schauen bis zum Ende; eigene Analytics: ≤ 37 s → 47 % angesehen, länger → 41 %). Gesprochen von Bitey in der Ich-Form ("Ich hab da was gefunden …").
 ERSTE ÜBERSCHRIFT (keyword von Szene 1): eine Folge oder Frage für den Zuschauer als Mini-Satz, ab der ersten
 Sekunde groß im Bild, z. B. "Dein Passwort hilft nicht" (max. 24 Zeichen).
 AUFBAU: 1) Hook 2) Was ist passiert 3) So läuft der Angriff (Terminal-Szene) 4) Betroffene Versionen
@@ -227,7 +227,7 @@ TIPPS am Ende: 2–3 konkrete Dinge, die man SELBST tun kann (Privatleute und Fi
 dieses Problem wirken (gegen einen Authentication Bypass hilft 2FA NICHT; dort helfen Updates, Admin-Zugänge nicht ins
 Internet, Monitoring).
 TON: freundlich, ruhig, sachlich, mit einem Augenzwinkern (max. 1 Gag).
-LÄNGE: 40–50 Sekunden ≈ 100–120 gesprochene Wörter, 6–8 Szenen. Eine Kernidee, kein Nebenstrang; Listen höchstens 3 Punkte.
+LÄNGE: 32–40 Sekunden ≈ 78–98 gesprochene Wörter, 6–8 Szenen (kürzer schlägt länger: eigene Analytics ≤ 37 s → 47 % angesehen, länger → 41 %). Eine Kernidee, kein Nebenstrang; Listen höchstens 3 Punkte.
 ERSTE ÜBERSCHRIFT (keyword von Szene 1): eine Folge oder Frage für den Zuschauer als Mini-Satz, ab der ersten
 Sekunde groß im Bild, z. B. "Dein Passwort hilft nicht" (max. 24 Zeichen).
 AUFBAU: 1) Hook: Alltagssituation oder Frage, in der man sich wiedererkennt (max. 12 Wörter) 2) Was da eigentlich
@@ -515,7 +515,7 @@ def write_script(topic: dict, sources: list[dict], note: str = "", feedback: str
                   f"FEEDBACK: {feedback}\nBISHERIGES SKRIPT: {json.dumps(previous, ensure_ascii=False)}")
     prompt = f"""{_style(False)}
 
-Schreibe das deutsche Skript für dieses Thema in 5–7 Szenen, insgesamt 72–95 gesprochene Wörter (das Video darf höchstens 42 Sekunden dauern). Nur die eine Geschichte: was passiert, wen trifft es, was tun – Listen höchstens 3 Punkte.
+Schreibe das deutsche Skript für dieses Thema in 5–7 Szenen, insgesamt 64–83 gesprochene Wörter (Sprechzeit höchstens 34 Sekunden). Nur die eine Geschichte: was passiert, wen trifft es, was tun – Listen höchstens 3 Punkte.
 Für "affected" nutze vor allem den offiziellen CVE-Eintrag (Quelle "Betroffene Versionen laut Hersteller"): nenne
 Produkt + Versionsbereich kompakt, z. B. "FortiManager 7.6.0–7.6.2". Im gesprochenen Text reicht eine Kurzform
 ("FortiManager ab Version sieben Punkt vier"). Für "mitigations" nenne die konkreten Fix-Versionen aus
@@ -555,12 +555,12 @@ Antworte mit dem vollständigen Skript als JSON im selben Schema:
 
 
 def critique(script: dict, explain: bool = False) -> dict:
-    rules = ("Länge 40–50 s ≈ 100–120 Wörter; Pflicht: mind. eine flow-Szene und eine compare- oder list-Szene; "
+    rules = ("Länge 32–40 s ≈ 78–98 Wörter; Pflicht: mind. eine flow-Szene und eine compare- oder list-Szene; "
              "VERSTÄNDLICH FÜR LAIEN ohne IT-Wissen (würde ein 12-Jähriger es verstehen?), jedes Fachwort sofort erklärt, "
              "Alltagsvergleich fachlich korrekt, nichts Wichtiges weggelassen, mind. eine aktuelle belegte Zahl mit Jahr; "
              "ein roter Faden; Hook als neugierige Alltagsfrage"
              if explain else
-             "Länge max. 42 s ≈ 72–95 Wörter; Pflicht-Szenen terminal/versions/mitigations vorhanden; "
+             "Länge max. 34 s ≈ 64–83 Wörter; Pflicht-Szenen terminal/versions/mitigations vorhanden; "
              "Hook: Produkt + konkrete Folge, keine Floskel")
     prompt = f"""Du bist ein strenger Short-Form-Editor für Tech-Content (YouTube Shorts, Reels).
 Bewerte das Skript: Hook-Stärke (stoppt es den Daumen in 1,5 s?), Klarheit, Tempo, {rules}.
@@ -711,14 +711,18 @@ def _accept_correction(orig: dict, corr: dict, explain: bool) -> bool:
 
 STATE = Path(__file__).resolve().parent.parent / "state"
 HOOK_TYPES = """HOOK-TYPEN (6 Typen; wechsle täglich, nicht zweimal hintereinander denselben Typ):
-1) "Was wäre, wenn …?" – ein Gedankenexperiment ("Was wäre, wenn dein Router heute Nacht für Fremde arbeitet?")
+1) Ganze Geschichte in EINEM Satz mit Wendung – konkret statt hypothetisch ("Wer ein iPhone nutzt, verliert gerade
+   die Kontrolle über AirDrop." / "Du bezahlst im Shop – und jemand liest deine Karte live mit."). NIE "Was wäre, wenn …"
+   (Tobias 31.12.: spannungslos), nie mit Quelle/Medium beginnen ("Die Fachseite … berichtete"), nie Fachbegriff zuerst.
 2) Alltagsszene, die jeder kennt, mit überraschender Wendung ("Du klickst auf 'Update später' – genau das nutzen sie aus.")
 3) Provokante Behauptung, die gleich aufgelöst wird ("Dein Virenscanner sieht diesen Angriff nicht.")
 4) Konkrete Zahl mit Folge ("40.000 Firewalls stehen gerade offen – vielleicht auch deine.")
 5) Direkte Frage an "dich" mit Betroffenheit ("Nutzt deine Firma Cisco? Dann solltest du das sehen.")
 6) "Ehrlich gesagt …" – räumt mit einem verbreiteten Irrglauben oder nutzlosen Tipps auf und schafft so Vertrauen
-   ("Die meisten Sicherheitstipps sind nutzlos. Dieser nicht." / "Antivirus reicht? Ehrlich gesagt: nein.")
-Der Hook muss relatable sein (betrifft den Zuschauer) und in 2 Sekunden neugierig machen. Kein Clickbait: alles im
+   ("Die meisten Tipps gegen Phishing helfen dir nicht. Dieser schon." / "Dein Virenscanner reicht? Ehrlich gesagt: nein.")
+Der Hook muss relatable sein (betrifft den Zuschauer) und in 2 Sekunden neugierig machen. PFLICHT (wird gemessen):
+erster Satz max. 14 Wörter und enthält "du/dein/wer" ODER eine konkrete Zahl; die Folge steht vor dem Produktnamen
+oder direkt dahinter. Eigene Zahlen 21.–31.12.: Hooks mit "Wer … nutzt"/"du"/Zahl im Median 204 Aufrufe, Hooks ohne beides 79. Kein Clickbait: alles im
 Video muss das Versprechen des Hooks einlösen.
 VIELFALT (gegen austauschbare KI-Massenware): Aufbau, Formulierungen und Vergleiche dürfen sich nicht wie eine
 Schablone wiederholen; jedes Video braucht mindestens einen eigenen Gedanken – eine Einordnung, die man so nicht in
@@ -765,10 +769,10 @@ def _style(explain: bool) -> str:
 
 
 def _rules(explain: bool) -> str:
-    return ("Länge 40–50 s ≈ 100–120 Wörter; Pflicht: mind. eine flow-Szene und eine compare-, list- oder doors-Szene; "
+    return ("Länge 32–40 s ≈ 78–98 Wörter; Pflicht: mind. eine flow-Szene und eine compare-, list- oder doors-Szene; "
             "verständlich für Laien, jedes Fachwort sofort erklärt, Alltagsvergleich korrekt, mind. eine belegte Zahl mit Jahr"
             if explain else
-            "Länge max. 42 s ≈ 72–95 Wörter; Pflicht-Szenen terminal/versions/mitigations; Hook: Produkt + konkrete Folge")
+            "Länge max. 34 s ≈ 64–83 Wörter; Pflicht-Szenen terminal/versions/mitigations; Hook: Produkt + konkrete Folge")
 
 
 def _review(script: dict, explain: bool, minimal: bool, log, feedback: str = "") -> tuple[dict, list, list]:
@@ -868,7 +872,8 @@ def _final_gate(script: dict, explain: bool, topic: dict, sources: list, fc: dic
         return [f"{n}: {v}" for n, v, ok in scorecard.metrics(s, explain) if not ok and n != "Text-Redakteur"]
     bad = bad_of(script)
     src = "\n".join(s.get("text", "")[:1500] for s in sources)
-    tw = (100, 120) if explain else (72, 95)  # bei 2,45 Wörtern/s (scorecard.WPS)
+    from .brand import LENGTH, WPS
+    tw = tuple(round(x * WPS) for x in LENGTH["explain" if explain else "threat"])  # Wortziel aus der Ziel-Sprechzeit
     for r in range(rounds):
         if not bad:
             break
