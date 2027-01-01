@@ -762,5 +762,62 @@
       "url": "https://elektronik-informationen.de/ps5-jailbreak-knackt-firmware-14-42-nexhen-v1-50-bringt-patches-und-mehr/",
       "fulltext": true
     }
-  ]
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 43.1,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.03,
+        "lufs": -14.4,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 42.58,
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.4
+      },
+      "vision": {
+        "ok": true,
+        "issues": [],
+        "brand_visible": true,
+        "model": "gemini-flash-latest",
+        "frames": [
+          4.2,
+          11.7,
+          20.4,
+          24.1,
+          29.5,
+          33.8,
+          39.2,
+          42.2
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 43.8,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -180.0,
+        "sync_max_s": 0.0,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 43.36,
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.5
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
 }

@@ -30,6 +30,20 @@
       ],
       "title_de": "PS5 nach 9 Tagen geknackt: So lief der Jailbreak | Bitey erklärt",
       "title_en": "PS5 Cracked in 9 Days: How the Jailbreak Worked | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2027-01-01T08:30:10.272147+00:00",
+      "held": false,
+      "feedback": "Claude-Redaktion: Untertitel-Sync 0,46 s – Szenenwechsel werden jetzt auf den echten Stimmeinsatz gelegt",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-01-v3",
+      "topic_id": "ps5-jailbreak-ai",
+      "improve": [
+        "Szene 4: Satzlänge auf unter 16 Wörter kürzen.",
+        "Szene 2: Fachbegriff 'Systeme' durch alltagsnahes Wort ersetzen."
+      ],
+      "title_de": "PS5 nach 9 Tagen geknackt: So lief der Jailbreak | Bitey erklärt",
+      "title_en": "PS5 Cracked in 9 Days: How the Jailbreak Worked | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
