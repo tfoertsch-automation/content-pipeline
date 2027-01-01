@@ -467,6 +467,10 @@ def main() -> int:
     if (STATE / local.strftime("%Y-%m-%d") / "topics.json").exists() and os.environ.get("RESEND") != "1":
         print("Briefing für heute schon verschickt – übersprungen (keine Doppelmail).")
         return 0
+    from . import settings
+    if settings.paused(local.date()) and os.environ.get("FORCE") != "1":
+        print("Pause aktiv (/pause) – kein Briefing heute.")
+        return 0
     preview = os.environ.get("PREVIEW") == "1"
     day = local.strftime("%Y-%m-%d") if not preview else "preview"
     token = f"[BITEY-{local:%Y-%m-%d}]" if not preview else f"[KEV-PREVIEW-{local:%H%M}]"

@@ -115,6 +115,9 @@ def handle_topics(d: Path, data: dict, log: dict) -> None:
         if not choice:
             continue
         choice["received"] = r["date"]
+        from . import settings as st_
+        if choice.get("explainer") and st_.nur_bug(d.name):
+            choice["explainer"], choice["nur_bug"] = None, True  # /nur_bug: heute ohne Erklärvideo
         cfile.write_text(json.dumps(choice, ensure_ascii=False, indent=2))
         ex = next((o for o in data.get("explainers", []) if o.get("letter") == choice.get("explainer")), None)
         ex_txt = (f"<br>Erklärvideo: <b>{choice['explainer']}. {ex['title_de']}</b>" if ex else
@@ -322,9 +325,49 @@ def telegram_events(day: str, d: Path) -> list[dict]:
             else:
                 telegram.send("Kanalname setzen: <code>/kanal bitey.bug</code> (gilt für DE; für EN: <code>/kanal en bitey.bug.en</code>).")
             continue
+        low = txt.lower().strip()
+        if low.startswith(("/pause", "/weiter", "/nur_bug", "/nurbug", "/einstellungen")):
+            from . import settings as st_
+            today_s = datetime.now(BERLIN).strftime("%Y-%m-%d")
+            if low.startswith("/pause"):
+                m_ = re.search(r"(\d+)", low)
+                until = st_.set_pause(int(m_.group(1)) if m_ else 1)
+                telegram.send(f"⏸ Pause bis einschließlich <b>{until}</b>: kein Briefing, keine neuen Videos. "
+                              "Bereits gestartete Videos laufen noch fertig. Früher weiter: <code>/weiter</code>")
+            elif low.startswith("/weiter"):
+                st_.resume()
+                telegram.send("▶️ Pause beendet – das nächste Briefing kommt morgen früh um ca. 5 Uhr.")
+            elif low.startswith(("/nur_bug", "/nurbug")):
+                if "aus" in low:
+                    st_.set_nur_bug(today_s, aus=True)
+                    telegram.send("🎬 Wieder Bug des Tages <b>und</b> Erklärvideo.")
+                elif "immer" in low:
+                    st_.set_nur_bug(today_s, immer=True)
+                    telegram.send("🐞 Ab jetzt dauerhaft nur der Bug des Tages. Zurück: <code>/nur_bug aus</code>")
+                else:
+                    st_.set_nur_bug(today_s)
+                    msg_ = "🐞 Heute nur der Bug des Tages."
+                    cf = d / "choice.json"
+                    if cf.exists():  # Themenwahl schon getroffen: Erklärvideo für heute streichen, solange nicht freigegeben
+                        ch_ = json.loads(cf.read_text())
+                        from .jobs import files as jf_
+                        pe = jf_(d, "explain")["prod"]
+                        approved = pe.exists() and json.loads(pe.read_text()).get("status") == "approved"
+                        if ch_.get("explainer") and not approved:
+                            ch_["explainer"] = None
+                            ch_["nur_bug"] = True
+                            cf.write_text(json.dumps(ch_, ensure_ascii=False, indent=2))
+                            jf_(d, "explain")["fb"].unlink(missing_ok=True)
+                            msg_ += " Das Erklärvideo ist gestrichen."
+                        elif approved:
+                            msg_ += " (Das Erklärvideo war schon freigegeben und bleibt.)"
+                    telegram.send(msg_)
+            else:
+                telegram.send(st_.summary())
+            continue
         if txt.lower().startswith(("/hilfe", "/help")):
             telegram.send("<b>Befehle</b>\n/status – was wartet, was läuft, was ist freigegeben\n"
-                          "/wunsch THEMA – Themenwunsch (z. B. aus Instagram-Kommentaren) fürs Briefing\n/plan – Upload-Plan: wann welches Video wohin (ist auch oben angeheftet)\n/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/kanal NAME – Instagram/TikTok-Name im Abspann einblenden\n/kanal tiktok – TikTok-Konto ist fertig, Verweise aktivieren\n/youtube – YouTube-Kanäle verbinden\n\nAuf ein Storyboard oder Video antworten: "
+                          "/wunsch THEMA – Themenwunsch (z. B. aus Instagram-Kommentaren) fürs Briefing\n/plan – Upload-Plan: wann welches Video wohin (ist auch oben angeheftet)\n/statistik – Aufrufe, Abos und Wiedergabedauer beider Kanäle\n/kanal NAME – Instagram/TikTok-Name im Abspann einblenden\n/kanal tiktok – TikTok-Konto ist fertig, Verweise aktivieren\n/youtube – YouTube-Kanäle verbinden\n/pause 3 – 3 Tage aussetzen (Urlaub) · /weiter – wieder starten\n/nur_bug – heute ohne Erklärvideo (/nur_bug immer, /nur_bug aus)\n/einstellungen – was gerade eingestellt ist\n\nAuf ein Storyboard oder Video antworten: "
                           "„ok“ = weiter, jeder andere Text = Änderungswunsch.")
             continue
         if re.match(r"(?i)^(/?rückblick|/?rueckblick|/?wochenrückblick)\b[:\s]", txt + " "):

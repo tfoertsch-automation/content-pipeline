@@ -229,12 +229,14 @@ def refresh(force_new: bool = False) -> None:
         print("Plan anheften:", e)
     st["pin_id"], st["hash"] = mid, h
     save(st)
-    if not st.get("commands_set"):
+    if st.get("commands_set") != 2:  # Version 2: mit /pause, /weiter, /nur_bug, /einstellungen
         try:
             cmds = [("plan", "Upload-Plan: wann was wohin"), ("status", "Fortschritt der Videos"),
-                    ("statistik", "Aufrufe und Abos"), ("hilfe", "Alle Befehle")]
+                    ("statistik", "Aufrufe und Abos"), ("einstellungen", "Pause, nur Bug des Tages"),
+                    ("pause", "Videos aussetzen, z. B. /pause 3"), ("weiter", "Pause beenden"),
+                    ("nur_bug", "Heute ohne Erklärvideo"), ("hilfe", "Alle Befehle")]
             telegram._call("setMyCommands", {"commands": json.dumps([{"command": c, "description": d} for c, d in cmds])})
-            st["commands_set"] = True
+            st["commands_set"] = 2
             save(st)
         except Exception as e:  # noqa: BLE001
             print("Befehle setzen:", e)
