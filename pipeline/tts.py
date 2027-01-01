@@ -152,6 +152,51 @@ def snap_words(words: list[dict], wav: Path) -> list[dict]:
     return out
 
 
+def snap_scene_starts(timeline: list[dict], words: list[dict], owner: list[int], wav: Path) -> list[str]:
+    """Szenenwechsel auf den echten Stimmeinsatz legen (01.01. Erklärvideo v2: align() verteilte ein abweichend
+    erkanntes Wortpaar über die Sprechpause -> CTA-Szene 0,47 s vor der Stimme, nächste Szene 0,26 s danach;
+    Qualitäts-Tor „Untertitel-Sync“). Gleiche Einsatz-Regel wie qa.audio_checks: Pause ≥ 120 ms, dann anhaltender Ton."""
+    import numpy as np
+    a, sr = _env(wav)
+    hop = sr // 100
+    n = len(a) // hop
+    if n < 10:
+        return []
+    env = 20 * np.log10(np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1)) + 1e-9)
+
+    def onset_near(t: float) -> float | None:
+        i0, i1 = max(0, int((t - 0.6) * 100)), min(n, int((t + 0.8) * 100))
+        best, quiet = None, 0
+        for k in range(i0, i1):
+            v = env[k]
+            if v < -45:
+                quiet += 1
+                continue
+            if quiet >= 12 and v > -30 and int((env[k:k + 10] > -40).sum()) >= 6:
+                if best is None or abs(k / 100 - t) < abs(best - t):
+                    best = k / 100
+            if v > -30:
+                quiet = 0
+        return best
+
+    fixes = []
+    for i in range(1, len(timeline)):
+        st = timeline[i]["start"]
+        on = onset_near(st)
+        if on is None or abs(on - st) < 0.08 or on <= timeline[i - 1]["start"] + 0.3:
+            continue
+        timeline[i]["start"] = on
+        for w, o in zip(words, owner):
+            if o == i:  # erstes Wort der Szene mitziehen, Reihenfolge erhalten
+                w["start"] = on
+                w["end"] = max(w["end"], on + 0.05)
+                break
+        fixes.append(f"Szene {i + 1}: {st:.2f} → {on:.2f} s")
+    if fixes:
+        print("Szenenwechsel auf Stimmeinsatz gelegt: " + "; ".join(fixes))
+    return fixes
+
+
 # ------------------------------------------------------------------ Gemini
 def _tts_models(key: str) -> list[str]:
     r = requests.get(f"{GEMINI_API}/models", headers={"x-goog-api-key": key}, params={"pageSize": 200}, timeout=30)
@@ -362,6 +407,7 @@ def _synth_gemini(scenes: list[dict], lang: str, workdir: Path, max_speech: floa
     for i, sc in enumerate(scenes):
         ws = [w for w, o in zip(words, owner) if o == i]
         timeline.append({"start": ws[0]["start"] if ws else 0, "end": ws[-1]["end"] if ws else 0, **sc})
+    snap_scene_starts(timeline, words, owner, final)
     for i in range(len(timeline) - 1):  # Szenen lückenlos aneinander
         timeline[i]["end"] = max(timeline[i]["end"], timeline[i + 1]["start"] - 0.05)
     heard_set = {_norm(h["text"]) for h in heard}

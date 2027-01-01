@@ -1,0 +1,8 @@
+{
+  "text": "Claude-Redaktion: Untertitel-Sync 0,46 s – Szenenwechsel werden jetzt auf den echten Stimmeinsatz gelegt",
+  "received": "2027-01-01T08:19:30+00:00",
+  "reuse_script": true,
+  "auto_approve": false,
+  "from_storyboard": false,
+  "redaktion_note": "Meine Prüfung von v2 fand den Grund für den Rückhalt: Der Abschluss-Aufruf startete 0,47 s vor der Stimme, weil die Wortzuordnung ein falsch erkanntes Wort über die Sprechpause verteilte. Szenenwechsel werden jetzt automatisch auf den gemessenen Stimmeinsatz gelegt; Text und Quellen bleiben wie in v2 (die angezeigten Agenten-Bewertungen stammen noch aus v1)."
+}
