@@ -1,120 +1,81 @@
 {
- "time": "2026-12-21T23:12:33.328382+00:00",
+ "time": "2027-01-01T10:03:51.415403+00:00",
  "videos": [
   {
    "id": "Z-HYbC9sfGQ",
    "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
    "channel": "VisionX Lab",
-   "views": 12769776,
+   "views": 14896063,
    "analyse": {
-    "dauer_s": 66,
-    "schnitte_pro_10s": 6,
-    "erstes_bild": "Jensen Huang und Elon Musk schütteln Hände mit Schlagzeile.",
+    "dauer_s": 67,
+    "schnitte_pro_10s": 2.2,
+    "erstes_bild": "Jensen Huang und Elon Musk beim Händeschütteln mit Text-Overlay.",
     "text_oben": {
      "vorhanden": true,
      "woerter": 6,
      "position": "oben",
      "groesse": "gross",
-     "stil": "Fette serifenlose Schrift, Gelb-Weiß-Kontrast mit Emoji."
+     "stil": "Fett, serifenlos, grün-weißer Kontrast."
     },
     "untertitel": {
      "vorhanden": true,
      "woerter_gleichzeitig": 2,
-     "position_prozent_von_oben": 65,
-     "stil": "Dynamisch, Wort-für-Wort, Gelb für Akzente, Großbuchstaben."
+     "position_prozent_von_oben": 60,
+     "stil": "Gelb/Weiß, Wort-für-Wort-Animation, Fettschrift."
     },
     "anteil_echte_clips_prozent": 95,
     "anteil_animation_grafik_prozent": 5,
     "anteil_sprecher_im_bild_prozent": 80,
     "bewegung": "mittel",
-    "zooms_und_effekte": "Digitale Zooms auf Hardware; Texteinblendungen technischer Daten.",
+    "zooms_und_effekte": "Häufige digitale Zooms auf Hardware und Gesichter zur Akzentuierung.",
     "uebergaenge": "Harte Schnitte ohne Blenden.",
-    "farben": "Dunkle Bühne, Gelb, Weiß; hoher Kontrast.",
-    "lesbarkeit": "Gelbe Schrift auf dunklem Grund; zentrierte Platzierung.",
-    "ton": "Sprecherstimme mit rhythmischer Hintergrundmusik.",
-    "ende": "Abruptes Ende nach Key-Statement für Loop-Effekt.",
+    "farben": "Dunkle Bühnenatmosphäre, Akzente in Gelb und Grün.",
+    "lesbarkeit": "Hoher Kontrast durch helle Schrift auf dunklem Hintergrund.",
+    "ton": "Sprecherstimme, dramatische Tech-Musik, dezente Soundeffekte.",
+    "ende": "Abruptes Ende für nahtlosen Loop.",
     "was_wir_technisch_uebernehmen_sollten": [
-     "Permanenter Hook-Header am oberen Bildrand.",
-     "Farbliche Markierung von Schlüsselwörtern in Untertiteln.",
-     "Digitale Zooms zur visuellen Taktung bei statischen Clips."
+     "Dynamische Wort-für-Wort-Untertitel in Kontrastfarbe (Gelb).",
+     "Permanente Headline am oberen Rand zur Themeneinordnung.",
+     "Gezielte digitale Zooms alle 3-5 Sekunden zur Aufmerksamkeitsbindung."
     ]
    }
   },
   {
-   "id": "l1rBZbn4dRA",
-   "title": "Secret PlayStation RGB Hack! 🤯🕹️ #shorts #lifehacks #hack #diy #gaming #playstation #ps4",
-   "channel": "Safak Novruz",
-   "views": 4887408,
+   "id": "GtptpukFulQ",
+   "title": "Is NetMirror Safe? The Hidden Risks of Unauthorized APKs | Cybersecurity Explained",
+   "channel": "Nitesh Narrates",
+   "views": 9152760,
    "analyse": {
-    "dauer_s": 9,
-    "schnitte_pro_10s": 4.4,
-    "erstes_bild": "Split-Screen: Gesicht oben, Controller-Clip unten.",
-    "text_oben": {
-     "vorhanden": true,
-     "woerter": 3,
-     "position": "mitte-oben",
-     "groesse": "gross",
-     "stil": "Fett, weiß, schwarze Kontur/Schatten"
-    },
-    "untertitel": {
-     "vorhanden": false,
-     "woerter_gleichzeitig": 0,
-     "position_prozent_von_oben": 0,
-     "stil": "keine"
-    },
-    "anteil_echte_clips_prozent": 100,
-    "anteil_animation_grafik_prozent": 0,
-    "anteil_sprecher_im_bild_prozent": 100,
-    "bewegung": "mittel",
-    "zooms_und_effekte": "Split-Screen-Layout, Nahaufnahmen, Handkamera-Wackeln.",
-    "uebergaenge": "Harte Schnitte.",
-    "farben": "Kontrastreich (Blau/Schwarz), natürliche Sättigung.",
-    "lesbarkeit": "Schlagschatten und Kontur um den Text.",
-    "ton": "Musik-Remix, Soundeffekte (Klicken).",
-    "ende": "Abrupter Cut für Loop-Effekt.",
-    "was_wir_technisch_uebernehmen_sollten": [
-     "Split-Screen-Format (50/50) für Reaction-Content nutzen.",
-     "Zentrale Headline mit starker Kontur für Lesbarkeit.",
-     "Harte Schnitte alle 2-3 Sekunden zur Dynamiksteigerung."
-    ]
-   }
-  },
-  {
-   "id": "wWZm3f7RGp4",
-   "title": "Why you should NEVER put your Router here 🚫 #wifi #tech #home",
-   "channel": "Mrrp3D",
-   "views": 3682013,
-   "analyse": {
-    "dauer_s": 116,
-    "schnitte_pro_10s": 6,
-    "erstes_bild": "Nahaufnahme Holzoberfläche mit Text 'in a'",
+    "dauer_s": 52,
+    "schnitte_pro_10s": 7,
+    "erstes_bild": "Split-Screen: Oben Netmirror-Website, unten Sprechergesicht.",
     "text_oben": {
      "vorhanden": true,
      "woerter": 1,
-     "position": "oben",
-     "groesse": "klein",
-     "stil": "Wasserzeichen-Stil, schwarzer Kasten, weiße Schrift"
+     "position": "mitte",
+     "groesse": "mittel",
+     "stil": "Roter Kasten, weiße serifenlose Blockschrift"
     },
     "untertitel": {
      "vorhanden": true,
      "woerter_gleichzeitig": 2,
-     "position_prozent_von_oben": 75,
-     "stil": "Dynamisch, Wort-für-Wort, weiß mit schwarzer Kontur"
+     "position_prozent_von_oben": 45,
+     "stil": "Zentral, gelbe/weiße Hervorhebung, Großbuchstaben, Schlagschatten"
     },
-    "anteil_echte_clips_prozent": 0,
-    "anteil_animation_grafik_prozent": 100,
-    "anteil_sprecher_im_bild_prozent": 0,
+    "anteil_echte_clips_prozent": 40,
+    "anteil_animation_grafik_prozent": 10,
+    "anteil_sprecher_im_bild_prozent": 50,
     "bewegung": "mittel",
-    "zooms_und_effekte": "Digitale Zooms auf Details, animierte Signalwellen, Material-Icons",
-    "uebergaenge": "Harte Schnitte, Kamerafahrten durch Wände",
-    "farben": "Helle Pastelltöne, hoher Kontrast zwischen Blau und Orange",
-    "lesbarkeit": "Schwarze Textkontur auf ruhigen Bildhintergründen",
-    "ton": "Voiceover, Hintergrundmusik, Soundeffekte (Beeps, Wasser)",
-    "ende": "Pointe mit Katze, potenzieller Loop",
+    "zooms_und_effekte": "Digitale Overlays, Screen-Recordings, rote Warnsymbole, Zoom auf UI-Elemente.",
+    "uebergaenge": "Harte Schnitte ohne Blenden.",
+    "farben": "Dominantes Rot (Warnung), Schwarz, Akzente in Neongrün.",
+    "lesbarkeit": "Zentrale Platzierung auf neutralem Trennbalken, hoher Kontrast durch Schatten.",
+    "ton": "Dramatische Hintergrundmusik, Soundeffekte bei Einblendungen, klarer Podcast-Ton.",
+    "ende": "Statischer Abspann mit YouTube-Logo und Kanalname.",
     "was_wir_technisch_uebernehmen_sollten": [
-     "Dynamische Wort-für-Wort Untertitel bei 75% Bildhöhe.",
-     "Visuelle Metaphern (Wellen, Icons) zur Voiceover-Unterstützung.",
-     "Kamerafahrten durch Objekte zur räumlichen Orientierung."
+     "Konstantes 50/50 Split-Screen-Layout zur parallelen Visualisierung.",
+     "Dynamische Ein-Wort-Untertitel exakt auf der horizontalen Mittellinie.",
+     "Farbpsychologische Signale (Rot) zur Unterstützung der Warnbotschaft."
     ]
    }
   },
@@ -122,89 +83,50 @@
    "id": "8KrRpYH5Wg8",
    "title": "Display Ports Explained",
    "channel": "Linus Tech Tips",
-   "views": 2530887,
+   "views": 2773085,
    "analyse": {
-    "dauer_s": 71,
-    "schnitte_pro_10s": 5.5,
-    "erstes_bild": "Sprechergesicht mit vier Anschluss-Icons links.",
+    "dauer_s": 70,
+    "schnitte_pro_10s": 7,
+    "erstes_bild": "Sprecher hält Kabelbündel, links Grafik-Icons von Anschlüssen.",
     "text_oben": {
      "vorhanden": true,
      "woerter": 2,
-     "position": "oben",
+     "position": "oben links",
      "groesse": "mittel",
-     "stil": "Grafische Labels mit Text-Overlays."
+     "stil": "Grafik-Icons mit weißer Kontur und Text-Label (z.B. '= VGA')."
     },
     "untertitel": {
      "vorhanden": true,
      "woerter_gleichzeitig": 3,
      "position_prozent_von_oben": 65,
-     "stil": "Dynamisch, weiß, teils mit dunklem Kasten."
+     "stil": "Zentrierter weißer Text, feine schwarze Kontur, wortweise Einblendung."
     },
-    "anteil_echte_clips_prozent": 30,
-    "anteil_animation_grafik_prozent": 10,
-    "anteil_sprecher_im_bild_prozent": 60,
+    "anteil_echte_clips_prozent": 45,
+    "anteil_animation_grafik_prozent": 15,
+    "anteil_sprecher_im_bild_prozent": 40,
     "bewegung": "mittel",
-    "zooms_und_effekte": "Digitale Punch-ins zur Betonung; Pop-up-Grafiken.",
-    "uebergaenge": "Harte Jump-Cuts.",
-    "farben": "Natürliche Töne, kontrastreiche Grafik-Icons.",
-    "lesbarkeit": "Textschatten und semi-transparente Boxen.",
-    "ton": "Stimme, Tech-Hintergrundmusik, Soundeffekte.",
-    "ende": "Abrupt, für Loop optimiert.",
+    "zooms_und_effekte": "Digitale Zooms auf Hardware-Details; Pop-up-Animationen für Grafiken.",
+    "uebergaenge": "Harte Schnitte ohne Blenden für hohes Tempo.",
+    "farben": "Natürliche Studiofarben; Primärfarben in den Grafik-Icons zur Unterscheidung.",
+    "lesbarkeit": "Kontrastreiche Textfarben und Platzierung in ruhigen Bildbereichen.",
+    "ton": "Dominante Stimme, schnelle Hintergrundmusik, dezente UI-Sounds.",
+    "ende": "Abrupter Cut am Satzende für nahtlose Schleife.",
     "was_wir_technisch_uebernehmen_sollten": [
-     "Digitale Zooms alle 3-5 Sekunden nutzen.",
-     "Grafik-Icons linksbündig für Hierarchie stapeln.",
-     "Untertitel bei 65% Höhe platzieren."
+     "Fixierte Grafik-Icons als visuelle Orientierungshilfe oben links.",
+     "Wechsel zwischen Sprecher und Detail-B-Roll alle 1,5 Sekunden.",
+     "Einsatz von Soundeffekten bei jeder neuen Grafikeinblendung."
     ]
    }
   },
   {
-   "id": "L3mNyTRIe28",
-   "title": "Infinity Vision Explained: Marvel&#39;s Answer to Losing IMAX #avengers #infinityvision #doomsday",
-   "channel": "shubham mirdha",
-   "views": 1073525,
+   "id": "2X6xzro5ddQ",
+   "title": "nyanBOX on Diary of a CEO with 0day 👀 #shorts",
+   "channel": "jbohack",
+   "views": 2125453,
    "analyse": {
-    "dauer_s": 137,
-    "schnitte_pro_10s": 6,
-    "erstes_bild": "Titel 'Avengers Doomsday' über 3D-Modell von Dr. Doom.",
-    "text_oben": {
-     "vorhanden": true,
-     "woerter": 3,
-     "position": "oben",
-     "groesse": "mittel",
-     "stil": "Weiße Sans-Serif, minimalistisch."
-    },
-    "untertitel": {
-     "vorhanden": true,
-     "woerter_gleichzeitig": 1,
-     "position_prozent_von_oben": 15,
-     "stil": "Dynamisch, Wort-für-Wort, gelbe Highlights für Fokuswörter."
-    },
-    "anteil_echte_clips_prozent": 5,
-    "anteil_animation_grafik_prozent": 75,
-    "anteil_sprecher_im_bild_prozent": 20,
-    "bewegung": "mittel",
-    "zooms_und_effekte": "Digitale Zooms auf Sprecher, 3D-Kamerafahrten, Partikeleffekte.",
-    "uebergaenge": "Harte Schnitte, Zoom-Transitions.",
-    "farben": "Dunkelgrün, Schwarz, Gold/Gelb Akzente.",
-    "lesbarkeit": "Text-Schatten, Platzierung auf abgedunkelten Hintergründen.",
-    "ton": "Voiceover, orchestrale Hintergrundmusik, Soundeffekte.",
-    "ende": "Frage an Zuschauer, nahtloser Loop-Ansatz.",
-    "was_wir_technisch_uebernehmen_sollten": [
-     "Wort-für-Wort Untertitel mit farbigen Highlights zur Aufmerksamkeitssteuerung.",
-     "Wechsel zwischen 3D-Visualisierungen und Sprecher-Closeups alle 5-8 Sekunden.",
-     "Einsatz von Soundeffekten zur Untermalung jeder grafischen Einblendung."
-    ]
-   }
-  },
-  {
-   "id": "XEP6G-8FIX0",
-   "title": "The 2nm Transistors are a Lie",
-   "channel": "Addy Wonder",
-   "views": 823630,
-   "analyse": {
-    "dauer_s": 90,
+    "dauer_s": 118,
     "schnitte_pro_10s": 4,
-    "erstes_bild": "Nahaufnahme iPhone-Kameras mit Text-Overlay",
+    "erstes_bild": "Sprecher im Profil am Tisch, Text-Overlay 'SO THIS IS' in der Bildmitte",
     "text_oben": {
      "vorhanden": false,
      "woerter": 0,
@@ -214,63 +136,141 @@
     },
     "untertitel": {
      "vorhanden": true,
-     "woerter_gleichzeitig": 3,
+     "woerter_gleichzeitig": 2,
      "position_prozent_von_oben": 75,
-     "stil": "Dynamisch, Wort-Hervorhebung in Gelb, serifenlose Schrift"
+     "stil": "Große serifenlose Blockschrift, weiß, wichtige Keywords in Pink hervorgehoben, dynamisches Einblenden fast Wort für Wort"
     },
-    "anteil_echte_clips_prozent": 0,
-    "anteil_animation_grafik_prozent": 100,
-    "anteil_sprecher_im_bild_prozent": 0,
-    "bewegung": "hektisch",
-    "zooms_und_effekte": "Permanente Makro-Zooms, Maßstabsbalken oben rechts, 3D-Explosionszeichnungen",
-    "uebergaenge": "Nahtlose Kamerafahrten durch Oberflächen",
-    "farben": "Hoher Kontrast: Produkt-Rot, Chip-Gold, kühles Blau/Grau",
-    "lesbarkeit": "Schlagschatten und zentrierte Platzierung im unteren Drittel",
-    "ton": "Voiceover, mechanische Soundeffekte, dezente Hintergrundmusik",
-    "ende": "Nahtlose Schleife (Loop) zurück zum Anfang",
+    "anteil_echte_clips_prozent": 95,
+    "anteil_animation_grafik_prozent": 5,
+    "anteil_sprecher_im_bild_prozent": 85,
+    "bewegung": "mittel",
+    "zooms_und_effekte": "Regelmäßige digitale Punch-ins (Zoom-Wechsel zwischen Nahaufnahme und Halbtotale), um die Dynamik ohne Kamerawechsel zu erhöhen",
+    "uebergaenge": "Harte Schnitte ohne Blenden",
+    "farben": "Cinematic Look, hoher Kontrast, dunkle Hintergründe, Akzentfarbe Pink in Grafik und Text",
+    "lesbarkeit": "Platzierung der Untertitel auf der Höhe der Brust des Sprechers (freier Raum), hoher Kontrast durch weiße Schrift auf dunkler Kleidung/Hintergrund",
+    "ton": "Klarer Dialog (Voice), spannungsgeladene, rhythmische Hintergrundmusik (Low-End Fokus)",
+    "ende": "Loop-Schnitt (das Video endet abrupt nach einer Pointe, um den Wiedereinstieg in den Loop zu fördern)",
     "was_wir_technisch_uebernehmen_sollten": [
-     "Dynamische Wort-für-Wort-Untertitel mit farblichen Akzenten",
-     "Visuelle Orientierungshilfe durch eingeblendete Maßstabsbalken",
-     "Konstante Vorwärtsbewegung durch 'Infinite Zoom' Technik"
+     "Dynamisches Highlighting: Markierung von Schlüsselwörtern in einer Kontrastfarbe (Pink) innerhalb der Untertitel.",
+     "Punch-in-Rhythmus: Alle 2-4 Sekunden den Zoom-Faktor leicht ändern, um die visuelle Aufmerksamkeit zu binden.",
+     "Zentrierte Untertitel-Animation: Kurze Textfragmente (1-3 Wörter) mittig im unteren Drittel, um den Blick des Zuschauers nicht wandern zu lassen."
     ]
    }
   },
   {
-   "id": "qyTKhW6CmCk",
-   "title": "How a CPU Is Made From Sand 🤯 #shorts",
-   "channel": "Distance Degree Decoded",
-   "views": 620441,
+   "id": "4yz_T4JyZY0",
+   "title": "MOM IS CALLING but it&#39;s NOT your MOM!!",
+   "channel": "Agy_ExplainsInA_Flash",
+   "views": 933739,
    "analyse": {
-    "dauer_s": 67,
-    "schnitte_pro_10s": 6,
-    "erstes_bild": "3D-Animation eines Kristalls, der in orangefarbene Siliziumschmelze taucht.",
+    "dauer_s": 48,
+    "schnitte_pro_10s": 18,
+    "erstes_bild": "Charakter hält Smartphone mit Anruf-Interface, Text 'IS ON'.",
     "text_oben": {
-     "vorhanden": false,
-     "woerter": 0,
-     "position": null,
-     "groesse": null,
-     "stil": null
+     "vorhanden": true,
+     "woerter": 2,
+     "position": "oben",
+     "groesse": "mittel",
+     "stil": "Dynamische Statusleiste, farblich wechselnd (grün/rot) mit Timer."
     },
     "untertitel": {
      "vorhanden": true,
-     "woerter_gleichzeitig": 2,
+     "woerter_gleichzeitig": 1,
      "position_prozent_von_oben": 75,
-     "stil": "Gelbe und weiße serifenlose Fettschrift mit schwarzer Kontur, Wort-für-Wort-Einblendung."
+     "stil": "Zentriert, gelb/weiß, fette schwarze Kontur, Wort-für-Wort-Pop-up."
     },
     "anteil_echte_clips_prozent": 0,
     "anteil_animation_grafik_prozent": 100,
     "anteil_sprecher_im_bild_prozent": 0,
     "bewegung": "hektisch",
-    "zooms_und_effekte": "Dynamische Kamerafahrten, extreme Zooms in Mikroebenen, Glüheffekte und Partikelsimulationen.",
-    "uebergaenge": "Harte Schnitte und Zoom-Transitions zur Verbindung verschiedener Fertigungsstufen.",
-    "farben": "Hoher Kontrast zwischen warmem Orange (Schmelze) und kühlem Blau/Grau (Labor).",
-    "lesbarkeit": "Text durch dicke Konturen und Platzierung in ruhigen Bildbereichen hervorgehoben.",
-    "ton": "Voiceover, treibende Hintergrundmusik und lippensynchrone mechanische Soundeffekte.",
-    "ende": "Nahtlose Schleife (Loop), die zum Videoanfang zurückführt.",
+    "zooms_und_effekte": "Ständige digitale Zooms, Bildschütteln, animierte Wellenformen.",
+    "uebergaenge": "Harte Schnitte, schnelle Wisch-Effekte.",
+    "farben": "Gesättigte Comic-Farben, hoher Kontrast.",
+    "lesbarkeit": "Text mit dicken Outlines und Schattenwurf.",
+    "ton": "Schneller Voiceover, Cartoon-Soundeffekte, Hintergrundmusik.",
+    "ende": "Loop-Übergang mit direkter Handlungsaufforderung.",
     "was_wir_technisch_uebernehmen_sollten": [
-     "Synchronisation von mechanischen Soundeffekten mit jeder visuellen Animation.",
-     "Wort-für-Wort-Untertitelung in Komplementärfarben zur Steigerung der Retention.",
-     "Einsatz von Zoom-Transitions zur Verknüpfung unterschiedlicher Größenskalen."
+     "Status-Indikator am oberen Rand zur dauerhaften Kontext-Klärung.",
+     "Schnittfrequenz von ca. 1,8 Schnitten pro Sekunde halten.",
+     "Zentrale Wort-für-Wort Untertitel mit starker Kontur für Lesbarkeit."
+    ]
+   }
+  },
+  {
+   "id": "N1JyAZMYBGA",
+   "title": "How Hackers Find Your Personal Information! 😱 | Cybersecurity Explained #Shorts",
+   "channel": "Zero Xploid",
+   "views": 701047,
+   "analyse": {
+    "dauer_s": 107,
+    "schnitte_pro_10s": 8,
+    "erstes_bild": "Text 'JUST ONE NUMBER' auf dunklem Hintergrund",
+    "text_oben": {
+     "vorhanden": true,
+     "woerter": 3,
+     "position": "oben",
+     "groesse": "gross",
+     "stil": "Serifenlose Großbuchstaben, Orange und Weiß"
+    },
+    "untertitel": {
+     "vorhanden": true,
+     "woerter_gleichzeitig": 3,
+     "position_prozent_von_oben": 80,
+     "stil": "Hindi-Text, weiß, synchron zum Sprecher"
+    },
+    "anteil_echte_clips_prozent": 5,
+    "anteil_animation_grafik_prozent": 95,
+    "anteil_sprecher_im_bild_prozent": 0,
+    "bewegung": "mittel",
+    "zooms_und_effekte": "UI-Animationen, Texteinblendungen, sanfte Skalierung",
+    "uebergaenge": "Harte Schnitte, Wisch-Animationen",
+    "farben": "Dunkelbraun, Schwarz, Orange",
+    "lesbarkeit": "Hoher Kontrast durch dunklen Hintergrund",
+    "ton": "Voiceover, Hintergrundmusik, UI-Soundeffekte",
+    "ende": "Zusammenfassung der Sicherheitsschritte",
+    "was_wir_technisch_uebernehmen_sollten": [
+     "Dunkles Farbschema mit einer leuchtenden Akzentfarbe für UI-Elemente nutzen.",
+     "Abstrakte Abläufe durch animierte Smartphone-Interfaces visualisieren.",
+     "Kernbotschaften als statische Header am oberen Bildrand fixieren."
+    ]
+   }
+  },
+  {
+   "id": "OZ7OIlES0Y4",
+   "title": "Liebesbetrüger? Mama Erika will es nicht wahrhaben #shorts",
+   "channel": "Punkt 12",
+   "views": 660513,
+   "analyse": {
+    "dauer_s": 111,
+    "schnitte_pro_10s": 2.5,
+    "erstes_bild": "Nahaufnahme Erika mit Text-Overlay",
+    "text_oben": {
+     "vorhanden": true,
+     "woerter": 8,
+     "position": "oben/mitte",
+     "groesse": "mittel",
+     "stil": "Schwarze Schrift auf gelben und weißen Boxen"
+    },
+    "untertitel": {
+     "vorhanden": true,
+     "woerter_gleichzeitig": 5,
+     "position_prozent_von_oben": 75,
+     "stil": "Weiße Schrift, teils in Sprechblasen-Optik"
+    },
+    "anteil_echte_clips_prozent": 90,
+    "anteil_animation_grafik_prozent": 10,
+    "anteil_sprecher_im_bild_prozent": 70,
+    "bewegung": "mittel",
+    "zooms_und_effekte": "Digitale Zooms auf Fotos, Glitch-Effekte bei Übergängen",
+    "uebergaenge": "Harte Schnitte, vereinzelt Bildstörung-Animationen",
+    "farben": "Natürliche Farben, kontrastreiches Gelb für Hooks",
+    "lesbarkeit": "Farbige Textboxen und kontraststarke Untertitel",
+    "ton": "Emotionale Musik, Voiceover, Originalton",
+    "ende": "Emotionale Schlussszene mit Ausblende",
+    "was_wir_technisch_uebernehmen_sollten": [
+     "Kontraststarke Textboxen für Kernbotschaften nutzen",
+     "Statische Bilder durch langsame digitale Zooms dynamisieren",
+     "Glitch-Übergänge zur Trennung von Realität und Web-Inhalten"
     ]
    }
   },
@@ -278,73 +278,73 @@
    "id": "PybZa3yPhls",
    "title": "How Apple AirTags Actually Work | #airtags #shorts",
    "channel": "iGeeksBlog",
-   "views": 507395,
+   "views": 577787,
    "analyse": {
     "dauer_s": 95,
     "schnitte_pro_10s": 8,
-    "erstes_bild": "Explosionszeichnung eines AirTags mit Text-Overlay",
+    "erstes_bild": "Explosionszeichnung eines AirTags mit Text-Overlay.",
     "text_oben": {
      "vorhanden": true,
      "woerter": 2,
      "position": "oben",
      "groesse": "mittel",
-     "stil": "Serifenlos, weiß, oft mit blauem Fokus-Rahmen"
+     "stil": "Weiße, serifenlose Schrift auf dunklem Grund."
     },
     "untertitel": {
      "vorhanden": true,
      "woerter_gleichzeitig": 2,
-     "position_prozent_von_oben": 15,
-     "stil": "Dynamisch, zentriert, Wort-für-Wort Einblendung"
+     "position_prozent_von_oben": 20,
+     "stil": "Dynamisch, Wort-für-Wort, farbige Akzente bei Schlüsselbegriffen."
     },
-    "anteil_echte_clips_prozent": 0,
-    "anteil_animation_grafik_prozent": 100,
+    "anteil_echte_clips_prozent": 5,
+    "anteil_animation_grafik_prozent": 95,
     "anteil_sprecher_im_bild_prozent": 0,
     "bewegung": "hektisch",
-    "zooms_und_effekte": "Ständige 3D-Rotationen, schnelle Detail-Zooms, animierte Datenströme",
-    "uebergaenge": "Harte Schnitte synchron zum Takt und zur Kamerabewegung",
-    "farben": "Dunkles Design (Schwarz/Anthrazit) mit Akzenten in Gold, Blau und Weiß",
-    "lesbarkeit": "Maximaler Kontrast durch weißen Text auf schwarzem Grund",
-    "ton": "Voiceover, treibende Musik, haptische Soundeffekte für jede Grafik",
-    "ende": "Call-to-Action zum Teilen, visuelle Schleife zum Start",
+    "zooms_und_effekte": "Permanente Kamerafahrten, digitale Overlays und Glitch-Animationen.",
+    "uebergaenge": "Schnelle Zooms und grafische Wipes passend zum Sprechtempo.",
+    "farben": "Dunkles Design mit kontrastreichen Akzenten in Orange und Blau.",
+    "lesbarkeit": "Maximaler Kontrast durch weiße Schrift auf schwarzem Hintergrund.",
+    "ton": "Prägnante Stimme, rhythmische Hintergrundmusik und haptische Soundeffekte.",
+    "ende": "Nahtlose Schleife, die zum Videoanfang zurückführt.",
     "was_wir_technisch_uebernehmen_sollten": [
-     "Untertitel auf maximal 1-3 Wörter pro Frame begrenzen",
-     "Jede grafische Animation mit passendem Soundeffekt (Swoosh/Klick) unterlegen",
-     "Permanente Kamerabewegung (Zoom/Pan) ohne statische Momente nutzen"
+     "Wort-für-Wort Untertitel mit farblicher Hervorhebung wichtiger Verben.",
+     "Soundeffekte synchron zu jeder grafischen Veränderung setzen.",
+     "Konsequentes Dark-Mode-Design für Fokus auf zentrale Grafikelemente."
     ]
    }
   }
  ],
  "werte": {
-  "schnitte_pro_10s": "Ø 5,7 (Spanne: 4,0 – 8,0)",
-  "anteil_echte_clips_prozent": "Ø 28,8% (Spanne: 0% – 100%, Zielkorridor: 10% – 25%)",
-  "untertitel_woerter_gleichzeitig": "Ø 2,1 Wörter (Spanne: 1 – 3 Wörter)",
-  "untertitel_position_prozent": "Ø 54% von oben (Fokus: 65% – 75%, alternativ 15%)",
-  "text_oben_woerter": "Ø 2,8 Wörter (Spanne: 1 – 6 Wörter)"
+  "schnitte_pro_10s": "Ø 7,1 (Spanne: 2,2–18,0)",
+  "anteil_echte_clips_prozent": "Ø 47 % (Spanne: 0–95 %)",
+  "untertitel_woerter_gleichzeitig": "Ø 2,5 Wörter (Spanne: 1–5)",
+  "untertitel_position_prozent": "Ø 62 % von oben (Spanne: 20–80 %)",
+  "text_oben_woerter": "Ø 3 Wörter (Spanne: 0–8)"
  },
  "regeln": [
-  "Schnitte oder visuelle Reize alle 1,3 bis 2,5 Sekunden (Ø 5,7 pro 10s) setzen, um die Retention hochzuhalten.",
-  "Das animierte Maskottchen dominiert mit 70–90% Screentime; Stock-Clips nur gezielt für 10–25% zur Realitätsverankerung nutzen.",
-  "Dynamische Wort-Untertitel strikt auf 1 bis 3 Wörter pro Frame begrenzen und synchron zum Voiceover takten.",
-  "Untertitel fest im Safe-Bereich bei 65% bis 75% Bildhöhe platzieren, um Kollisionen mit UI-Elementen zu vermeiden.",
-  "Zu Beginn einen oberen Header mit 2 bis 4 prägnanten Wörtern zur Hook-Verstärkung platzieren.",
-  "Alle 3 bis 4 Sekunden dezente digitale Zooms (Punch-ins von 100% auf 110%) auf Maskottchen oder Details anwenden.",
-  "Jede grafische Einblendung, Maskottchen-Geste und Schnittmarke mit kurzen, knackigen SFX (Whoosh, Pop, Click) akustisch stützen.",
-  "Videos abrupt auf der Schlusspointe ohne Verabschiedung beenden, um einen perfekten Loop zum Startframe zu erzeugen.",
-  "Maximal zwei wiederkehrende Akzentfarben (z. B. Signalgelb und Cyan) konsistent für Kernbegriffe und Maskottchen-Elemente definieren."
+  "Schnittrhythmus steuern: Halte 4–8 Schnitte bzw. visuelle Impulse pro 10 Sekunden ein, um das Retention-Niveau hochzuhalten.",
+  "Untertitel-Dichte: Zeige synchron nur 1–3 Wörter gleichzeitig an, damit das Auge mühelos dem Sprecher folgt.",
+  "Untertitel-Höhe: Platziere Untertitel bei 60–75 % Bildhöhe (unteres Drittel), geschützt vor TikTok- und Shorts-Interface-Elementen.",
+  "Keyword-Highlighting: Hebe 1 Schlüsselwort pro Satz in einer markanten Akzentfarbe wie Gelb oder Neongrün hervor.",
+  "Header-Overlay: Fixiere oben eine Hook-Headline mit maximal 2–4 prägnanten Wörtern zur dauerhaften Kontextorientierung.",
+  "Digitale Punch-ins: Skaliere das Maskottchen alle 2–4 Sekunden um 10–15 %, um statische Bildmomente dynamisch aufzubrechen.",
+  "Stock-Clip-Dosierung: Beschränke Realfilm-Einblendungen auf 15–30 %, primär zur schnellen Veranschaulichung realer Gegenstände oder Folgen.",
+  "Sound-Synchronität: Kopple jeden Texteinschlag und Maskottchen-Posenwechsel an subtile UI-Pops oder Swoosh-Effekte.",
+  "Maskottchen-Präsenz: Lasse das Maskottchen 50–70 % der Zeit sichtbar agieren; wechsle bei Fachdetails auf Fullscreen-Grafiken.",
+  "Nahtloser Loop: Schneide das Video abrupt auf das finale Wort, passend als fließender Übergang zum Eingangssatz."
  ],
  "lesbarkeit": [
-  "Dicke, weiche Konturen (Stroke) und Schlagschatten um weiße Typografie",
-  "Farbliche Hervorhebung (z. B. Signalgelb) für das aktuell gesprochene Fokuswort",
-  "Fette serifenlose Schriften (Sans-Serif Black/Heavy) in Großbuchstaben",
-  "Semi-transparente dunkle Text-Plaketten auf unruhigen Stock-Hintergründen",
-  "Untertitelung innerhalb der vertikalen Safe-Zone (15% Kopfzeile oder 65–75% unteres Drittel)"
+  "Fette, serifenlose Blockschriften in Großbuchstaben (z. B. The Bold Font, Montserrat)",
+  "Starker Farbkontrast wie Signal-Gelb und Reinweiß auf tiefem Dunkelgrau/Schwarz",
+  "Farbige Text-Pills (Hintergrund-Boxen) hinter Headlines zur visuellen Entkopplung",
+  "Ausgeprägte schwarze Textkonturen (Stroke) und weiche Drop-Shadows",
+  "Feste Safe-Zone: Wichtige Texte immer mittig im Bereich von 20 % bis 80 % Bildhöhe halten"
  ],
  "nicht_uebertreiben": [
-  "Dauerhaftes, unmotiviertes Zappeln des Maskottchens ohne inhaltliche Geste",
-  "Mehr als 3 Wörter gleichzeitig im Untertitel anzeigen",
-  "Extrem hektische Dauerzooms ohne visuelle Ankerpunkte",
-  "Überladene Farbpaletten mit mehr als zwei grellen Akzenttönen",
-  "Zu laute oder unpassende Soundeffekte bei jeder kleinsten Mikrobewegung",
-  "Partikeleffekte und Glüheffekte, die den Textkontrast verschlechtern"
+  "Schnittfrequenzen über 10 Cuts/10s, die zu Hektik und kognitiver Überlastung führen",
+  "Ganze Textblöcke oder mehrzeilige Untertitel, die das Bild überfrachten",
+  "Permanentes Screen-Shaking, Glitch-Gewitter und ununterbrochene Zoom-Fahrten",
+  "Mehr als zwei Akzentfarben neben den Kernfarben des Maskottchens",
+  "Hektische Dauer-Animation des Maskottchens statt gezielter Keyframe-Posen auf Taktschläge"
  ]
 }
