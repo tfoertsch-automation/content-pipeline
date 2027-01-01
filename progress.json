@@ -1,1 +1,13 @@
-{}
+{
+ "2027-01-01:threat": {
+  "version": 2,
+  "stage": "video",
+  "step": "Skript übernehmen/überarbeiten",
+  "detail": "",
+  "n": 1,
+  "of": 6,
+  "started": "2027-01-01T07:20:15.896410+00:00",
+  "updated": "2027-01-01T07:20:15.896426+00:00",
+  "run": "53106031409"
+ }
+}
