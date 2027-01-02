@@ -58,6 +58,21 @@
       ],
       "title_de": "PS5-Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt",
       "title_en": "PS5 Jailbreak: How AI Cracks Sony’s Console | Bitey explains"
+    },
+    {
+      "version": 5,
+      "created": "2027-01-02T10:18:27.888247+00:00",
+      "held": false,
+      "feedback": "Nachbessern (eigene Prüfung v4): englisches Video zeigte in der Kühlschrank-Grafik das deutsche Wort „unentdeckt“",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-02-v5",
+      "topic_id": "ps5-jailbreak-part2",
+      "improve": [
+        "Szene 7: 'Und deshalb gilt:' -> 'Und deshalb pass auf:' (Loop-Optimierung)",
+        "Szene 4: Vergleich präzisieren für bessere Logik.",
+        "Bildprüfung: 1 Fehler: Der 'ABONNIERT'-Button überdeckt den unteren Teil des Maskot (3 Kleinigkeit(en))"
+      ],
+      "title_de": "PS5-Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt",
+      "title_en": "PS5 Jailbreak: How AI Cracks Sony’s Console | Bitey explains"
     }
   ],
   "status": "awaiting_approval"
