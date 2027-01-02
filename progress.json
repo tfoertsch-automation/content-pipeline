@@ -2,12 +2,12 @@
  "2027-01-02:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Fehler",
-  "detail": "'list' object has no attribute 'get'",
-  "n": 5,
+  "step": "Recherche & Quellen",
+  "detail": "",
+  "n": 1,
   "of": 6,
-  "started": "2027-01-02T04:58:25.835119+00:00",
-  "updated": "2027-01-02T05:04:00.217001+00:00",
-  "run": "53249452157"
+  "started": "2027-01-02T05:41:18.858569+00:00",
+  "updated": "2027-01-02T05:41:18.858588+00:00",
+  "run": "53255430182"
  }
 }
