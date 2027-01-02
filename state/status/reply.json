@@ -1,10 +1,19 @@
 {
-  "time": "2027-01-01T08:42:31.620275+00:00",
+  "time": "2027-01-02T04:40:48.070679+00:00",
   "replies": [
     {
-      "kind": "explain",
-      "first_line": "Ok"
+      "kind": "topic",
+      "first_line": "4 A",
+      "parsed": {
+        "skip": false,
+        "ranks": [
+          4
+        ],
+        "note": "",
+        "explainer": "A",
+        "received": "Sat, 2 Jan 2027 04:49:17 +0100"
+      }
     }
   ],
-  "token": "[BITEY-2027-01-01]"
+  "token": "[BITEY-2027-01-02]"
 }
