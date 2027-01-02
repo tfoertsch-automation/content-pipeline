@@ -633,7 +633,7 @@
       "layout"
     ],
     "queued": "2027-01-02T10:45:36.980465+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Problem mit dem überdeckten Bild lösen",
       "received": "2027-01-02T10:45:03+00:00",
@@ -641,6 +641,7 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "nachtraege": []
+    "nachtraege": [],
+    "claimed_at": "2027-01-02T11:02:40+00:00"
   }
 ]
