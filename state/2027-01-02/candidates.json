@@ -1,0 +1,808 @@
+[
+  {
+    "id": "CVE-2026-160777",
+    "kind": "cve",
+    "score": 85.6,
+    "kev": {
+      "cve": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "date_added": "2026-12-31",
+      "due_date": "2027-01-03",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+    },
+    "epss": {
+      "CVE-2026-160777": 0.08548
+    },
+    "cvss": {
+      "CVE-2026-160777": {
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "version": "4.0"
+      }
+    },
+    "community": [
+      "Hacker News: Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer"
+    ],
+    "news": [
+      {
+        "source": "CISA Advisories",
+        "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+        "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses ",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "published": "2026-12-31T12:00:00+00:00"
+      },
+      {
+        "source": "The Hacker News",
+        "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agenc",
+        "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+        "published": "2027-01-01T05:47:13+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 66.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The Kernel is Optional: Running wi-fi drivers in userspace [video]"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen und einen Denial of Service Zustand herbeizuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5600",
+        "published": "2026-12-31T08:12:51+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+        "published": "2026-12-31T08:12:47+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff oder nicht spezifierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4655",
+        "published": "2026-12-31T08:12:24+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Code als root auszuführen und um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4695",
+        "published": "2026-12-31T08:12:23+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+        "published": "2026-12-31T08:12:21+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen erm gliche",
+    "kind": "event",
+    "score": 56.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The Kernel is Optional: Running wi-fi drivers in userspace [video]"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5495",
+        "published": "2026-12-31T08:12:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4873",
+        "published": "2026-12-31T08:12:26+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4573",
+        "published": "2026-12-31T08:12:20+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Auslösung eines Denial-of-Service-Angriffs, die Manipulation oder Offenlegung von Daten, die Ausführung von beliebigem Code, die Erlangung erweiterter Berechtigungen oder die Umgehung von Sicher",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4302",
+        "published": "2026-12-31T08:11:53+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4224",
+        "published": "2026-12-31T08:11:52+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-132519",
+    "kind": "cve",
+    "score": 55.3,
+    "kev": null,
+    "epss": {
+      "CVE-2026-132519": 0.00834
+    },
+    "cvss": null,
+    "community": [
+      "Hacker News: Newer Claude seems more willing to implement user tracking",
+      "Hacker News: Detecting speech without AI in just 18 KiB of C",
+      "Hacker News: The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "Hacker News: Anthropic Says It Sent 2 Years of User Data to Outside Firm"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+        "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a wo",
+        "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "published": "2027-01-02T01:52:58+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic confirms failed cyberattacks amid google ai breach",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Tell HN: You can't ever change your Anthropic email",
+      "Hacker News: Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "Hacker News: Every new Democrat in the House has campaign money from people at Anthropic",
+      "Hacker News: Ask HN: What explains Anthropic's recent string of unpopular decisions?"
+    ],
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "published": "2026-12-31T16:14:11+00:00"
+      }
+    ]
+  },
+  {
+    "id": "foxit confirms admin console breach urges microsoft entra us",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The Last Shelf – A Project to Decentralize Anna's Archive",
+      "Hacker News: Microsoft's AI Chief: 15 predictions for 2027"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and ",
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "published": "2027-01-01T07:02:29+00:00"
+      }
+    ]
+  },
+  {
+    "id": "threatsday fbi data breach record openssh fixes ai run ranso",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "Hacker News: Newer Claude seems more willing to implement user tracking",
+      "Hacker News: My ears are getting worse and disk space is getting more expensive"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+        "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Resea",
+        "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+        "published": "2027-01-01T02:03:26+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic also faced cyberattack similar to one that led to ",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "Hacker News: Tell HN: You can't ever change your Anthropic email",
+      "Hacker News: Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "Hacker News: Every new Democrat in the House has campaign money from people at Anthropic"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "published": "2026-12-31T08:51:31+00:00"
+      }
+    ]
+  },
+  {
+    "id": "in other news anthropic foils cyberattacks 100k starlink hac",
+    "kind": "event",
+    "score": 55.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Tell HN: You can't ever change your Anthropic email",
+      "Hacker News: Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "Hacker News: Every new Democrat in the House has campaign money from people at Anthropic",
+      "Hacker News: Bliss lies on the other side of boredom"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+        "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+        "published": "2026-12-31T10:47:21+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel linux kernel mehrere schwachstellen",
+    "kind": "event",
+    "score": 54.5,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The Kernel is Optional: Running wi-fi drivers in userspace [video]"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um möglicherweise einen Denial-of-Service-Zustand zu verursachen, Speicherschutzmechanismen zu umgehen, Daten zu manipulieren oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4816",
+        "published": "2026-12-31T08:12:25+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4414",
+        "published": "2026-12-31T08:11:56+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3951",
+        "published": "2026-12-31T08:11:51+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
+        "published": "2026-12-31T08:11:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel möglicherweise ausnutzen, um Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, den Speicher zu beschädigen, Denial-of-Service-Zustände zu verursachen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3444",
+        "published": "2026-12-31T08:11:48+00:00"
+      }
+    ]
+  },
+  {
+    "id": "google rolls out post quantum tls protection for supported a",
+    "kind": "event",
+    "score": 46.3,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Newer Claude seems more willing to implement user tracking",
+      "Hacker News: Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "Hacker News: Google Glasses"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+        "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange ",
+        "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+        "published": "2026-12-31T08:34:19+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel mehrere schwachstellen erm glichen ",
+    "kind": "event",
+    "score": 44.9,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The Kernel is Optional: Running wi-fi drivers in userspace [video]"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
+        "published": "2026-12-31T08:12:50+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
+        "published": "2026-12-31T08:12:27+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial-of-Service-Zustand zu erzeugen oder weitere, nicht spezifizierte Auswirkungen zu erlangen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2756",
+        "published": "2026-12-31T08:10:51+00:00"
+      }
+    ]
+  },
+  {
+    "id": "zapier breach exposes customer records and may have compromi",
+    "kind": "event",
+    "score": 43.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Keeping SSH keys off my laptop",
+      "Hacker News: Tell HN: Today I have some hope about programming",
+      "Hacker News: We exposed customer account details on December 30",
+      "Hacker News: Tell HN: Cloudflare took our platform offline over one customer's phishing"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+        "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data betwe",
+        "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "published": "2027-01-01T06:54:38+00:00"
+      }
+    ]
+  },
+  {
+    "id": "intruder breached mistral ai s vibe sandboxes exposure of cu",
+    "kind": "event",
+    "score": 42.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "Hacker News: OoOpsie: watch a CPU run code out of order",
+      "Hacker News: We exposed customer account details on December 30",
+      "Hacker News: How not to release historic source code (2024)"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "summary": "Mistral.ai recently confirmed what may have been its third security incident in 2026. Swati Khandelwal reports: An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant run",
+        "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
+        "published": "2026-12-31T21:00:07+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch vmware cloud foundation mehrere schwachstellen",
+    "kind": "event",
+    "score": 41.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Tell HN: Cloudflare took our platform offline over one customer's phishing"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] VMware Cloud Foundation: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in VMware Cloud Foundation ausnutzen, um beliebigen Programmcode auszuführen, Berechtigungen auf SYSTEM-Rechte zu erhöhen, Informationen auszulesen, Dateien zu manipulieren, Sicherheitsvorkehrungen zu umgehen oder einen Denial-of-Service-Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5390",
+        "published": "2026-12-31T08:10:50+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu niedrig linux kernel schwachstelle erm glicht denial of ",
+    "kind": "event",
+    "score": 40.1,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The Kernel is Optional: Running wi-fi drivers in userspace [video]"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [niedrig] Linux Kernel: Schwachstelle ermöglicht Denial of Service",
+        "summary": "Ein lokaler Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5625",
+        "published": "2026-12-31T11:45:46+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch linux kernel schwachstelle erm glicht nicht spez",
+    "kind": "event",
+    "score": 40.1,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The Kernel is Optional: Running wi-fi drivers in userspace [video]"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+        "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4342",
+        "published": "2026-12-31T08:11:55+00:00"
+      }
+    ]
+  },
+  {
+    "id": "claude anthropic schickte chattitel jahrelang an betrugsschu",
+    "kind": "event",
+    "score": 39.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Claude Sift Beacon Evidence",
+      "Hacker News: Ask HN: Good alternatives to Claude?",
+      "Hacker News: Tell HN: You can't ever change your Anthropic email",
+      "Hacker News: Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
+    ],
+    "news": [
+      {
+        "source": "heise Security",
+        "title": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
+        "summary": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an einen Dienstleister. Wie viele Nutzer betroffen sind, sagt Anthropic nicht.",
+        "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
+        "published": "2027-01-01T13:25:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "zoho customer data exfiltrated in social engineering attack",
+    "kind": "event",
+    "score": 39.1,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Show HN: Big Wide – A social network built on RSS",
+      "Hacker News: We exposed customer account details on December 30",
+      "Hacker News: Tell HN: Cloudflare took our platform offline over one customer's phishing"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+        "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+        "published": "2026-12-31T10:11:07+00:00"
+      }
+    ]
+  },
+  {
+    "id": "projectdiscovery s own ai agents push credential stealing co",
+    "kind": "event",
+    "score": 35.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "Hacker News: Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "Hacker News: OoOpsie: watch a CPU run code out of order",
+      "Hacker News: How not to release historic source code (2024)"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+        "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the inci",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "published": "2027-01-01T11:20:28+00:00"
+      }
+    ]
+  },
+  {
+    "id": "anthropic admits sharing claude chat titles with fraud detec",
+    "kind": "event",
+    "score": 35.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Claude Sift Beacon Evidence",
+      "Hacker News: Ask HN: Good alternatives to Claude?",
+      "Hacker News: Tell HN: You can't ever change your Anthropic email",
+      "Hacker News: Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
+    ],
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+        "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect f",
+        "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "published": "2027-01-01T10:32:44+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-149566",
+    "kind": "cve",
+    "score": 34.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "Hacker News: Anthropic says it 'unintentionally' sent chat and location data to a third party"
+    ],
+    "news": [
+      {
+        "source": "SecurityWeek",
+        "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+        "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+        "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+        "published": "2026-12-31T10:30:44+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update your claude install to kill anthropic s data theft",
+    "kind": "event",
+    "score": 34.6,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Claude Sift Beacon Evidence",
+      "Hacker News: Ask HN: Good alternatives to Claude?",
+      "Hacker News: Tell HN: You can't ever change your Anthropic email",
+      "Hacker News: Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
+    ],
+    "news": [
+      {
+        "source": "DataBreaches.net",
+        "title": "Update your Claude install to kill Anthropic’s data theft",
+        "summary": "William Gallagher reports: Claude for Mac and iPhone had code that collected and reported data about your device, your use patterns, and could even report how much you typed. You should update now. &#8230; According to Anthropic software engineer Addy Osmani writing on X, the intention was to cut down on fraudulent sharing of Claude&#8217;s...",
+        "url": "https://databreaches.net/2026/12/31/update-your-claude-install-to-kill-anthropics-data-theft/",
+        "published": "2026-12-31T20:45:56+00:00"
+      }
+    ]
+  },
+  {
+    "id": "neu mittel siemens ruggedcom ros mehrere schwachstellen",
+    "kind": "event",
+    "score": 34.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[NEU] [mittel] Siemens Ruggedcom ROS: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Siemens Ruggedcom ROS ausnutzen, um einen Denial of Service Angriff durchzuführen, und um Sicherheitsvorkehrungen zu umgehen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5627",
+        "published": "2026-12-31T11:55:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "das war der microsoft patchday 2026",
+    "kind": "event",
+    "score": 32.1,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: Microsoft's AI Chief: 15 predictions for 2027"
+    ],
+    "news": [
+      {
+        "source": "Security-Insider",
+        "title": "Das war der Microsoft Patchday 2026",
+        "summary": "6.677 Schwachstellen hat Microsoft bei seinen Patchdays im Jahr 2026 ge­schlossen. Das waren die Termine des Patch Tuesday 2026 mit allen wichtigen Sicherheitsupdates sowie Release-Zyklen für nicht sicherheitsrelevante Updates und das jährliche Featureupdate.",
+        "url": "https://www.security-insider.de/das-war-microsoft-patchday-2026-a-2fecf9b441c73bda140be8e97d9d78a2/",
+        "published": "2027-01-01T15:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "id": "CVE-2026-107101",
+    "kind": "cve",
+    "score": 30.4,
+    "kev": null,
+    "epss": {
+      "CVE-2026-107101": 0.01346
+    },
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "The Hacker News",
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - ",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "published": "2026-12-31T08:48:35+00:00"
+      }
+    ]
+  },
+  {
+    "id": "new ios exploit kit d0wnp0ur targets iphones to steal sessio",
+    "kind": "event",
+    "score": 30.0,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BleepingComputer",
+        "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+        "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "published": "2027-01-01T13:31:39+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch postgresql odbc driver mehrere schwachstellen",
+    "kind": "event",
+    "score": 28.1,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": [
+      "Hacker News: The Kernel is Optional: Running wi-fi drivers in userspace [video]"
+    ],
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] PostgreSQL ODBC Driver: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in PostgreSQL ODBC Driver ausnutzen, um SQL-Injection-Angriffe durchzuführen, Daten zu manipulieren, beliebigen Code auszuführen, erweiterte Berechtigungen zu erlangen oder einen Denial-of-Service-Zustand zu verursachen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5563",
+        "published": "2026-12-31T10:30:52+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel apache activemq mehrere schwachstellen",
+    "kind": "event",
+    "score": 27.2,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Apache ActiveMQ: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um einen Denial of Service Angriff durchzuführen, Sicherheitsmaßnahmen zu umgehen und Daten zu manipulieren.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2530",
+        "published": "2026-12-31T08:11:24+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Apache ActiveMQ: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Cross-Site-Scripting-Angriffe durchzuführen oder einen Denial-of-Service-Zustand zu verursachen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2124",
+        "published": "2026-12-31T08:11:24+00:00"
+      },
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] Apache ActiveMQ: Mehrere Schwachstellen",
+        "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um einen Denial of Service Angriff durchzuführen oder um nicht näher spezifizierte Auswirkungen zu verursachen",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1040",
+        "published": "2026-12-31T08:11:22+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch grub mehrere schwachstellen erm glichen codeausf",
+    "kind": "event",
+    "score": 26.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Grub: Mehrere Schwachstellen ermöglichen Codeausführung",
+        "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Grub, Red Hat OpenShift und Red Hat Enterprise Linux ausnutzen, um Sicherheitsmaßnahmen zu umgehen und möglicherweise beliebigen Programmcode auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5167",
+        "published": "2026-12-31T10:30:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update hoch oracle java und graalvm mehrere schwachstellen",
+    "kind": "event",
+    "score": 26.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [hoch] Oracle Java und GraalVM: Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Oracle Java und GraalVM ausnutzen, um die Vertraulichkeit, Integrität und Verfügbarkeit zu gefährden, sowie um unter bestimmten Bedingungen beliebigen Code auszuführen.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4624",
+        "published": "2026-12-31T08:12:20+00:00"
+      }
+    ]
+  },
+  {
+    "id": "update mittel openssh mehrere schwachstellen",
+    "kind": "event",
+    "score": 26.4,
+    "kev": null,
+    "epss": null,
+    "cvss": null,
+    "community": null,
+    "news": [
+      {
+        "source": "BSI / CERT-Bund",
+        "title": "[UPDATE] [mittel] OpenSSH: Mehrere Schwachstellen",
+        "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in OpenSSH ausnutzen, um Sicherheitsvorkehrungen zu umgehen, um einen Denial of Service herbeizufürhen oder seine Rechte auszuweiten.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3785",
+        "published": "2026-12-31T08:11:52+00:00"
+      }
+    ]
+  }
+]

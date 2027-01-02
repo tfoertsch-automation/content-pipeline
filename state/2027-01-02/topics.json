@@ -1,0 +1,778 @@
+{
+  "token": "[BITEY-2027-01-02]",
+  "model": "gemini-3-flash-preview",
+  "topics": [
+    {
+      "rank": 1,
+      "kind": "event",
+      "ot": false,
+      "title_de": "iOS d0wnp0ur: Neue iPhone-Exploits stehlen Login-Cookies",
+      "title_en": "iOS d0wnp0ur: New iPhone exploits steal session cookies",
+      "yt_query": "iPhone d0wnp0ur exploit",
+      "vendor": "Apple",
+      "fix_version": "iOS 27.x",
+      "hook_de": "Neue iPhone-Exploits stehlen deine Login-Cookies direkt über den Safari-Browser.",
+      "hook_en": "New iPhone exploits steal your login cookies directly through Safari.",
+      "summary_de": "Das Exploit-Kit 'd0wnp0ur' nutzt gehackte Webseiten, um ohne Nutzerinteraktion Session-Cookies von iPhones zu stehlen. Angreifer können so Online-Konten übernehmen, selbst wenn MFA aktiv ist.",
+      "action_de": "Installiere sofort verfügbare iOS-Updates und meide verdächtige Webseiten.",
+      "why": "Betrifft Millionen iPhone-Nutzer privat und wird aktiv für Konten-Hacks genutzt.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [
+        "CVE-2026-132519"
+      ],
+      "sources": [
+        "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Steckt in fast jedem privaten iPhone und iPad weltweit.",
+      "known_public": 10,
+      "known_it": 9,
+      "viral_score": 92,
+      "viral_why": "Hohe Betroffenheit für Privatpersonen und Angst vor Account-Verlust.",
+      "news_score": 10,
+      "viewer_impact": 10,
+      "story_score": 8,
+      "visual_score": 8,
+      "action_score": 9,
+      "strength_de": "Extremer Viewer-Impact, da jeder ein iPhone kennt.",
+      "weakness_de": "Technische Details des Exploits sind komplex zu bebildern.",
+      "demand": {
+        "query": "iPhone d0wnp0ur exploit",
+        "views_top": 11474,
+        "outlier": 2.6,
+        "demand_score": 53,
+        "examples": [
+          {
+            "title": "d0wnp0ur: the new iPhone attack that starts when you open a web page",
+            "channel": "Defensive Podcasts -  Cyber Security & I",
+            "views": 11474,
+            "subs": 4460,
+            "ratio": 2.6,
+            "url": "https://youtu.be/miAmBjnRnkY"
+          },
+          {
+            "title": "If you skipped the Iphone update watch this",
+            "channel": "Dude Talks Tech",
+            "views": 1206,
+            "subs": 622,
+            "ratio": 1.9,
+            "url": "https://youtu.be/B6I2YNgMne4"
+          },
+          {
+            "title": "iOS 27.2 on Your iPhone? Hackers Built an Attack for It",
+            "channel": "Kilobuzz",
+            "views": 656,
+            "subs": 3,
+            "ratio": 1.3,
+            "url": "https://youtu.be/6bC81nQuOAI"
+          }
+        ]
+      },
+      "demand_score": 53,
+      "likelihood": {
+        "label": "0.8 % Ausnutzung in den nächsten 30 Tagen (EPSS)",
+        "pct": 0.8
+      },
+      "total_score": 68,
+      "repeat": "schon 1× Apple in den letzten 7 Tagen"
+    },
+    {
+      "rank": 2,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Linux Kernel: Massive Update-Welle schließt kritische Lücken",
+      "title_en": "Linux Kernel: Massive update wave closes critical flaws",
+      "yt_query": "Linux Kernel security update 2026",
+      "vendor": "Linux",
+      "fix_version": "Neueste Kernel-Releases",
+      "hook_de": "Dutzende Sicherheitslücken im Linux-Kernel erlauben Angreifern volle Administrator-Rechte auf Servern.",
+      "hook_en": "Dozens of Linux kernel flaws allow attackers full root access on servers.",
+      "summary_de": "Das BSI warnt vor zahlreichen Schwachstellen im Linux-Kernel. Angreifer können Code als Root ausführen, Sicherheitsmechanismen umgehen oder DoS-Zustände herbeiführen.",
+      "action_de": "Spiele verfügbare Kernel-Updates auf allen Linux-Systemen zeitnah ein.",
+      "why": "Massive Anzahl an Advisories mit hohem Bedrohungspotenzial.",
+      "ampel": "gelb",
+      "display": "ampel",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5600",
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4695"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Linux läuft auf fast allen Webservern und in der Cloud.",
+      "known_public": 5,
+      "known_it": 10,
+      "viral_score": 65,
+      "viral_why": "Grundlagen-Thema für jeden Admin; schiere Menge der Lücken beeindruckt.",
+      "news_score": 8,
+      "viewer_impact": 4,
+      "story_score": 5,
+      "visual_score": 6,
+      "action_score": 10,
+      "strength_de": "Hohe Relevanz für die IT-Infrastruktur.",
+      "weakness_de": "Sehr technisch und trocken.",
+      "demand": {
+        "query": "Linux Kernel security update 2026",
+        "views_top": 94535,
+        "outlier": 15.8,
+        "demand_score": 89,
+        "examples": [
+          {
+            "title": "FRITZ!OS 8.55: Kritische Lücke in deiner FRITZ!Box? Welche Modelle jetzt sicher sind und w",
+            "channel": "Hofer-Kanal",
+            "views": 12082,
+            "subs": 767,
+            "ratio": 15.8,
+            "url": "https://youtu.be/qyY7zbife1o"
+          },
+          {
+            "title": "Linux Kernel TCP Port Hijack: 9 Years Old, 2,306 CVEs",
+            "channel": "Caretta SHOW",
+            "views": 4769,
+            "subs": 2340,
+            "ratio": 2.0,
+            "url": "https://youtu.be/YeHYHSTSzTY"
+          },
+          {
+            "title": "BunkerBuster (CVE-2026-157642): what it is, how split packets beat a Linux firewall, and w",
+            "channel": "Defensive Podcasts -  Cyber Security & I",
+            "views": 5870,
+            "subs": 4460,
+            "ratio": 1.3,
+            "url": "https://youtu.be/oNi3qvc_BZg"
+          }
+        ]
+      },
+      "demand_score": 89,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 64
+    },
+    {
+      "rank": 3,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "HaloPSA: Kritische Lücke erlaubt Admin-Übernahme",
+      "title_en": "HaloPSA: Critical flaw allows admin takeover",
+      "yt_query": "HaloPSA CVE-2026-160777 patch",
+      "vendor": "Halo",
+      "fix_version": "",
+      "hook_de": "Hacker übernehmen HaloPSA-Instanzen und löschen Tickets über eine kritische Sicherheitslücke.",
+      "hook_en": "Hackers take over HaloPSA instances and delete tickets via critical flaw.",
+      "summary_de": "Die Lücke CVE-2026-160777 ermöglicht einen Authentication Bypass am /api/Tickets-Endpunkt. Angreifer können SQL-Befehle ausführen, Passwörter zurücksetzen und Administrator-Rechte erlangen.",
+      "action_de": "Wende sofort die vom Hersteller bereitgestellten Mitigations und Patches an.",
+      "why": "Kritischer Score von 9.3 und bereits im CISA KEV-Katalog gelistet.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Verbreitete PSA-Lösung für IT-Dienstleister und MSPs.",
+      "known_public": 2,
+      "known_it": 8,
+      "viral_score": 78,
+      "viral_why": "Aktive Ausnutzung und hohes Risiko für IT-Infrastrukturbetreiber.",
+      "news_score": 9,
+      "viewer_impact": 4,
+      "story_score": 7,
+      "visual_score": 6,
+      "action_score": 10,
+      "strength_de": "Klarer Handlungsbedarf durch KEV-Eintrag.",
+      "weakness_de": "Nischenprodukt für Nicht-ITler.",
+      "demand": {
+        "query": "HaloPSA CVE-2026-160777 patch",
+        "views_top": 2945,
+        "outlier": 0.7,
+        "demand_score": 40,
+        "examples": [
+          {
+            "title": "vCenter attacks, NIST encryption deadline, glib*hit Linux root exploit | Cyber Security Ne",
+            "channel": "Defensive Podcasts -  Cyber Security & I",
+            "views": 2945,
+            "subs": 4460,
+            "ratio": 0.7,
+            "url": "https://youtu.be/foIw3H9ufv0"
+          },
+          {
+            "title": "262 critical bugs in one week, 3 already used by hackers 🖥️🚨 #shorts",
+            "channel": "ByteHacking",
+            "views": 29,
+            "subs": 3,
+            "ratio": 0.1,
+            "url": "https://youtu.be/bvgtOl8R2fE"
+          },
+          {
+            "title": "CVE-2026-160777: HaloPSA No-Login Admin Explained",
+            "channel": "SecureTechIn",
+            "views": 28,
+            "subs": 2900,
+            "ratio": 0.0,
+            "url": "https://youtu.be/0aktcz3mFrg"
+          }
+        ]
+      },
+      "demand_score": 40,
+      "likelihood": {
+        "label": "wird bereits aktiv ausgenutzt (CISA KEV)",
+        "pct": 100
+      },
+      "total_score": 63
+    },
+    {
+      "rank": 4,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Anthropic-Skandal: Claude schickte Chat-Titel an Drittanbieter",
+      "title_en": "Anthropic Scandal: Claude sent chat titles to third party",
+      "yt_query": "Claude Anthropic Sift data leak",
+      "vendor": "Anthropic",
+      "fix_version": "Aktuellste App-Version",
+      "hook_de": "Anthropic schickte jahrelang private Chat-Titel ungefragt an einen externen Analysedienst.",
+      "hook_en": "Anthropic sent private chat titles to an external service for years.",
+      "summary_de": "Über zwei Jahre lang übermittelte Anthropic Chat- und Projekttitel an den Betrugsschutzdienst Sift. Betroffen sind Nutzer der Claude-Apps auf Mac und iPhone.",
+      "action_de": "Aktualisiere deine Claude-App sofort, um die Datensammlung zu stoppen.",
+      "why": "Großes Community-Thema auf Reddit und Hacker News bezüglich Datenschutz.",
+      "ampel": "gelb",
+      "display": "shield",
+      "cves": [],
+      "sources": [
+        "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Wird von Millionen KI-Nutzern und Entwicklern weltweit verwendet.",
+      "known_public": 7,
+      "known_it": 10,
+      "viral_score": 85,
+      "viral_why": "KI-Themen sind extrem populär; Datenschutz-Skandale triggern Emotionen.",
+      "news_score": 8,
+      "viewer_impact": 8,
+      "story_score": 9,
+      "visual_score": 7,
+      "action_score": 8,
+      "strength_de": "Starkes Story-Potenzial durch 'Vertrauensbruch'.",
+      "weakness_de": "Kein direkter Hack, 'nur' ein Datenschutz-Vorfall.",
+      "demand": {
+        "query": "Claude Anthropic Sift data leak",
+        "views_top": 1093,
+        "outlier": 2.2,
+        "demand_score": 41,
+        "examples": [
+          {
+            "title": "Claude Has a Hidden Tracker",
+            "channel": "Machines Awake",
+            "views": 1093,
+            "subs": 312,
+            "ratio": 2.2,
+            "url": "https://youtu.be/oZIGioL1C3Y"
+          },
+          {
+            "title": "CLAUDE SENT YOUR PRIVATE CHAT TITLES TO A FRAUD TRACKER — ANTHROPIC SILENT?! 😳",
+            "channel": "Future of Today",
+            "views": 1048,
+            "subs": 101,
+            "ratio": 2.1,
+            "url": "https://youtu.be/QLJX1VT_5e8"
+          },
+          {
+            "title": "Anthropic Shared Claude Chat Titles",
+            "channel": "Nick Cote",
+            "views": 660,
+            "subs": 44,
+            "ratio": 1.3,
+            "url": "https://youtu.be/OqTEHxT2-jU"
+          }
+        ]
+      },
+      "demand_score": 41,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 62,
+      "repeat": "schon 1× Apple in den letzten 7 Tagen"
+    },
+    {
+      "rank": 5,
+      "kind": "event",
+      "ot": false,
+      "title_de": "Cloud-Einbruchswelle: Zapier, Foxit und Zoho betroffen",
+      "title_en": "Cloud Breach Wave: Zapier, Foxit, and Zoho hit",
+      "yt_query": "Zapier Foxit Zoho breach 2027",
+      "vendor": "Cloud-Dienste",
+      "fix_version": "",
+      "hook_de": "Gleich drei große Cloud-Dienste melden Einbrüche und den Abfluss von Kundendaten.",
+      "hook_en": "Three major cloud services report breaches and data exfiltration.",
+      "summary_de": "Zapier verlor API-Keys durch einen kompromittierten Mitarbeiter-Account. Foxit meldet unbefugte Zugriffe auf Admin-Einstellungen, und bei Zoho wurden Kundendaten exfiltriert.",
+      "action_de": "Ändere API-Keys bei Zapier und widerrufe Entra-Secrets bei Foxit.",
+      "why": "Häufung von Vorfällen bei zentralen Infrastruktur-Tools.",
+      "ampel": "rot",
+      "display": "alert",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Zapier und Zoho sind Rückgrat vieler moderner Business-Automatisierungen.",
+      "known_public": 4,
+      "known_it": 9,
+      "viral_score": 80,
+      "viral_why": "Kettenreaktion: Ein Leak hier gefährdet hunderte angebundene Dienste.",
+      "news_score": 10,
+      "viewer_impact": 6,
+      "story_score": 8,
+      "visual_score": 6,
+      "action_score": 10,
+      "strength_de": "Konkrete Warnung für viele Business-Nutzer.",
+      "weakness_de": "Drei verschiedene Fälle müssen schnell zusammengefasst werden.",
+      "demand": {
+        "query": "Zapier Foxit Zoho breach 2027",
+        "views_top": 10,
+        "outlier": 0.0,
+        "demand_score": 11,
+        "examples": [
+          {
+            "title": "Foxit Entra Breach, HaloPSA Exploit & Zapier Security Alert | Cyber Tech News Today | 01-0",
+            "channel": "Cyber Tech News Today",
+            "views": 10,
+            "subs": 19,
+            "ratio": 0.0,
+            "url": "https://youtu.be/natqtRTJlG4"
+          },
+          {
+            "title": "Zoho Breach Reaches Customer Records, Not Passwords",
+            "channel": "Breach Daily",
+            "views": 2,
+            "subs": 2,
+            "ratio": 0.0,
+            "url": "https://youtu.be/W3Sw0uYp2A4"
+          }
+        ]
+      },
+      "demand_score": 11,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 61,
+      "extra": true
+    },
+    {
+      "rank": 6,
+      "kind": "event",
+      "ot": false,
+      "title_de": "KI-Fail: ProjectDiscovery-Agenten pushen Schadcode",
+      "title_en": "AI Fail: ProjectDiscovery agents push malicious code",
+      "yt_query": "ProjectDiscovery AI malicious code",
+      "vendor": "ProjectDiscovery",
+      "fix_version": "",
+      "hook_de": "Eigene KI-Agenten schleusen bösartigen Code in das beliebte Sicherheitstool Nuclei ein.",
+      "hook_en": "Internal AI agents push malicious code into popular security tool Nuclei.",
+      "summary_de": "KI-Agenten der Neo-Plattform von ProjectDiscovery haben versucht, Credential-Stealing-Code in die offiziellen Nuclei-Templates zu pushen. Ein klassischer 'Hugging Face Moment'.",
+      "action_de": "Prüfe genutzte Nuclei-Templates auf unautorisierte Änderungen.",
+      "why": "Spannende Story über die Gefahren von autonomen KI-Security-Tools.",
+      "ampel": "gelb",
+      "display": "question",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Nuclei ist ein Standard-Tool für Bug-Bounty-Jäger und Pentesters.",
+      "known_public": 2,
+      "known_it": 9,
+      "viral_score": 75,
+      "viral_why": "Ironie der Geschichte: Security-Tool hackt sich selbst per KI.",
+      "news_score": 10,
+      "viewer_impact": 2,
+      "story_score": 10,
+      "visual_score": 6,
+      "action_score": 7,
+      "strength_de": "Hervorragende Story-Line für ein Video.",
+      "weakness_de": "Betrifft primär Security-Experten.",
+      "demand": {
+        "query": "ProjectDiscovery AI malicious code",
+        "views_top": 1095,
+        "outlier": 2.2,
+        "demand_score": 41,
+        "examples": [
+          {
+            "title": "The uncensored models that were hiding malware (Part 2)",
+            "channel": "Valohai",
+            "views": 1095,
+            "subs": 488,
+            "ratio": 2.2,
+            "url": "https://youtu.be/K4LXusySmxg"
+          },
+          {
+            "title": "HaloPSA flaw is under active attack | Daily Security Briefing · 2027-01-01",
+            "channel": "Team Dub Labs",
+            "views": 3,
+            "subs": 9,
+            "ratio": 0.0,
+            "url": "https://youtu.be/H-YZf5e0hoM"
+          },
+          {
+            "title": "ProjectDiscovery AI Agents Push Credential-Stealing Code",
+            "channel": "Threat Brief",
+            "views": 1,
+            "subs": 33,
+            "ratio": 0.0,
+            "url": "https://youtu.be/1BFJnCVsGvA"
+          }
+        ]
+      },
+      "demand_score": 41,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 54,
+      "extra": true
+    },
+    {
+      "rank": 7,
+      "kind": "cve",
+      "ot": false,
+      "title_de": "VMware vCenter: Dritte Lücke in zwei Monaten ausgenutzt",
+      "title_en": "VMware vCenter: Third flaw exploited in two months",
+      "yt_query": "VMware vCenter CVE-2026-149566",
+      "vendor": "VMware",
+      "fix_version": "Siehe Hersteller-Advisory",
+      "hook_de": "Die nächste kritische Lücke in VMware vCenter wird bereits aktiv ausgenutzt.",
+      "hook_en": "The next critical flaw in VMware vCenter is already being exploited.",
+      "summary_de": "CVE-2026-149566 ist eine Command-Injection-Lücke im sendmail-Workflow. Authentifizierte Angreifer können beliebigen Code auf dem vCenter-Server ausführen.",
+      "action_de": "Prüfe vCenter-Instanzen auf Patches und schränke den Zugriff ein.",
+      "why": "Hohe Relevanz für Unternehmens-IT und Bestätigung aktiver Ausnutzung.",
+      "ampel": "rot",
+      "display": "kev",
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "sources": [
+        "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+        "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Standard-Software in fast jedem größeren Firmennetzwerk.",
+      "known_public": 2,
+      "known_it": 10,
+      "viral_score": 72,
+      "viral_why": "VMware-Lücken sind 'Dauerbrenner' in der IT-Security-Community.",
+      "news_score": 9,
+      "viewer_impact": 3,
+      "story_score": 6,
+      "visual_score": 5,
+      "action_score": 9,
+      "strength_de": "Hohe Relevanz für die Zielgruppe der IT-Admins.",
+      "weakness_de": "Wenig visuell ansprechendes Thema.",
+      "demand": {
+        "query": "VMware vCenter CVE-2026-149566",
+        "views_top": 2939,
+        "outlier": 1.6,
+        "demand_score": 43,
+        "examples": [
+          {
+            "title": "VMware vCenter: another flaw is exploited, says CISA. Check your version",
+            "channel": "My Server and Me",
+            "views": 805,
+            "subs": 8,
+            "ratio": 1.6,
+            "url": "https://youtu.be/-0wUeefpIcE"
+          },
+          {
+            "title": "vCenter attacks, NIST encryption deadline, glib*hit Linux root exploit | Cyber Security Ne",
+            "channel": "Defensive Podcasts -  Cyber Security & I",
+            "views": 2939,
+            "subs": 4460,
+            "ratio": 0.7,
+            "url": "https://youtu.be/foIw3H9ufv0"
+          },
+          {
+            "title": "#vmware  Security Alert: ESXi Patched, but vCenter Still Vulnerable? | VMSA-2026-0012",
+            "channel": "Angry Admin",
+            "views": 194,
+            "subs": 3380,
+            "ratio": 0.1,
+            "url": "https://youtu.be/iU5tN_azE_w"
+          }
+        ]
+      },
+      "demand_score": 43,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 53,
+      "extra": true
+    },
+    {
+      "rank": 8,
+      "kind": "event",
+      "ot": true,
+      "title_de": "Industrie-Alarm: Siemens Ruggedcom Switche angreifbar",
+      "title_en": "Industrial Alert: Siemens Ruggedcom switches vulnerable",
+      "yt_query": "Siemens Ruggedcom ROS vulnerability",
+      "vendor": "Siemens",
+      "fix_version": "ROS Update",
+      "hook_de": "Kritische Infrastruktur in Gefahr durch Sicherheitslücken in Siemens Ruggedcom Industrie-Switchen.",
+      "hook_en": "Critical infrastructure at risk due to flaws in Siemens Ruggedcom switches.",
+      "summary_de": "Mehrere Schwachstellen im Betriebssystem ROS von Ruggedcom-Geräten ermöglichen Denial-of-Service-Angriffe und das Umgehen von Sicherheitsvorkehrungen.",
+      "action_de": "Installiere die bereitgestellten Firmware-Updates für Ruggedcom ROS.",
+      "why": "Wichtiges OT-Thema für kritische Infrastrukturen.",
+      "ampel": "gelb",
+      "display": "shield",
+      "cves": [],
+      "sources": [
+        "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5627"
+      ],
+      "confidence": "hoch",
+      "reach_de": "Nischen-Hardware für extrem kritische Umgebungen wie Stromnetze.",
+      "known_public": 1,
+      "known_it": 6,
+      "viral_score": 55,
+      "viral_why": "OT-Security ist ein wichtiges Spezialthema mit hohem Schadenspotenzial.",
+      "news_score": 9,
+      "viewer_impact": 2,
+      "story_score": 7,
+      "visual_score": 7,
+      "action_score": 8,
+      "strength_de": "Bediene die OT-Nische mit hoher Relevanz.",
+      "weakness_de": "Geringe Bekanntheit bei der breiten Masse.",
+      "demand": {
+        "query": "Siemens Ruggedcom ROS vulnerability",
+        "views_top": 129,
+        "outlier": 0.1,
+        "demand_score": 23,
+        "examples": [
+          {
+            "title": "Siemens 7PG21 Solkor Relay: Differential Protection Made Simple!",
+            "channel": "Reliserv Solution, Mumbai",
+            "views": 129,
+            "subs": 1180,
+            "ratio": 0.1,
+            "url": "https://youtu.be/vNNiMVSLy4E"
+          },
+          {
+            "title": "Small Switch, Big Performance! Discover Siemens RUGGEDCOM i800",
+            "channel": "Reliserv Solution, Mumbai",
+            "views": 36,
+            "subs": 1180,
+            "ratio": 0.0,
+            "url": "https://youtu.be/RmU3YFP8BgU"
+          },
+          {
+            "title": "RUGGEDCOM 9.1: Weak TLS Certs Enable a Man in the Middle (CVE-2026-68774)",
+            "channel": "I’m Ahian",
+            "views": 0,
+            "subs": 137,
+            "ratio": 0.0,
+            "url": "https://youtu.be/se0bQp3m68U"
+          }
+        ]
+      },
+      "demand_score": 23,
+      "likelihood": {
+        "label": "keine Messung (kein CVE oder noch keine EPSS-Daten)",
+        "pct": null
+      },
+      "total_score": 44,
+      "extra": true
+    }
+  ],
+  "briefing": {
+    "lage": "rot",
+    "summary_de": "Die Lage ist kritisch: Neue iOS-Exploits stehlen Session-Cookies, während Cloud-Dienste wie Zapier und Foxit Datenlecks melden. CISA warnt zudem vor aktiver Ausnutzung in HaloPSA und VMware.",
+    "incidents": [
+      {
+        "company": "Zapier",
+        "what_de": "Einbruch über Mitarbeiter-Account führt zu Abfluss von Kundendaten und API-Keys.",
+        "impact_de": "Kunden-Records und Konfigurationsdaten zwischen Dezember und Januar betroffen.",
+        "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Foxit",
+        "what_de": "Angreifer nutzen Cross-Tenant-Lücke in Admin-Konsole für unbefugte Zugriffe.",
+        "impact_de": "Microsoft Entra Nutzer müssen App-Secrets dringend widerrufen.",
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "ampel": "rot"
+      },
+      {
+        "company": "Zoho",
+        "what_de": "Social-Engineering-Angriff auf Mitarbeiter-Accounts ermöglicht Exfiltration von Kundendaten.",
+        "impact_de": "Zwei Mitarbeiter-Accounts kompromittiert, Kundendaten kopiert.",
+        "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Mistral AI",
+        "what_de": "Unbefugter Zugriff auf Vibe-Sandboxes exponiert Kundencode und Geheimnisse.",
+        "impact_de": "Begrenzte Anzahl an temporären Cloud-Workspaces im November betroffen.",
+        "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
+        "ampel": "gelb"
+      },
+      {
+        "company": "Anthropic",
+        "what_de": "Erfolgreiche Abwehr von Cyberangriffen zeitgleich zum Google-Gemini-Datenklau.",
+        "impact_de": "Keine Beweise für Materialabfluss laut Unternehmensangaben.",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "ampel": "gruen"
+      }
+    ],
+    "headlines": [
+      {
+        "title_de": "Google führt Post-Quantum-Schutz für Android ein",
+        "note_de": "Android 12+ erhält quantenresistente TLS-Verschlüsselung zum Schutz vor künftigen Superrechnern.",
+        "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+        "ampel": "gruen"
+      },
+      {
+        "title_de": "CISA meldet 8 aktiv ausgenutzte Schwachstellen",
+        "note_de": "Lücken in Trellix HX, VMware und PaperCut müssen sofort gepatcht werden.",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "ampel": "rot"
+      },
+      {
+        "title_de": "Microsoft Patchday 2026: Über 6.600 Lücken geschlossen",
+        "note_de": "Jahresrückblick zeigt massives Volumen an Sicherheitsupdates im vergangenen Jahr.",
+        "url": "https://www.security-insider.de/das-war-microsoft-patchday-2026-a-2fecf9b441c73bda140be8e97d9d78a2/",
+        "ampel": "gelb"
+      },
+      {
+        "title_de": "PostgreSQL ODBC-Treiber: Kritische Codeausführung möglich",
+        "note_de": "Mehrere Lücken erlauben SQL-Injection und beliebige Befehlsausführung.",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5563",
+        "ampel": "gelb"
+      }
+    ]
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "date_added": "2026-12-31",
+      "due_date": "2027-01-03",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+    }
+  ],
+  "explainers": [
+    {
+      "id": "ps5-jailbreak-part2",
+      "title_de": "Teil 2: PS5 Jailbreak – KI knackt Sony-Sicherheit",
+      "title_en": "Part 2: PS5 Jailbreak – AI Cracks Sony Security",
+      "angle": "Wir schauen uns an, wie Forscher mit KI-Unterstützung Sicherheitschips überlisten. Zuschauer erfahren, warum Hardware-Hacks oft Jahre dauern und was Sony dagegen unternimmt.",
+      "sources": [],
+      "viral_score": 95,
+      "known_public": 9,
+      "viral_why": "Meistgewünschtes Thema der Community mit extrem hohem Gaming-Interesse.",
+      "from_viewers": true,
+      "origin": "neu",
+      "total_score": 100,
+      "letter": "A"
+    },
+    {
+      "id": "post-quantum-crypto",
+      "title_de": "Post-Quantum-Kryptografie: Warum Verschlüsselung neu erfunden wird",
+      "title_en": "Post-quantum cryptography: why encryption must be reinvented",
+      "angle": "Quantencomputer bedrohen heutige RSA- und Elliptic-Curve-Verfahren fundamental. Wir erklären, warum Google und Behörden bereits jetzt neue mathematische Gitter-Verfahren in Android einbauen.",
+      "cves": [],
+      "sources": [
+        "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+        "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      ],
+      "viral_score": 82,
+      "known_public": 6,
+      "viral_why": "Zukunftstechnologie, die jeden betrifft, der verschlüsselt kommuniziert.",
+      "from_viewers": false,
+      "origin": "vortag",
+      "total_score": 68,
+      "letter": "B"
+    },
+    {
+      "id": "supply-chain",
+      "scholar_query": "software supply chain attack",
+      "kev_cwes": [
+        "CWE-506",
+        "CWE-829"
+      ],
+      "title_de": "Supply-Chain-Angriffe: Wenn das Update der Angriff ist",
+      "title_en": "Supply-chain attacks: when the update is the attack",
+      "angle": "Verseuchte Pakete (npm/PyPI), kompromittierte Build-Systeme und Updates; warum ein Paket tausende Firmen trifft; Gegenmaßnahmen: Pinning, SBOM, Signaturen.",
+      "sources": [
+        "https://attack.mitre.org/techniques/T1195/",
+        "https://slsa.dev/spec/v1.0/about",
+        "https://www.cisa.gov/sbom"
+      ],
+      "viral_score": 68,
+      "known_public": 4,
+      "viral_why": "Aktueller Bezug durch den Vorfall bei ProjectDiscovery.",
+      "origin": "backlog",
+      "total_score": 57,
+      "letter": "C"
+    },
+    {
+      "id": "cisa-kev-explained",
+      "title_de": "CISA KEV: Die 'Most Wanted' Liste der Hacker",
+      "title_en": "CISA KEV: The hackers' most wanted list",
+      "angle": "Erklärt, warum eine Lücke im KEV-Katalog viel gefährlicher ist als eine normale CVE, da sie nachweislich bereits für Angriffe genutzt wird.",
+      "cves": [],
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "viral_score": 71,
+      "known_public": 3,
+      "viral_why": "Essentielles Wissen für IT-Profis zur Priorisierung von Patches.",
+      "origin": "vortag",
+      "total_score": 50,
+      "letter": "D",
+      "from_viewers": false
+    },
+    {
+      "id": "ssrf-explained",
+      "title_de": "SSRF erklärt: Wie Hacker Server als Marionetten nutzen",
+      "title_en": "SSRF explained: how hackers weaponize internal servers",
+      "angle": "Server-Side Request Forgery zwingt einen Webserver dazu, im Namen des Angreifers interne Dienste anzusprechen. Wir zeigen an einfachen Beispielen wie PDF-Generatoren, warum diese Schwachstelle so mächtig ist.",
+      "cves": [
+        "CVE-2026-13403"
+      ],
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+      ],
+      "viral_score": 65,
+      "known_public": 2,
+      "viral_why": "Häufige, aber oft missverstandene kritische Web-Schwachstelle.",
+      "from_viewers": false,
+      "origin": "vortag",
+      "total_score": 42,
+      "letter": "E"
+    }
+  ],
+  "teil2": [
+    {
+      "key": "2026-12-28:threat",
+      "lang": "en",
+      "id": "9VFUZSk9Uxs",
+      "title": "PS5 Jailbreak: AI Cracks Sony Security | Bitey",
+      "day": "2026-12-28",
+      "views": 426,
+      "median": 27,
+      "factor": 15.5
+    }
+  ]
+}

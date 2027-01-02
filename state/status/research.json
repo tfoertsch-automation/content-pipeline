@@ -1,26 +1,26 @@
 {
   "stage": "research",
-  "day": "2027-01-01",
-  "started": "2027-01-01T03:40:51.372902+00:00",
+  "day": "2027-01-02",
+  "started": "2027-01-02T03:40:57.643593+00:00",
   "ok": true,
-  "kev": 9,
-  "items": 258,
-  "candidates": 196,
+  "kev": 1,
+  "items": 138,
+  "candidates": 105,
   "topics": [
-    "Chrome und Edge: BSI warnt vor Codeausführung im Browser",
-    "Citrix NetScaler: Massenangriff kapert 94 Sessions in 8 Sekunden",
-    "Linux-Sensation: 26 Jahre alte glibc-Lücke bringt Root-Rechte",
-    "Android Post-Quantum: Google rüstet Smartphones gegen Quantenhacks",
-    "VMware vCenter: CISA schlägt Alarm wegen aktiver Angriffe",
-    "PaperCut NG/MF: Kriminelle attackieren Druckerserver",
-    "Trellix HX Console: CVSS 10.0 Exploit-Kette aktiv attackiert",
-    "HaloPSA: CISA warnt vor Authentifizierungs-Bypass"
+    "iOS d0wnp0ur: Neue iPhone-Exploits stehlen Login-Cookies",
+    "Linux Kernel: Massive Update-Welle schließt kritische Lücken",
+    "HaloPSA: Kritische Lücke erlaubt Admin-Übernahme",
+    "Anthropic-Skandal: Claude schickte Chat-Titel an Drittanbieter",
+    "Cloud-Einbruchswelle: Zapier, Foxit und Zoho betroffen",
+    "KI-Fail: ProjectDiscovery-Agenten pushen Schadcode",
+    "VMware vCenter: Dritte Lücke in zwei Monaten ausgenutzt",
+    "Industrie-Alarm: Siemens Ruggedcom Switche angreifbar"
   ],
-  "model": "gemini-flash-latest",
+  "model": "gemini-3-flash-preview",
   "source_errors": [
     "r/netsec: HTTPError",
     "r/cybersecurity: HTTPError",
     "r/sysadmin: HTTPError"
   ],
-  "finished": "2027-01-01T03:44:04.019029+00:00"
+  "finished": "2027-01-02T03:45:00.805132+00:00"
 }
