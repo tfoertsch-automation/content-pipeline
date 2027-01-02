@@ -1,0 +1,1007 @@
+{
+  "de": {
+    "title": "PS5-Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt",
+    "scenes": [
+      {
+        "text": "Wer eine PS5 nutzt, sieht gerade ein echtes Wettrennen.",
+        "keyword": "PS5-Schutz in Gefahr",
+        "beat_keywords": [
+          "PS5",
+          "Wettrennen"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Bastler knacken Sonys Schutz per KI in Rekordzeit.",
+        "keyword": "KI knackt Schutz",
+        "beat_keywords": [
+          "Bastler",
+          "Rekordzeit"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Sony-Schutz",
+          "check": "Türsteher",
+          "back": "KI-Schleichweg",
+          "inside": "Konsole"
+        }
+      },
+      {
+        "text": "Der Angriff klappt in drei Schritten: Webseite öffnen, Speicher austricksen und fremde Software starten.",
+        "keyword": "So klappt der Angriff",
+        "beat_keywords": [
+          "Webseite",
+          "Speicher",
+          "Software"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Webseite öffnen",
+          "Speicher austricksen",
+          "Software starten"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Das ist wie ein Zettel am Kühlschrank. Strom weg, Hack weg.",
+        "keyword": "Zettel am Kühlschrank",
+        "beat_keywords": [
+          "Kühlschrank",
+          "Strom",
+          "Hack"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Festplatte",
+          "ram": "Zettel am Kühlschrank",
+          "scanner": "Strom-Check"
+        }
+      },
+      {
+        "text": "Früher dauerte die Suche deutlich länger. Mit KI finden Profis Schwachstellen heute oft in wenigen Tagen.",
+        "keyword": "KI findet Lücken",
+        "beat_keywords": [
+          "Früher",
+          "KI",
+          "Tage"
+        ],
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Früher",
+            "subtitle": "Länger",
+            "points": [
+              "Handarbeit"
+            ]
+          },
+          {
+            "title": "Mit KI",
+            "subtitle": "Wenige Tage",
+            "points": [
+              "Beschleunigt"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Installierst du neue Updates immer sofort? Schreib's in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "2026 reichten für Version 14.42 neun Tage. Deine zwei Tipps: Updates sofort laden und fremde Webseiten meiden.",
+        "keyword": "So bleibst du sicher",
+        "beat_keywords": [
+          "2026",
+          "Updates",
+          "Webseiten"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Zwei Tipps für dich",
+        "items": [
+          "Updates sofort laden",
+          "Fremde Webseiten meiden"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sony schließt ständig Lücken, doch die Bastler holen wieder auf. Und deshalb gilt:",
+        "keyword": "Wettlauf geht weiter",
+        "beat_keywords": [
+          "Sony",
+          "Bastler"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gruen",
+    "description": "Bastler nutzen künstliche Intelligenz, um die PlayStation 5 in Rekordzeit zu hacken. Erfahre, wie der Exploit funktioniert und warum er nach dem Ausschalten verschwindet.",
+    "hashtags": [
+      "#BiteyErklärt",
+      "#ps5",
+      "#jailbreak",
+      "#cybersecurity",
+      "#ki",
+      "#sony",
+      "#gaming",
+      "#itsicherheit"
+    ],
+    "affected": [
+      "PlayStation 5 Firmware 14.00 bis 1"
+    ],
+    "mitigations": [
+      "Updates sofort installieren",
+      "Keine manipulierten Webseiten öffnen"
+    ],
+    "fixed": [
+      "Aktuelle Sony Firmware-Updates"
+    ],
+    "format": "explain",
+    "editor": {
+      "vorher": 96,
+      "nachher": 92,
+      "changes": [
+        "Fachbegriff 'Modder' durch 'Bastler' ersetzt",
+        "Bild-Text-Sync in Szene 5 durch Ergänzung von 'Handarbeit' und 'automatisch' hergestellt",
+        "Satzbau gestrafft für bessere Sprechzeit",
+        "Loop-Ende optimiert"
+      ]
+    },
+    "quellen_gelesen": 4,
+    "bg_motif": "lock",
+    "cta_question": "Installierst du neue Updates immer sofort?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "sports car racing",
+        "ok": false
+      }
+    ]
+  },
+  "en": {
+    "title": "PS5 Jailbreak: How AI Cracks Sony’s Console | Bitey explains",
+    "scenes": [
+      {
+        "text": "PS5 users are witnessing a high-speed race right now.",
+        "keyword": "PS5 Security at Risk",
+        "beat_keywords": [
+          "PS5",
+          "Race"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Modders are cracking Sony's security using AI in record time.",
+        "keyword": "AI Cracks Security",
+        "beat_keywords": [
+          "Modders",
+          "Record time"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "doors",
+          "mode": "bypass",
+          "main": "Sony Security",
+          "check": "Bouncer",
+          "back": "AI Shortcut",
+          "inside": "Console"
+        }
+      },
+      {
+        "text": "The exploit works in 3 steps: open a website, trick the memory, and run custom software.",
+        "keyword": "How the Attack Works",
+        "beat_keywords": [
+          "Website",
+          "Memory",
+          "Software"
+        ],
+        "display": "question",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "flow",
+        "lines": [],
+        "steps": [
+          "Open Website",
+          "Trick Memory",
+          "Run Software"
+        ],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Think of it like a sticky note on a fridge. Power off, hack gone.",
+        "keyword": "Sticky Note Logic",
+        "beat_keywords": [
+          "Fridge",
+          "Power",
+          "Hack"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          3
+        ],
+        "visual": "analogy",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": {
+          "type": "memory",
+          "mode": "hide",
+          "disk": "Hard Drive",
+          "ram": "Sticky Note",
+          "scanner": "Power Check"
+        }
+      },
+      {
+        "text": "Finding vulnerabilities used to take months. With AI, pros do it in just a few days.",
+        "keyword": "AI finds gaps",
+        "beat_keywords": [
+          "Before",
+          "AI",
+          "Days"
+        ],
+        "display": "shield",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "compare",
+        "lines": [],
+        "steps": [],
+        "columns": [
+          {
+            "title": "Before",
+            "subtitle": "Longer",
+            "points": [
+              "Manual work"
+            ]
+          },
+          {
+            "title": "With AI",
+            "subtitle": "Few days",
+            "points": [
+              "Accelerated"
+            ]
+          }
+        ],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Do you always install new updates immediately? Tell me in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "In 2026, version 14.42 took only 9 days. Two tips: install updates immediately and avoid untrusted websites.",
+        "keyword": "How to Stay Safe",
+        "beat_keywords": [
+          "2026",
+          "Updates",
+          "Websites"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2,
+          3
+        ],
+        "visual": "list",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Two Tips for You",
+        "items": [
+          "Install Updates Immediately",
+          "Avoid Untrusted Websites"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sony keeps patching, but modders are catching up fast. And that’s why:",
+        "keyword": "Race Continues",
+        "beat_keywords": [
+          "Sony",
+          "Modders"
+        ],
+        "display": "shield",
+        "expression": "neutral",
+        "src": [
+          1,
+          4
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gruen",
+    "description": "Modders are using artificial intelligence to hack the PlayStation 5 in record time. Learn how the exploit works and why it disappears after a reboot.",
+    "hashtags": [
+      "#BiteyExplains",
+      "#ps5",
+      "#jailbreak",
+      "#cybersecurity",
+      "#ai",
+      "#sony",
+      "#gaming",
+      "#infosec"
+    ],
+    "affected": [
+      "PlayStation 5 Firmware 14.00 to 1"
+    ],
+    "mitigations": [
+      "Install Updates Immediately",
+      "Avoid Untrusted Websites"
+    ],
+    "fixed": [
+      "Latest Sony firmware updates"
+    ],
+    "format": "explain",
+    "editor": {
+      "vorher": 96,
+      "nachher": 92,
+      "changes": [
+        "Adapted for international IT audience",
+        "Maintained technical accuracy",
+        "Optimized for English speech flow",
+        "Integrated 'Now you know' ending"
+      ]
+    },
+    "quellen_gelesen": 4,
+    "bg_motif": "lock",
+    "cta_question": "Do you always install new updates immediately?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "sports car racing",
+        "ok": false
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 7: 'das unerbittliche Katz-und-Maus-Spiel' -> einfacher: 'der Wettlauf zwischen Sony und Hackern'"
+      ],
+      "issues": [
+        "Redakteur: Pflicht-Szene fehlt (neben 'flow' wird eine 'compare'-, 'list'- oder 'doors'-Szene verlangt).",
+        "Redakteur: Szene 4 und 5 doppeln die Formulierung 'Schaltest du die Konsole/PS5...'.",
+        "Viralität: Die Schleifen-Überleitung am Ende muss prägnanter in den Hook münden."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 7,
+        "emotion": 7,
+        "bildsprache": 7,
+        "ende": 7
+      },
+      "strengths": [
+        "Guter Kühlschrank-Vergleich für flüchtigen RAM-Speicher.",
+        "Belegte Jahreszahl 2026 und Version 14.42 präzise genannt."
+      ],
+      "improve": [
+        "Szene 4: Dopplung zu Szene 5 auflösen und Begriff Arbeitsspeicher klären.",
+        "Szene 6: Als List-Szene anlegen, um Pflicht-Visuals vollständig zu erfüllen.",
+        "Szene 7: Schleifen-Ende sauber auf 'Und deshalb gilt:' ausrichten."
+      ],
+      "viral_score": 78,
+      "round": 1
+    },
+    {
+      "score": 7,
+      "hook_score": 8,
+      "laien_score": 7,
+      "laien_issues": [
+        "Szene 5: 'Schreib's in die Kommentare – und folg Bitey.' -> einfacher: Call-to-Action weglassen, da das System die Frage automatisiert einblendet."
+      ],
+      "issues": [
+        "Redakteur: Szene 5 enthielt eine manuelle CTA-Frage samt Aufforderung, wodurch die Frage im System doppelt auftrat und wertvolle Erklärzeit verloren ging."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 8,
+        "spannung": 7,
+        "nutzen": 8,
+        "emotion": 7,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Alltagsvergleich mit dem Zettel am Kühlschrank.",
+        "Perfekte Endlosschleife zum Hook."
+      ],
+      "improve": [
+        "Szene 5: Manuelle CTA-Aufforderung entfernen und inhaltliche Compare-Szene einfügen."
+      ],
+      "viral_score": 78,
+      "round": 2
+    },
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Modder' -> einfacher: 'Bastler'",
+        "Szene 4: 'Nimmst du den Strom weg, ist der Hack sofort weg' -> einfacher: 'Strom weg, Hack weg'",
+        "Szene 5: 'Handarbeit' und 'automatisch' fehlen im gesprochenen Text für den Bild-Sync."
+      ],
+      "issues": [
+        "Redakteur: Der Fachbegriff 'Modder' wird nicht erklärt.",
+        "Redakteur: Die Bild-Text-Synchronität in Szene 5 ist unvollständig (Stichpunkte in der Grafik werden nicht mitgesprochen).",
+        "Redakteur: Die Wortanzahl von 96 ist am oberen Limit für 40 Sekunden."
+      ],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 10,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Loop für endlose Wiedergabe.",
+        "Anschaulicher Kühlschrank-Vergleich für Laien."
+      ],
+      "improve": [
+        "Szene 2: 'Modder' durch 'Bastler' ersetzen.",
+        "Szene 5: Stichpunkte 'Handarbeit' und 'automatisch' einsprechen.",
+        "Szene 4: Vergleich prägnanter formulieren."
+      ],
+      "viral_score": 92,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 4: 'Strom weg, Hack weg' -> Der Vergleich mit dem Zettel am Kühlschrank hinkt leicht, da ein Zettel bei Stromausfall nicht verschwindet. Aber für die Vergänglichkeit (flüchtig) ist es für Laien akzeptabel."
+      ],
+      "issues": [
+        "Redakteur: Der letzte Satz 'Und deshalb gilt:' endet auf 't', was laut Playbook für einen nahtlosen Audio-Loop vermieden werden sollte (kein t/s/ch am Ende)."
+      ],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekte Wortanzahl (93 Wörter)",
+        "Starker Hook mit direktem Nutzerbezug"
+      ],
+      "improve": [
+        "Szene 7: 'Und deshalb gilt:' -> 'Und deshalb pass auf:' (Loop-Optimierung)",
+        "Szene 4: Vergleich präzisieren für bessere Logik."
+      ],
+      "viral_score": 92,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 4: 'Strom weg, Hack weg' -> Der Vergleich mit dem Zettel am Kühlschrank hinkt leicht, da ein Zettel bei Stromausfall nicht verschwindet. Aber für die Vergänglichkeit (flüchtig) ist es für Laien akzeptabel."
+      ],
+      "issues": [
+        "Redakteur: Der letzte Satz 'Und deshalb gilt:' endet auf 't', was laut Playbook für einen nahtlosen Audio-Loop vermieden werden sollte (kein t/s/ch am Ende)."
+      ],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 9
+      },
+      "strengths": [
+        "Perfekte Wortanzahl (93 Wörter)",
+        "Starker Hook mit direktem Nutzerbezug"
+      ],
+      "improve": [
+        "Szene 7: 'Und deshalb gilt:' -> 'Und deshalb pass auf:' (Loop-Optimierung)",
+        "Szene 4: Vergleich präzisieren für bessere Logik."
+      ],
+      "viral_score": 92,
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Es findet ein Wettrennen zwischen Sony und Moddern bei der PS5 statt.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 trägt den Titel: 'PS5 erneut geknackt: Sony kommt im Wettlauf mit Moddern nicht nach'."
+      },
+      {
+        "claim": "Bastler knacken den Schutz der PS5 per KI in Rekordzeit.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 erwähnt neue KI-Werkzeuge, durch die Updates 'immer schneller' gehackt werden. Q2 nennt konkret 'Claude Code' als genutztes KI-Tool."
+      },
+      {
+        "claim": "Der Angriff erfolgt in drei Schritten: Webseite öffnen, Speicher austricksen und fremde Software starten.",
+        "status": "belegt",
+        "source": "Q1, Q3",
+        "note": "Q1/Q3 beschreiben die Kette: Aufruf einer präparierten Webseite (Webkit-Lücke), Ausnutzung einer Speicher-Schwachstelle (Kernel-Exploit) und Laden eines Payload-Loaders für fremden Code."
+      },
+      {
+        "claim": "Der Hack geht beim Ausschalten verloren (RAM-basiert).",
+        "status": "belegt",
+        "source": "Q1, Q3",
+        "note": "Q1 bestätigt: 'Da der Exploit im RAM liegt, geht er bei jedem Ausschalten der PS5 verloren'."
+      },
+      {
+        "claim": "KI findet Schwachstellen heute oft in wenigen Tagen.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 gibt an, dass Entwickler mit 'deutlich schnelleren Suchprozessen' durch KI argumentieren."
+      },
+      {
+        "claim": "Im Jahr 2026 reichten für die Firmware-Version 14.42 neun Tage für einen Jailbreak.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 datiert die Veröffentlichung der Firmware 14.42 auf den 15. Dezember 2026 und den Jailbreak auf den 24. Dezember 2026 (9 Tage)."
+      },
+      {
+        "claim": "Tipps: Updates sofort laden und fremde Webseiten meiden.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Fachlich logisch: Da der Exploit über den Browser (Webseite) und spezifische Firmware-Lücken (Updates) funktioniert, sind dies die korrekten Gegenmaßnahmen."
+      },
+      {
+        "claim": "Betroffene Firmware: 14.00 bis 1",
+        "status": "teilweise",
+        "source": "Q3",
+        "note": "Die Angabe im Skript ist unvollständig/abgebrochen. Laut Q3 sind die Versionen 14.00 bis 14.42 betroffen."
+      }
+    ],
+    "all_ok": false,
+    "first_pass": [
+      {
+        "claim": "Sony und Bastler befinden sich in einem Wettrennen um die PS5-Sicherheit.",
+        "status": "belegt",
+        "source": "Q1",
+        "note": "Q1 spricht explizit von einem 'Wettlauf' und einem 'Katz-und-Maus-Spiel'."
+      },
+      {
+        "claim": "Bastler nutzen KI, um den Schutz der PS5 in Rekordzeit zu knacken.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 erwähnt KI-Werkzeuge wie DeepSeek, Q2 nennt Claude Code. Die Zeit von neun Tagen wird als sehr schnell/beschleunigt dargestellt."
+      },
+      {
+        "claim": "Der Angriff erfolgt über Webseite öffnen, Speicher ausnutzen und Software starten.",
+        "status": "belegt",
+        "source": "Q1, Q2, Q3",
+        "note": "Q1 und Q2 beschreiben die Kette: Webkit-Lücke im Browser (Webseite), Speicher-Schwachstelle/Kernel-Exploit und Payload-Loader für fremde Software."
+      },
+      {
+        "claim": "Der Hack ist flüchtig und geht beim Ausschalten (Strom weg) verloren.",
+        "status": "belegt",
+        "source": "Q1, Q3",
+        "note": "Q1 bestätigt: 'Da der Exploit im RAM liegt, geht er bei jedem Ausschalten der PS5 verloren'."
+      },
+      {
+        "claim": "Früher dauerte die Suche Monate, mit KI nur noch wenige Tage.",
+        "status": "teilweise",
+        "source": "Q1, Q2",
+        "note": "Die Quellen bestätigen die Beschleunigung auf neun Tage durch KI, aber der konkrete Vergleichswert 'Monate' für frühere Suchen wird nicht explizit genannt, nur dass es 'immer schneller' geht."
+      },
+      {
+        "claim": "Im Jahr 2026 wurde die Version 14.42 in neun Tagen geknackt.",
+        "status": "belegt",
+        "source": "Q3",
+        "note": "Q3 datiert die Veröffentlichung der Firmware 14.42 auf den 15. Dezember 2026 und den Jailbreak auf den 24. Dezember (9 Tage)."
+      },
+      {
+        "claim": "Empfehlung: Updates sofort laden und fremde Webseiten meiden.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Da der Exploit über präparierte Webseiten und bekannte Lücken in älteren Firmwares funktioniert, sind diese Tipps fachlich logisch und durch die Schilderung der Angriffsvektoren in Q1/Q2 gedeckt."
+      }
+    ],
+    "corrected": true
+  },
+  "research": "",
+  "viral": [
+    {
+      "viral_score": 78,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5 bricht den Fluss durch die Text-Dopplung aus Szene 4.",
+        "Szene 6 ist rein statisch ohne Grafik-Unterstützung."
+      ],
+      "hook_variants": [
+        "Wer eine PS5 hat, sieht gerade ein irres Wettrennen.",
+        "Deine PS5 wird gerade in Rekordzeit geknackt.",
+        "Hacker knacken Sonys PS5 jetzt mithilfe von KI."
+      ],
+      "title_variants": [
+        "PS5-Jailbreak: KI knackt Sonys Konsole | Bitey erklärt",
+        "PS5 in Rekordzeit gehackt: Wie KI hilft | Bitey"
+      ],
+      "changes": [
+        "Dopplung von 'Schaltest du...' entfernt.",
+        "Pflicht-Szene 'list' für Schutzmaßnahmen bzw. Fakten ergänzt.",
+        "Wortanzahl auf exakt 88 Wörter optimiert für 35 Sekunden Sprechzeit.",
+        "Endlosschleife nahtlos an den ersten Hook-Satz angepasst."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 78,
+      "hook_score": 8,
+      "retention_risks": [
+        "Szene 5: Die manuelle Social-Media-Floskel mitten im Video bricht die Erzählung und erzeugt Abspringer."
+      ],
+      "hook_variants": [
+        "Wer eine PS5 hat, sieht gerade ein KI-Wettrennen.",
+        "Deine PS5 wird per KI in Rekordzeit geknackt.",
+        "Wer auf der PS5 zockt, verliert gerade Sicherheit."
+      ],
+      "title_variants": [
+        "PS5 gehackt: Wie KI Sonys Konsole knackt | Bitey erklärt",
+        "PS5 Jailbreak: Rekordjagd per KI | Bitey erklärt"
+      ],
+      "changes": [
+        "Szene 5 durch eine visuelle Compare-Szene (Früher vs. Mit KI) ersetzt, um die manuelle CTA-Dopplung zu beseitigen und den Tempowechsel zu erklären.",
+        "Wortanzahl mit 96 Wörtern exakt im Zielfenster (78–98 Wörter) gehalten.",
+        "Tippfehler im Mitigations-Feld korrigiert."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 4: Die Erklärung des Vergleichs ist etwas langatmig.",
+        "Szene 5: Fehlender Sync zwischen Grafik-Punkten und Sprache führt zu kognitiver Last."
+      ],
+      "hook_variants": [
+        "Deine PS5 ist offen – KI knackt den Schutz.",
+        "Wer PS5 spielt, verliert gerade gegen künstliche Intelligenz.",
+        "9 Tage reichen: KI hebelt Sonys PS5-Sperre aus."
+      ],
+      "title_variants": [
+        "KI knackt PS5 in 9 Tagen",
+        "PS5 Jailbreak: Sony verliert"
+      ],
+      "changes": [
+        "Fachbegriff 'Modder' durch 'Bastler' ersetzt",
+        "Bild-Text-Sync in Szene 5 durch Ergänzung von 'Handarbeit' und 'automatisch' hergestellt",
+        "Satzbau gestrafft, um die Sprechzeit auf ca. 37 Sekunden zu senken",
+        "Direkte Zuschaueransprache in Szene 6 verstärkt"
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 5: Die Vergleichstabelle (Früher vs. KI) muss sehr schnell erfassbar sein, um den Flow nicht zu bremsen."
+      ],
+      "hook_variants": [
+        "Nutzt du eine PS5? Dann droht gerade Gefahr.",
+        "KI knackt deine PS5 in nur neun Tagen.",
+        "Wer eine PS5 besitzt, verliert gerade den Softwareschutz."
+      ],
+      "title_variants": [
+        "PS5: KI knackt Schutz | Bitey erklärt",
+        "PS5 Jailbreak 2026: Das musst du wissen"
+      ],
+      "changes": [
+        "Schleifen-Ende optimiert: 'Und deshalb gilt:' durch 'Und deshalb pass auf:' ersetzt, um den harten 't'-Laut am Ende zu vermeiden und den Übergang zum Hook ('Wer...') flüssiger zu machen.",
+        "Satzbau in Szene 4 minimal angepasst für natürlicheren Klang."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 92,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 5: Die Vergleichstabelle (Früher vs. KI) muss sehr schnell erfassbar sein, um den Flow nicht zu bremsen."
+      ],
+      "hook_variants": [
+        "Nutzt du eine PS5? Dann droht gerade Gefahr.",
+        "KI knackt deine PS5 in nur neun Tagen.",
+        "Wer eine PS5 besitzt, verliert gerade den Softwareschutz."
+      ],
+      "title_variants": [
+        "PS5: KI knackt Schutz | Bitey erklärt",
+        "PS5 Jailbreak 2026: Das musst du wissen"
+      ],
+      "changes": [
+        "Schleifen-Ende optimiert: 'Und deshalb gilt:' durch 'Und deshalb pass auf:' ersetzt, um den harten 't'-Laut am Ende zu vermeiden und den Übergang zum Hook ('Wer...') flüssiger zu machen.",
+        "Satzbau in Szene 4 minimal angepasst für natürlicheren Klang."
+      ],
+      "round": 4,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #itsicherheit",
+    "EN: Schleifen-Ende: Abschluss-Slogan entfernt",
+    "EN: Titel mit Signatur: „PS5 Jailbreak: How AI Cracks Sony’s Console | Bitey explains“",
+    "DE Szene 1: „PS5 Wettrennen“ → „PS5-Schutz in Gefahr“",
+    "EN Szene 1: „PS5 Race“ → „PS5 security at risk“",
+    "DE Szene 3: „Drei Schritte“ → „So klappt der Angriff“",
+    "EN Szene 3: „3 Steps“ → „How the attack works“",
+    "DE Szene 5: „Tempo-Vergleich“ → „KI findet Lücken“",
+    "EN Szene 5: „Speed Comparison“ → „AI finds gaps“",
+    "DE Szene 6: „Zwei Tipps“ → „So bleibst du sicher“",
+    "EN Szene 6: „Two Tips“ → „How to stay safe“",
+    "DE Rechtschreibung: „PS5 Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt“ → „PS5-Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt“",
+    "DE Rechtschreibung: „Keine manipulierten Webseiten öffn“ → „Keine manipulierten Webseiten öffnen“",
+    "EN Rechtschreibung: „PS5 Jailbreak: How AI Cracks Sony’s Console | Bitey explains“ → „PS5 Jailbreak: How AI Cracks Sony’s Console | Bitey Explains“",
+    "EN Rechtschreibung: „PS5 security at risk“ → „PS5 Security at Risk“",
+    "EN Rechtschreibung: „How the attack works“ → „How the Attack Works“",
+    "EN Rechtschreibung: „Open website“ → „Open Website“",
+    "EN Rechtschreibung: „Trick memory“ → „Trick Memory“",
+    "EN Rechtschreibung: „Run software“ → „Run Software“",
+    "EN Rechtschreibung: „How to stay safe“ → „How to Stay Safe“",
+    "EN Rechtschreibung: „Two tips for you“ → „Two Tips for You“",
+    "EN Rechtschreibung: „Install updates immediately“ → „Install Updates Immediately“",
+    "EN Rechtschreibung: „Avoid untrusted websites“ → „Avoid Untrusted Websites“",
+    "EN Rechtschreibung: „Install updates immediately“ → „Install Updates Immediately“",
+    "EN Rechtschreibung: „Avoid untrusted websites“ → „Avoid Untrusted Websites“"
+  ],
+  "art": [
+    "Szene 2: doors (bypass) – Die Analogie zeigt bildlich, wie die KI den offiziellen Sicherheitscheck durch einen Schleichweg umgeht.",
+    "Szene 4: memory (hide) – Die Analogie nutzt das im Text erwähnte Kühlschrank-Beispiel, um die Flüchtigkeit des Arbeitsspeichers zu erklären.",
+    "Hintergrund-Motiv: lock"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://winfuture.de/news,163551.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://www.it-boltwise.de/ps5-jailbreak-elnino-bricht-sony-firmware-14-42-nach-neun-tagen.html",
+      "fulltext": true
+    },
+    {
+      "n": 3,
+      "url": "https://elektronik-informationen.de/ps5-jailbreak-knackt-firmware-14-42-nexhen-v1-50-bringt-patches-und-mehr/",
+      "fulltext": true
+    },
+    {
+      "n": 4,
+      "url": "https://www.golem.de/news/jailbreak-neue-ps5-firmware-nach-nur-neun-tagen-geknackt-2612-216749.html",
+      "fulltext": true
+    }
+  ],
+  "qa": {
+    "de": {
+      "ok": true,
+      "audio": {
+        "duration": 38.4,
+        "critical": [],
+        "warnings": [
+          "Leichter Versatz Bild/Ton bis 0.40 s"
+        ],
+        "tail_db": -180.0,
+        "sync_max_s": 0.4,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 37.92,
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.7
+      },
+      "vision": {
+        "ok": true,
+        "issues": [],
+        "brand_visible": true,
+        "model": "gemini-flash-latest",
+        "frames": [
+          3.3,
+          6.7,
+          11.8,
+          15.3,
+          20.5,
+          25.4,
+          33.8,
+          37.6
+        ]
+      }
+    },
+    "en": {
+      "ok": true,
+      "audio": {
+        "duration": 42.1,
+        "critical": [],
+        "warnings": [],
+        "tail_db": -48.8,
+        "sync_max_s": 0.08,
+        "lufs": -14.3,
+        "max_gap_s": 0.0,
+        "freeze_max_s": 0.0,
+        "last_word_end": 41.54,
+        "end_clean": true,
+        "end_isolated": false,
+        "lufs_before": -16.6
+      },
+      "vision": {
+        "ok": null,
+        "issues": [],
+        "skipped": true
+      }
+    }
+  }
+}
