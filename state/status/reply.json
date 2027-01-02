@@ -1,9 +1,9 @@
 {
-  "time": "2027-01-02T07:11:32.992929+00:00",
+  "time": "2027-01-02T10:45:32.749917+00:00",
   "replies": [
     {
-      "kind": "threat",
-      "first_line": "Ok"
+      "kind": "explain",
+      "first_line": "Problem mit dem überdeckten Bild lösen"
     }
   ],
   "token": "[BITEY-2027-01-02]"

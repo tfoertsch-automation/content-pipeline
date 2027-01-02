@@ -623,5 +623,24 @@
     "claimed_at": "2027-01-02T10:02:24+00:00",
     "done_at": "2027-01-02T10:19:28+00:00",
     "note": "v4: Bitey in Abo-Szene größer zwischen Like/Kommentar, 64 px Abstand zum Untertitel, Doppelpunkt am Schleifen-Ende. v5: feste Grafik-Wörter je Sprache (EN zeigte „unentdeckt“). Eigene Prüfung v5: -14,3 LUFS, Ende sauber, keine Überlagerung; Bildprüfung meldete bei v5 „ABONNIERT überdeckt Bitey“ – Fehlalarm (gleiches Layout bestand in v4, Bitey ~100 px über dem Knopf)."
+  },
+  {
+    "day": "2027-01-02",
+    "kind": "explain",
+    "version": 5,
+    "text": "Problem mit dem überdeckten Bild lösen",
+    "cats": [
+      "layout"
+    ],
+    "queued": "2027-01-02T10:45:36.980465+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Problem mit dem überdeckten Bild lösen",
+      "received": "2027-01-02T10:45:03+00:00",
+      "reuse_script": true,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]
