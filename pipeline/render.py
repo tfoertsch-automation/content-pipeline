@@ -141,6 +141,7 @@ def mascot_clear_y(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 
 
 
 DRIFT_ZOOM = 0.035
+ANALOGY_CLEAR = 30  # Abstand Antennenspitze ↔ Unterkante Analogie-Grafik (Redaktion 02.01.2027)
 
 
 def _punch(age: float) -> float:
@@ -783,6 +784,14 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         # ihn fast (~15 px) → Bitey sitzt größer in der freien Mitte zwischen Like und Kommentar (unter dem @Handle).
         my = mascot_clear_y(my, ms, PUNCH_ZOOM if vis == "mascot" and not bts else 1.0, 12 * (1 - 0.5 * p),
                             SUB_GAP_WIDE if vis in ("mascot", "compare", "cta") else SUB_GAP)  # Untertitel nie über Bitey (Redaktion 24.12.)
+        if vis in ("analogy", "doors") and not in_tail:
+            # Redaktion 02.01.2027 (Tobias: „Problem mit dem überdeckten Bild lösen“): mascot_clear_y hob Bitey über den
+            # Untertitel – mitten in die Beschriftungen der Analogie-Grafik. Bitey passt sich jetzt zwischen Grafik-
+            # Unterkante (inkl. langsamem Zoom) und Untertitel ein, notfalls etwas kleiner.
+            a_ = sc.get("analogy") or sc.get("doors") or {}
+            a_ = a_ if vis == "analogy" else {**a_, "type": "doors"}
+            pb = 960 + (anal.panel_bottom(a_) - 960) * (1 + DRIFT_ZOOM)
+            my, ms = mascot_fit_below(my, ms, pb + ANALOGY_CLEAR, 1.0, 12)
         chip_on = bool(cve) and not in_tail and not explain and vis not in ("cta", "mitigations", "list", "compare")
         if chip_on and vis == "mascot":  # Antennen nie ins CVE-Schild (Redaktion 26.12.)
             # sichtbarer Abstand (36 px): bei 10 px wirkten die Antennenspitzen für die Bildprüfung wie „im Schild“

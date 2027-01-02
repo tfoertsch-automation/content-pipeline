@@ -62,18 +62,19 @@ def memory(sc, age, dur, p, accent):
     o.append(f'<rect x="90" y="760" width="360" height="300" rx="16" fill="#f2efe4" stroke="{accent}" stroke-width="4"/>'
              f'<line x1="150" y1="760" x2="150" y2="1060" stroke="#d98c8c" stroke-width="3"/>'
              + "".join(f'<line x1="160" y1="{y}" x2="420" y2="{y}" stroke="#c9c3b2" stroke-width="3"/>' for y in range(810, 1050, 40)))
-    o.append(f'<rect x="560" y="730" width="440" height="330" rx="12" fill="#ffffff" stroke="{accent}" stroke-width="4"/>'
-             f'<rect x="575" y="1060" width="410" height="16" rx="6" fill="#8aa0b6"/>')
+    # Whiteboard endet bei x=960, damit der Angreifer daneben steht und die Tafel nicht verdeckt (Redaktion 02.01.2027)
+    o.append(f'<rect x="560" y="730" width="400" height="330" rx="12" fill="#ffffff" stroke="{accent}" stroke-width="4"/>'
+             f'<rect x="575" y="1060" width="370" height="16" rx="6" fill="#8aa0b6"/>')
     o.append(_txt(270, 730, a.get("disk", "Festplatte"), op=_rv(sc, age, 0)))
-    o.append(_txt(780, 700, a.get("ram", "Arbeitsspeicher"), op=_rv(sc, age, 1)))
+    o.append(_txt(760, 700, a.get("ram", "Arbeitsspeicher"), op=_rv(sc, age, 1)))
     # Angreifer schreibt Code aufs Whiteboard
     w = min(1.0, q / 0.45)
     for i, ln in enumerate((0.9, 0.7, 0.8, 0.55)):
-        L = 360 * ln * max(0.0, min(1.0, w * 4 - i))
+        L = 330 * ln * max(0.0, min(1.0, w * 4 - i))
         if L > 0:
             o.append(f'<line x1="600" y1="{790 + i * 60}" x2="{600 + L:.0f}" y2="{790 + i * 60}" stroke="{RED}" '
                      f'stroke-width="12" stroke-linecap="round" opacity="0.85"/>')
-    o.append(_hood(1030 - 40 * w, 1110, k=min(1.0, q * 6)))
+    o.append(_hood(1030 - 20 * w, 1110, k=min(1.0, q * 6)))  # Kapuze (±26 px) bleibt ≥ 24 px neben der Tafel
     # Prüfer (Lupe) schaut aufs Notizbuch
     s = q > 0.5
     lx = 270 + 30 * math.sin(age * 2.5) if s else 270
@@ -86,12 +87,12 @@ def memory(sc, age, dur, p, accent):
         k = min(1, (q - 0.72) / 0.1)
         o.append(f'<g opacity="{k:.2f}"><circle cx="390" cy="800" r="30" fill="{GRN}"/><path d="M376 800 L387 812 L406 788" '
                  f'stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/></g>')
-        o.append(_txt(780, 1120, _state(sc, "unentdeckt"), size=32, col=RED, op=k))
+        o.append(_txt(760, 1120, _state(sc, "unentdeckt"), size=32, col=RED, op=k))
     if mode == "detect" and q > 0.72:
         k = min(1, (q - 0.72) / 0.1)
         o.append(f'<g opacity="{k:.2f}"><ellipse cx="780" cy="895" rx="210" ry="120" fill="none" stroke="{GRN}" '
                  f'stroke-width="8" stroke-dasharray="18 10"/></g>')
-        o.append(_txt(780, 1120, _state(sc, "erkannt"), size=34, col=GRN, op=k))
+        o.append(_txt(760, 1120, _state(sc, "erkannt"), size=34, col=GRN, op=k))
     return "".join(o)
 
 
@@ -181,6 +182,15 @@ def layers(sc, age, dur, p, accent):
 
 
 RENDER = {"memory": memory, "mail": mail, "conveyor": conveyor, "layers": layers}
+
+# Unterkante der Analogie-Grafik inkl. Beschriftungen (Textgrundlinie + Unterlänge), ohne Einblend-Versatz und Zoom.
+# Redaktion 02.01.2027 („Problem mit dem überdeckten Bild“): Bitey wurde zum Schutz des Untertitels nach oben
+# geschoben und stand mit den Antennen in „Strom-Check“/„unentdeckt“ → render.py passt Bitey unter diese Kante ein.
+PANEL_BOTTOM = {"doors": 1062, "memory": 1130, "mail": 1050, "conveyor": 1050, "layers": 1152}
+
+
+def panel_bottom(a: dict | None) -> float:
+    return PANEL_BOTTOM.get((a or {}).get("type"), 1130)
 
 
 def label_keys(a: dict) -> list[str]:
