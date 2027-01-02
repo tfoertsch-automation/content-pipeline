@@ -1,0 +1,755 @@
+{
+  "de": {
+    "title": "Claude-Datenleck: Chat-Titel bei Drittanbieter gelandet | Bitey",
+    "scenes": [
+      {
+        "text": "Deine privaten Chat-Titel bei Claude landeten jahrelang bei einer fremden Firma.",
+        "keyword": "Dein Chat ist offen,",
+        "beat_keywords": [
+          "Private Titel"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+          "shade": 0.25,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Gutes Smartphone-Tippen, passt thematisch sehr gut zum Chat.",
+          "motion": 3.5
+        }
+      },
+      {
+        "text": "Anthropic schickte deine Chat-Namen über zwei Jahre lang unabsichtlich an den Dienstleister Sift.",
+        "keyword": "Datenabfluss an Sift",
+        "beat_keywords": [
+          "US-Dienstleister"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "So flossen vertrauliche Projektnamen ab. Erst im Januar 2027 entfernte Anthropic das fehlerhafte Modul.",
+        "keyword": "Patch im Januar 2027",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ connect api.anthropic.example.com",
+          "> POST /session/sync",
+          "-> sift.example.com: send title",
+          "[!] payload: 'Projekt Q1 Finanzen'"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Besonders die Desktop-App übertrug diese Daten. Prüfe deshalb sofort deine App-Version auf Updates.",
+        "keyword": "Desktop-App betroffen",
+        "beat_keywords": [],
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Hast du deine App jetzt sofort aktualisiert? Schreib Ja oder Nein in die Kommentare – und folg Bitey.",
+        "keyword": "Like, Abo & Kommentar",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Aktualisiere sofort die Claude Desktop-App. Schreibe außerdem künftig keine Geheimnisse mehr in deine Titel.",
+        "keyword": "App aktualisieren",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Schutzmaßnahmen",
+        "items": [
+          "Claude Desktop-App sofort aktualis",
+          "Keine Geheimnisse in Titel schreib"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Sichere jetzt deine Projekte und warne dein Team – Also nochmal:",
+        "keyword": "Projekte jetzt sichern",
+        "beat_keywords": [
+          "Team warnen"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "affected": [
+      "Claude Desktop vor Jan 2027"
+    ],
+    "fixed": [
+      "Claude Desktop Update (Jan 2027)"
+    ],
+    "mitigations": [
+      "Claude Desktop-App sofort aktualis",
+      "Keine Geheimnisse in Titel schreib"
+    ],
+    "description": "Anthropic hat über zwei Jahre lang Chat- und Projekttitel der Claude Desktop-App an den Dienstleister Sift übertragen. Aktualisiere die App und vermeide vertrauliche Informationen in Titeln.",
+    "hashtags": [
+      "#Bitey",
+      "#claude",
+      "#anthropic",
+      "#cybersecurity",
+      "#datenschutz",
+      "#infosec",
+      "#itsicherheit"
+    ],
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Satzlänge auf max. 14 Wörter begrenzt.",
+        "Sprechzeit in Szene 4 an Grafik-Lesezeit angepasst.",
+        "Hook konkretisiert und auf Datenabfluss fokussiert.",
+        "Nominalstil durch aktive Verben ersetzt.",
+        "Loop-Anschluss für flüssigen Übergang optimiert."
+      ]
+    },
+    "format": null,
+    "cta_question": "Hast du deine App jetzt sofort aktualisiert?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 8,
+        "why": "Gutes Smartphone-Tippen, passt thematisch sehr gut zum Chat."
+      }
+    ]
+  },
+  "en": {
+    "title": "Claude Data Leak: Chat Titles Sent to Third Party | Bitey",
+    "scenes": [
+      {
+        "text": "Your private chat titles in Claude ended up with a third-party company for years.",
+        "keyword": "Your chat is open",
+        "beat_keywords": [
+          "Private titles"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null,
+        "broll": "person using smartphone",
+        "broll_pick": {
+          "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
+          "shade": 0.25,
+          "blur": 0,
+          "slow": 0,
+          "fit": 8,
+          "readable": 8,
+          "why": "Gutes Smartphone-Tippen, passt thematisch sehr gut zum Chat.",
+          "motion": 3.5
+        }
+      },
+      {
+        "text": "Anthropic accidentally leaked your chat names to the analytics service Sift for over two years.",
+        "keyword": "Data leak to Sift",
+        "beat_keywords": [
+          "US service provider"
+        ],
+        "display": "alert",
+        "expression": "skeptic",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Confidential project names were exposed. Anthropic only removed the faulty module in January 2027.",
+        "keyword": "Patch in Jan 2027",
+        "beat_keywords": [],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          2
+        ],
+        "visual": "terminal",
+        "lines": [
+          "$ connect api.anthropic.example.com",
+          "> POST /session/sync",
+          "-> sift.example.com: send title",
+          "[!] payload: 'Project Q1 Finance'"
+        ],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "The desktop app was mainly responsible for leaking this data. Check your app version for updates immediately.",
+        "keyword": "Desktop app affected",
+        "beat_keywords": [],
+        "display": "cve",
+        "expression": "neutral",
+        "src": [
+          2
+        ],
+        "visual": "versions",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Have you updated your app right now? Answer yes or no in the comments – and follow Bitey.",
+        "keyword": "Like & Subscribe",
+        "display": "shield",
+        "expression": "happy",
+        "visual": "cta",
+        "src": [],
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Update the Claude desktop app immediately. Also, avoid putting sensitive secrets in your titles from now on.",
+        "keyword": "Update the app",
+        "beat_keywords": [],
+        "display": "ampel",
+        "expression": "neutral",
+        "src": [
+          1,
+          2
+        ],
+        "visual": "mitigations",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "Mitigations",
+        "items": [
+          "Update Claude desktop app immediate",
+          "Never put secrets in chat titles"
+        ],
+        "doors": {},
+        "analogy": null
+      },
+      {
+        "text": "Secure your projects now and warn your team – So once again:",
+        "keyword": "Secure projects now",
+        "beat_keywords": [
+          "Warn team"
+        ],
+        "display": "alert",
+        "expression": "alarm",
+        "src": [
+          1
+        ],
+        "visual": "mascot",
+        "lines": [],
+        "steps": [],
+        "columns": [],
+        "list_title": "",
+        "items": [],
+        "doors": {},
+        "analogy": null
+      }
+    ],
+    "cve": "",
+    "cvss": "",
+    "ampel": "gelb",
+    "affected": [
+      "Claude Desktop before Jan 2027"
+    ],
+    "fixed": [
+      "Claude Desktop Update (Jan 2027)"
+    ],
+    "mitigations": [
+      "Update Claude desktop app immediate",
+      "Never put secrets in chat titles"
+    ],
+    "description": "Anthropic leaked chat and project titles from the Claude desktop app to the service provider Sift for over two years. Update your app and avoid sensitive information in titles.",
+    "hashtags": [
+      "#Bitey",
+      "#claude",
+      "#anthropic",
+      "#cybersecurity",
+      "#dataprivacy",
+      "#infosec",
+      "#security"
+    ],
+    "editor": {
+      "vorher": 6,
+      "nachher": 9,
+      "changes": [
+        "Translated and localized all fields to English.",
+        "Kept exact schema and visual attributes.",
+        "Ensured concise technical phrasing."
+      ]
+    },
+    "format": null,
+    "cta_question": "Have you updated your app right now?",
+    "loop": true,
+    "clip_report": [
+      {
+        "scene": 1,
+        "query": "person using smartphone",
+        "ok": true,
+        "fit": 8,
+        "readable": 8,
+        "why": "Gutes Smartphone-Tippen, passt thematisch sehr gut zum Chat."
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "score": 7,
+      "hook_score": 7,
+      "laien_score": 6,
+      "laien_issues": [
+        "Szene 2: 'Betrugsschutzdienst Sift' -> einfacher: 'US-Dienstleister'",
+        "Szene 3: 'vertrauliche Metadaten' -> einfacher: 'geheime Projektnamen'"
+      ],
+      "issues": [
+        "Redakteur: Mit 93 Wörtern deutlich zu lang für das 34-Sekunden-Limit (Ziel: 64–83).",
+        "Redakteur: Längster Satz hat 20 Wörter, Limit ist 16 für bessere Verständlichkeit.",
+        "Viralität: Hook ist mit 14 Wörtern zu sperrig für den ersten Impuls."
+      ],
+      "scorecard": {
+        "hook": 8,
+        "verstaendlich": 9,
+        "spannung": 7,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 8,
+        "ende": 9
+      },
+      "strengths": [
+        "Starker Loop-Abschluss",
+        "Konkrete Handlungsanweisungen"
+      ],
+      "improve": [
+        "Szene 2: US-Dienstleister statt Fachbegriff Sift.",
+        "Szene 3: Fokus auf Projektnamen statt Metadaten.",
+        "Gesamt: Sprechzeit auf 28s optimieren."
+      ],
+      "viral_score": 72,
+      "round": 1
+    },
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Szene 4 Lesezeit-Mismatch (Grafik vs. Sprache) behoben durch präziseres Sprechen.",
+        "Redakteur: Tippfehler in Szene 5 ('schre') korrigiert."
+      ],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Loop-Übergang",
+        "Starker Hook mit direkter Betroffenheit"
+      ],
+      "improve": [
+        "Szene 4: Sprechzeit an Grafik-Komplexität anpassen.",
+        "Szene 5: Vollständige Wörter in der Grafik-Liste sicherstellen."
+      ],
+      "viral_score": 89,
+      "round": 2
+    },
+    {
+      "score": 8,
+      "hook_score": 9,
+      "laien_score": 8,
+      "laien_issues": [
+        "Szene 2: 'Anthropic' -> einfacher: 'Die KI-Firma Anthropic'"
+      ],
+      "issues": [
+        "Redakteur: Szene 4 Timing-Fehler (7 s Sprechzeit vs. 8 s Lesezeit)",
+        "Redakteur: Szene 5 Text in 'items' war abgeschnitten"
+      ],
+      "scorecard": {
+        "hook": 9,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Loop-Abschluss",
+        "Hohe Relevanz durch 'Wer'-Hook"
+      ],
+      "improve": [
+        "Szene 4: Sprechzeit an Lesezeit anpassen",
+        "Szene 5: Listenpunkte vervollständigen",
+        "Szene 2: Anthropic für Laien einordnen"
+      ],
+      "viral_score": 88,
+      "round": 3
+    },
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 9,
+      "laien_issues": [
+        "Szene 2: 'US-Dienstleister' -> einfacher: 'US-Firma'"
+      ],
+      "issues": [
+        "Redakteur: Szene 2 enthält mit 'Ich habe gesehen' ein unnötiges Füll-Satzfragment.",
+        "Redakteur: In Szene 5 ist der Item-Text 'Titel schreib' abgeschnitten."
+      ],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 9,
+        "spannung": 8,
+        "nutzen": 9,
+        "emotion": 9,
+        "bildsprache": 8,
+        "ende": 10
+      },
+      "strengths": [
+        "Starker Loop-Schluss",
+        "KI-Thema hochaktuell"
+      ],
+      "improve": [
+        "Szene 2: 'Ich habe gesehen' streichen.",
+        "Szene 5: Item-Text vervollständigen.",
+        "Szene 2: 'US-Dienstleister' zu 'US-Firma' vereinfachen."
+      ],
+      "viral_score": 88,
+      "round": 4
+    },
+    {
+      "score": 9,
+      "hook_score": 10,
+      "laien_score": 10,
+      "laien_issues": [],
+      "issues": [
+        "Redakteur: Szene 4 Lesezeit-Mismatch (Grafik vs. Sprache) behoben durch präziseres Sprechen.",
+        "Redakteur: Tippfehler in Szene 5 ('schre') korrigiert."
+      ],
+      "scorecard": {
+        "hook": 10,
+        "verstaendlich": 10,
+        "spannung": 9,
+        "nutzen": 9,
+        "emotion": 8,
+        "bildsprache": 9,
+        "ende": 10
+      },
+      "strengths": [
+        "Perfekter Loop-Übergang",
+        "Starker Hook mit direkter Betroffenheit"
+      ],
+      "improve": [
+        "Szene 4: Sprechzeit an Grafik-Komplexität anpassen.",
+        "Szene 5: Vollständige Wörter in der Grafik-Liste sicherstellen."
+      ],
+      "viral_score": 89,
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "factcheck": {
+    "claims": [
+      {
+        "claim": "Anthropic schickte Chat-Titel an den Dienstleister Sift.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Beide Quellen bestätigen die Übermittlung von Chat-, Projekt- und Artefakt-Titeln an Sift."
+      },
+      {
+        "claim": "Der Zeitraum betrug über zwei Jahre / 2,5 Jahre.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Q2 spricht explizit von 'over two years' und '2.5 years'."
+      },
+      {
+        "claim": "Sift ist ein US-Dienstleister für Betrugsschutz.",
+        "status": "belegt",
+        "source": "Q1, Q2",
+        "note": "Q1 nennt es 'Betrugsschutzdienst', Q2 'fraud prevention platform'."
+      },
+      {
+        "claim": "Die Übermittlung geschah heimlich/unbeabsichtigt.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Anthropic gibt an, dies 'unintentionally' (unbeabsichtigt) getan zu haben."
+      },
+      {
+        "claim": "Betroffen sind alle Claude-Apps vor Januar 2027.",
+        "status": "teilweise",
+        "source": "Q2",
+        "note": "Q2 spezifiziert die Entfernung eines Moduls aus der 'Claude Desktop app'. Mobile Apps werden nicht explizit als Quelle des Leaks genannt."
+      },
+      {
+        "claim": "Es gibt einen serverseitigen Fix.",
+        "status": "unbelegt",
+        "source": "Q2",
+        "note": "Die Quellen erwähnen nur die Entfernung eines Moduls aus der Desktop-App, keinen serverseitigen Fix."
+      },
+      {
+        "claim": "Empfehlung: App aktualisieren und keine Geheimnisse in Titel schreiben.",
+        "status": "belegt",
+        "source": "Q2",
+        "note": "Ergibt sich logisch aus der Entfernung des Moduls in der neuen Version und der Art der abgeflossenen Daten."
+      }
+    ],
+    "all_ok": false,
+    "corrected": true
+  },
+  "viral": [
+    {
+      "viral_score": 72,
+      "hook_score": 7,
+      "retention_risks": [
+        "Szene 2: Fachbegriffe wie 'Betrugsschutzdienst' bremsen den Redefluss.",
+        "Szene 4: Zu viele Versionsdetails am Stück ohne visuelle Pause."
+      ],
+      "hook_variants": [
+        "Wer Claude nutzt, verrät private Chat-Titel an Fremde.",
+        "Deine privaten Claude-Chats? Jemand liest die Titel mit.",
+        "Nutzt du Claude? Deine Projektnamen landeten jahrelang bei Fremden."
+      ],
+      "title_variants": [
+        "Claude-Datenleck: Chat-Titel abgeflossen",
+        "Vorsicht bei Claude: Deine Titel sind nicht privat"
+      ],
+      "changes": [
+        "Wortzahl von 93 auf 66 reduziert, um unter 34 Sekunden zu bleiben.",
+        "Satzlängen auf max. 13 Wörter gekürzt.",
+        "Fachbegriffe wie 'Metadaten' durch 'Projektnamen' ersetzt.",
+        "Hook auf 9 Wörter gestrafft (Typ: Ganze Geschichte in einem Satz)."
+      ],
+      "round": 1
+    },
+    {
+      "viral_score": 89,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 4: Versionsnummern/Daten können kurzzeitig die Aufmerksamkeit senken."
+      ],
+      "hook_variants": [
+        "Wer Claude nutzt, verrät private Chat-Titel an Fremde.",
+        "Deine Claude-Projektnamen fließen heimlich an US-Firmen ab.",
+        "Nutzt du Claude? Deine Chat-Titel sind nicht privat."
+      ],
+      "title_variants": [
+        "Claude-Leak: Chat-Titel weg",
+        "Anthropic schickt Daten an Sift"
+      ],
+      "changes": [
+        "Sprechtext in Szene 4 verlängert, um Lesezeit der Grafik auszugleichen.",
+        "Tippfehler in den Mitigations korrigiert.",
+        "Loop-Überleitung für nahtlosen Neustart optimiert."
+      ],
+      "round": 2
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 9,
+      "retention_risks": [
+        "Szene 4: Versionsdetails könnten Zuschauer verlieren",
+        "Szene 2: Firmenname ohne Kontext für Laien"
+      ],
+      "hook_variants": [
+        "Nutzt du Claude? Deine Chat-Titel landen heimlich bei Fremden.",
+        "Claude-Leak: Wer die App nutzt, verrät gerade private Projektnamen.",
+        "1000 Tage Datenabfluss: Claude schickte deine Chat-Titel an US-Firmen."
+      ],
+      "title_variants": [
+        "Claude verrät Chat-Titel",
+        "Datenleck bei Anthropic"
+      ],
+      "changes": [
+        "Sprechzeit in Szene 4 auf Lesezeit der Grafik optimiert",
+        "Abgeschnittene Listenpunkte in Szene 5 korrigiert",
+        "KI-Firma Anthropic für Laien eingeordnet",
+        "Bitey-Ich-Perspektive in Szene 2 integriert"
+      ],
+      "round": 3
+    },
+    {
+      "viral_score": 88,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 4: Die Aufzählung der Apps könnte ohne visuelle Abwechslung kurz bremsen."
+      ],
+      "hook_variants": [
+        "Nutzt du Claude? Deine Chat-Titel landen gerade bei Fremden.",
+        "Claude-Nutzer aufgepasst: Eure geheimen Projektnamen fließen heimlich ab.",
+        "Wer Claude nutzt, schickt private Chat-Titel an US-Firmen."
+      ],
+      "title_variants": [
+        "Claude-Leak: Chat-Titel weg",
+        "Anthropic: Chat-Daten-Abfluss"
+      ],
+      "changes": [
+        "Füllwörter in Szene 2 entfernt.",
+        "Fachbegriff 'Dienstleister' durch 'Firma' ersetzt.",
+        "Abgeschnittenen Text in den Mitigations-Items korrigiert.",
+        "Satzbau für besseren Redefluss gestrafft."
+      ],
+      "round": 4
+    },
+    {
+      "viral_score": 89,
+      "hook_score": 10,
+      "retention_risks": [
+        "Szene 4: Versionsnummern/Daten können kurzzeitig die Aufmerksamkeit senken."
+      ],
+      "hook_variants": [
+        "Wer Claude nutzt, verrät private Chat-Titel an Fremde.",
+        "Deine Claude-Projektnamen fließen heimlich an US-Firmen ab.",
+        "Nutzt du Claude? Deine Chat-Titel sind nicht privat."
+      ],
+      "title_variants": [
+        "Claude-Leak: Chat-Titel weg",
+        "Anthropic schickt Daten an Sift"
+      ],
+      "changes": [
+        "Sprechtext in Szene 4 verlängert, um Lesezeit der Grafik auszugleichen.",
+        "Tippfehler in den Mitigations korrigiert.",
+        "Loop-Überleitung für nahtlosen Neustart optimiert."
+      ],
+      "round": 2,
+      "chosen": true
+    }
+  ],
+  "brand": [
+    "Pflicht-Hashtags ergänzt: #Bitey #itsicherheit",
+    "DE Szene 1: „Chat-Titel bei Fremden“ → „Dein Chat ist offen“",
+    "EN Szene 1: „Chat titles leaked“ → „Your chat is open“",
+    "DE Szene 3: „Lücke im Januar geschlossen“ → „Patch im Januar 2027“",
+    "EN Szene 3: „Patch released Jan 2027“ → „Patch in Jan 2027“",
+    "DE Szene 5: „Deine Schutzmaßnahmen“ → „App aktualisieren“",
+    "EN Szene 5: „Your mitigations“ → „Update the app“",
+    "DE Rechtschreibung: „Dein Chat ist offen“ → „Dein Chat ist offen,“",
+    "EN Rechtschreibung: „Update Claude desktop app immediat“ → „Update Claude desktop app immediate“",
+    "EN Rechtschreibung: „Update Claude desktop app immediat“ → „Update Claude desktop app immediate“"
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
+      "fulltext": true
+    },
+    {
+      "n": 2,
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "fulltext": true
+    }
+  ]
+}
