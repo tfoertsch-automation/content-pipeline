@@ -22,7 +22,7 @@
       "youtube_en": {
         "id": "DkVOi-XF3ko",
         "published": "2026-12-19T22:37:05Z",
-        "views": 107
+        "views": 108
       }
     },
     {
@@ -469,7 +469,7 @@
       "youtube_de": {
         "id": "SFmjBxBHfqA",
         "published": "2026-12-26T21:27:28Z",
-        "views": 87
+        "views": 90
       },
       "youtube_en": {
         "id": "aiUz7LmPUUU",
@@ -520,7 +520,7 @@
       "youtube_en": {
         "id": "nmkShvMohro",
         "published": "2026-12-27T19:16:50Z",
-        "views": 24
+        "views": 26
       }
     },
     {
@@ -538,12 +538,12 @@
       "youtube_de": {
         "id": "Xba6q8XlkuE",
         "published": "2026-12-28T22:46:53Z",
-        "views": 281
+        "views": 283
       },
       "youtube_en": {
         "id": "9VFUZSk9Uxs",
         "published": "2026-12-28T22:44:58Z",
-        "views": 426
+        "views": 429
       }
     },
     {
@@ -678,7 +678,7 @@
       "youtube_de": {
         "id": "NHhmLQLGneI",
         "published": "2026-12-31T08:38:00Z",
-        "views": 51
+        "views": 52
       },
       "youtube_en": {
         "id": "CCjbp6ANNC8",
@@ -731,7 +731,7 @@
       "youtube_en": {
         "id": "msqlTRMP5k8",
         "published": "2027-01-01T08:54:12Z",
-        "views": 48
+        "views": 50
       }
     },
     {
@@ -749,12 +749,12 @@
       "youtube_de": {
         "id": "mwn5LbQ-4h0",
         "published": "2027-01-01T17:36:09Z",
-        "views": 284
+        "views": 308
       },
       "youtube_en": {
         "id": "RfMVElDKbpI",
         "published": "2027-01-01T17:40:32Z",
-        "views": 117
+        "views": 152
       }
     },
     {
@@ -768,8 +768,18 @@
       "topic_id": "",
       "cves": [],
       "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2027-01-02-v2",
-      "handed_over": "2027-01-02T07:11:59.001452+00:00"
+      "handed_over": "2027-01-02T07:11:59.001452+00:00",
+      "youtube_de": {
+        "id": "KZ1mdh8G3b0",
+        "published": "2027-01-02T08:36:19Z",
+        "views": 17
+      },
+      "youtube_en": {
+        "id": "dLTXB1Qiz3k",
+        "published": "2027-01-02T08:40:30Z",
+        "views": 6
+      }
     }
   ],
-  "youtube_sync": "2027-01-02T06:55:32.212877+00:00"
+  "youtube_sync": "2027-01-02T10:55:32.799528+00:00"
 }
