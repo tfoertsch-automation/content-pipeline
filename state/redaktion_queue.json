@@ -633,7 +633,7 @@
       "layout"
     ],
     "queued": "2027-01-02T10:45:36.980465+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Problem mit dem überdeckten Bild lösen",
       "received": "2027-01-02T10:45:03+00:00",
@@ -642,6 +642,8 @@
       "from_storyboard": false
     },
     "nachtraege": [],
-    "claimed_at": "2027-01-02T11:02:40+00:00"
+    "claimed_at": "2027-01-02T11:02:40+00:00",
+    "done_at": "2027-01-02T11:27:32+00:00",
+    "note": "v6: Ursache war mascot_clear_y – Bitey wurde in Analogie-Szenen über den Untertitel in die Grafik-Beschriftungen (Strom-Check/unentdeckt) geschoben; Angreifer stand auf der Tafelecke. Jetzt Einpassen unter scenes.PANEL_BOTTOM (+Drift, 30 px), Angreifer neben der Tafel. Eigene Prüfung v6 (DE+EN): keine Überdeckung, −14,3 LUFS, Ende stumm; Bildprüfungs-Hinweise (Bodenlinie, Figur am Rand) geprüft: Bitey ~30 px unter der Grafik, Angreifer läuft bewusst von rechts ins Bild; Sync DE 0,40 s (Warnung, Stimme unverändert aus v5)."
   }
 ]
