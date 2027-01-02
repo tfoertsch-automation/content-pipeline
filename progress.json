@@ -2,12 +2,12 @@
  "2027-01-02:explain": {
   "version": 3,
   "stage": "video",
-  "step": "Skript übernehmen/überarbeiten",
-  "detail": "",
-  "n": 1,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Clip-Agent prüft Szene 1: sports car racing",
+  "n": null,
   "of": 6,
   "started": "2027-01-02T08:41:19.256654+00:00",
-  "updated": "2027-01-02T08:41:20.995593+00:00",
+  "updated": "2027-01-02T09:11:51.583844+00:00",
   "run": "53273535885"
  }
 }
