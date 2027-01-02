@@ -29,6 +29,21 @@
       ],
       "title_de": "PS5 Jailbreak: Wie KI Sonys Sicherheit knackt | Bitey erklärt",
       "title_en": "PS5 Jailbreak: How AI Breaks Sony Security | Bitey explains"
+    },
+    {
+      "version": 3,
+      "created": "2027-01-02T09:15:44.004061+00:00",
+      "held": true,
+      "feedback": "Nachbessern: KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-02-v3",
+      "topic_id": "ps5-jailbreak-part2",
+      "improve": [
+        "Szene 7: 'Und deshalb gilt:' -> 'Und deshalb pass auf:' (Loop-Optimierung)",
+        "Szene 4: Vergleich präzisieren für bessere Logik.",
+        "Bildprüfung: 3 Fehler: Der Untertitel 'Tagen.' überlagert die unteren Gliedmaßen de; Der 'ABONNIERT'-Button überlagert den Kopf und die Antennen  (2 Kleinigkeit(en))"
+      ],
+      "title_de": "PS5-Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt",
+      "title_en": "PS5 Jailbreak: How AI Cracks Sony’s Console | Bitey Explains"
     }
   ],
   "status": "awaiting_approval"
