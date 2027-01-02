@@ -2,12 +2,12 @@
  "2027-01-02:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Recherche & Quellen",
-  "detail": "Recherche übersprungen: Recherche mit Google-Suche fehlgeschlagen: gemini-3-flas",
-  "n": 1,
+  "step": "Qualitätsrunden",
+  "detail": "Runde 1: Redaktion 8/10 (Hook 8, Laien 9) · Viralität 86/100 · offene Punkte 3",
+  "n": 3,
   "of": 6,
   "started": "2027-01-02T05:41:18.858569+00:00",
-  "updated": "2027-01-02T05:42:21.777637+00:00",
+  "updated": "2027-01-02T05:44:50.173746+00:00",
   "run": "53255430182"
  }
 }
