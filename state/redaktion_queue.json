@@ -591,7 +591,7 @@
       "layout"
     ],
     "queued": "2027-01-02T06:43:14.412939+00:00",
-    "status": "open",
+    "status": "fallback",
     "fallback_fb": {
       "text": "Nachbessern: KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)",
       "received": "2027-01-02T06:43:14.412771+00:00",
