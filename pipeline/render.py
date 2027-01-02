@@ -797,7 +797,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             if (sc.get("analogy") or {}).get("type") == "doors":
                 parts.append(_doors_panel({**sc, "doors": sc["analogy"]}, t - sc["start"], sc["end"] - sc["start"], p, accent))
             else:
-                parts.append(anal.panel(sc, t - sc["start"], sc["end"] - sc["start"], p, accent))
+                parts.append(anal.panel(sc, t - sc["start"], sc["end"] - sc["start"], p, accent, lang))
         elif vis == "doors" and p > 0:
             parts.append(_doors_panel(sc, t - sc["start"], sc["end"] - sc["start"], p, accent))
         elif vis == "cta" and p > 0:

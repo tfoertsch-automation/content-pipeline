@@ -86,12 +86,12 @@ def memory(sc, age, dur, p, accent):
         k = min(1, (q - 0.72) / 0.1)
         o.append(f'<g opacity="{k:.2f}"><circle cx="390" cy="800" r="30" fill="{GRN}"/><path d="M376 800 L387 812 L406 788" '
                  f'stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/></g>')
-        o.append(_txt(780, 1120, "unentdeckt", size=32, col=RED, op=k))
+        o.append(_txt(780, 1120, _state(sc, "unentdeckt"), size=32, col=RED, op=k))
     if mode == "detect" and q > 0.72:
         k = min(1, (q - 0.72) / 0.1)
         o.append(f'<g opacity="{k:.2f}"><ellipse cx="780" cy="895" rx="210" ry="120" fill="none" stroke="{GRN}" '
                  f'stroke-width="8" stroke-dasharray="18 10"/></g>')
-        o.append(_txt(780, 1120, "erkannt", size=34, col=GRN, op=k))
+        o.append(_txt(780, 1120, _state(sc, "erkannt"), size=34, col=GRN, op=k))
     return "".join(o)
 
 
@@ -190,7 +190,16 @@ def label_keys(a: dict) -> list[str]:
     return [str(a.get(k, "")) for k in CATALOG.get(t, {}).get("felder", {})][:3]
 
 
-def panel(sc, age, dur, p, accent) -> str:
+# Feste Zustandswörter der Grafiken je Sprache (Redaktion 02.01.2027: im englischen Video stand „unentdeckt“)
+STATE_WORDS = {"en": {"unentdeckt": "undetected", "erkannt": "detected"}}
+
+
+def _state(sc, word: str) -> str:
+    return STATE_WORDS.get(sc.get("_lang", "de"), {}).get(word, word)
+
+
+def panel(sc, age, dur, p, accent, lang: str = "de") -> str:
+    sc = {**sc, "_lang": lang}
     a = sc.get("analogy") or {}
     fn = RENDER.get(a.get("type"))
     if not fn:
