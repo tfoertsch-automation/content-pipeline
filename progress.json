@@ -8,12 +8,12 @@
  "2027-01-02:threat": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Faktencheck",
-  "detail": "Faktencheck: mit Hinweisen (7 Aussagen)",
-  "n": 4,
+  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
+  "detail": "Überschriften: DE Szene 1: „Chat-Titel bei Fremden“ → „Dein Chat ist offen“; EN ",
+  "n": 5,
   "of": 6,
   "started": "2027-01-02T04:41:30.638350+00:00",
-  "updated": "2027-01-02T04:48:49.443298+00:00",
+  "updated": "2027-01-02T04:57:59.849970+00:00",
   "run": "53249452157"
  }
 }
