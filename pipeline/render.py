@@ -106,6 +106,10 @@ PUNCH_EVERY, PUNCH_ZOOM, PUNCH_EASE = 2.6, 1.045, 0.22
 SUB_TOP = 1455 - 72
 MASCOT_Y = 960  # Bitey-Szenen: Mitte (vorher 1000 → Beine im Untertitel)
 SUB_GAP = 24
+# Redaktion 02.01.2027 (Erklärvideo v3): Bildprüfung meldete bei 40–80 px Abstand „Untertitel überlagert die Beine“,
+# weil der Untertitel-Kasten direkt unter Bitey hing → in Bitey-, Vergleichs- und Abo-Szenen (Platz nach oben frei)
+# deutlich sichtbarer Abstand. Analogie-Szenen behalten SUB_GAP, dort sitzen die Beschriftungen direkt über Bitey.
+SUB_GAP_WIDE = 64
 
 
 def mascot_bottom(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 12) -> float:
@@ -130,9 +134,9 @@ def mascot_fit_below(my: float, ms: float, top_limit: float, zoom: float = PUNCH
     return 960 + (top_limit + 6 - 960) / zoom + bob + MASCOT_TOP * ms, ms
 
 
-def mascot_clear_y(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 12) -> float:
-    """Mittelpunkt so weit anheben, dass Bitey mit SUB_GAP Abstand über dem Untertitel endet."""
-    over = mascot_bottom(my, ms, zoom, bob) - (SUB_TOP - SUB_GAP)
+def mascot_clear_y(my: float, ms: float, zoom: float = PUNCH_ZOOM, bob: float = 12, gap: float = SUB_GAP) -> float:
+    """Mittelpunkt so weit anheben, dass Bitey mit `gap` Abstand über dem Untertitel endet."""
+    over = mascot_bottom(my, ms, zoom, bob) - (SUB_TOP - gap)
     return my - over / zoom if over > 0 else my
 
 
@@ -765,7 +769,7 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
         pm = p
         if vis != "mascot" and ((prev_vis != "mascot" and age_s < 0.45) or (next_vis != "mascot" and rest < 0.45)):
             pm = 1.0
-        tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 1268, 0.40) if vis == "cta" else (540, 1215, 0.75) if vis == "compare"
+        tx, ty, ts = ((540, 1260, 0.62) if vis in ("doors", "analogy") else (540, 800, 0.55) if vis == "cta" else (540, 1215, 0.75) if vis == "compare"
                       else (985, 240, 0.26))  # klein oben rechts zwischen Datum und Überschrift-Kasten (beides frei, Redaktion 24.12.)
         mx, my, ms = 540 + (tx - 540) * pm, MASCOT_Y + (ty - MASCOT_Y) * pm, 1.72 - (1.72 - ts) * pm
         bts = sc.get("_beats") if vis == "mascot" and not in_tail else None
@@ -775,7 +779,10 @@ def render(meta: dict, script: dict, lang: str, date: str, sources_line: str, ou
             disp = b_now["display"] if b_now else disp
             mx += bx * 0.8
             ms *= 1 + (bz - 1) * 0.35
-        my = mascot_clear_y(my, ms, PUNCH_ZOOM if vis == "mascot" and not bts else 1.0, 12 * (1 - 0.5 * p))  # Untertitel darf Bitey nie überdecken (Redaktion 24.12.)
+        # Abo-Szene (Redaktion 02.01.2027): Bitey stand winzig (0,40) direkt unter dem Abo-Knopf, die Antennen berührten
+        # ihn fast (~15 px) → Bitey sitzt größer in der freien Mitte zwischen Like und Kommentar (unter dem @Handle).
+        my = mascot_clear_y(my, ms, PUNCH_ZOOM if vis == "mascot" and not bts else 1.0, 12 * (1 - 0.5 * p),
+                            SUB_GAP_WIDE if vis in ("mascot", "compare", "cta") else SUB_GAP)  # Untertitel nie über Bitey (Redaktion 24.12.)
         chip_on = bool(cve) and not in_tail and not explain and vis not in ("cta", "mitigations", "list", "compare")
         if chip_on and vis == "mascot":  # Antennen nie ins CVE-Schild (Redaktion 26.12.)
             # sichtbarer Abstand (36 px): bei 10 px wirkten die Antennenspitzen für die Bildprüfung wie „im Schild“

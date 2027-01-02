@@ -487,7 +487,22 @@ def _speakable(scenes: list[dict]) -> list[dict]:
     return scenes
 
 
+def _restore_bridge(meta: dict, orig: list[dict]) -> None:
+    """Redaktion 02.01.2027: Die Stimme spricht das Schleifen-Ende mit Punkt, der Untertitel zeigte dadurch
+    „Und deshalb gilt.“ – ein abgeschlossener Satz statt Überleitung. Im Bild (Untertitel, Szenentext) gilt wieder der
+    Doppelpunkt des Skripts."""
+    if not orig or not str(orig[-1].get("text", "")).rstrip().endswith(":"):
+        return
+    tl = meta.get("scenes") or []
+    if tl:
+        tl[-1]["text"] = orig[-1]["text"]
+    ws = meta.get("words") or []
+    if ws and ws[-1].get("text", "").endswith((".", "…")):
+        ws[-1]["text"] = ws[-1]["text"].rstrip(".…") + ":"
+
+
 def synthesize(scenes: list[dict], lang: str, workdir: Path, max_speech: float = MAX_SPEECH) -> dict:
+    orig = scenes
     scenes = _speakable(scenes)
     workdir.mkdir(parents=True, exist_ok=True)
     meta, reason = None, ""
@@ -506,5 +521,6 @@ def synthesize(scenes: list[dict], lang: str, workdir: Path, max_speech: float =
     if meta is None:
         meta = _synth_edge(scenes, lang, workdir)
         meta["fallback_reason"] = reason
+    _restore_bridge(meta, orig)
     (workdir / f"timing_{lang}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
     return meta
