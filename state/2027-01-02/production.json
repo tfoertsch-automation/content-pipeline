@@ -14,6 +14,20 @@
       ],
       "title_de": "Claude-Datenleck: Chat-Titel bei Drittanbieter gelandet | Bitey",
       "title_en": "Claude Data Leak: Chat Titles Sent to Third Party | Bitey"
+    },
+    {
+      "version": 2,
+      "created": "2027-01-02T06:37:28.968042+00:00",
+      "held": false,
+      "feedback": "Storyboard freigegeben",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2027-01-02-v2",
+      "topic_id": null,
+      "improve": [
+        "Szene 4: Sprechzeit an Grafik-Komplexität anpassen.",
+        "Szene 5: Vollständige Wörter in der Grafik-Liste sicherstellen."
+      ],
+      "title_de": "Claude-Datenleck: Chat-Titel bei Drittanbieter gelandet | Bitey",
+      "title_en": "Claude Data Leak: Chat Titles Sent to Third Party | Bitey"
     }
   ],
   "status": "awaiting_approval"

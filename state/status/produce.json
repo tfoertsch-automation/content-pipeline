@@ -1,22 +1,41 @@
 {
   "stage": "produce",
   "day": "2027-01-02",
-  "started": "2027-01-02T05:41:18.853178+00:00",
+  "started": "2027-01-02T06:30:26.918689+00:00",
   "ok": true,
   "jobs": [
     {
-      "kind": "explain",
+      "kind": "threat",
       "ok": true,
-      "version": 1,
-      "storyboard": true,
-      "title": "PS5 Jailbreak: Wie KI Sonys Sicherheit knackt | Bitey erklärt",
-      "factcheck_ok": true,
-      "viral": 86
+      "version": 2,
+      "title": "Claude-Datenleck: Chat-Titel bei Drittanbieter gelandet | Bitey",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2027-01-02-v2",
+      "factcheck_ok": false,
+      "voices": {
+        "de": "gemini-3.8-flash-tts / Charon (Abgleich 89%)",
+        "en": "gemini-3.8-flash-tts / Charon (Abgleich 91%)"
+      },
+      "score": 9,
+      "viral": 89,
+      "qa": {
+        "de": true,
+        "en": true
+      }
     }
   ],
-  "finished": "2027-01-02T05:47:22.041498+00:00",
-  "version": 1,
-  "title": "PS5 Jailbreak: Wie KI Sonys Sicherheit knackt | Bitey erklärt",
-  "factcheck_ok": true,
-  "viral": 86
+  "finished": "2027-01-02T06:37:30.695006+00:00",
+  "version": 2,
+  "title": "Claude-Datenleck: Chat-Titel bei Drittanbieter gelandet | Bitey",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2027-01-02-v2",
+  "factcheck_ok": false,
+  "voices": {
+    "de": "gemini-3.8-flash-tts / Charon (Abgleich 89%)",
+    "en": "gemini-3.8-flash-tts / Charon (Abgleich 91%)"
+  },
+  "score": 9,
+  "viral": 89,
+  "qa": {
+    "de": true,
+    "en": true
+  }
 }
