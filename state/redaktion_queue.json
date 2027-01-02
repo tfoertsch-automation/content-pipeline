@@ -611,7 +611,7 @@
       "layout"
     ],
     "queued": "2027-01-02T09:15:43.665454+00:00",
-    "status": "open",
+    "status": "in_progress",
     "fallback_fb": {
       "text": "Nachbessern: Bildprüfung: 3 Fehler: Der Untertitel 'Tagen.' überlagert die unteren Gliedmaßen de; Der 'ABONNIERT'-Button überlagert den Kopf und die Antennen  (2 Kleinigkeit(en))",
       "received": "2027-01-02T09:15:43.665234+00:00",
@@ -619,6 +619,7 @@
       "auto_approve": false,
       "from_storyboard": false
     },
-    "nachtraege": []
+    "nachtraege": [],
+    "claimed_at": "2027-01-02T10:02:24+00:00"
   }
 ]
