@@ -756,6 +756,19 @@
         "published": "2027-01-01T17:40:32Z",
         "views": 117
       }
+    },
+    {
+      "key": "2027-01-02:threat",
+      "day": "2027-01-02",
+      "kind": "threat",
+      "version": 2,
+      "title_de": "Claude-Datenleck: Chat-Titel bei Drittanbieter gelandet | Bitey",
+      "title_en": "Claude Data Leak: Chat Titles Sent to Third Party | Bitey",
+      "topic_title": "Anthropic-Skandal: Claude schickte Chat-Titel an Drittanbieter",
+      "topic_id": "",
+      "cves": [],
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/video-2027-01-02-v2",
+      "handed_over": "2027-01-02T07:11:59.001452+00:00"
     }
   ],
   "youtube_sync": "2027-01-02T06:55:32.212877+00:00"

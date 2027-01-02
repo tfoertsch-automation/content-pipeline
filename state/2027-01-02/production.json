@@ -27,8 +27,14 @@
         "Szene 5: Vollständige Wörter in der Grafik-Liste sicherstellen."
       ],
       "title_de": "Claude-Datenleck: Chat-Titel bei Drittanbieter gelandet | Bitey",
-      "title_en": "Claude Data Leak: Chat Titles Sent to Third Party | Bitey"
+      "title_en": "Claude Data Leak: Chat Titles Sent to Third Party | Bitey",
+      "handed_over": true
     }
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved": {
+    "version": 2,
+    "received": "2027-01-02T07:10:45+00:00",
+    "note": "Ok"
+  }
 }
