@@ -2,12 +2,12 @@
  "2027-01-02:explain": {
   "version": 1,
   "stage": "storyboard",
-  "step": "Szenenbild, Marke, Überschriften & Rechtschreibung",
-  "detail": "Clip-Agent prüft Szene 4: cleaning refrigerator door",
-  "n": 5,
+  "step": "Storyboard zeichnen & senden",
+  "detail": "",
+  "n": 6,
   "of": 6,
   "started": "2027-01-02T05:41:18.858569+00:00",
-  "updated": "2027-01-02T05:46:45.626024+00:00",
+  "updated": "2027-01-02T05:47:02.483826+00:00",
   "run": "53255430182"
  }
 }
