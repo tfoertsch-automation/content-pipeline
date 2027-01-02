@@ -1,0 +1,20 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "storyboard": true,
+      "held": false,
+      "created": "2027-01-02T05:47:20.497853+00:00",
+      "feedback": "",
+      "release": "",
+      "topic_id": "ps5-jailbreak-part2",
+      "improve": [
+        "Szene 6: Gesprochenen Text erweitern, damit 6 s Lesezeit gedeckt sind.",
+        "Szene 6: Listenpunkte exakt im gesprochenen Wortlaut aufgreifen."
+      ],
+      "title_de": "PS5 Jailbreak: Wie KI Sonys Sicherheit knackt | Bitey erklärt",
+      "title_en": "PS5 Jailbreak: How AI Breaks Sony Security | Bitey explains"
+    }
+  ],
+  "status": "awaiting_approval"
+}

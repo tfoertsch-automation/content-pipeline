@@ -1,25 +1,22 @@
 {
   "stage": "produce",
   "day": "2027-01-02",
-  "started": "2027-01-02T04:41:28.593482+00:00",
-  "ok": false,
+  "started": "2027-01-02T05:41:18.853178+00:00",
+  "ok": true,
   "jobs": [
     {
-      "kind": "threat",
+      "kind": "explain",
       "ok": true,
       "version": 1,
       "storyboard": true,
-      "title": "Claude-Datenleck: Chat-Titel bei Drittanbieter gelandet | Bitey",
-      "factcheck_ok": false,
-      "viral": 89
-    },
-    {
-      "kind": "explain",
-      "ok": false,
-      "error": "AttributeError: 'list' object has no attribute 'get'",
-      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 654, in main\n    status[\"jobs\"].append(run_job(job, day, local))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/produce.py\", line 359, in run_job\n    res = script_agent.produce_explainer(topic, cands, feedback=job[\"feedback\"], previous=previous, log=log)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/script_agent.py\", line 530, in produce_explainer\n    en = translate(script, explain=True)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/script_agent.py\", line 658, in translate\n    out = _clean(data)\n          ^^^^^^^^^^^^\n  File \"/home/runner/work/content-pipeline/content-pipeline/pipeline/script_agent.py\", line 713, in _clean\n    for sc in s.get(\"scenes\", []):\n              ^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+      "title": "PS5 Jailbreak: Wie KI Sonys Sicherheit knackt | Bitey erklärt",
+      "factcheck_ok": true,
+      "viral": 86
     }
   ],
-  "finished": "2027-01-02T05:04:02.345997+00:00",
-  "error": "AttributeError: 'list' object has no attribute 'get'"
+  "finished": "2027-01-02T05:47:22.041498+00:00",
+  "version": 1,
+  "title": "PS5 Jailbreak: Wie KI Sonys Sicherheit knackt | Bitey erklärt",
+  "factcheck_ok": true,
+  "viral": 86
 }
