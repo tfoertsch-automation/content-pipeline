@@ -580,5 +580,25 @@
     "claimed_at": "2027-01-01T08:19:59.593473+00:00",
     "done_at": "2027-01-01T08:31:34.437103+00:00",
     "note": "v1 ohne Quellen (Recherche 429) → v2 neu aus 3 gelesenen Quellen; v2 Untertitel-Sync 0,46 s → Szenenwechsel auf Stimmeinsatz; v3 geprüft: Sync 0,03 s, −14,4/−14,3 LUFS, Ende sauber, keine Überlagerungen, an Tobias gesendet."
+  },
+  {
+    "day": "2027-01-02",
+    "kind": "explain",
+    "version": 2,
+    "text": "Automatische Abnahme (Video) nicht bestanden – selbst beheben: KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)",
+    "cats": [
+      "text",
+      "layout"
+    ],
+    "queued": "2027-01-02T06:43:14.412939+00:00",
+    "status": "open",
+    "fallback_fb": {
+      "text": "Nachbessern: KI-Modell: Tageskontingent knapp – schwächeres Modell (gemini-flash-lite-latest)",
+      "received": "2027-01-02T06:43:14.412771+00:00",
+      "reuse_script": false,
+      "auto_approve": false,
+      "from_storyboard": false
+    },
+    "nachtraege": []
   }
 ]
