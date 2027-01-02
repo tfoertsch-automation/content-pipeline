@@ -73,6 +73,21 @@
       ],
       "title_de": "PS5-Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt",
       "title_en": "PS5 Jailbreak: How AI Cracks Sony’s Console | Bitey explains"
+    },
+    {
+      "version": 6,
+      "created": "2027-01-02T11:26:26.722029+00:00",
+      "held": false,
+      "feedback": "Problem mit dem überdeckten Bild lösen",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-02-v6",
+      "topic_id": "ps5-jailbreak-part2",
+      "improve": [
+        "Szene 7: 'Und deshalb gilt:' -> 'Und deshalb pass auf:' (Loop-Optimierung)",
+        "Szene 4: Vergleich präzisieren für bessere Logik.",
+        "Bildprüfung: 2 Fehler: Das Maskottchen überlagert die grafische Bodenlinie der Haus; Die rote Figur (Hacker-Icon) am rechten Bildrand ist abgesch"
+      ],
+      "title_de": "PS5-Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt",
+      "title_en": "PS5 Jailbreak: How AI Cracks Sony’s Console | Bitey explains"
     }
   ],
   "status": "awaiting_approval"

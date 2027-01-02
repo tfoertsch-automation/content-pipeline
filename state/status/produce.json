@@ -1,15 +1,15 @@
 {
   "stage": "produce",
   "day": "2027-01-02",
-  "started": "2027-01-02T10:12:51.111338+00:00",
+  "started": "2027-01-02T11:18:23.248130+00:00",
   "ok": true,
   "jobs": [
     {
       "kind": "explain",
       "ok": true,
-      "version": 5,
+      "version": 6,
       "title": "PS5-Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt",
-      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-02-v5",
+      "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-02-v6",
       "factcheck_ok": false,
       "voices": {
         "de": "gemini-3.8-flash-tts / Charon (Abgleich 86%)",
@@ -23,10 +23,10 @@
       }
     }
   ],
-  "finished": "2027-01-02T10:18:29.486537+00:00",
-  "version": 5,
+  "finished": "2027-01-02T11:26:28.487756+00:00",
+  "version": 6,
   "title": "PS5-Jailbreak: Wie KI Sonys Konsole knackt | Bitey erklärt",
-  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-02-v5",
+  "release": "https://github.com/tfoertsch-automation/content-pipeline/releases/tag/erkl-2027-01-02-v6",
   "factcheck_ok": false,
   "voices": {
     "de": "gemini-3.8-flash-tts / Charon (Abgleich 86%)",
