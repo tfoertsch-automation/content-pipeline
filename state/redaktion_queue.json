@@ -611,7 +611,7 @@
       "layout"
     ],
     "queued": "2027-01-02T09:15:43.665454+00:00",
-    "status": "in_progress",
+    "status": "done",
     "fallback_fb": {
       "text": "Nachbessern: Bildprüfung: 3 Fehler: Der Untertitel 'Tagen.' überlagert die unteren Gliedmaßen de; Der 'ABONNIERT'-Button überlagert den Kopf und die Antennen  (2 Kleinigkeit(en))",
       "received": "2027-01-02T09:15:43.665234+00:00",
@@ -620,6 +620,8 @@
       "from_storyboard": false
     },
     "nachtraege": [],
-    "claimed_at": "2027-01-02T10:02:24+00:00"
+    "claimed_at": "2027-01-02T10:02:24+00:00",
+    "done_at": "2027-01-02T10:19:28+00:00",
+    "note": "v4: Bitey in Abo-Szene größer zwischen Like/Kommentar, 64 px Abstand zum Untertitel, Doppelpunkt am Schleifen-Ende. v5: feste Grafik-Wörter je Sprache (EN zeigte „unentdeckt“). Eigene Prüfung v5: -14,3 LUFS, Ende sauber, keine Überlagerung; Bildprüfung meldete bei v5 „ABONNIERT überdeckt Bitey“ – Fehlalarm (gleiches Layout bestand in v4, Bitey ~100 px über dem Knopf)."
   }
 ]
