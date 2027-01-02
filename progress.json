@@ -3,11 +3,11 @@
   "version": 1,
   "stage": "storyboard",
   "step": "Recherche & Quellen",
-  "detail": "",
+  "detail": "Recherche übersprungen: Recherche mit Google-Suche fehlgeschlagen: gemini-3-flas",
   "n": 1,
   "of": 6,
   "started": "2027-01-02T05:41:18.858569+00:00",
-  "updated": "2027-01-02T05:41:18.858588+00:00",
+  "updated": "2027-01-02T05:42:21.777637+00:00",
   "run": "53255430182"
  }
 }
